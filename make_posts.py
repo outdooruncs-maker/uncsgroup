@@ -62,7 +62,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-11-27"
+DATE = "2026-11-28"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -72,113 +72,94 @@ DATE = "2026-11-27"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-storm-warnings-tetons-colorado-park-range-rabbit-ears-nov-27",
-        "kicker": "Winter storm",
+        "story": "s-cape-hatteras-nc12-sunday-earliest-extend-stays-nov-28",
+        "kicker": "Road closed",
         "stats": [
-            ("10\u201318 in.", "Snow in western Wyoming's high country by Saturday 11 a.m."),
-            ("8\u201315 in.", "On Rabbit Ears Pass, Friday night to Saturday night"),
-            ("65 mph", "Top gusts forecast in Wyoming's Snowy Range"),
+            ("Sun.", "Earliest NC 12 could reopen on Hatteras Island, not guaranteed"),
+            ("3", "Stretches of NC 12 still closed Saturday morning"),
+            ("~4,000 ft", "Of dunes breached or flattened on Pea Island"),
         ],
         "caption": (
-            "The Weather Service raised its snow forecast for the Tetons to 10 to 18 inches and upgraded northern "
-            "Colorado's Park Range and Rabbit Ears Pass to winter storm warnings, right as Steamboat's season opens.\n\n"
-            "Driving? Check WYDOT 511 for Teton and Togwotee passes and COtrip for Rabbit Ears. Heading into the "
-            "backcountry? Read the avalanche forecast first: heavy snow on strong wind builds fresh slabs.\n\n"
+            "NC 12 on Hatteras Island won't reopen before Sunday, and even that isn't guaranteed. Friday's high "
+            "tide washed over the road again and undid much of Thanksgiving Day's cleanup.\n\n"
+            "Dare County says: leaving Saturday? Ask your rental about staying on. Arriving Saturday? Postpone. "
+            "Many beach ramps have reopened, but stay out of floodwater and check DriveNC before you drive.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#tetons #jacksonhole #steamboat #winterstorm #outdoorunc"
+            "#outerbanks #hatteras #capehatteras #obx #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-southwest-companion-pass-black-friday-book-by-nov-29",
-        "kicker": "Black Friday deal",
+        "story": "s-epcot-santa-goofy-odyssey-festival-of-the-holidays-2026",
+        "kicker": "Kids & families",
         "stats": [
-            ("Nov. 29", "Book one qualifying round trip by Sunday"),
-            ("Jan. 5", "Fly that trip by this date, no blackouts"),
-            ("Jan. 8\u2013Mar. 3", "Your companion flies free, taxes from $5.60 each way"),
+            ("2", "Sets a day: 11:30 a.m.\u20133:15 p.m. and 4:10\u20136:45 p.m."),
+            ("Dec. 30", "Last day, when the Festival of the Holidays ends"),
+            ("Dec. 24", "Last day for the classic Santa in CommuniCore Hall"),
         ],
         "caption": (
-            "Southwest's Black Friday offer: book one qualifying round trip (or two one-ways) by Sunday, Nov. 29, "
-            "fly it by Jan. 5, and earn a Companion Pass. Your plus-one then flies free, taxes and fees only, "
-            "Jan. 8 through March 3.\n\n"
-            "The catch: register on Southwest's promotion page before you book, not after. Screenshot the confirmation.\n\n"
+            "Santa Goofy is taking wishes from a snowflake-trimmed sleigh in EPCOT's Odyssey pavilion, with a bench "
+            "built in so the kids can sit with him for the picture. He's there twice a day through Dec. 30.\n\n"
+            "The move: lines are shortest right when a set starts, so get there at 11:30 or 4:10. Want the classic "
+            "Santa? He's in CommuniCore Hall through Dec. 24.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#southwestairlines #companionpass #blackfriday #traveldeals #fununc"
-        ),
-    },
-    {
-        "paper": "sports",
-        "story": "s-steelers-release-aaron-rodgers-after-mcafee-show",
-        "edition": "2026-11-25-sports.json",
-        "kicker": "NFL",
-        "stats": [
-            ("42", "Rodgers's age"),
-            ("$8.6M", "Guaranteed salary he's still owed this season, per ESPN"),
-            ("6\u20134", "Steelers' record, holding the AFC's last playoff spot"),
-        ],
-        "caption": (
-            "The Steelers are waiving Aaron Rodgers, hours after he criticized coach Mike McCarthy on The Pat McAfee "
-            "Show and said of Pittsburgh, \"That ship has sailed.\"\n\n"
-            "Mason Rudolph starts tonight against Denver. Rodgers is owed $8.6 million in guaranteed salary for the "
-            "rest of the season, which makes a waiver claim unlikely.\n\n"
-            "Full story from Sports Unc: link in bio.\n\n"
-            "#steelers #aaronrodgers #NFL #herewego #sportsunc"
+            "#epcot #disneyworld #festivaloftheholidays #disneywithkids #fununc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-congress-sends-lithium-ion-battery-safety-bill-to-trump",
-        "kicker": "Public safety",
+        "story": "s-taiwan-local-elections-kmt-holds-taipei-dpp-taichung",
+        "kicker": "Taiwan votes",
         "stats": [
-            ("365\u201342", "House vote on the battery safety bill"),
-            ("180 days", "For the CPSC to make UL battery standards mandatory"),
-            ("4", "Family members killed in an Oct. 28 e-bike fire in the Bronx"),
+            ("10\u20139", "Unofficial mayor and magistrate wins, KMT to DPP, plus one independent"),
+            ("7.1M", "Yes votes to drop the \"nuclear-free homeland\" policy"),
+            ("2028", "The presidential race this vote kicks off"),
         ],
         "caption": (
-            "A bill to make safety standards for e-bike and e-scooter batteries mandatory nationwide is headed to "
-            "President Trump. The Senate passed it unanimously; the House passed it 365-42.\n\n"
-            "It would give the Consumer Product Safety Commission 180 days to turn three widely used UL standards "
-            "into federal rules. Certification doesn't make a battery fireproof: damage, bad repairs and mismatched "
-            "chargers are still hazards.\n\n"
+            "Taiwan's opposition Kuomintang kept Taipei in Saturday's local elections, while the ruling DPP won back "
+            "Taichung, the second-largest city, after eight years. Results are unofficial until the election "
+            "commission confirms them.\n\n"
+            "Voters also passed a referendum to drop Taiwan's \"nuclear-free homeland\" policy, 7.1 million to 4.4 million. "
+            "The vote is seen as the start of the 2028 presidential race.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#ebike #escooter #firesafety #congress #newsunc"
+            "#taiwan #taiwanelection #taipei #worldnews #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-simpsons-hit-and-run-remake-new-radical-cancelled",
-        "kicker": "Cancelled?",
+        "story": "b-bioware-notebook-inquisition-launch-lie-andromeda-kotor",
+        "kicker": "BioWare stories",
+        "headline": "BioWare Told EA Inquisition Would Be an Xbox One Launch Game. \u201cWe Were Lying\u201d",
         "stats": [
-            ("2003", "When The Simpsons: Hit & Run came out"),
-            ("1", "Unannounced New Radical Games project, now scrapped"),
-            ("0", "Times the game is named. Treat it as a strong hint, not proof"),
+            ("2013", "The launch BioWare pitched to EA, knowing it wouldn't happen"),
+            ("Nov. 2014", "When Dragon Age: Inquisition actually shipped"),
+            ("12M", "Copies sold, BioWare's best seller"),
         ],
         "caption": (
-            "A New Radical Games designer says the studio's unannounced project was cancelled, and his goodbye post "
-            "is stuffed with Simpsons jokes. New Radical, the old Radical Entertainment, has had Hit & Run art on its "
-            "homepage all year.\n\n"
-            "He never names the game, so treat it as a strong hint, not proof. Somebody, let Homer drive the pink "
-            "sedan through Springfield again.\n\n"
+            "Former Dragon Age lead Mark Darrah says BioWare pitched Dragon Age: Inquisition to EA as a 2013 Xbox One "
+            "launch game, knowing it would never happen. \"To be clear, we were lying.\" It shipped a year later and "
+            "became BioWare's best seller.\n\n"
+            "Also from the same interviews: why Mass Effect Andromeda came up short, and KOTOR's \"sympathy crunch.\"\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#thesimpsons #hitandrun #retrogaming #gamingnews #gameunc"
+            "#bioware #dragonage #masseffect #gamedev #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-goods-trade-deficit-october-2026-149-5-billion",
-        "kicker": "Trade",
+        "story": "s-united-fidelity-bank-fails-first-citizens-nov-2026",
+        "kicker": "Bank failure",
         "stats": [
-            ("$149.5B", "October goods trade deficit, up from $135.1B"),
-            ("+8.5%", "Capital goods imports in a month, up 80% from a year ago"),
-            ("2x+", "The deficit compared with October 2025's $61.4B"),
+            ("22", "Branches reopening as First Citizens in 4 states and the USVI"),
+            ("$5.4B", "In deposits, moved to First Citizens automatically"),
+            ("7th", "U.S. bank failure of 2026"),
         ],
         "caption": (
-            "The U.S. goods trade deficit widened to $149.5 billion in October, more than double a year earlier, "
-            "Census said Friday. Imports jumped 6.1%, led by machinery, computers and other capital goods.\n\n"
-            "Stores and wholesalers also stocked up ahead of the holidays, with inventories up nearly 1%. These are "
-            "early estimates; the full report comes later.\n\n"
+            "Regulators closed United Fidelity Bank of Evansville, Indiana, on Friday. First Citizens took over its "
+            "deposits, so customers keep their money and their FDIC coverage and don't need new accounts.\n\n"
+            "Checks, ATM and debit cards keep working, and loan payments go on as usual. Branches reopen as First "
+            "Citizens on Saturday where they're normally open, and Monday everywhere else. FDIC help line: 1-866-431-1725.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#economy #trade #tradedeficit #imports #financeunc"
+            "#banking #FDIC #personalfinance #evansville #financeunc"
         ),
     },
 ]
