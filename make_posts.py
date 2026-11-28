@@ -107,6 +107,29 @@ POSTS = [
         ),
     },
     {
+        "paper": "sports",
+        "story": "s-texas-beats-texas-am-16-6-utah-12-0-florida-fsu",
+        "kicker": "College football",
+        "photo": {
+            "file": "assets/ig-photos/kyle-field-texas-texas-am-2007.jpg",
+            "credit": "File photo, 2007: Corpx, CC BY-SA 2.5, via Wikimedia Commons",
+        },
+        "focus": (0.5, 0.62),
+        "stats": [
+            ("16–6", "Texas at Texas A&M, the 121st meeting"),
+            ("Dec. 5", "Texas vs. No. 1 Georgia for the SEC title in Atlanta"),
+            ("12–0", "Utah, the only unbeaten team in the FBS"),
+        ],
+        "caption": (
+            "Texas is headed to the SEC title game. The Longhorns won an ugly 16-6 game at Texas A&M on Friday night "
+            "and will play No. 1 Georgia in Atlanta on Saturday, Dec. 5.\n\n"
+            "Arch Manning threw an early touchdown to Cam Coleman but finished with a season-low 143 yards, and Gianni "
+            "Spetic's two second-half field goals sealed it. Elsewhere, Utah finished 12-0 and Florida beat Florida State.\n\n"
+            "Full story from Sports Unc: link in bio.\n\n"
+            "#hookem #texasfootball #CFB #collegefootball #sportsunc"
+        ),
+    },
+    {
         "paper": "news",
         "story": "s-taiwan-local-elections-kmt-holds-taipei-dpp-taichung",
         "kicker": "Taiwan votes",
@@ -238,6 +261,13 @@ def load_story(post):
             found = dict(s, _url=f"{PAPERS[paper]['url']}/{section}/{slug}/")
     if not found:
         sys.exit(f"{paper}: story {post['story']} not in {path.name}")
+    if post.get("photo"):  # a licensed photo picked for the post, kept in this repo
+        photo = HERE / post["photo"]["file"]
+        if not photo.exists():
+            sys.exit(f"{paper}: photo file not found: {photo}")
+        found["image"] = dict(found.get("image") or {}, credit=post["photo"]["credit"])
+        found["_photo"] = photo
+        return found
     img = found.get("image") or {}
     src = str(img.get("src", ""))
     if not src or found.get("creator") or re.search(r"youtu|ytimg|tiktok|instagram|vimeo", src, re.I):

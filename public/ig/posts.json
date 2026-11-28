@@ -1,7 +1,7 @@
 [
  {
   "date": "2026-11-28",
-  "order": 4,
+  "order": 5,
   "paper": "finance",
   "paper_name": "Finance Unc",
   "accent": "#1d4e89",
@@ -14,7 +14,7 @@
  },
  {
   "date": "2026-11-28",
-  "order": 3,
+  "order": 4,
   "paper": "game",
   "paper_name": "Game Unc",
   "accent": "#5b3fd1",
@@ -27,7 +27,7 @@
  },
  {
   "date": "2026-11-28",
-  "order": 2,
+  "order": 3,
   "paper": "news",
   "paper_name": "News Unc",
   "accent": "#7a1f3d",
@@ -37,6 +37,19 @@
   "image": "2026-11-28-news.jpg",
   "alt": "News Unc: Taiwan's Opposition Holds Taipei as the Ruling Party Wins Back Taichung. Photo: Taichung City Hall, a long blue-glass government building with a large central opening, behind a wide stone plaza.",
   "credit": "Photo: Yu tptw, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ {
+  "date": "2026-11-28",
+  "order": 2,
+  "paper": "sports",
+  "paper_name": "Sports Unc",
+  "accent": "#b3261e",
+  "story": "s-texas-beats-texas-am-16-6-utah-12-0-florida-fsu",
+  "headline": "Texas Beats Texas A&M 16-6 to Reach the SEC Title Game",
+  "url": "https://www.sportsunc.com/football/texas-beats-texas-a-m-16-6-to-reach-the-sec-title-game/",
+  "image": "2026-11-28-sports.jpg",
+  "alt": "Sports Unc: Texas Beats Texas A&M 16-6 to Reach the SEC Title Game. Photo:",
+  "credit": "File photo, 2007: Corpx, CC BY-SA 2.5, via Wikimedia Commons"
  },
  {
   "date": "2026-11-28",
