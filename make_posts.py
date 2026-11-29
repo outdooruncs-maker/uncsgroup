@@ -62,7 +62,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-11-28"
+DATE = "2026-11-29"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -72,117 +72,119 @@ DATE = "2026-11-28"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-cape-hatteras-nc12-sunday-earliest-extend-stays-nov-28",
-        "kicker": "Road closed",
+        "story": "s-nps-hunting-castle-mountains-craters-of-the-moon-comments-dec-16",
+        "kicker": "Hunting",
         "stats": [
-            ("Sun.", "Earliest NC 12 could reopen on Hatteras Island, not guaranteed"),
-            ("3", "Stretches of NC 12 still closed Saturday morning"),
-            ("~4,000 ft", "Of dunes breached or flattened on Pea Island"),
+            ("Dec. 16", "Last day to comment, 11:59 p.m. ET"),
+            ("2", "Monuments that would open to hunting for the first time"),
+            ("~5,000 acres", "At Craters of the Moon that would stay closed"),
         ],
         "caption": (
-            "NC 12 on Hatteras Island won't reopen before Sunday, and even that isn't guaranteed. Friday's high "
-            "tide washed over the road again and undid much of Thanksgiving Day's cleanup.\n\n"
-            "Dare County says: leaving Saturday? Ask your rental about staying on. Arriving Saturday? Postpone. "
-            "Many beach ramps have reopened, but stay out of floodwater and check DriveNC before you drive.\n\n"
+            "The National Park Service wants to open Castle Mountains National Monument in California's Mojave and "
+            "the original part of Craters of the Moon in Idaho to hunting for the first time. State seasons would "
+            "apply, with Park Service limits on top.\n\n"
+            "At Craters of the Moon, only short-range weapons would be legal: shotguns, muzzleloaders, bows, crossbows "
+            "and some handguns. Centerfire rifles are out because the lava fields have few natural backstops. "
+            "Comments close Wednesday, Dec. 16.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#outerbanks #hatteras #capehatteras #obx #outdoorunc"
+            "#nationalparks #cratersofthemoon #hunting #idaho #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-epcot-santa-goofy-odyssey-festival-of-the-holidays-2026",
-        "kicker": "Kids & families",
+        "story": "s-cyber-monday-cruise-sales-royal-celebrity-norwegian-princess-2026",
+        "kicker": "Cyber Monday",
+        "headline": "Cyber Monday Cruise Sales: Half Off on Norwegian, 75% Off Your Plus-One on Celebrity",
         "stats": [
-            ("2", "Sets a day: 11:30 a.m.\u20133:15 p.m. and 4:10\u20136:45 p.m."),
-            ("Dec. 30", "Last day, when the Festival of the Holidays ends"),
-            ("Dec. 24", "Last day for the classic Santa in CommuniCore Hall"),
+            ("50%", "Off all Norwegian cruises, plus Free at Sea perks"),
+            ("75%", "Off the second guest's fare on Celebrity"),
+            ("$1,000", "Max off at Royal Caribbean, plus free 3rd and 4th guests"),
         ],
         "caption": (
-            "Santa Goofy is taking wishes from a snowflake-trimmed sleigh in EPCOT's Odyssey pavilion, with a bench "
-            "built in so the kids can sit with him for the picture. He's there twice a day through Dec. 30.\n\n"
-            "The move: lines are shortest right when a set starts, so get there at 11:30 or 4:10. Want the classic "
-            "Santa? He's in CommuniCore Hall through Dec. 24.\n\n"
+            "If a 2027 cruise is on your list, the big lines are running their biggest sales of the year into Monday: "
+            "50% off on Norwegian, 75% off the second guest on Celebrity, up to $1,000 off plus free kids on Royal "
+            "Caribbean, and up to $800 off on Princess.\n\n"
+            "The move: those percentages come off the fare before taxes, port fees and tips. Price the same sailing "
+            "with and without the promo, check whether the deposit is refundable, and look at each offer's end date. "
+            "Royal's free-kids deal skips some peak weeks like Christmas and spring break.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#epcot #disneyworld #festivaloftheholidays #disneywithkids #fununc"
+            "#cybermonday #cruisedeals #royalcaribbean #norwegiancruiseline #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-texas-beats-texas-am-16-6-utah-12-0-florida-fsu",
-        "kicker": "College football",
-        "photo": {
-            "file": "assets/ig-photos/kyle-field-texas-texas-am-2007.jpg",
-            "credit": "File photo, 2007: Corpx, CC BY-SA 2.5, via Wikimedia Commons",
-        },
-        "focus": (0.5, 0.62),
+        "story": "s-world-athletics-awards-monaco-athlete-of-the-year-botswana",
+        "kicker": "Track & field",
         "stats": [
-            ("16–6", "Texas at Texas A&M, the 121st meeting"),
-            ("Dec. 5", "Texas vs. No. 1 Georgia for the SEC title in Atlanta"),
-            ("12–0", "Utah, the only unbeaten team in the FBS"),
+            ("45.80", "Dos Santos's 400m hurdles world record in Zurich"),
+            ("6.31 m", "Duplantis's pole vault world record"),
+            ("1:59:30", "Sawe in London, the first record-eligible sub-2 marathon"),
         ],
         "caption": (
-            "Texas is headed to the SEC title game. The Longhorns won an ugly 16-6 game at Texas A&M on Friday night "
-            "and will play No. 1 Georgia in Atlanta on Saturday, Dec. 5.\n\n"
-            "Arch Manning threw an early touchdown to Cam Coleman but finished with a season-low 143 yards, and Gianni "
-            "Spetic's two second-half field goals sealed it. Elsewhere, Utah finished 12-0 and Florida beat Florida State.\n\n"
+            "World Athletics names its 2026 Athletes of the Year tonight in Monaco. The men's finalists: Alison dos "
+            "Santos (11 for 11 in the 400m hurdles and a 45.80 world record), Mondo Duplantis (pole vault record at "
+            "6.31m) and Sabastian Sawe (the first sub-two-hour marathon in a record-eligible race). The women's: "
+            "Melissa Jefferson-Wooden, Masai Russell and Audrey Werro.\n\n"
+            "Already decided: Botswana is Member Federation of the Year after hosting the first World Relays in Africa.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#hookem #texasfootball #CFB #collegefootball #sportsunc"
+            "#athletics #trackandfield #duplantis #worldathletics #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-taiwan-local-elections-kmt-holds-taipei-dpp-taichung",
-        "kicker": "Taiwan votes",
+        "story": "s-swiss-voters-back-easing-arms-export-rules",
+        "kicker": "Swiss vote",
         "stats": [
-            ("10\u20139", "Unofficial mayor and magistrate wins, KMT to DPP, plus one independent"),
-            ("7.1M", "Yes votes to drop the \"nuclear-free homeland\" policy"),
-            ("2028", "The presidential race this vote kicks off"),
+            ("~54%", "Yes, in the gfs.bern projection for SRG"),
+            ("36", "Partner countries that could buy Swiss arms even while at war"),
+            ("~80%", "Of Swiss military exports go to other European countries"),
         ],
         "caption": (
-            "Taiwan's opposition Kuomintang kept Taipei in Saturday's local elections, while the ruling DPP won back "
-            "Taichung, the second-largest city, after eight years. Results are unofficial until the election "
-            "commission confirms them.\n\n"
-            "Voters also passed a referendum to drop Taiwan's \"nuclear-free homeland\" policy, 7.1 million to 4.4 million. "
-            "The vote is seen as the start of the 2028 presidential race.\n\n"
+            "Swiss voters approved easing the country's strict arms export rules on Sunday, projections show, with "
+            "about 54% voting yes. Final results are expected later Sunday.\n\n"
+            "Under the change, 36 partner countries, including the EU, the U.S. and Britain, could generally buy Swiss "
+            "weapons even while at war, as long as the sales don't conflict with Swiss neutrality. Direct exports to "
+            "Ukraine stay banned. Opponents said the change threatens that neutrality.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#taiwan #taiwanelection #taipei #worldnews #newsunc"
+            "#switzerland #neutrality #referendum #worldnews #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "b-bioware-notebook-inquisition-launch-lie-andromeda-kotor",
-        "kicker": "BioWare stories",
-        "headline": "BioWare Told EA Inquisition Would Be an Xbox One Launch Game. \u201cWe Were Lying\u201d",
+        "story": "s-alien-isolation-2-you-cant-kill-the-alien-outdoors-weather",
+        "kicker": "Video games",
         "stats": [
-            ("2013", "The launch BioWare pitched to EA, knowing it wouldn't happen"),
-            ("Nov. 2014", "When Dragon Age: Inquisition actually shipped"),
-            ("12M", "Copies sold, BioWare's best seller"),
+            ("0", "Ways to kill the alien, the developers say"),
+            ("2014", "When the original Alien: Isolation came out"),
+            ("TBA", "Release date; it's listed on Steam now"),
         ],
         "caption": (
-            "Former Dragon Age lead Mark Darrah says BioWare pitched Dragon Age: Inquisition to EA as a 2013 Xbox One "
-            "launch game, knowing it would never happen. \"To be clear, we were lying.\" It shipped a year later and "
-            "became BioWare's best seller.\n\n"
-            "Also from the same interviews: why Mass Effect Andromeda came up short, and KOTOR's \"sympathy crunch.\"\n\n"
+            "Alien: Isolation 2 still won't let you kill the alien. \"There is no escape, you can't kill it,\" art "
+            "director Ana Sopikova told IGN.\n\n"
+            "The big change: the sequel heads outside into storms and wind, and the weather cuts both ways. The alien "
+            "has to see or hear you, loud rain affects it too, and testers have had the wind blow their own flares "
+            "back at them. No release date yet.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#bioware #dragonage #masseffect #gamedev #gameunc"
+            "#alienisolation #alienisolation2 #horrorgames #gamingnews #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-united-fidelity-bank-fails-first-citizens-nov-2026",
-        "kicker": "Bank failure",
+        "story": "s-ftc-impersonation-rule-platform-scam-ads-comments-nov-30",
+        "kicker": "Scam ads",
         "stats": [
-            ("22", "Branches reopening as First Citizens in 4 states and the USVI"),
-            ("$5.4B", "In deposits, moved to First Citizens automatically"),
-            ("7th", "U.S. bank failure of 2026"),
+            ("$16B", "Reported fraud losses in 2025, up 25%"),
+            ("1M+", "Impostor scam reports, the most common type"),
+            ("Mon.", "Comments close Nov. 30"),
         ],
         "caption": (
-            "Regulators closed United Fidelity Bank of Evansville, Indiana, on Friday. First Citizens took over its "
-            "deposits, so customers keep their money and their FDIC coverage and don't need new accounts.\n\n"
-            "Checks, ATM and debit cards keep working, and loan payments go on as usual. Branches reopen as First "
-            "Citizens on Saturday where they're normally open, and Monday everywhere else. FDIC help line: 1-866-431-1725.\n\n"
+            "The FTC is asking whether search engines and social media sites should bear the cost of scam ads that "
+            "impersonate government agencies and businesses. Comments close Monday, Nov. 30.\n\n"
+            "People reported losing about $16 billion to fraud in 2025, and impostor scams were the most reported "
+            "type, with nearly $3.5 billion lost. This is the earliest stage: any rule would still need a formal "
+            "proposal and another round of comments.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#banking #FDIC #personalfinance #evansville #financeunc"
+            "#scamalert #FTC #onlinescams #consumerprotection #financeunc"
         ),
     },
 ]
