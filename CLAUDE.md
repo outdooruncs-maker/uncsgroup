@@ -44,4 +44,4 @@ Each day has one post per paper, six in all.
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
-The last day posted was 2026-11-28 (all six). Next is 2026-11-29.
+The last day posted was 2026-11-29 (all six). Next is 2026-11-30.
