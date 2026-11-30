@@ -62,7 +62,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-11-29"
+DATE = "2026-11-30"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -72,119 +72,125 @@ DATE = "2026-11-29"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-nps-hunting-castle-mountains-craters-of-the-moon-comments-dec-16",
-        "kicker": "Hunting",
+        "story": "s-southern-california-high-risk-flash-flooding-tuesday-dec-1",
+        "kicker": "Flash flooding",
         "stats": [
-            ("Dec. 16", "Last day to comment, 11:59 p.m. ET"),
-            ("2", "Monuments that would open to hunting for the first time"),
-            ("~5,000 acres", "At Craters of the Moon that would stay closed"),
+            ("Tue.", "High Risk of flash flooding, the top category, around L.A."),
+            ("2–4 in.", "Of rain on coasts and valleys, 4 to 8 in the mountains"),
+            ("60 mph", "Gusts possible in the mountains and on the I-5 corridor"),
         ],
         "caption": (
-            "The National Park Service wants to open Castle Mountains National Monument in California's Mojave and "
-            "the original part of Craters of the Moon in Idaho to hunting for the first time. State seasons would "
-            "apply, with Park Service limits on top.\n\n"
-            "At Craters of the Moon, only short-range weapons would be legal: shotguns, muzzleloaders, bows, crossbows "
-            "and some handguns. Centerfire rifles are out because the lava fields have few natural backstops. "
-            "Comments close Wednesday, Dec. 16.\n\n"
+            "The National Weather Service expects life-threatening flash flooding across Southern California on "
+            "Tuesday, Dec. 1. Forecasters put southern Santa Barbara, Ventura, Los Angeles, southwest San Bernardino "
+            "and northern Orange counties under a High Risk of excessive rain, their top category, with flood "
+            "watches from the Central Coast to Death Valley.\n\n"
+            "Expect 2 to 4 inches on the coasts and valleys and 4 to 8 in the mountains, with more than 10 in spots. "
+            "Stay out of canyons, washes, slot hikes and burn-scar trails Tuesday, and check Caltrans QuickMap "
+            "before you drive.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#nationalparks #cratersofthemoon #hunting #idaho #outdoorunc"
+            "#socal #flashflood #losangeles #california #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-cyber-monday-cruise-sales-royal-celebrity-norwegian-princess-2026",
-        "kicker": "Cyber Monday",
-        "headline": "Cyber Monday Cruise Sales: Half Off on Norwegian, 75% Off Your Plus-One on Celebrity",
+        "story": "b-helsinki-airport-emotional-baggage-drop",
+        "kicker": "Trips",
         "stats": [
-            ("50%", "Off all Norwegian cruises, plus Free at Sea perks"),
-            ("75%", "Off the second guest's fare on Celebrity"),
-            ("$1,000", "Max off at Royal Caribbean, plus free 3rd and 4th guests"),
+            ("1", "Shredder at arrivals for your emotional baggage"),
+            ("9 years", "Running that Finland has ranked the world's happiest country"),
+            ("Dec.", "Christmas market with a wood-fired sauna in the middle of town"),
         ],
         "caption": (
-            "If a 2027 cruise is on your list, the big lines are running their biggest sales of the year into Monday: "
-            "50% off on Norwegian, 75% off the second guest on Celebrity, up to $1,000 off plus free kids on Royal "
-            "Caribbean, and up to $800 off on Princess.\n\n"
-            "The move: those percentages come off the fare before taxes, port fees and tips. Price the same sailing "
-            "with and without the promo, check whether the deposit is refundable, and look at each offer's end date. "
-            "Royal's free-kids deal skips some peak weeks like Christmas and spring break.\n\n"
+            "Landing in Helsinki? The airport has opened what it calls the world's first \"emotional baggage drop.\" "
+            "At arrivals, a staffer hands you a form to write down whatever you're carrying (the ex, the boss, the "
+            "person in 23C), and it goes straight into a shredder.\n\n"
+            "It's a stunt with a point: Finland has ranked as the world's happiest country nine years running. The "
+            "move: Helsinki is an easy stopover on Finnair between the U.S. and Europe, and in December there's a "
+            "Christmas market with a wood-fired sauna in the middle of town.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#cybermonday #cruisedeals #royalcaribbean #norwegiancruiseline #fununc"
+            "#helsinki #finland #travel #stopover #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-world-athletics-awards-monaco-athlete-of-the-year-botswana",
-        "kicker": "Track & field",
+        "story": "s-davis-cup-italy-fourth-straight-musetti-vavassori-alcaraz",
+        "kicker": "Tennis",
+        "photo": {
+            "file": "assets/ig-photos/lorenzo-musetti-2025-dc-open.jpg",
+            "credit": "File photo, 2025: Hameltion, CC BY-SA 4.0, via Wikimedia Commons",
+        },
+        "focus": (0.55, 0.35),
         "stats": [
-            ("45.80", "Dos Santos's 400m hurdles world record in Zurich"),
-            ("6.31 m", "Duplantis's pole vault world record"),
-            ("1:59:30", "Sawe in London, the first record-eligible sub-2 marathon"),
+            ("4", "Straight Davis Cup titles for Italy, its fifth overall"),
+            ("5–0", "Musetti's record in Bologna, singles and doubles"),
+            ("2–1", "Italy over Spain in Sunday's final"),
         ],
         "caption": (
-            "World Athletics names its 2026 Athletes of the Year tonight in Monaco. The men's finalists: Alison dos "
-            "Santos (11 for 11 in the 400m hurdles and a 45.80 world record), Mondo Duplantis (pole vault record at "
-            "6.31m) and Sabastian Sawe (the first sub-two-hour marathon in a record-eligible race). The women's: "
-            "Melissa Jefferson-Wooden, Masai Russell and Audrey Werro.\n\n"
-            "Already decided: Botswana is Member Federation of the Year after hosting the first World Relays in Africa.\n\n"
+            "Italy won the Davis Cup for a fourth straight year, beating Spain 2-1 in Bologna on Sunday without the "
+            "injured Jannik Sinner. It's the first nation to win four in a row since the challenge round was "
+            "abolished after 1971.\n\n"
+            "Lorenzo Musetti, who came in 2-7 in Davis Cup matches, won all five he played this week, and Andrea "
+            "Vavassori closed out the deciding doubles with an ace. Carlos Alcaraz won his singles match and ends "
+            "the year on a 16-match winning streak.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#athletics #trackandfield #duplantis #worldathletics #sportsunc"
+            "#daviscup #tennis #musetti #italy #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-swiss-voters-back-easing-arms-export-rules",
-        "kicker": "Swiss vote",
+        "story": "s-duterte-pleads-not-guilty-icc-trial-opens",
+        "kicker": "ICC trial",
         "stats": [
-            ("~54%", "Yes, in the gfs.bern projection for SRG"),
-            ("36", "Partner countries that could buy Swiss arms even while at war"),
-            ("~80%", "Of Swiss military exports go to other European countries"),
+            ("3", "Counts of murder and attempted murder as crimes against humanity"),
+            ("78", "Victims in the 48 incidents the charges cover"),
+            ("2028", "Earliest a verdict is likely, Al Jazeera reports"),
         ],
         "caption": (
-            "Swiss voters approved easing the country's strict arms export rules on Sunday, projections show, with "
-            "about 54% voting yes. Final results are expected later Sunday.\n\n"
-            "Under the change, 36 partner countries, including the EU, the U.S. and Britain, could generally buy Swiss "
-            "weapons even while at war, as long as the sales don't conflict with Swiss neutrality. Direct exports to "
-            "Ukraine stay banned. Opponents said the change threatens that neutrality.\n\n"
+            "Former Philippine President Rodrigo Duterte, 81, pleaded not guilty on Monday as his trial opened at "
+            "the International Criminal Court in The Hague. He faces three counts of murder and attempted murder as "
+            "crimes against humanity over his \"war on drugs.\"\n\n"
+            "Rights groups estimate as many as 30,000 people were killed in the crackdown. If convicted, Duterte "
+            "faces up to 30 years or life in prison, but a verdict is unlikely before 2028.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#switzerland #neutrality #referendum #worldnews #newsunc"
+            "#duterte #philippines #ICC #worldnews #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-alien-isolation-2-you-cant-kill-the-alien-outdoors-weather",
+        "story": "s-gta-vi-patch-1-003-120-fixes-permanently-sweaty",
         "kicker": "Video games",
         "stats": [
-            ("0", "Ways to kill the alien, the developers say"),
-            ("2014", "When the original Alien: Isolation came out"),
-            ("TBA", "Release date; it's listed on Steam now"),
+            ("~120", "Fixes in update 1.003.000"),
+            ("1.178GB", "Download on PS5; 2.34GB on Xbox Series X|S"),
+            ("3", "Waves in the staggered rollout, about three hours apart"),
         ],
         "caption": (
-            "Alien: Isolation 2 still won't let you kill the alien. \"There is no escape, you can't kill it,\" art "
-            "director Ana Sopikova told IGN.\n\n"
-            "The big change: the sequel heads outside into storms and wind, and the weather cuts both ways. The alien "
-            "has to see or hear you, loud rain affects it too, and testers have had the wind blow their own flares "
-            "back at them. No release date yet.\n\n"
+            "GTA VI's second big update, 1.003.000, is rolling out now on PS5 and Xbox Series X|S with around 120 "
+            "fixes: blocked story missions, crashes, black screens, stuck weather and Xbox frame rates after "
+            "resuming.\n\n"
+            "Our favorite line in the notes: Rockstar \"fixed an issue that resulted in the player getting stuck "
+            "permanently sweaty.\" It's going out in thirds, so if you don't see it yet, check back later today.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#alienisolation #alienisolation2 #horrorgames #gamingnews #gameunc"
+            "#GTA6 #GTAVI #rockstargames #PS5 #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-ftc-impersonation-rule-platform-scam-ads-comments-nov-30",
-        "kicker": "Scam ads",
+        "story": "s-census-business-applications-october-2026-down-6-percent",
+        "kicker": "Small business",
         "stats": [
-            ("$16B", "Reported fraud losses in 2025, up 25%"),
-            ("1M+", "Impostor scam reports, the most common type"),
-            ("Mon.", "Comments close Nov. 30"),
+            ("501,609", "Applications to start a business in October"),
+            ("−6.0%", "From September, seasonally adjusted"),
+            ("Dec. 11", "When November's count comes out"),
         ],
         "caption": (
-            "The FTC is asking whether search engines and social media sites should bear the cost of scam ads that "
-            "impersonate government agencies and businesses. Comments close Monday, Nov. 30.\n\n"
-            "People reported losing about $16 billion to fraud in 2025, and impostor scams were the most reported "
-            "type, with nearly $3.5 billion lost. This is the earliest stage: any rule would still need a formal "
-            "proposal and another round of comments.\n\n"
+            "Americans filed 501,609 applications to start a business in October, down 6% from September, the "
+            "Census Bureau says. The steepest drops were in the Midwest (down 9.5%) and the South (down 8.5%).\n\n"
+            "The applications Census sees as most likely to become businesses with a payroll fell less, 2%. These "
+            "count requests for an IRS tax ID, so many never become companies with employees. November's numbers "
+            "come out Dec. 11.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#scamalert #FTC #onlinescams #consumerprotection #financeunc"
+            "#smallbusiness #entrepreneur #economy #startups #financeunc"
         ),
     },
 ]
