@@ -62,7 +62,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-11-30"
+DATE = "2026-12-01"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -72,125 +72,123 @@ DATE = "2026-11-30"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-southern-california-high-risk-flash-flooding-tuesday-dec-1",
-        "kicker": "Flash flooding",
+        "story": "s-south-atlantic-red-snapper-december-season-fl-ga-sc-2026",
+        "kicker": "Fishing",
         "stats": [
-            ("Tue.", "High Risk of flash flooding, the top category, around L.A."),
-            ("2–4 in.", "Of rain on coasts and valleys, 4 to 8 in the mountains"),
-            ("60 mph", "Gusts possible in the mountains and on the I-5 corridor"),
+            ("Dec. 1–31", "Second 2026 season for permit holders in FL, GA and SC"),
+            ("~5", "Fishable days in October's 14-day season"),
+            ("37%", "Of the recreational harvest limit taken so far"),
         ],
         "caption": (
-            "The National Weather Service expects life-threatening flash flooding across Southern California on "
-            "Tuesday, Dec. 1. Forecasters put southern Santa Barbara, Ventura, Los Angeles, southwest San Bernardino "
-            "and northern Orange counties under a High Risk of excessive rain, their top category, with flood "
-            "watches from the Central Coast to Death Valley.\n\n"
-            "Expect 2 to 4 inches on the coasts and valleys and 4 to 8 in the mountains, with more than 10 in spots. "
-            "Stay out of canyons, washes, slot hikes and burn-scar trails Tuesday, and check Caltrans QuickMap "
-            "before you drive.\n\n"
+            "Red snapper is back on the table off Florida, Georgia and South Carolina. Anglers and for-hire boats "
+            "signed up for their state's pilot program can keep red snapper from today, Dec. 1, through Dec. 31.\n\n"
+            "NOAA Fisheries says bad weather cut October's 14-day season to about five fishable days, and only 37% "
+            "of the harvest limit has been taken. If you're not in your state's program, you still can't keep them, "
+            "so check your state's sign-up, bag limit and reporting rules before you go.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#socal #flashflood #losangeles #california #outdoorunc"
+            "#redsnapper #saltwaterfishing #floridafishing #offshorefishing #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "b-helsinki-airport-emotional-baggage-drop",
-        "kicker": "Trips",
+        "story": "s-disneyland-2027-calendar-world-of-color-remember-feb-19-hyperspace-mountain",
+        "kicker": "Theme parks",
+        "headline": "Disneyland Dated Its 2027: Classic World of Color and Remember Return Feb. 19",
         "stats": [
-            ("1", "Shredder at arrivals for your emotional baggage"),
-            ("9 years", "Running that Finland has ranked the world's happiest country"),
-            ("Dec.", "Christmas market with a wood-fired sauna in the middle of town"),
+            ("Feb. 19", "Remember and the original World of Color return"),
+            ("Apr. 1", "Hyperspace Mountain is back, through May 23"),
+            ("May 25", "Bluey debuts and Magic Happens returns"),
         ],
         "caption": (
-            "Landing in Helsinki? The airport has opened what it calls the world's first \"emotional baggage drop.\" "
-            "At arrivals, a staffer hands you a form to write down whatever you're carrying (the ex, the boss, the "
-            "person in 23C), and it goes straight into a shredder.\n\n"
-            "It's a stunt with a point: Finland has ranked as the world's happiest country nine years running. The "
-            "move: Helsinki is an easy stopover on Finnair between the U.S. and Europe, and in December there's a "
-            "Christmas market with a wood-fired sauna in the middle of town.\n\n"
+            "Disneyland put its whole 2027 calendar out this morning, and the headline is nostalgia. A refreshed "
+            "\"Remember… Dreams Come True\" and an updated take on the original \"World of Color\" both return "
+            "Feb. 19, for a limited time.\n\n"
+            "Also circle: Hyperspace Mountain from April 1 to May 23 for Star Wars' 50th, and May 25, when Magic "
+            "Happens comes back with an Encanto float and Bluey and Bingo debut at California Adventure. The move: "
+            "aim for late February or March, when the shows overlap with Food & Wine.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#helsinki #finland #travel #stopover #fununc"
+            "#disneyland #worldofcolor #disneycaliforniaadventure #disneyparks #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-davis-cup-italy-fourth-straight-musetti-vavassori-alcaraz",
-        "kicker": "Tennis",
-        "photo": {
-            "file": "assets/ig-photos/lorenzo-musetti-2025-dc-open.jpg",
-            "credit": "File photo, 2025: Hameltion, CC BY-SA 4.0, via Wikimedia Commons",
-        },
-        "focus": (0.55, 0.35),
+        "story": "s-mlb-labor-deal-expires-lockout-expected-varsho-bradley",
+        "kicker": "Baseball",
         "stats": [
-            ("4", "Straight Davis Cup titles for Italy, its fifth overall"),
-            ("5–0", "Musetti's record in Bologna, singles and doubles"),
-            ("2–1", "Italy over Spain in Sunday's final"),
+            ("$258.2M", "Owners' proposed salary cap, starting in 2028"),
+            ("$1.5M", "Minimum salary the union wants; MLB offered $1M"),
+            ("$12M", "Each for Varsho and Torres in the Phillies' deadline deals"),
         ],
         "caption": (
-            "Italy won the Davis Cup for a fourth straight year, beating Spain 2-1 in Bologna on Sunday without the "
-            "injured Jannik Sinner. It's the first nation to win four in a row since the challenge round was "
-            "abolished after 1971.\n\n"
-            "Lorenzo Musetti, who came in 2-7 in Davis Cup matches, won all five he played this week, and Andrea "
-            "Vavassori closed out the deciding doubles with an ace. Carlos Alcaraz won his singles match and ends "
-            "the year on a 16-match winning streak.\n\n"
+            "Baseball's labor deal expires today, and owners are expected to lock out the players if there's no new "
+            "agreement. A lockout would freeze trades, free-agent signings and normal team-player business.\n\n"
+            "The fight is over pay: owners want a $258.2 million salary cap starting in 2028, which the union calls "
+            "a non-starter. Teams raced to beat the deadline Monday, including the Phillies with one-year, $12 "
+            "million deals for Daulton Varsho and Gleyber Torres.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#daviscup #tennis #musetti #italy #sportsunc"
+            "#MLB #baseball #lockout #hotstove #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-duterte-pleads-not-guilty-icc-trial-opens",
-        "kicker": "ICC trial",
+        "story": "s-world-aids-day-2026-hiv-funding-cuts",
+        "kicker": "World AIDS Day",
         "stats": [
-            ("3", "Counts of murder and attempted murder as crimes against humanity"),
-            ("78", "Victims in the 48 incidents the charges cover"),
-            ("2028", "Earliest a verdict is likely, Al Jazeera reports"),
+            ("41M", "People living with HIV in 2025"),
+            ("1.2M", "New infections, the fewest since the mid-1990s"),
+            ("−18%", "International HIV aid in 2025"),
         ],
         "caption": (
-            "Former Philippine President Rodrigo Duterte, 81, pleaded not guilty on Monday as his trial opened at "
-            "the International Criminal Court in The Hague. He faces three counts of murder and attempted murder as "
-            "crimes against humanity over his \"war on drugs.\"\n\n"
-            "Rights groups estimate as many as 30,000 people were killed in the crackdown. If convicted, Duterte "
-            "faces up to 30 years or life in prison, but a verdict is unlikely before 2028.\n\n"
+            "Today is World AIDS Day. About 41 million people were living with HIV last year, and new infections "
+            "fell to an estimated 1.2 million, the lowest since the mid-1990s, UNAIDS figures show.\n\n"
+            "But international HIV aid fell 18% in 2025, which UNAIDS calls a financing crisis of historic "
+            "proportions. Experts link the closure of USAID to clinic closures, less testing and disrupted access "
+            "to PrEP, and about 8.9 million people still aren't on treatment.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#duterte #philippines #ICC #worldnews #newsunc"
+            "#worldaidsday #HIV #publichealth #globalhealth #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-gta-vi-patch-1-003-120-fixes-permanently-sweaty",
+        "story": "s-professor-layton-moon-princess-kaguya-new-trilogy-japan",
         "kicker": "Video games",
+        "photo": {
+            "file": "assets/ig-photos/layton-new-world-of-steam-workshop.jpg",
+            "credit": "Image: Level-5 (Steam)",
+        },
         "stats": [
-            ("~120", "Fixes in update 1.003.000"),
-            ("1.178GB", "Download on PS5; 2.34GB on Xbox Series X|S"),
-            ("3", "Waves in the staggered rollout, about three hours apart"),
+            ("3", "Games in Level-5's new Layton trilogy"),
+            ("Dec. 9", "New World of Steam launches in the U.S."),
+            ("$64.99", "On Steam; also on Switch, Switch 2 and PS5"),
         ],
         "caption": (
-            "GTA VI's second big update, 1.003.000, is rolling out now on PS5 and Xbox Series X|S with around 120 "
-            "fixes: blocked story missions, crashes, black screens, stuck weather and Xbox frame rates after "
-            "resuming.\n\n"
-            "Our favorite line in the notes: Rockstar \"fixed an issue that resulted in the player getting stuck "
-            "permanently sweaty.\" It's going out in thirds, so if you don't see it yet, check back later today.\n\n"
+            "Professor Layton is going to Japan. Level-5 confirmed Professor Layton and the New World of Steam is "
+            "finished, then revealed it's the first of a new trilogy. The next one, roughly Professor Layton and "
+            "Moon Princess Kaguya, looks to be set in Japan.\n\n"
+            "New World of Steam launches Wednesday, Dec. 9 in the U.S. on Switch, Switch 2, PS5 and PC, at $64.99 "
+            "on Steam. It's the first game starring the professor himself in 13 years.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#GTA6 #GTAVI #rockstargames #PS5 #gameunc"
+            "#professorlayton #level5 #nintendoswitch #puzzlegames #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-census-business-applications-october-2026-down-6-percent",
-        "kicker": "Small business",
+        "story": "s-us-china-business-advisory-state-council-decrees",
+        "kicker": "Trade",
         "stats": [
-            ("501,609", "Applications to start a business in October"),
-            ("−6.0%", "From September, seasonally adjusted"),
-            ("Dec. 11", "When November's count comes out"),
+            ("6", "Chinese decrees named in the advisory"),
+            ("3", "U.S. agencies behind the warning"),
+            ("Jan. 10", "When China's rare-earth export controls stop being paused"),
         ],
         "caption": (
-            "Americans filed 501,609 applications to start a business in October, down 6% from September, the "
-            "Census Bureau says. The steepest drops were in the Midwest (down 9.5%) and the South (down 8.5%).\n\n"
-            "The applications Census sees as most likely to become businesses with a payroll fell less, 2%. These "
-            "count requests for an IRS tax ID, so many never become companies with employees. November's numbers "
-            "come out Dec. 11.\n\n"
+            "The State Department, Homeland Security and the U.S. Trade Representative are warning American "
+            "companies of \"heightened legal and regulatory risks\" in doing business in China. They point to six "
+            "Chinese decrees that can punish firms for moving supply chains out or for following U.S. sanctions "
+            "and export controls.\n\n"
+            "It's a warning, not a new rule or tariff, and it doesn't bar anyone from doing business there. For "
+            "investors, it adds to the China risks companies already list in their filings.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#smallbusiness #entrepreneur #economy #startups #financeunc"
+            "#china #trade #business #investing #financeunc"
         ),
     },
 ]
