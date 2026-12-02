@@ -66,7 +66,8 @@ DATE = "2026-12-02"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
-# Optional: "kicker" / "headline" to override the story's own, "focus" (x, y from
+# Optional: "key" for a paper's second post that day (file name and published.json key),
+# "kicker" / "headline" to override the story's own, "focus" (x, y from
 # 0 to 1) to choose which part of the photo survives the crop, "edition" to pick a
 # file other than content/editions/<DATE>-<paper>.json or <DATE>.json.
 POSTS = [
@@ -190,6 +191,28 @@ POSTS = [
             "#jobsreport #economy #labormarket #paychecks #financeunc"
         ),
     },
+    {
+        "paper": "finance",
+        "key": "finance-buffett",
+        "edition": "2026-12-01-finance.json",
+        "story": "s-warren-buffett-dies-at-96",
+        "kicker": "Investing",
+        "stats": [
+            ("96", "Buffett's age; born in Omaha in 1930"),
+            ("1965", "When he took control of Berkshire Hathaway"),
+            ("~$1.1T", "What Berkshire is worth today"),
+        ],
+        "caption": (
+            "Warren Buffett, who turned a failing textile mill into Berkshire Hathaway and taught generations of "
+            "ordinary savers how to invest, died Tuesday at 96, the company said. He chose one word for how he "
+            "hoped to be remembered: teacher.\n\n"
+            "His lesson never changed: buy good businesses at fair prices, hold them a long time, keep costs low, "
+            "and don't let fear or greed make your decisions. Greg Abel has run Berkshire since January, and "
+            "Buffett's shares are set to go to four family foundations.\n\n"
+            "Full story from Finance Unc: link in bio.\n\n"
+            "#warrenbuffett #berkshirehathaway #investing #oracleofomaha #financeunc"
+        ),
+    },
 ]
 
 
@@ -248,6 +271,11 @@ def find_edition(paper):
         if (d / name).exists():
             return d / name
     sys.exit(f"{paper}: no edition for {DATE} in {d}")
+
+
+def post_key(post):
+    """File name and published.json key for a post: the paper, or "key" when a paper has a second post that day."""
+    return post.get("key") or post["paper"]
 
 
 def load_story(post):
@@ -502,7 +530,7 @@ def main():
         assert len(post["stats"]) == 3, f"{post['paper']}: needs exactly three stats"
         story = load_story(post)
         img = render(post, story)
-        name = f"{DATE}-{post['paper']}.jpg"
+        name = f"{DATE}-{post_key(post)}.jpg"
         img.save(OUT / name, "JPEG", quality=88, optimize=True, progressive=True)
         p = PAPERS[post["paper"]]
         head = post.get("headline") or story["headline"]
@@ -594,7 +622,7 @@ def publish(go, carousel):
     items = []
     for post in POSTS:
         story = load_story(post)
-        name = f"{DATE}-{post['paper']}.jpg"
+        name = f"{DATE}-{post_key(post)}.jpg"
         local = OUT / name
         url = SITE_IG + name
         try:
@@ -610,7 +638,7 @@ def publish(go, carousel):
 
     done = json.loads(PUBLISHED.read_text(encoding="utf-8")) if PUBLISHED.exists() else {}
     already = done.get(DATE, {})
-    todo = [(p, s, u) for p, s, u in items if p["paper"] not in already and not (carousel and already)]
+    todo = [(p, s, u) for p, s, u in items if post_key(p) not in already and not (carousel and already)]
     if not todo:
         print(f"  Nothing to post: {DATE} is already on Instagram ({', '.join(already)}).")
         return
@@ -650,7 +678,7 @@ def publish(go, carousel):
         wait_ready(c, token)
         media = graph("POST", f"{uid}/media_publish", token, creation_id=c)["id"]
         for p, _, _ in todo:
-            record(p["paper"], media)
+            record(post_key(p), media)
         print(f"  Posted carousel: media id {media}")
         return
 
@@ -658,7 +686,7 @@ def publish(go, carousel):
         c = graph("POST", f"{uid}/media", token, image_url=u, caption=full_caption(p, s))["id"]
         wait_ready(c, token)
         media = graph("POST", f"{uid}/media_publish", token, creation_id=c)["id"]
-        record(p["paper"], media)
+        record(post_key(p), media)
         print(f"  Posted {PAPERS[p['paper']]['name']}: media id {media}")
         time.sleep(3)
 

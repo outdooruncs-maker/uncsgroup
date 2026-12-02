@@ -13,6 +13,8 @@ Each day has one post per paper, six in all.
 4. Edit `DATE` and `POSTS` in `make_posts.py`. Each post can set these keys:
    - `paper`, `story`, `kicker`, `stats` (three entries: value and label)
    - optional `headline`, `edition` (another day's file), `focus` (crop center)
+   - optional `key` for a paper's second post that day (e.g. `"finance-buffett"`): it replaces
+     the paper in the image name (`<DATE>-<key>.jpg`) and in `captions/published.json`
    - `photo: {"file": "assets/ig-photos/x.jpg", "credit": ...}`
 5. Run `python -X utf8 make_posts.py` with Pillow and resvg-py installed. It renders
    the images to `public/ig/<DATE>-<paper>.jpg` and writes the captions to `captions/<DATE>.md`

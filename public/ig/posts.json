@@ -1,6 +1,19 @@
 [
  {
   "date": "2026-12-02",
+  "order": 6,
+  "paper": "finance",
+  "paper_name": "Finance Unc",
+  "accent": "#1d4e89",
+  "story": "s-warren-buffett-dies-at-96",
+  "headline": "Warren Buffett, the Investor Who Taught Generations, Dies at 96",
+  "url": "https://www.financeunc.com/investing/warren-buffett-the-investor-who-taught-generations-dies-at-96/",
+  "image": "2026-12-02-finance-buffett.jpg",
+  "alt": "Finance Unc: Warren Buffett, the Investor Who Taught Generations, Dies at 96. Photo: Warren Buffett, in a dark suit and tie, smiles as he speaks on stage at the SelectUSA Investment Summit",
+  "credit": "Photo: U.S. International Trade Administration, public domain, via Wikimedia Commons"
+ },
+ {
+  "date": "2026-12-02",
   "order": 5,
   "paper": "finance",
   "paper_name": "Finance Unc",
