@@ -1,0 +1,18 @@
+# Uncs Group
+
+> Uncs Group publishes six independent, plain-English papers built on the source, each checked every day. Every story names and links its sources and shows when it was published or last updated.
+
+Each paper has its own llms.txt with its sections, reference pages and latest stories. Please cite the paper's story page and its date.
+
+## The papers
+
+- [News Unc](https://www.newsunc.com/): Plain-English news built on the source: government and court decisions, world events, health, science and weather, each story linked to the official record. Map: https://www.newsunc.com/llms.txt
+- [Outdoor Unc](https://www.outdoorunc.com/): Outdoor news you can act on: trail and road closures, wildfire updates, fishing and hunting rule changes, season dates and gear recalls. Map: https://www.outdoorunc.com/llms.txt
+- [Finance Unc](https://www.financeunc.com/): Plain-English money news from the source: rates, tax deadlines, Social Security and Medicare changes, credit rules, scams and refunds. Map: https://www.financeunc.com/llms.txt
+- [Sports Unc](https://www.sportsunc.com/): Plain-English sports news from the source: scores, schedules, rule changes and championships in baseball, football, basketball, soccer, tennis, golf and more. Map: https://www.sportsunc.com/llms.txt
+- [Game Unc](https://www.gameunc.com/): Games news in plain English: new releases and delays, buy-wait-or-skip verdicts, esports, streamers, trading cards, tabletop, anime and comics, gear and deals. Map: https://www.gameunc.com/llms.txt
+- [Fun Unc](https://www.fununc.com/): Plans for the fun stuff near you and worth the trip: weekend plans, food, shows, theme parks, trips and deals in major U.S. cities, with prices and dates. Map: https://www.fununc.com/llms.txt
+
+## Contact
+
+- Email: ogunc@uncsgroup.com
