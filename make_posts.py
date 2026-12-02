@@ -62,7 +62,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-01"
+DATE = "2026-12-02"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -72,123 +72,122 @@ DATE = "2026-12-01"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-south-atlantic-red-snapper-december-season-fl-ga-sc-2026",
-        "kicker": "Fishing",
+        "story": "s-house-passes-baaja-permitting-bill-heads-to-president",
+        "kicker": "Public land",
         "stats": [
-            ("Dec. 1–31", "Second 2026 season for permit holders in FL, GA and SC"),
-            ("~5", "Fishable days in October's 14-day season"),
-            ("37%", "Of the recreational harvest limit taken so far"),
+            ("249–176", "House vote, sending BAAJA to the president"),
+            ("62–33", "The Senate's vote last month"),
+            ("3", "Sections hunters' and anglers' group BHA flagged"),
         ],
         "caption": (
-            "Red snapper is back on the table off Florida, Georgia and South Carolina. Anglers and for-hire boats "
-            "signed up for their state's pilot program can keep red snapper from today, Dec. 1, through Dec. 31.\n\n"
-            "NOAA Fisheries says bad weather cut October's 14-day season to about five fishable days, and only 37% "
-            "of the harvest limit has been taken. If you're not in your state's program, you still can't keep them, "
-            "so check your state's sign-up, bag limit and reporting rules before you go.\n\n"
+            "Congress has passed BAAJA, the big permitting bill. The House voted 249-176 on Tuesday for the "
+            "Senate's version, so it goes straight to President Trump, who has said he'll sign it.\n\n"
+            "It speeds federal approvals for energy, renewable power, data centers and other projects, many on "
+            "public land, and limits lawsuits and later reviews of approved projects. Backers say it'll lower "
+            "energy costs; conservation groups and many tribal organizations oppose it. It doesn't create any new "
+            "general authority to sell public lands.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#redsnapper #saltwaterfishing #floridafishing #offshorefishing #outdoorunc"
+            "#publiclands #huntingandfishing #conservation #NEPA #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-disneyland-2027-calendar-world-of-color-remember-feb-19-hyperspace-mountain",
-        "kicker": "Theme parks",
-        "headline": "Disneyland Dated Its 2027: Classic World of Color and Remember Return Feb. 19",
+        "story": "s-john-wayne-airport-renamed-orange-county-airport-sna-disneyland",
+        "kicker": "Trips",
+        "headline": "Disneyland's Closest Airport Is Going Back to Its Old Name, Orange County Airport",
         "stats": [
-            ("Feb. 19", "Remember and the original World of Color return"),
-            ("Apr. 1", "Hyperspace Mountain is back, through May 23"),
-            ("May 25", "Bluey debuts and Magic Happens returns"),
+            ("3–2", "Supervisors' vote to rename John Wayne Airport"),
+            ("SNA", "The airport code, which isn't changing"),
+            ("1939", "When it was first named Orange County Airport"),
         ],
         "caption": (
-            "Disneyland put its whole 2027 calendar out this morning, and the headline is nostalgia. A refreshed "
-            "\"Remember… Dreams Come True\" and an updated take on the original \"World of Color\" both return "
-            "Feb. 19, for a limited time.\n\n"
-            "Also circle: Hyperspace Mountain from April 1 to May 23 for Star Wars' 50th, and May 25, when Magic "
-            "Happens comes back with an Encanto float and Bluey and Bingo debut at California Adventure. The move: "
-            "aim for late February or March, when the shows overlap with Food & Wine.\n\n"
+            "Disneyland's closest airport is going back to its old name. Orange County supervisors voted 3-2 on "
+            "Tuesday to rename John Wayne Airport as Orange County Airport, the name it had from 1939 until 1979.\n\n"
+            "For travelers, almost nothing changes: the code stays SNA, and the flights, terminals and roughly "
+            "20-minute drive to Disneyland stay the same. The move: search SNA when you book, and reserve parking "
+            "or a ride ahead for the Dec. 18 to Jan. 4 holiday rush.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#disneyland #worldofcolor #disneycaliforniaadventure #disneyparks #fununc"
+            "#disneyland #orangecounty #SNA #traveltips #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-mlb-labor-deal-expires-lockout-expected-varsho-bradley",
-        "kicker": "Baseball",
+        "story": "s-cfp-rankings-alabama-out-iowa-in-championship-week",
+        "kicker": "College football",
+        "focus": (0.5, 0.2),
         "stats": [
-            ("$258.2M", "Owners' proposed salary cap, starting in 2028"),
-            ("$1.5M", "Minimum salary the union wants; MLB offered $1M"),
-            ("$12M", "Each for Varsho and Torres in the Phillies' deadline deals"),
+            ("No. 13", "Alabama, down seven after losing to Auburn"),
+            ("No. 10", "Iowa, up three after beating Nebraska"),
+            ("Sun.", "Final rankings and bracket, noon ET on ESPN"),
         ],
         "caption": (
-            "Baseball's labor deal expires today, and owners are expected to lock out the players if there's no new "
-            "agreement. A lockout would freeze trades, free-agent signings and normal team-player business.\n\n"
-            "The fight is over pay: owners want a $258.2 million salary cap starting in 2028, which the union calls "
-            "a non-starter. Teams raced to beat the deadline Monday, including the Phillies with one-year, $12 "
-            "million deals for Daulton Varsho and Gleyber Torres.\n\n"
+            "Alabama is out of the playoff picture. The Crimson Tide fell seven spots to No. 13 after losing to "
+            "Auburn, while Iowa climbed to No. 10 and could already be safe since it doesn't play in the Big Ten "
+            "title game.\n\n"
+            "Georgia, Utah, Texas and Notre Dame stay in the top four, which earn first-round byes. Indiana is the "
+            "last team in and USC is the first team out. Championship weekend decides the rest, and the final "
+            "bracket comes out Sunday.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#MLB #baseball #lockout #hotstove #sportsunc"
+            "#CFB #collegefootball #CFP #rolltide #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-world-aids-day-2026-hiv-funding-cuts",
-        "kicker": "World AIDS Day",
+        "story": "s-supreme-court-ar-15-bans-connecticut-cook-county",
+        "kicker": "Supreme Court",
         "stats": [
-            ("41M", "People living with HIV in 2025"),
-            ("1.2M", "New infections, the fewest since the mid-1990s"),
-            ("−18%", "International HIV aid in 2025"),
+            ("2", "Cases argued together, from Connecticut and Cook County"),
+            ("~26M", "People who own AR-15-style rifles, the AP reports"),
+            ("June", "When a decision is expected"),
         ],
         "caption": (
-            "Today is World AIDS Day. About 41 million people were living with HIV last year, and new infections "
-            "fell to an estimated 1.2 million, the lowest since the mid-1990s, UNAIDS figures show.\n\n"
-            "But international HIV aid fell 18% in 2025, which UNAIDS calls a financing crisis of historic "
-            "proportions. Experts link the closure of USAID to clinic closures, less testing and disrupted access "
-            "to PrEP, and about 8.9 million people still aren't on treatment.\n\n"
+            "The Supreme Court hears arguments today on whether states and cities can ban AR-15-style rifles, in "
+            "challenges to Connecticut's law and Cook County, Illinois' ban. The outcome could affect about a "
+            "dozen states and several cities.\n\n"
+            "The challengers, backed by the Trump administration, say the rifles are in \"common use\" and "
+            "protected by the Second Amendment. Connecticut and Cook County say it allows bans on \"unusually "
+            "dangerous\" weapons. A decision is expected by the end of June.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#worldaidsday #HIV #publichealth #globalhealth #newsunc"
+            "#supremecourt #SCOTUS #secondamendment #guncontrol #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-professor-layton-moon-princess-kaguya-new-trilogy-japan",
+        "story": "b-industry-notebook-gta-vi-pc-commercial-release-steam-november-dip-arkane-blade-2028",
         "kicker": "Video games",
-        "photo": {
-            "file": "assets/ig-photos/layton-new-world-of-steam-workshop.jpg",
-            "credit": "Image: Level-5 (Steam)",
-        },
+        "headline": "Take-Two Lets Slip a GTA VI PC Release",
         "stats": [
-            ("3", "Games in Level-5's new Layton trilogy"),
-            ("Dec. 9", "New World of Steam launches in the U.S."),
-            ("$64.99", "On Steam; also on Switch, Switch 2 and PS5"),
+            ("10", "Takedowns against unofficial GTA VI PC ports"),
+            ("7,800+", "GitHub repositories hit, counting forks"),
+            ("19 mo.", "How long GTA V took to reach PC"),
         ],
         "caption": (
-            "Professor Layton is going to Japan. Level-5 confirmed Professor Layton and the New World of Steam is "
-            "finished, then revealed it's the first of a new trilogy. The next one, roughly Professor Layton and "
-            "Moon Princess Kaguya, looks to be set in Japan.\n\n"
-            "New World of Steam launches Wednesday, Dec. 9 in the U.S. on Switch, Switch 2, PS5 and PC, at $64.99 "
-            "on Steam. It's the first game starring the professor himself in 13 years.\n\n"
+            "GTA VI is coming to PC, eventually. Take-Two filed takedown notices on GitHub against unofficial GTA "
+            "VI PC ports, saying they aim to beat \"Take-Two's commercial release.\" That's the first official hint "
+            "of a PC version, but there's no date, and GTA V took 19 months.\n\n"
+            "GTA VI may also explain Steam's first-ever year-on-year November dip, as PC players with consoles "
+            "headed to Vice City, analysts estimate.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#professorlayton #level5 #nintendoswitch #puzzlegames #gameunc"
+            "#GTA6 #GTAVI #PCgaming #rockstargames #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-us-china-business-advisory-state-council-decrees",
-        "kicker": "Trade",
+        "story": "s-adp-private-payrolls-november-2026-76000",
+        "kicker": "Jobs",
         "stats": [
-            ("6", "Chinese decrees named in the advisory"),
-            ("3", "U.S. agencies behind the warning"),
-            ("Jan. 10", "When China's rare-earth export controls stop being paused"),
+            ("76,000", "Private jobs added in November, per ADP"),
+            ("3.0%", "Pay growth for people who stayed in their jobs"),
+            ("Fri.", "The government's official jobs report"),
         ],
         "caption": (
-            "The State Department, Homeland Security and the U.S. Trade Representative are warning American "
-            "companies of \"heightened legal and regulatory risks\" in doing business in China. They point to six "
-            "Chinese decrees that can punish firms for moving supply chains out or for following U.S. sanctions "
-            "and export controls.\n\n"
-            "It's a warning, not a new rule or tariff, and it doesn't bar anyone from doing business there. For "
-            "investors, it adds to the China risks companies already list in their filings.\n\n"
+            "Private employers added 76,000 jobs in November, ADP says, up from a revised 67,000 in October. "
+            "Education and health care did most of the hiring, while manufacturing and professional services "
+            "shed jobs.\n\n"
+            "Pay for people who stayed in their jobs rose 3% from a year ago, and 4.8% for job changers. The "
+            "government's official jobs report comes Friday, Dec. 4, and the Fed's next rate decision is Dec. 9.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#china #trade #business #investing #financeunc"
+            "#jobsreport #economy #labormarket #paychecks #financeunc"
         ),
     },
 ]
