@@ -46,4 +46,4 @@ Each day has one post per paper, six in all.
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
-The last day posted was 2026-12-02 (all six, plus a Warren Buffett post). Next is 2026-12-03.
+The last day posted was 2026-12-03 (all six). Next is 2026-12-04.
