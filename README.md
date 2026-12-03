@@ -73,7 +73,7 @@ assets/uncsgroup-mark.svg   the stache alone, in ink
 assets/favicon.svg          browser tab: light stache on an ink rounded square
 assets/icon-180.png         phone home screen (Apple touch icon)
 assets/icon-512.png         app stores, social profiles, the logo in search results
-assets/og.png               link preview image
+assets/og.png               link preview image (rebuild: python3 tools/make_og.py)
 ```
 
 Rules of thumb: keep the stache one colour (ink on light, white on ink or on a
