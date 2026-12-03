@@ -62,7 +62,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-02"
+DATE = "2026-12-03"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -73,144 +73,127 @@ DATE = "2026-12-02"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-house-passes-baaja-permitting-bill-heads-to-president",
-        "kicker": "Public land",
+        "story": "s-winter-storm-watch-utah-wasatch-up-to-20-inches-dec-3-6",
+        "kicker": "Snow",
         "stats": [
-            ("249–176", "House vote, sending BAAJA to the president"),
-            ("62–33", "The Senate's vote last month"),
-            ("3", "Sections hunters' and anglers' group BHA flagged"),
+            ("20+ in.", "Possible in Utah's upper Cottonwood canyons"),
+            ("8–16 in.", "Across the Wasatch and Utah's other ranges"),
+            ("4 ft", "Top of the forecast for Nevada's Ruby Mountains"),
         ],
         "caption": (
-            "Congress has passed BAAJA, the big permitting bill. The House voted 249-176 on Tuesday for the "
-            "Senate's version, so it goes straight to President Trump, who has said he'll sign it.\n\n"
-            "It speeds federal approvals for energy, renewable power, data centers and other projects, many on "
-            "public land, and limits lawsuits and later reviews of approved projects. Backers say it'll lower "
-            "energy costs; conservation groups and many tribal organizations oppose it. It doesn't create any new "
-            "general authority to sell public lands.\n\n"
+            "Utah's mountains could get a big refresh. The Weather Service has a winter storm watch from Thursday "
+            "evening through late Saturday for the Wasatch, Uintas and central and southern Utah ranges, with 8 to "
+            "16 inches and more than 20 in the upper Cottonwood canyons.\n\n"
+            "Watches and advisories also cover ranges in Idaho, Wyoming and Montana, and Nevada's Ruby Mountains "
+            "could see up to four feet. Expect a slow Friday commute, and if you're headed into the backcountry, "
+            "read the Utah Avalanche Center's forecast as the new snow piles up.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#publiclands #huntingandfishing #conservation #NEPA #outdoorunc"
+            "#utahsnow #wasatch #skiutah #powderday #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-john-wayne-airport-renamed-orange-county-airport-sna-disneyland",
-        "kicker": "Trips",
-        "headline": "Disneyland's Closest Airport Is Going Back to Its Old Name, Orange County Airport",
+        "story": "s-disney-cruise-line-jonascon-at-sea-july-2027-fantasy-destiny",
+        "kicker": "Cruises",
+        "photo": {
+            "file": "assets/ig-photos/jonascon-at-sea-jonas-brothers.jpg",
+            "credit": "Image: Disney Cruise Line",
+        },
+        "headline": "The Jonas Brothers Are Coming to Sea: Disney Cruise Line Sets Two JonasCon Sailings",
         "stats": [
-            ("3–2", "Supervisors' vote to rename John Wayne Airport"),
-            ("SNA", "The airport code, which isn't changing"),
-            ("1939", "When it was first named Orange County Airport"),
+            ("2", "Five-night Bahamas sailings in July 2027"),
+            ("Dec. 7", "When booking opens"),
+            ("~45 min", "Each Jonas Brothers show, docked in Nassau"),
         ],
         "caption": (
-            "Disneyland's closest airport is going back to its old name. Orange County supervisors voted 3-2 on "
-            "Tuesday to rename John Wayne Airport as Orange County Airport, the name it had from 1939 until 1979.\n\n"
-            "For travelers, almost nothing changes: the code stays SNA, and the flights, terminals and roughly "
-            "20-minute drive to Disneyland stay the same. The move: search SNA when you book, and reserve parking "
-            "or a ride ahead for the Dec. 18 to Jan. 4 holiday rush.\n\n"
+            "The Jonas Brothers are going to sea. Disney Cruise Line announced JonasCon at Sea: two five-night "
+            "Bahamas cruises in July 2027, on the Disney Fantasy from Port Canaveral July 25 and the new Disney "
+            "Destiny from Fort Lauderdale July 26.\n\n"
+            "While each ship is docked in Nassau, Kevin, Joe and Nick come aboard to play the Walt Disney Theatre, "
+            "and every guest gets a seat at one of the shows. The move: booking opens Monday, Dec. 7, and prices "
+            "aren't out yet, so pick your ship now.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#disneyland #orangecounty #SNA #traveltips #fununc"
+            "#jonasbrothers #disneycruise #disneycruiseline #jonascon #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-cfp-rankings-alabama-out-iowa-in-championship-week",
-        "kicker": "College football",
-        "focus": (0.5, 0.2),
+        "story": "s-suns-pelicans-trade-jalen-green-dejounte-murray-reported",
+        "kicker": "NBA trade",
         "stats": [
-            ("No. 13", "Alabama, down seven after losing to Auburn"),
-            ("No. 10", "Iowa, up three after beating Nebraska"),
-            ("Sun.", "Final rankings and bracket, noon ET on ESPN"),
+            ("24", "Jalen Green's age; the No. 2 pick in 2021"),
+            ("13.1", "Green's points per game, a career low"),
+            ("Nov. 11", "Murray's last game, before an ankle sprain"),
         ],
         "caption": (
-            "Alabama is out of the playoff picture. The Crimson Tide fell seven spots to No. 13 after losing to "
-            "Auburn, while Iowa climbed to No. 10 and could already be safe since it doesn't play in the Big Ten "
-            "title game.\n\n"
-            "Georgia, Utah, Texas and Notre Dame stay in the top four, which earn first-round byes. Indiana is the "
-            "last team in and USC is the first team out. Championship weekend decides the rest, and the final "
-            "bracket comes out Sunday.\n\n"
+            "The Suns have agreed to trade Jalen Green to the Pelicans for Dejounte Murray and second-round picks, "
+            "ESPN, The Athletic and the Arizona Republic report. Neither team had announced it as of Thursday "
+            "morning.\n\n"
+            "Green, the No. 2 pick in 2021, is averaging a career-low 13.1 points in Phoenix. Murray, a 2022 "
+            "All-Star, hasn't played since Nov. 11 with an ankle sprain. Both have big player options for "
+            "2027-28.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#CFB #collegefootball #CFP #rolltide #sportsunc"
+            "#NBA #suns #pelicans #nbatrade #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-supreme-court-ar-15-bans-connecticut-cook-county",
-        "kicker": "Supreme Court",
+        "story": "s-nsa-post-quantum-encryption-warning-tech-companies",
+        "kicker": "Cybersecurity",
         "stats": [
-            ("2", "Cases argued together, from Connecticut and Cook County"),
-            ("~26M", "People who own AR-15-style rifles, the AP reports"),
-            ("June", "When a decision is expected"),
+            ("8", "Tech companies backing the call, from Apple to OpenAI"),
+            ("2027", "When new national-security buys had to be post-quantum"),
+            ("2030", "The earlier deadline to retire systems not updated"),
         ],
         "caption": (
-            "The Supreme Court hears arguments today on whether states and cities can ban AR-15-style rifles, in "
-            "challenges to Connecticut's law and Cook County, Illinois' ban. The outcome could affect about a "
-            "dozen states and several cities.\n\n"
-            "The challengers, backed by the Trump administration, say the rifles are in \"common use\" and "
-            "protected by the Second Amendment. Connecticut and Cook County say it allows bans on \"unusually "
-            "dangerous\" weapons. A decision is expected by the end of June.\n\n"
+            "The NSA is telling agencies and contractors to \"immediately accelerate\" their move to post-quantum "
+            "encryption, citing discoveries AI companies recently shared with the government. U.S. officials say "
+            "there's no immediate, widespread threat to today's encryption.\n\n"
+            "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back the call. For most "
+            "people there's nothing to do yet beyond keeping devices and browsers updated; the change happens in "
+            "the software and services you already use.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#supremecourt #SCOTUS #secondamendment #guncontrol #newsunc"
+            "#cybersecurity #encryption #quantumcomputing #NSA #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "b-industry-notebook-gta-vi-pc-commercial-release-steam-november-dip-arkane-blade-2028",
+        "story": "s-arc-raiders-game-pass-shadow-drop-steam-19-99",
         "kicker": "Video games",
-        "headline": "Take-Two Lets Slip a GTA VI PC Release",
         "stats": [
-            ("10", "Takedowns against unofficial GTA VI PC ports"),
-            ("7,800+", "GitHub repositories hit, counting forks"),
-            ("19 mo.", "How long GTA V took to reach PC"),
+            ("$19.99", "ARC Raiders on Steam, half off"),
+            ("Dec. 8", "Ceasefire, the permanent PvE mode, arrives"),
+            ("17M", "Copies sold since October 2025"),
         ],
         "caption": (
-            "GTA VI is coming to PC, eventually. Take-Two filed takedown notices on GitHub against unofficial GTA "
-            "VI PC ports, saying they aim to beat \"Take-Two's commercial release.\" That's the first official hint "
-            "of a PC version, but there's no date, and GTA V took 19 months.\n\n"
-            "GTA VI may also explain Steam's first-ever year-on-year November dip, as PC players with consoles "
-            "headed to Vice City, analysts estimate.\n\n"
+            "ARC Raiders just shadow-dropped onto Xbox Game Pass, in the Ultimate, Premium and PC tiers, with no "
+            "warning. It's also $19.99 on Steam, half off, if you'd rather own it.\n\n"
+            "The timing is good: on Dec. 8, Embark makes Ceasefire, its PvE test, a permanent map condition, so you "
+            "can try Topside without other Raiders shooting you in the back. Our call: on Game Pass, just play it; "
+            "on Steam, $19.99 is a buy.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#GTA6 #GTAVI #PCgaming #rockstargames #gameunc"
+            "#arcraiders #gamepass #xbox #steamdeals #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-adp-private-payrolls-november-2026-76000",
-        "kicker": "Jobs",
+        "story": "s-claiming-age-clarity-act-social-security-terms",
+        "kicker": "Retirement",
         "stats": [
-            ("76,000", "Private jobs added in November, per ADP"),
-            ("3.0%", "Pay growth for people who stayed in their jobs"),
-            ("Fri.", "The government's official jobs report"),
+            ("62", "Now the “minimum monthly benefit age”"),
+            ("67", "Full retirement age becomes the “standard monthly benefit age”"),
+            ("70", "Now the “maximum monthly benefit age”"),
         ],
         "caption": (
-            "Private employers added 76,000 jobs in November, ADP says, up from a revised 67,000 in October. "
-            "Education and health care did most of the hiring, while manufacturing and professional services "
-            "shed jobs.\n\n"
-            "Pay for people who stayed in their jobs rose 3% from a year ago, and 4.8% for job changers. The "
-            "government's official jobs report comes Friday, Dec. 4, and the Fed's next rate decision is Dec. 9.\n\n"
+            "Social Security's claiming ages are getting new names, but your benefits aren't changing. Under the "
+            "Claiming Age Clarity Act, signed Nov. 20, \"full retirement age\" becomes the \"standard monthly "
+            "benefit age,\" 62 becomes the \"minimum monthly benefit age\" and 70 the \"maximum monthly benefit "
+            "age.\"\n\n"
+            "The point: \"full\" made some people think 67 is the best time to claim, when monthly checks keep "
+            "growing until 70. Social Security has about a year to switch its materials. When to claim still "
+            "depends on your health, savings, work and spouse.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#jobsreport #economy #labormarket #paychecks #financeunc"
-        ),
-    },
-    {
-        "paper": "finance",
-        "key": "finance-buffett",
-        "edition": "2026-12-01-finance.json",
-        "story": "s-warren-buffett-dies-at-96",
-        "kicker": "Investing",
-        "stats": [
-            ("96", "Buffett's age; born in Omaha in 1930"),
-            ("1965", "When he took control of Berkshire Hathaway"),
-            ("~$1.1T", "What Berkshire is worth today"),
-        ],
-        "caption": (
-            "Warren Buffett, who turned a failing textile mill into Berkshire Hathaway and taught generations of "
-            "ordinary savers how to invest, died Tuesday at 96, the company said. He chose one word for how he "
-            "hoped to be remembered: teacher.\n\n"
-            "His lesson never changed: buy good businesses at fair prices, hold them a long time, keep costs low, "
-            "and don't let fear or greed make your decisions. Greg Abel has run Berkshire since January, and "
-            "Buffett's shares are set to go to four family foundations.\n\n"
-            "Full story from Finance Unc: link in bio.\n\n"
-            "#warrenbuffett #berkshirehathaway #investing #oracleofomaha #financeunc"
+            "#socialsecurity #retirement #retirementplanning #personalfinance #financeunc"
         ),
     },
 ]
