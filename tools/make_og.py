@@ -30,6 +30,9 @@ with sync_playwright() as pw:
     pg.route("**fonts.googleapis.com**", lambda r: r.abort())
     pg.goto((ROOT / "public" / "index.html").as_uri())
     pg.add_style_tag(content=CSS)
+    if pg.locator(".paper").count() > 6:  # three rows: logos only
+        pg.add_style_tag(content=".top{padding:34px 0 22px}.glogo{width:350px}.papers{padding:24px 0 0;gap:14px}"
+                                 ".paper{padding:26px 22px 24px}.promise{display:none!important}.paper .logo{max-width:280px}")
     pg.evaluate("document.fonts.ready")
     pg.wait_for_timeout(800)
     pg.screenshot(path=str(ROOT / "public" / "assets" / "og.png"))
