@@ -62,7 +62,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-03"
+DATE = "2026-12-04"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -73,127 +73,131 @@ DATE = "2026-12-03"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-winter-storm-watch-utah-wasatch-up-to-20-inches-dec-3-6",
-        "kicker": "Snow",
+        "story": "s-bay-area-coastal-flood-advisory-king-tides-through-dec-9",
+        "kicker": "Coast",
+        "focus": (0.5, 0.85),
         "stats": [
-            ("20+ in.", "Possible in Utah's upper Cottonwood canyons"),
-            ("8–16 in.", "Across the Wasatch and Utah's other ranges"),
-            ("4 ft", "Top of the forecast for Nevada's Ruby Mountains"),
+            ("7.1 ft", "San Francisco high tides Saturday through Monday"),
+            ("15–20 ft", "Breakers on the outer coast through Sunday"),
+            ("Wed.", "When the coastal flood advisory ends"),
         ],
         "caption": (
-            "Utah's mountains could get a big refresh. The Weather Service has a winter storm watch from Thursday "
-            "evening through late Saturday for the Wasatch, Uintas and central and southern Utah ranges, with 8 to "
-            "16 inches and more than 20 in the upper Cottonwood canyons.\n\n"
-            "Watches and advisories also cover ranges in Idaho, Wyoming and Montana, and Nevada's Ruby Mountains "
-            "could see up to four feet. Expect a slow Friday commute, and if you're headed into the backcountry, "
-            "read the Utah Avalanche Center's forecast as the new snow piles up.\n\n"
+            "King tides and big surf are hitting the Bay Area. The Weather Service has a coastal flood advisory "
+            "through Wednesday, Dec. 9, for San Francisco, the Bay shoreline, the North Bay and the Monterey Bay "
+            "and Big Sur coast, with up to 1.3 feet of water in low spots.\n\n"
+            "San Francisco's morning high tides peak at 7.1 feet Saturday through Monday, and the outer coast gets "
+            "15- to 20-foot breakers and sneaker waves through Sunday. Stay off jetties and rocks, and time any "
+            "surf session around those morning high tides.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#utahsnow #wasatch #skiutah #powderday #outdoorunc"
+            "#kingtides #sanfrancisco #bayarea #surf #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-disney-cruise-line-jonascon-at-sea-july-2027-fantasy-destiny",
-        "kicker": "Cruises",
-        "photo": {
-            "file": "assets/ig-photos/jonascon-at-sea-jonas-brothers.jpg",
-            "credit": "Image: Disney Cruise Line",
-        },
-        "headline": "The Jonas Brothers Are Coming to Sea: Disney Cruise Line Sets Two JonasCon Sailings",
+        "story": "s-disney-world-lightning-lane-premier-pass-christmas-day-2026-record-499",
+        "kicker": "Theme parks",
+        "headline": "Skipping the Lines at Disney World on Christmas Day Now Costs Up to $499 a Person",
         "stats": [
-            ("2", "Five-night Bahamas sailings in July 2027"),
-            ("Dec. 7", "When booking opens"),
-            ("~45 min", "Each Jonas Brothers show, docked in Nassau"),
+            ("$499", "Premier Pass at Magic Kingdom on Dec. 25"),
+            ("$249", "The cheapest, at Animal Kingdom"),
+            ("$1,996", "A family of four at Magic Kingdom, before tickets"),
         ],
         "caption": (
-            "The Jonas Brothers are going to sea. Disney Cruise Line announced JonasCon at Sea: two five-night "
-            "Bahamas cruises in July 2027, on the Disney Fantasy from Port Canaveral July 25 and the new Disney "
-            "Destiny from Fort Lauderdale July 26.\n\n"
-            "While each ship is docked in Nassau, Kevin, Joe and Nick come aboard to play the Walt Disney Theatre, "
-            "and every guest gets a seat at one of the shows. The move: booking opens Monday, Dec. 7, and prices "
-            "aren't out yet, so pick your ship now.\n\n"
+            "Skipping every line at Disney World on Christmas Day now costs up to $499 a person. Lightning Lane "
+            "Premier Pass for Dec. 25 is $499 at Magic Kingdom, $399 at Hollywood Studios, $299 at EPCOT and $249 "
+            "at Animal Kingdom, all-time highs at all four parks, and that's before a park ticket.\n\n"
+            "The move: if you're set on Christmas Day, decide early, since it sold out up to nine days ahead over "
+            "Thanksgiving. Animal Kingdom and EPCOT are the cheapest days to splurge, and Lightning Lane Multi Pass "
+            "is the cheaper, book-ahead option.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#jonasbrothers #disneycruise #disneycruiseline #jonascon #fununc"
+            "#disneyworld #lightninglane #magickingdom #disneychristmas #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-suns-pelicans-trade-jalen-green-dejounte-murray-reported",
-        "kicker": "NBA trade",
+        "story": "s-sec-lsu-stays-will-wade-suspended-forfeit",
+        "kicker": "College basketball",
         "stats": [
-            ("24", "Jalen Green's age; the No. 2 pick in 2021"),
-            ("13.1", "Green's points per game, a career low"),
-            ("Nov. 11", "Murray's last game, before an ankle sprain"),
+            ("0", "Power 4 schools ever expelled from a conference"),
+            ("9–0", "LSU's record; it's ranked No. 17 in the AP poll"),
+            ("1", "Game RJ Luis Jr. played, which LSU reportedly forfeits"),
         ],
         "caption": (
-            "The Suns have agreed to trade Jalen Green to the Pelicans for Dejounte Murray and second-round picks, "
-            "ESPN, The Athletic and the Arizona Republic report. Neither team had announced it as of Thursday "
-            "morning.\n\n"
-            "Green, the No. 2 pick in 2021, is averaging a career-low 13.1 points in Phoenix. Murray, a 2022 "
-            "All-Star, hasn't played since Nov. 11 with an ankle sprain. Both have big player options for "
-            "2027-28.\n\n"
+            "LSU is staying in the SEC. The conference and the school reached a confidential agreement Thursday, "
+            "ending the threat to expel a founding member over RJ Luis Jr., who played one game for the Tigers "
+            "after NBA preseason games with the Celtics.\n\n"
+            "ESPN and CBS Sports report coach Will Wade will be suspended for several games and LSU will forfeit "
+            "its win over UL Monroe. The SEC dropped its lawsuit, and Monday's membership vote is off. LSU is 9-0 "
+            "and ranked No. 17.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#NBA #suns #pelicans #nbatrade #sportsunc"
+            "#LSU #geauxtigers #SEC #collegebasketball #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-nsa-post-quantum-encryption-warning-tech-companies",
-        "kicker": "Cybersecurity",
+        "story": "s-bonta-wont-defend-california-death-penalty",
+        "kicker": "Death penalty",
+        "photo": {
+            "file": "assets/ig-photos/rob-bonta-portrait-padded.jpg",
+            "credit": "Photo: Douglas Despres, California Attorney General's Office, public domain, via Wikimedia Commons",
+        },
         "stats": [
-            ("8", "Tech companies backing the call, from Apple to OpenAI"),
-            ("2027", "When new national-security buys had to be post-quantum"),
-            ("2030", "The earlier deadline to retire systems not updated"),
+            ("548", "Death sentences Newsom moved to commute"),
+            ("2019", "Since when California has paused executions"),
+            ("Dec. 14", "State Supreme Court hearing on the commutations"),
         ],
         "caption": (
-            "The NSA is telling agencies and contractors to \"immediately accelerate\" their move to post-quantum "
-            "encryption, citing discoveries AI companies recently shared with the government. U.S. officials say "
-            "there's no immediate, widespread threat to today's encryption.\n\n"
-            "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back the call. For most "
-            "people there's nothing to do yet beyond keeping devices and browsers updated; the change happens in "
-            "the software and services you already use.\n\n"
+            "California's attorney general says he won't defend the state's death penalty in court. Rob Bonta "
+            "filed a brief calling it unconstitutional because of racial bias in who is sentenced to death, and "
+            "asked the court to order his office to seek only life without parole.\n\n"
+            "Victims' advocates say his focus is misplaced, and some local prosecutors say they'll keep seeking "
+            "death sentences. California has paused executions since 2019, and the state Supreme Court holds a "
+            "hearing Dec. 14 on commuting 548 death sentences.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#cybersecurity #encryption #quantumcomputing #NSA #newsunc"
+            "#california #deathpenalty #robbonta #criminaljustice #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-arc-raiders-game-pass-shadow-drop-steam-19-99",
+        "story": "s-dispatch-season-2-announced-aaron-paul-choices-carry-over",
         "kicker": "Video games",
         "stats": [
-            ("$19.99", "ARC Raiders on Steam, half off"),
-            ("Dec. 8", "Ceasefire, the permanent PvE mode, arrives"),
-            ("17M", "Copies sold since October 2025"),
+            ("S2", "Confirmed on stage by Aaron Paul"),
+            ("Dec. 9", "Dispatch's mobile version launches"),
+            ("$23.99", "Season 1 on Steam, 20% off"),
         ],
         "caption": (
-            "ARC Raiders just shadow-dropped onto Xbox Game Pass, in the Ultimate, Premium and PC tiers, with no "
-            "warning. It's also $19.99 on Steam, half off, if you'd rather own it.\n\n"
-            "The timing is good: on Dec. 8, Embark makes Ceasefire, its PvE test, a permanent map condition, so you "
-            "can try Topside without other Raiders shooting you in the back. Our call: on Game Pass, just play it; "
-            "on Steam, $19.99 is a buy.\n\n"
+            "Dispatch Season 2 is happening. Aaron Paul, who voices Robert Robertson, announced it on stage at a "
+            "Dispatch concert in Hollywood, and AdHoc Studio says your Season 1 choices carry over into \"a true "
+            "continuation of your story.\"\n\n"
+            "There's no release date or platform list yet, and it's early in development. If you never played the "
+            "first season, Dispatch comes to mobile Dec. 9, and it was $23.99, 20% off, on Steam Friday.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#arcraiders #gamepass #xbox #steamdeals #gameunc"
+            "#dispatch #adhocstudio #aaronpaul #indiegames #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-claiming-age-clarity-act-social-security-terms",
-        "kicker": "Retirement",
+        "story": "s-jobs-report-november-2026-payrolls-fall-6000",
+        "kicker": "Jobs report",
+        "photo": {
+            "file": "assets/ig-photos/job-fair-new-york-2009.jpg",
+            "credit": "File photo, 2009: arvind grover, CC BY-SA 2.0, via Wikimedia Commons",
+        },
         "stats": [
-            ("62", "Now the “minimum monthly benefit age”"),
-            ("67", "Full retirement age becomes the “standard monthly benefit age”"),
-            ("70", "Now the “maximum monthly benefit age”"),
+            ("−6,000", "Net jobs in November"),
+            ("4.0%", "Unemployment rate, down from 4.1%"),
+            ("−78,000", "Revisions to September and October"),
         ],
         "caption": (
-            "Social Security's claiming ages are getting new names, but your benefits aren't changing. Under the "
-            "Claiming Age Clarity Act, signed Nov. 20, \"full retirement age\" becomes the \"standard monthly "
-            "benefit age,\" 62 becomes the \"minimum monthly benefit age\" and 70 the \"maximum monthly benefit "
-            "age.\"\n\n"
-            "The point: \"full\" made some people think 67 is the best time to claim, when monthly checks keep "
-            "growing until 70. Social Security has about a year to switch its materials. When to claim still "
-            "depends on your health, savings, work and spouse.\n\n"
+            "Employers cut a net 6,000 jobs in November, the Labor Department said Friday, while the unemployment "
+            "rate dipped to 4.0% from 4.1%. September and October were also revised down by a combined 78,000 "
+            "jobs.\n\n"
+            "Health care and manufacturing added jobs; couriers, retail and financial firms cut. Average hourly "
+            "pay rose 3.0% from a year ago to $38.10. It's the last jobs report before the Fed's Dec. 8-9 "
+            "meeting.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#socialsecurity #retirement #retirementplanning #personalfinance #financeunc"
+            "#jobsreport #economy #unemployment #federalreserve #financeunc"
         ),
     },
 ]
