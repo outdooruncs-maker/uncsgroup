@@ -31,6 +31,8 @@ Each day has one post per paper, six in all.
      so file inputs get `aria-label="claude-file-input"` and aren't opened. Then `find` that label
      and pass the ref you get back (it changes) to `file_upload`.
    - Paste the caption with a synthetic `ClipboardEvent('paste')` into the focused contenteditable.
+   - Click by element ref, not by screen position: the window size changes between runs. After the
+     upload, wait ~3 s, then click the "Write into the dialogue box" combobox ref, "Publish" and "Maybe later" refs from `find`.
 9. Mark the day as done in `captions/published.json` with
    `json.dumps(d, ensure_ascii=False, indent=1)+"\n"`. Use indent **1**.
    Each paper gets `"posted via Business Suite (Chrome)"`.
@@ -46,4 +48,4 @@ Each day has one post per paper, six in all.
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
-The last day posted was 2026-12-03 (all six). Next is 2026-12-04.
+The last day posted was 2026-12-04 (all six). Next is 2026-12-05.
