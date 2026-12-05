@@ -12,7 +12,7 @@ It writes, inside this repo:
   public/ig/index.html            the link-in-bio page
   captions/<date>.md              the captions, ready to paste into Instagram
 
-The six paper repos must sit next to this one (../outdoor-unc, ../fununc, ...).
+The paper repos must sit next to this one (../outdoor-unc, ../fununc, ../dripunc, ...).
 Only stories with a photo are allowed: a story whose only picture is a creator's
 video (YouTube etc.) is refused, and the photo credit is always printed on the image.
 Running it again for the same date replaces that day's posts.
@@ -59,6 +59,19 @@ PAPERS = {
     "game": {"name": "Game Unc", "repo": "gameunc", "url": "https://www.gameunc.com",
              "logo": "gameunc/public/assets/brand/logo-inline.svg",
              "card": "#fbfafd", "edge": "#e2ddee", "accent": "#5b3fd1", "ink": "#1f1a1c", "meta": "#5a5052"},
+    # Added Dec. 5, 2026. Each gets its own Instagram account (not @uncs_group); "ig" is the
+    # Business Suite asset_id for that account's composer, filled in once the account is linked.
+    # "source" says how stories are stored: "editions" (default, content/editions/*.json),
+    # "fashion" (_source/content/editions, id-based URLs) or "casa" (_build/content.py).
+    "drip": {"name": "Drip Unc", "repo": "dripunc", "url": "https://www.dripunc.com", "urls": "drip",
+             "logo": "uncsgroup/public/assets/dripunc-logo.svg", "ig": None,
+             "card": "#fafbfd", "edge": "#d9deea", "accent": "#2340ff", "ink": "#121212", "meta": "#4c5466"},
+    "fashion": {"name": "Fashion Aunt", "repo": "fashionaunt", "url": "https://www.fashionaunt.com", "source": "fashion",
+                "logo": "uncsgroup/public/assets/fashionaunt-logo.svg", "ig": None,
+                "card": "#fdfbfa", "edge": "#ecdde3", "accent": "#c8215f", "ink": "#141414", "meta": "#4a4a4a"},
+    "casa": {"name": "Casa Aunt", "repo": "casaaunt", "url": "https://www.casaaunt.com", "source": "casa",
+             "logo": "uncsgroup/public/assets/casaaunt-logo.svg", "ig": None,
+             "card": "#f6f3ee", "edge": "#e2dcd2", "accent": "#6f8468", "ink": "#1e2420", "meta": "#4e5550"},
 }
 
 # ---------------------------------------------------------------------- today
@@ -249,15 +262,140 @@ def wrap(text, f, width):
     return lines
 
 
-def find_edition(paper):
+def edition_dir(paper):
+    p = PAPERS[paper]
+    sub = "_source/content/editions" if p.get("source") == "fashion" else "content/editions"
+    return WORKSPACE / p["repo"] / sub
+
+
+def edition_files(paper, date):
+    """Every edition file a paper has for a date (morning, -pm, ...), newest name first."""
+    return sorted(edition_dir(paper).glob(f"{date}*.json"), reverse=True)
+
+
+def find_edition(paper, date=None):
+    date = date or DATE
     p = PAPERS[paper]
     if p.get("_edition"):
         return p["_edition"]
-    d = WORKSPACE / p["repo"] / "content" / "editions"
-    for name in (f"{DATE}-{paper}.json", f"{DATE}.json"):
+    d = edition_dir(paper)
+    for name in (f"{date}-{paper}.json", f"{date}.json"):
         if (d / name).exists():
             return d / name
-    sys.exit(f"{paper}: no edition for {DATE} in {d}")
+    return None
+
+
+def _drip_urls(repo):
+    """Drip Unc's build.py: slug cut at 80 characters, numbered across all editions, newest file first."""
+    def sl(t):
+        t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower().replace("&", " and ")
+        return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:80].rstrip("-")
+    urls, seen = {}, set()
+    for f in sorted((repo / "content" / "editions").glob("*.json"), reverse=True):
+        for st in json.loads(f.read_text(encoding="utf-8"))["stories"]:
+            cat, slug = sl(st["kicker"]), sl(st["headline"])
+            url, n = f"/{cat}/{slug}/", 2
+            while url in seen:
+                url, n = f"/{cat}/{slug}-{n}/", n + 1
+            seen.add(url)
+            urls.setdefault(st["id"], url)
+    return urls
+
+
+def _photo_file(repo, src):
+    src = str(src or "").lstrip("/")
+    if not src:
+        return None
+    for cand in (repo / src, repo / "assets" / src, repo / "public" / "assets" / src, repo / "public" / src):
+        if cand.is_file():
+            return cand
+    return None
+
+
+def stories_from_edition(paper, path):
+    """A paper's stories from one edition file, in a common shape: id, kicker, eyebrow, slot,
+    headline, deck, body, image {src, credit, alt}, creator, status, _url, _photo (file or None)."""
+    p = PAPERS[paper]
+    repo = WORKSPACE / p["repo"]
+    raw = json.loads(path.read_text(encoding="utf-8"))["stories"]
+    drip = _drip_urls(repo) if p.get("urls") == "drip" else None
+    fashion_secs = None
+    if p.get("source") == "fashion":
+        site = json.loads((repo / "_source" / "site.json").read_text(encoding="utf-8"))
+        fashion_secs = {x["name"]: x["slug"] for x in site["sections"]}
+    out, seen = [], set()
+    for st in raw:
+        s = dict(st)
+        if isinstance(s.get("image"), str):  # Fashion Aunt keeps credit and alt beside the path
+            credit = s.get("image_credit") or ""
+            i = credit.find("Photo:")
+            if i > 0:  # "Milan's Galleria... Photo: X / Unsplash": keep the credit, note a stand-in
+                credit = ("Stand-in photo: " if re.search(r"stand-in|^not the", credit, re.I) else "Photo: ") + credit[i + 6:].strip()
+            s["image"] = {"src": s["image"], "credit": credit, "alt": s.get("image_alt", "")}
+        s["image"] = dict(s.get("image") or {})
+        if drip is not None:
+            path_ = drip.get(s["id"], "/")
+        elif fashion_secs is not None:
+            path_ = f"/{fashion_secs.get(s.get('kicker'), slugify(s.get('kicker') or ''))}/{re.sub(r'^[sdbw]-', '', s['id'])}/"
+        else:  # the original six: slugs rebuilt in edition order, as their build.py does
+            section = slugify(s.get("kicker") or "")
+            base = slugify(s.get("headline", s.get("id", "")))
+            slug, n = base, 2
+            while (section, slug) in seen:
+                slug, n = f"{base}-{n}", n + 1
+            seen.add((section, slug))
+            path_ = f"/{section}/{slug}/"
+        s["_url"] = p["url"] + path_
+        s["_photo"] = _photo_file(repo, s["image"].get("src"))
+        out.append(s)
+    return out
+
+
+def _casa_module():
+    import importlib.util
+    build = WORKSPACE / PAPERS["casa"]["repo"] / "_build"
+    sys.path.insert(0, str(build))
+    try:
+        spec = importlib.util.spec_from_file_location("casa_content", build / "content.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+    finally:
+        sys.path.remove(str(build))
+    return mod
+
+
+def stories_casa():
+    """Casa Aunt's stories from _build/content.py, newest first, with the image file names its
+    build.py gives them (plan_images: first story by date to use a key names the file)."""
+    C = _casa_module()
+    repo = WORKSPACE / PAPERS["casa"]["repo"]
+    imgfile = {}
+    for s in sorted(C.STORIES, key=lambda s: s["date"]):
+        for k in (s["img"], s.get("thumb")):
+            if k and k not in imgfile:
+                short = "-".join(re.sub(r"[^a-z0-9]+", "-", s["slug"]).strip("-").split("-")[:5])
+                imgfile[k] = f"{s['date']}-casaaunt-{short}" + ("" if k == s["img"] else f"-{k}")
+    out = []
+    for s in sorted(C.STORIES, key=lambda s: (s["date"], s.get("updated", "")), reverse=True):
+        credit = s.get("credit", "Unsplash") or ""  # same default the site prints under the photo
+        if credit and not re.match(r"(photo|image|art|map|file photo)\b", credit, re.I):
+            credit = "Photo: " + credit
+        body = s.get("body") or []
+        out.append({"id": s["slug"], "kicker": s.get("kicker"), "headline": s["title"], "deck": s.get("dek"),
+                    "date": s["date"], "news": bool(s.get("news")), "slot": "lead" if s.get("lead") else None,
+                    "body": [re.sub(r"<[^>]+>", "", x) for x in (body if isinstance(body, list) else [body])],
+                    "image": {"src": imgfile.get(s["img"], ""), "credit": credit, "alt": s.get("alt", "")},
+                    "_url": f"{PAPERS['casa']['url']}/{s['sec']}/{s['slug']}/",
+                    "_photo": (repo / "assets" / "media" / f"{imgfile[s['img']]}.jpg") if s.get("img") in imgfile else None})
+    return out
+
+
+def stories_for(paper, date=None, edition=None):
+    """Every story a paper has for a date (or a named edition file), in the common shape."""
+    if PAPERS[paper].get("source") == "casa":
+        return stories_casa()
+    path = edition_dir(paper) / edition if edition else find_edition(paper, date)
+    return stories_from_edition(paper, path) if path else []
 
 
 def post_key(post):
@@ -267,20 +405,12 @@ def post_key(post):
 
 def load_story(post):
     paper = post["paper"]
-    path = WORKSPACE / PAPERS[paper]["repo"] / "content" / "editions" / post["edition"] if post.get("edition") else find_edition(paper)
-    stories = json.loads(path.read_text(encoding="utf-8"))["stories"]
-    seen, found = set(), None
-    for s in stories:  # rebuild slugs in edition order, as build.py does
-        section = slugify(s.get("kicker") or "")
-        base = slugify(s.get("headline", s.get("id", "")))
-        slug, n = base, 2
-        while (section, slug) in seen:
-            slug, n = f"{base}-{n}", n + 1
-        seen.add((section, slug))
-        if s.get("id") == post["story"]:
-            found = dict(s, _url=f"{PAPERS[paper]['url']}/{section}/{slug}/")
+    stories = stories_for(paper, DATE, post.get("edition"))
+    if not stories:
+        sys.exit(f"{paper}: no edition for {DATE} in {edition_dir(paper)}")
+    found = next((dict(s) for s in stories if s.get("id") == post["story"]), None)
     if not found:
-        sys.exit(f"{paper}: story {post['story']} not in {path.name}")
+        sys.exit(f"{paper}: story {post['story']} not found")
     if post.get("photo"):  # a licensed photo picked for the post, kept in this repo
         photo = HERE / post["photo"]["file"]
         if not photo.exists():
@@ -294,12 +424,8 @@ def load_story(post):
         sys.exit(f"{paper}: {post['story']} has no usable photo (creator video stills are not allowed)")
     if not img.get("credit"):
         sys.exit(f"{paper}: {post['story']} photo has no credit")
-    photo = WORKSPACE / PAPERS[paper]["repo"] / "assets" / src
-    if not photo.exists():
-        photo = WORKSPACE / PAPERS[paper]["repo"] / "public" / "assets" / src
-    if not photo.exists():
+    if not found.get("_photo") or not Path(found["_photo"]).exists():
         sys.exit(f"{paper}: photo file not found: {src}")
-    found["_photo"] = photo
     return found
 
 

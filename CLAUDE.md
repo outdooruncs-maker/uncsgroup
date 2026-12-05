@@ -1,11 +1,13 @@
 # Daily Instagram run for @uncs_group ("run today's")
 
-The workspace folder holds seven repos from GitHub `outdooruncs-maker`: outdoor-unc,
-fununc, sportsunc, financeunc, newsunc, gameunc, and uncsgroup (this one, uncsgroup.com).
-Each day has one post per paper, six in all.
+The workspace folder holds ten repos from GitHub `outdooruncs-maker`: outdoor-unc,
+fununc, sportsunc, financeunc, newsunc, gameunc, dripunc, fashionaunt, casaaunt, and
+uncsgroup (this one, uncsgroup.com). Each day has one post per paper on @uncs_group, six in all
+(outdoor, fun, sports, news, game, finance). Drip Unc, Fashion Aunt and Casa Aunt get their own
+Instagram accounts; see "New papers" below.
 
 ## Steps
-1. `git pull` all seven repos. The sportsunc and financeunc pulls can be slow, so run them in the background.
+1. `git pull` all the repos. The sportsunc and financeunc pulls can be slow, so run them in the background.
 2. List the candidate stories: `python tools/ig_candidates.py <workspace> <YYYY-MM-DD>`.
    Read the bodies of the stories you're considering with `tools/ig_bodies.py <workspace> <date> <ids...>`.
 3. Pick the best story for each paper. Avoid repeating a topic from recent days
@@ -37,6 +39,24 @@ Each day has one post per paper, six in all.
    `json.dumps(d, ensure_ascii=False, indent=1)+"\n"`. Use indent **1**.
    Each paper gets `"posted via Business Suite (Chrome)"`.
    Running `make_posts.py --publish` should then print "Nothing to post". Commit and push.
+
+## New papers: Drip Unc, Fashion Aunt, Casa Aunt (added Dec. 5, 2026)
+- They are in `make_posts.PAPERS` as `drip`, `fashion` and `casa`, with logos in `public/assets/`
+  and colors from the cards on www.uncsgroup.com. `make_posts.stories_for(paper, date)` reads all
+  papers the same way, so `ig_candidates.py`, `ig_bodies.py` and `POSTS` work for them unchanged.
+  `python tools/ig_candidates.py .. <date> drip fashion casa` lists just these three.
+- How each stores stories: Drip Unc uses `content/editions/<date>.json` (page links numbered the
+  way its build.py does); Fashion Aunt uses `_source/content/editions/<date>.json` (link = section
+  slug + story id); Casa Aunt has no dated editions, only `_build/content.py`, so its candidates
+  are its 15 newest articles. Casa stories without a credit show "Photo: Unsplash", as the site does.
+- Drip Unc hot-links most photos from other sites (Hypebeast, Engadget...). Those don't count as
+  usable; don't download them. Use a story with a local photo or a freely licensed one.
+- Each posts to its OWN Instagram account, not @uncs_group. `PAPERS[<paper>]["ig"]` is that
+  account's Business Suite `asset_id`; open the composer with that asset_id instead of
+  1418864637979933. Until it is set (the user creates the account and links it in Business Suite
+  under Settings > Instagram accounts), don't post for that paper.
+- Check that the photo matches its alt text: Casa Aunt's own "earthy 2027 paint colors" story
+  shows a window photo under a Dunn-Edwards living-room credit (reported Dec. 5).
 
 ## Rules
 - Keep the photo credit on the image. Never use screenshots from creators' videos (YouTube).
