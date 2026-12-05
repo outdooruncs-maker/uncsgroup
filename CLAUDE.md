@@ -41,6 +41,8 @@ Instagram accounts; see "New papers" below.
    Running `make_posts.py --publish` should then print "Nothing to post". Commit and push.
 
 ## New papers: Drip Unc, Fashion Aunt, Casa Aunt (added Dec. 5, 2026)
+- **On hold (owner's call, Dec. 5):** no Instagram posts for these three until the owner says to start.
+  "Run today's" means the six @uncs_group papers only.
 - They are in `make_posts.PAPERS` as `drip`, `fashion` and `casa`, with logos in `public/assets/`
   and colors from the cards on www.uncsgroup.com. `make_posts.stories_for(paper, date)` reads all
   papers the same way, so `ig_candidates.py`, `ig_bodies.py` and `POSTS` work for them unchanged.

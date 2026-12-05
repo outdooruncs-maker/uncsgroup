@@ -75,7 +75,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-04"
+DATE = "2026-12-05"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -86,131 +86,128 @@ DATE = "2026-12-04"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-bay-area-coastal-flood-advisory-king-tides-through-dec-9",
-        "kicker": "Coast",
-        "focus": (0.5, 0.85),
+        "story": "s-eddie-aikau-invitational-waiting-period-opens-dec-6",
+        "kicker": "Big waves",
         "stats": [
-            ("7.1 ft", "San Francisco high tides Saturday through Monday"),
-            ("15–20 ft", "Breakers on the outer coast through Sunday"),
-            ("Wed.", "When the coastal flood advisory ends"),
+            ("Sun.", "The Eddie's waiting period opens at Waimea Bay"),
+            ("11", "Times it has run in 41 years"),
+            ("40 ft", "Wave faces it needs to run"),
         ],
         "caption": (
-            "King tides and big surf are hitting the Bay Area. The Weather Service has a coastal flood advisory "
-            "through Wednesday, Dec. 9, for San Francisco, the Bay shoreline, the North Bay and the Monterey Bay "
-            "and Big Sur coast, with up to 1.3 feet of water in low spots.\n\n"
-            "San Francisco's morning high tides peak at 7.1 feet Saturday through Monday, and the outer coast gets "
-            "15- to 20-foot breakers and sneaker waves through Sunday. Stay off jetties and rocks, and time any "
-            "surf session around those morning high tides.\n\n"
+            "Big-wave season officially starts Sunday. The waiting period for the Eddie Aikau Big Wave Invitational "
+            "opens Dec. 6 at Waimea Bay and runs through March 4, but the contest only goes on a single day when the "
+            "Bay delivers faces of about 40 feet. It has run just 11 times in 41 years.\n\n"
+            "Thirty-two invitees are on call, including Kai Lenny, John John Florence and four women: Paige Alms, "
+            "Felicity Palmateer, Emily Erickson and Annie Reickert. Watch Rip Curl's event page for the call.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#kingtides #sanfrancisco #bayarea #surf #outdoorunc"
+            "#theeddie #waimeabay #bigwavesurfing #northshore #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-disney-world-lightning-lane-premier-pass-christmas-day-2026-record-499",
-        "kicker": "Theme parks",
-        "headline": "Skipping the Lines at Disney World on Christmas Day Now Costs Up to $499 a Person",
+        "story": "s-daves-hot-chicken-rickmas-meal-rick-and-morty-fried-pickles-dec-8",
+        "kicker": "Food",
+        "headline": "Dave's Hot Chicken Is Doing Rickmas: Fried Pickles and a Blind-Bag Rick and Morty Figure",
         "stats": [
-            ("$499", "Premier Pass at Magic Kingdom on Dec. 25"),
-            ("$249", "The cheapest, at Animal Kingdom"),
-            ("$1,996", "A family of four at Magic Kingdom, before tickets"),
+            ("$14.99", "Each Rickmas Meal, with a blind-bag figurine"),
+            ("Dec. 8", "When it lands at participating locations"),
+            ("4", "Figures: Rick, Morty, Pickle Rick or Snuffles"),
         ],
         "caption": (
-            "Skipping every line at Disney World on Christmas Day now costs up to $499 a person. Lightning Lane "
-            "Premier Pass for Dec. 25 is $499 at Magic Kingdom, $399 at Hollywood Studios, $299 at EPCOT and $249 "
-            "at Animal Kingdom, all-time highs at all four parks, and that's before a park ticket.\n\n"
-            "The move: if you're set on Christmas Day, decide early, since it sold out up to nine days ahead over "
-            "Thanksgiving. Animal Kingdom and EPCOT are the cheapest days to splurge, and Lightning Lane Multi Pass "
-            "is the cheaper, book-ahead option.\n\n"
+            "Pickle Rick finally made it onto a menu. Dave's Hot Chicken and Rick and Morty are teaming up on the "
+            "Rickmas Meal, starting Tuesday, Dec. 8, at participating locations, and Dave's is frying pickles for "
+            "the first time.\n\n"
+            "Pick Fried Pickles and Bites or a Slider with Fries, both with Rickmas Spicy Ranch, for $14.99, with a "
+            "blind bag holding Rick, Morty, Pickle Rick or Snuffles. The move: chasing all four? Go with friends "
+            "and split the bags.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#disneyworld #lightninglane #magickingdom #disneychristmas #fununc"
+            "#daveshotchicken #rickandmorty #picklerick #fastfood #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-sec-lsu-stays-will-wade-suspended-forfeit",
-        "kicker": "College basketball",
+        "story": "s-utah-rallies-past-texas-tech-34-33-big-12-title",
+        "kicker": "College football",
+        "photo": {
+            "file": "assets/ig-photos/rice-eccles-stadium-2021.jpg",
+            "credit": "File photo, 2021: Kuleralsen, CC BY-SA 4.0, via Wikimedia Commons",
+        },
         "stats": [
-            ("0", "Power 4 schools ever expelled from a conference"),
-            ("9–0", "LSU's record; it's ranked No. 17 in the AP poll"),
-            ("1", "Game RJ Luis Jr. played, which LSU reportedly forfeits"),
+            ("33–14", "Utah's deficit late in the third quarter"),
+            ("13–0", "Utah, the only unbeaten team in FBS"),
+            ("495", "Yards Devon Dampier accounted for"),
         ],
         "caption": (
-            "LSU is staying in the SEC. The conference and the school reached a confidential agreement Thursday, "
-            "ending the threat to expel a founding member over RJ Luis Jr., who played one game for the Tigers "
-            "after NBA preseason games with the Celtics.\n\n"
-            "ESPN and CBS Sports report coach Will Wade will be suspended for several games and LSU will forfeit "
-            "its win over UL Monroe. The SEC dropped its lawsuit, and Monday's membership vote is off. LSU is 9-0 "
-            "and ranked No. 17.\n\n"
+            "What a finish. No. 2 Utah trailed Texas Tech 33-14 late in the third quarter, then scored the last 20 "
+            "points and won the Big 12 title 34-33 when Devon Dampier found Wayshawn Parker for a touchdown with "
+            "three seconds left.\n\n"
+            "Dampier threw for 401 yards and four scores and ran for another, despite seven sacks. Utah finishes "
+            "13-0, the only unbeaten team in FBS, and the playoff field is set Sunday at noon Eastern on ESPN.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#LSU #geauxtigers #SEC #collegebasketball #sportsunc"
+            "#goutes #utahfootball #big12 #CFB #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-bonta-wont-defend-california-death-penalty",
-        "kicker": "Death penalty",
-        "photo": {
-            "file": "assets/ig-photos/rob-bonta-portrait-padded.jpg",
-            "credit": "Photo: Douglas Despres, California Attorney General's Office, public domain, via Wikimedia Commons",
-        },
+        "story": "s-spc-enhanced-risk-tornadoes-texas-oklahoma-arkansas",
+        "kicker": "Severe weather",
         "stats": [
-            ("548", "Death sentences Newsom moved to commute"),
-            ("2019", "Since when California has paused executions"),
-            ("Dec. 14", "State Supreme Court hearing on the commutations"),
+            ("3 of 5", "Enhanced Risk for parts of Texas, Oklahoma and Arkansas"),
+            ("3 p.m.", "When storms start forming, Central time"),
+            ("Tonight", "Much of the tornado threat comes after dark"),
         ],
         "caption": (
-            "California's attorney general says he won't defend the state's death penalty in court. Rob Bonta "
-            "filed a brief calling it unconstitutional because of racial bias in who is sentenced to death, and "
-            "asked the court to order his office to seek only life without parole.\n\n"
-            "Victims' advocates say his focus is misplaced, and some local prosecutors say they'll keep seeking "
-            "death sentences. California has paused executions since 2019, and the state Supreme Court holds a "
-            "hearing Dec. 14 on commuting 548 death sentences.\n\n"
+            "Tornadoes, large hail and damaging wind are likely tonight from north Texas into Arkansas. The Storm "
+            "Prediction Center has an Enhanced Risk, level 3 of 5, for north and northeast Texas, south-central and "
+            "southeast Oklahoma and southwest Arkansas.\n\n"
+            "Storms start forming around 3 p.m. Central, and much of the tornado threat comes after dark. Have more "
+            "than one way to get warnings that will wake you, and know your shelter: an interior room on the lowest "
+            "floor, away from windows.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#california #deathpenalty #robbonta #criminaljustice #newsunc"
+            "#tornado #severeweather #texas #oklahoma #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-dispatch-season-2-announced-aaron-paul-choices-carry-over",
-        "kicker": "Video games",
+        "story": "s-marvel-unlimited-last-comics-december-7-shuts-down-december-28-webtoon",
+        "kicker": "Comics",
         "stats": [
-            ("S2", "Confirmed on stage by Aaron Paul"),
-            ("Dec. 9", "Dispatch's mobile version launches"),
-            ("$23.99", "Season 1 on Steam, 20% off"),
+            ("Dec. 7", "Last day Marvel Unlimited adds new comics"),
+            ("Dec. 28", "When the app is removed"),
+            ("35,000+", "Issues in the new Webtoon-run Marvel Comics app"),
         ],
         "caption": (
-            "Dispatch Season 2 is happening. Aaron Paul, who voices Robert Robertson, announced it on stage at a "
-            "Dispatch concert in Hollywood, and AdHoc Studio says your Season 1 choices carry over into \"a true "
-            "continuation of your story.\"\n\n"
-            "There's no release date or platform list yet, and it's early in development. If you never played the "
-            "first season, Dispatch comes to mobile Dec. 9, and it was $23.99, 20% off, on Steam Friday.\n\n"
+            "Marvel Unlimited is shutting down. The app adds its last new comics Monday, Dec. 7, and disappears "
+            "Dec. 28, replaced by the Webtoon-run Marvel Comics app with more than 35,000 issues.\n\n"
+            "You can import your library and reading history, but payment details don't move over, so you'll start "
+            "a new subscription; active Unlimited subscriptions get a prorated refund. Mid-event? Do the import "
+            "before the 28th.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#dispatch #adhocstudio #aaronpaul #indiegames #gameunc"
+            "#marvel #marvelcomics #marvelunlimited #webtoon #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-jobs-report-november-2026-payrolls-fall-6000",
-        "kicker": "Jobs report",
+        "story": "b-medicare-open-enrollment-ends-monday-dec-7-2026",
+        "kicker": "Medicare",
         "photo": {
-            "file": "assets/ig-photos/job-fair-new-york-2009.jpg",
-            "credit": "File photo, 2009: arvind grover, CC BY-SA 2.0, via Wikimedia Commons",
+            "file": "assets/ig-photos/medicare-card-sample-padded.jpg",
+            "credit": "Image: Centers for Medicare & Medicaid Services, public domain, via Wikimedia Commons",
         },
         "stats": [
-            ("−6,000", "Net jobs in November"),
-            ("4.0%", "Unemployment rate, down from 4.1%"),
-            ("−78,000", "Revisions to September and October"),
+            ("Mon.", "Last day of open enrollment, Dec. 7"),
+            ("Jan. 1", "When your changes take effect"),
+            ("Mar. 31", "Advantage members' last chance to switch"),
         ],
         "caption": (
-            "Employers cut a net 6,000 jobs in November, the Labor Department said Friday, while the unemployment "
-            "rate dipped to 4.0% from 4.1%. September and October were also revised down by a combined 78,000 "
-            "jobs.\n\n"
-            "Health care and manufacturing added jobs; couriers, retail and financial firms cut. Average hourly "
-            "pay rose 3.0% from a year ago to $38.10. It's the last jobs report before the Fed's Dec. 8-9 "
-            "meeting.\n\n"
+            "Medicare's open enrollment ends Monday, Dec. 7. Until then you can switch between Original Medicare and "
+            "Medicare Advantage, change Advantage plans, or join, switch or drop a Part D drug plan; changes take "
+            "effect Jan. 1.\n\n"
+            "Plans can change premiums, drug lists and networks every year, so check your 2027 plan notice against "
+            "the drugs and doctors you use. If you're in an Advantage plan, you get one more chance to switch from "
+            "Jan. 1 to March 31.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#jobsreport #economy #unemployment #federalreserve #financeunc"
+            "#medicare #openenrollment #retirement #healthinsurance #financeunc"
         ),
     },
 ]
