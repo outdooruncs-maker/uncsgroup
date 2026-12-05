@@ -33,6 +33,8 @@ Instagram accounts; see "New papers" below.
      so file inputs get `aria-label="claude-file-input"` and aren't opened. Then `find` that label
      and pass the ref you get back (it changes) to `file_upload`.
    - Paste the caption with a synthetic `ClipboardEvent('paste')` into the focused contenteditable.
+   - If a reload of the composer is blocked by a "Leave site?" dialog after Maybe later, the post is already
+     published: open a new tab for the next post (and check the Planner for duplicates) instead of forcing it.
    - Click by element ref, not by screen position: the window size changes between runs. After the
      upload, wait ~3 s, then click the "Write into the dialogue box" combobox ref, "Publish" and "Maybe later" refs from `find`.
 9. Mark the day as done in `captions/published.json` with
@@ -70,4 +72,4 @@ Instagram accounts; see "New papers" below.
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
-The last day posted was 2026-12-04 (all six). Next is 2026-12-05.
+The last day posted was 2026-12-05 (all six). Next is 2026-12-06.
