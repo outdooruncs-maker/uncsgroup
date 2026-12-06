@@ -1,0 +1,48 @@
+# YouTube feed: every 6 hours, pull the latest videos from the creators each paper
+# follows (youtube/channels.json) and publish them at
+# https://www.uncsgroup.com/youtube/<paper>.json for the sites and update runs.
+#
+# Uses the YOUTUBE_API_KEY repository secret (Google Cloud project "Uncs Group").
+# That project is not billed: it stops at 10,000 units / 100 searches a day.
+# Keyword searches run once a day, in the 5:17am Pacific run.
+#
+# To run it by hand: Actions > YouTube feed > Run workflow.
+
+name: YouTube feed
+
+on:
+  schedule:
+    - cron: "17 1,7,13,19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-feed
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch videos
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 youtube_feed.py
+      - name: Commit if anything changed
+        run: |
+          git add public/youtube youtube/channel-cache.json
+          if git diff --cached --quiet; then
+            echo "No new videos."
+            exit 0
+          fi
+          git -c user.name="OG Unc" -c user.email="ogunc@uncsgroup.com" \
+            commit -q -m "YouTube feed: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main

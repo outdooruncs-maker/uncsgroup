@@ -1,0 +1,42 @@
+{
+ "_about": "Creators each paper follows on YouTube. Add or remove @handles here; youtube_feed.py looks up each new handle once (1 unit) and caches its channel in youtube/channel-cache.json. Handles that don't resolve are listed under 'unresolved' in public/youtube/index.json.",
+ "max_searches_per_day": 20,
+ "papers": {
+  "outdoor": {
+   "handles": ["@MattsOffRoadRecovery", "@OutdoorBoys", "@HowToBBQRight", "@ChudsBBQ", "@MeatEater", "@REI", "@Surfline"],
+   "searches": ["new overlanding gear review", "new hunting rifle review"]
+  },
+  "sports": {
+   "handles": ["@NBA", "@NFL", "@MLB", "@NHL", "@HouseofHighlights", "@ESPN"],
+   "searches": ["college basketball highlights"]
+  },
+  "finance": {
+   "handles": ["@BenFelixCSI", "@TheMoneyGuyShow", "@CNBCtelevision", "@WSJ"],
+   "searches": []
+  },
+  "news": {
+   "handles": ["@SupercarBlondie", "@TopGear", "@carwow", "@DougDeMuro"],
+   "searches": ["new car first drive review"]
+  },
+  "game": {
+   "handles": ["@MrBeast", "@IShowSpeed", "@Sidemen", "@BetaSquad", "@OfflineTV", "@OTKnetwork", "@AMP"],
+   "searches": ["new game trailer", "pokemon tcg pack opening"]
+  },
+  "fun": {
+   "handles": ["@MarkWiens", "@BestEverFoodReviewShow", "@KaraandNate", "@LostLeBlanc", "@Eater"],
+   "searches": ["los angeles food tour"]
+  },
+  "drip": {
+   "handles": ["@unboxtherapy", "@mkbhd", "@Hypebeast", "@complex"],
+   "searches": ["sneaker release unboxing"]
+  },
+  "fashion": {
+   "handles": ["@Vogue", "@harpersbazaar", "@WWD"],
+   "searches": ["runway show highlights"]
+  },
+  "casa": {
+   "handles": ["@StudioMcGee", "@ArchDigest", "@AngelaRoseHome", "@TheSorryGirls"],
+   "searches": ["interior design trends"]
+  }
+ }
+}
