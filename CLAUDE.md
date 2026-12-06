@@ -45,8 +45,8 @@ Instagram accounts; see "New papers" below.
 ## New papers: Drip Unc, Fashion Aunt, Casa Aunt (added Dec. 5, 2026)
 - **On hold (owner's call, Dec. 5):** no Instagram posts for these three until the owner says to start.
   "Run today's" means the six @uncs_group papers only.
-- They are in `make_posts.PAPERS` as `drip`, `fashion` and `casa`, with logos in `public/assets/`
-  and colors from the cards on www.uncsgroup.com. `make_posts.stories_for(paper, date)` reads all
+- They are in `make_posts.PAPERS` as `drip`, `fashion` and `casa`, with logos from each paper's own
+  `assets/brand/` folder (the Dec. 6 wordmarks; `PAPERS[...]["logo"]`) and colors from the cards on www.uncsgroup.com. `make_posts.stories_for(paper, date)` reads all
   papers the same way, so `ig_candidates.py`, `ig_bodies.py` and `POSTS` work for them unchanged.
   `python tools/ig_candidates.py .. <date> drip fashion casa` lists just these three.
 - How each stores stories: Drip Unc uses `content/editions/<date>.json` (page links numbered the
