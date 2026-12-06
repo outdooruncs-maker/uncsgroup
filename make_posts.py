@@ -75,7 +75,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-05"
+DATE = "2026-12-06"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -86,128 +86,120 @@ DATE = "2026-12-05"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-eddie-aikau-invitational-waiting-period-opens-dec-6",
-        "kicker": "Big waves",
+        "story": "s-flood-watch-smokies-east-tennessee-kentucky-north-georgia-dec-6",
+        "kicker": "Flood watch",
         "stats": [
-            ("Sun.", "The Eddie's waiting period opens at Waimea Bay"),
-            ("11", "Times it has run in 41 years"),
-            ("40 ft", "Wave faces it needs to run"),
+            ("2–3 in.", "Of rain expected, locally near 5"),
+            ("Sun.", "Watches run through late Sunday night"),
+            ("Mon.", "The better day to hike, once creeks drop"),
         ],
         "caption": (
-            "Big-wave season officially starts Sunday. The waiting period for the Eddie Aikau Big Wave Invitational "
-            "opens Dec. 6 at Waimea Bay and runs through March 4, but the contest only goes on a single day when the "
-            "Bay delivers faces of about 40 feet. It has run just 11 times in 41 years.\n\n"
-            "Thirty-two invitees are on call, including Kai Lenny, John John Florence and four women: Paige Alms, "
-            "Felicity Palmateer, Emily Erickson and Annie Reickert. Watch Rip Curl's event page for the call.\n\n"
+            "If today's plan was a creek hike in the Smokies or the Red River Gorge, swap it. Flood watches cover "
+            "east Tennessee, the Smokies, southwest Virginia, Kentucky, north Georgia and north Alabama through "
+            "late Sunday night, with 2 to 3 inches of rain and locally near 5.\n\n"
+            "Skip trails with unbridged crossings, don't drive through water over a road, and watch the sky from "
+            "any creekside campsite. The better plan: hike Monday or Tuesday, once the creeks come back down.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#theeddie #waimeabay #bigwavesurfing #northshore #outdoorunc"
+            "#smokymountains #redrivergorge #hiking #flashflood #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-daves-hot-chicken-rickmas-meal-rick-and-morty-fried-pickles-dec-8",
-        "kicker": "Food",
-        "headline": "Dave's Hot Chicken Is Doing Rickmas: Fried Pickles and a Blind-Bag Rick and Morty Figure",
+        "story": "s-disneyland-candlelight-processional-mandy-moore-dec-6-standby",
+        "kicker": "Theme parks",
+        "headline": "Mandy Moore Narrates Disneyland's Candlelight Processional, and Tonight Is Your Last Shot",
         "stats": [
-            ("$14.99", "Each Rickmas Meal, with a blind-bag figurine"),
-            ("Dec. 8", "When it lands at participating locations"),
-            ("4", "Figures: Rick, Morty, Pickle Rick or Snuffles"),
+            ("7:45 p.m.", "Tonight's last show; the other is at 5:30"),
+            ("~4 p.m.", "When standby spots often fill"),
+            ("1958", "Disneyland's first Candlelight Processional"),
         ],
         "caption": (
-            "Pickle Rick finally made it onto a menu. Dave's Hot Chicken and Rick and Morty are teaming up on the "
-            "Rickmas Meal, starting Tuesday, Dec. 8, at participating locations, and Dave's is frying pickles for "
-            "the first time.\n\n"
-            "Pick Fried Pickles and Bites or a Slider with Fries, both with Rickmas Spicy Ranch, for $14.99, with a "
-            "blind bag holding Rick, Morty, Pickle Rick or Snuffles. The move: chasing all four? Go with friends "
-            "and split the bags.\n\n"
+            "Rapunzel is reading the Christmas story. Mandy Moore narrates Disneyland's Candlelight Processional "
+            "this year, and tonight is the last chance, with shows at 5:30 and 7:45 p.m. on Main Street, U.S.A.\n\n"
+            "The seats are invite-only, and standby spots often fill by about 4 p.m.; a guest who was there "
+            "Saturday says there's much less standby room this year. The move: ask a cast member on Main Street "
+            "where standby opens, and get there early with a snack.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#daveshotchicken #rickandmorty #picklerick #fastfood #fununc"
+            "#disneyland #candlelightprocessional #mandymoore #disneychristmas #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-utah-rallies-past-texas-tech-34-33-big-12-title",
+        "story": "s-georgia-beats-texas-34-17-third-straight-sec-title",
         "kicker": "College football",
-        "photo": {
-            "file": "assets/ig-photos/rice-eccles-stadium-2021.jpg",
-            "credit": "File photo, 2021: Kuleralsen, CC BY-SA 4.0, via Wikimedia Commons",
-        },
         "stats": [
-            ("33–14", "Utah's deficit late in the third quarter"),
-            ("13–0", "Utah, the only unbeaten team in FBS"),
-            ("495", "Yards Devon Dampier accounted for"),
+            ("3", "SEC titles in a row for Georgia"),
+            ("20 of 25", "Gunner Stockton, for 255 yards"),
+            ("Noon ET", "Playoff field revealed today on ESPN"),
         ],
         "caption": (
-            "What a finish. No. 2 Utah trailed Texas Tech 33-14 late in the third quarter, then scored the last 20 "
-            "points and won the Big 12 title 34-33 when Devon Dampier found Wayshawn Parker for a touchdown with "
-            "three seconds left.\n\n"
-            "Dampier threw for 401 yards and four scores and ran for another, despite seven sacks. Utah finishes "
-            "13-0, the only unbeaten team in FBS, and the playoff field is set Sunday at noon Eastern on ESPN.\n\n"
+            "Georgia is SEC champion again. The No. 1 Bulldogs beat No. 3 Texas 34-17 in Atlanta for a third "
+            "straight title, in the 35th and final SEC championship game. Gunner Stockton went 20 of 25 for 255 "
+            "yards and a touchdown and ran for another.\n\n"
+            "Texas cut a 21-point lead to seven in the fourth quarter before Georgia put it away. The playoff "
+            "committee names its 12-team field today at noon Eastern on ESPN.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#goutes #utahfootball #big12 #CFB #sportsunc"
+            "#godawgs #georgiafootball #SEC #CFB #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-spc-enhanced-risk-tornadoes-texas-oklahoma-arkansas",
-        "kicker": "Severe weather",
+        "story": "s-schumer-will-not-seek-reelection-2028",
+        "kicker": "Senate",
         "stats": [
-            ("3 of 5", "Enhanced Risk for parts of Texas, Oklahoma and Arkansas"),
-            ("3 p.m.", "When storms start forming, Central time"),
-            ("Tonight", "Much of the tornado threat comes after dark"),
+            ("76", "Schumer's age; first elected in 1974"),
+            ("2029", "When his fifth Senate term ends, Jan. 3"),
+            ("2", "Races it opens: his seat and party leader"),
         ],
         "caption": (
-            "Tornadoes, large hail and damaging wind are likely tonight from north Texas into Arkansas. The Storm "
-            "Prediction Center has an Enhanced Risk, level 3 of 5, for north and northeast Texas, south-central and "
-            "southeast Oklahoma and southwest Arkansas.\n\n"
-            "Storms start forming around 3 p.m. Central, and much of the tornado threat comes after dark. Have more "
-            "than one way to get warnings that will wake you, and know your shelter: an interior room on the lowest "
-            "floor, away from windows.\n\n"
+            "Chuck Schumer won't run for a sixth Senate term in 2028. \"It's time to pass the torch,\" the "
+            "76-year-old New York Democrat told The New York Times, five days after Senate Democrats picked him to "
+            "lead the incoming majority.\n\n"
+            "His decision opens two races: for his New York seat, and for the next leader of Senate Democrats. Rep. "
+            "Alexandria Ocasio-Cortez praised his service and hasn't ruled out a 2028 Senate run. His term runs "
+            "through Jan. 3, 2029.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#tornado #severeweather #texas #oklahoma #newsunc"
+            "#schumer #senate #newyork #politics #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-marvel-unlimited-last-comics-december-7-shuts-down-december-28-webtoon",
-        "kicker": "Comics",
+        "story": "s-overwatch-hudson-gameplay-trailer-blinding-ultimate-season-6",
+        "kicker": "Video games",
         "stats": [
-            ("Dec. 7", "Last day Marvel Unlimited adds new comics"),
-            ("Dec. 28", "When the app is removed"),
-            ("35,000+", "Issues in the new Webtoon-run Marvel Comics app"),
+            ("Tue.", "Hudson arrives with Season 6, Dec. 8"),
+            ("55th", "Hero on the Overwatch roster"),
+            ("1st", "Blind in Overwatch's history"),
         ],
         "caption": (
-            "Marvel Unlimited is shutting down. The app adds its last new comics Monday, Dec. 7, and disappears "
-            "Dec. 28, replaced by the Webtoon-run Marvel Comics app with more than 35,000 issues.\n\n"
-            "You can import your library and reading history, but payment details don't move over, so you'll start "
-            "a new subscription; active Unlimited subscriptions get a prorated refund. Mid-event? Do the import "
-            "before the 28th.\n\n"
+            "Overwatch's new detective has a grappling hook, a shotgun-pistol and the game's first-ever blind. "
+            "Blizzard's gameplay trailer shows Hudson, an Omnic private eye and the 55th hero, ahead of his Season 6 "
+            "launch Tuesday, Dec. 8.\n\n"
+            "His umbrella doubles as a shield, and his ultimate fires a missile that blinds enemies and trails smoke "
+            "behind them. Overwatch is free to play, so trying him costs only a patch download.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#marvel #marvelcomics #marvelunlimited #webtoon #gameunc"
+            "#overwatch #overwatch2 #hudson #blizzard #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "b-medicare-open-enrollment-ends-monday-dec-7-2026",
-        "kicker": "Medicare",
-        "photo": {
-            "file": "assets/ig-photos/medicare-card-sample-padded.jpg",
-            "credit": "Image: Centers for Medicare & Medicaid Services, public domain, via Wikimedia Commons",
-        },
+        "story": "s-bitcoin-halves-in-a-month-ai-encryption-openai-anthropic",
+        "kicker": "Crypto",
         "stats": [
-            ("Mon.", "Last day of open enrollment, Dec. 7"),
-            ("Jan. 1", "When your changes take effect"),
-            ("Mar. 31", "Advantage members' last chance to switch"),
+            ("~50%", "Bitcoin's drop in a month"),
+            ("$40,907", "Saturday's low, the lowest since January 2024"),
+            ("2027", "When OpenAI and Anthropic plan to finish their switch"),
         ],
         "caption": (
-            "Medicare's open enrollment ends Monday, Dec. 7. Until then you can switch between Original Medicare and "
-            "Medicare Advantage, change Advantage plans, or join, switch or drop a Part D drug plan; changes take "
-            "effect Jan. 1.\n\n"
-            "Plans can change premiums, drug lists and networks every year, so check your 2027 plan notice against "
-            "the drugs and doctors you use. If you're in an Advantage plan, you get one more chance to switch from "
-            "Jan. 1 to March 31.\n\n"
+            "Bitcoin has lost about half its value in a month. It touched $40,907 on Saturday, its lowest since "
+            "January 2024, after the NSA warned that advanced AI poses a threat to the encryption that protects "
+            "bank logins and crypto wallets. OpenAI and Anthropic now say they'll move their own systems to new "
+            "encryption by mid-2027.\n\n"
+            "A 50% fall in four weeks is why many savers keep crypto to a small slice of a diversified portfolio. "
+            "If you hold any, check that your exchange account uses strong passwords and two-factor sign-in. This "
+            "is news, not investment advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#medicare #openenrollment #retirement #healthinsurance #financeunc"
+            "#bitcoin #crypto #cybersecurity #investing #financeunc"
         ),
     },
 ]
