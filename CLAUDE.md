@@ -72,4 +72,4 @@ Instagram accounts; see "New papers" below.
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
-The last day posted was 2026-12-06 (all six). Next is 2026-12-07.
+The last day posted was 2026-12-07 (all six). Next is 2026-12-08.
