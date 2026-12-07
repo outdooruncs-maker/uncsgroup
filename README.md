@@ -63,23 +63,23 @@ The token lasts 60 days. Generate a new one the same way before it runs out.
 
 ## The logo
 
-The Uncs Group mark is the stache: a single handlebar moustache. It is Unc, the
-one who reads the fine print and tells it straight, and it belongs to no single
-subject, so it can sit over any paper the group launches.
+The Uncs Group mark is the stache: a single handlebar moustache drawn as one
+continuous line ("On the wire", picked Dec 6, 2026). It is Unc, the one who reads
+the fine print and tells it straight, and it belongs to no single subject, so it
+can sit over any paper the group launches.
 
 ```
-assets/uncsgroup-logo.svg   stache + UNCS GROUP + tagline (follows light/dark via --ink/--meta)
-assets/uncsgroup-mark.svg   the stache alone, in ink
-assets/favicon.svg          browser tab: light stache on an ink rounded square
+assets/brand/uncsgroup-wordmark.svg       stache + "uncs group", for light backgrounds
+assets/brand/uncsgroup-wordmark-dark.svg  the same, for dark backgrounds
+assets/favicon.svg          browser tab: the stache (switches colour in dark mode)
 assets/icon-180.png         phone home screen (Apple touch icon)
 assets/icon-512.png         app stores, social profiles, the logo in search results
 assets/og.png               link preview image (rebuild: python3 tools/make_og.py)
 ```
 
-Rules of thumb: keep the stache one colour (ink on light, white on ink or on a
-paper's colour); never stretch it, outline it or add a face around it; leave at
-least half its height clear around it. Other directions considered are in
-`brand-options/`.
+Each paper's own logos live in its repo under `assets/brand/` (`logo-wire.svg`,
+or `logo-drip.svg` / `logo-wordmark.svg` for Drip Unc, Fashion Aunt and Casa Aunt).
+The home page inlines them; re-copy them there if a paper's logo changes.
 
 ## Adding a paper
 
