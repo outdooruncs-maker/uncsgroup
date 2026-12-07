@@ -25,7 +25,10 @@ html,body{{width:1200px;height:630px;overflow:hidden}}
 """
 
 with sync_playwright() as pw:
-    b = pw.chromium.launch()
+    try:
+        b = pw.chromium.launch()
+    except Exception:  # no bundled Chromium: use the system Chrome
+        b = pw.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
     pg = b.new_page(viewport={"width": 1200, "height": 630}, color_scheme="light")
     pg.route("**fonts.googleapis.com**", lambda r: r.abort())
     pg.goto((ROOT / "public" / "index.html").as_uri())
