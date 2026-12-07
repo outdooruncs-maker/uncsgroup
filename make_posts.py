@@ -40,24 +40,26 @@ PAD = 64
 
 # --------------------------------------------------------------------- papers
 # Colours match the paper cards on www.uncsgroup.com (public/index.html).
+# "xband" = (top, height) of the wordmark's lowercase letters as fractions of the trimmed logo's
+# height. The footer sizes every logo by that letter height, so all papers' names read the same size.
 PAPERS = {
     "outdoor": {"name": "Outdoor Unc", "repo": "outdoor-unc", "url": "https://www.outdoorunc.com",
-                "logo": "outdoor-unc/assets/brand/logo-wire.svg",
+                "logo": "outdoor-unc/assets/brand/logo-wire.svg", "xband": (0.237, 0.578),
                 "card": "#fbfaf6", "edge": "#e6e2d8", "accent": "#d24a0b", "ink": "#17150f", "meta": "#5e584c"},
     "fun": {"name": "Fun Unc", "repo": "fununc", "url": "https://www.fununc.com",
-            "logo": "fununc/assets/brand/logo-wire.svg",
+            "logo": "fununc/assets/brand/logo-wire.svg", "xband": (0.315, 0.495),
             "card": "#f9fcfb", "edge": "#d6e6e3", "accent": "#0f766e", "ink": "#1f1a1c", "meta": "#5a5052"},
     "sports": {"name": "Sports Unc", "repo": "sportsunc", "url": "https://www.sportsunc.com",
-               "logo": "sportsunc/assets/brand/logo-wire.svg",
+               "logo": "sportsunc/assets/brand/logo-wire.svg", "xband": (0.33, 0.475),
                "card": "#fdfcfb", "edge": "#ead9d6", "accent": "#b3261e", "ink": "#16181b", "meta": "#55504d"},
     "finance": {"name": "Finance Unc", "repo": "financeunc", "url": "https://www.financeunc.com",
-                "logo": "financeunc/assets/brand/logo-wire.svg",
+                "logo": "financeunc/assets/brand/logo-wire.svg", "xband": (0.242, 0.585),
                 "card": "#fdfdfb", "edge": "#dfe3ea", "accent": "#1d4e89", "ink": "#16181b", "meta": "#4f5560"},
     "news": {"name": "News Unc", "repo": "newsunc", "url": "https://www.newsunc.com",
-             "logo": "newsunc/assets/brand/logo-wire.svg",
+             "logo": "newsunc/assets/brand/logo-wire.svg", "xband": (0.0, 1.0),
              "card": "#fbf6f4", "edge": "#e7d8d3", "accent": "#7a1f3d", "ink": "#2a1a20", "meta": "#62525a"},
     "game": {"name": "Game Unc", "repo": "gameunc", "url": "https://www.gameunc.com",
-             "logo": "gameunc/assets/brand/logo-wire.svg",
+             "logo": "gameunc/assets/brand/logo-wire.svg", "xband": (0.122, 0.625),
              "card": "#fbfafd", "edge": "#e2ddee", "accent": "#5b3fd1", "ink": "#1f1a1c", "meta": "#5a5052"},
     # Added Dec. 5, 2026. Each gets its own Instagram account (not @uncs_group); "ig" is the
     # Business Suite asset_id for that account's composer, filled in once the account is linked.
@@ -459,10 +461,12 @@ def render(post, story):
 
     # footer first, so the text above knows how much room it has
     logo_h = 72
-    logo = render_logo(post["paper"], logo_h)
     foot_top = H - 58 - logo_h
+    xtop, xh = p.get("xband", (0.0, 0.58))
+    logo = render_logo(post["paper"], round(42 / xh))  # lowercase letters 42 px tall
+    logo_y = round(foot_top + logo_h / 2 - (xtop + xh / 2) * logo.height)
     draw.line([PAD, foot_top - 30, W - PAD, foot_top - 30], fill=hex_rgb(p["edge"]), width=2)
-    canvas.paste(logo, (PAD, foot_top), logo)
+    canvas.paste(logo, (PAD, logo_y), logo)
     ff = barlow(36, "Bold")
     cta = "Full story: link in bio"
     draw.text((W - PAD, foot_top + logo_h / 2), cta, font=ff, fill=ink, anchor="rm")
