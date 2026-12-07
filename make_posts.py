@@ -17,6 +17,7 @@ Only stories with a photo are allowed: a story whose only picture is a creator's
 video (YouTube etc.) is refused, and the photo credit is always printed on the image.
 Running it again for the same date replaces that day's posts.
 """
+import hashlib
 import html
 import io
 import json
@@ -605,6 +606,12 @@ def nice_date(d):
     return f"{dt.strftime('%A, %B')} {dd}, {y}"
 
 
+def image_version(name):
+    """?v=<content hash>, so browsers fetch an image again when it is re-rendered (the site caches them for hours)."""
+    f = Path(__file__).resolve().parent / "public" / "ig" / name
+    return f"?v={hashlib.md5(f.read_bytes()).hexdigest()[:8]}" if f.exists() else ""
+
+
 def build_page(posts):
     days, by_day = [], {}
     for p in posts:
@@ -617,7 +624,7 @@ def build_page(posts):
             first = False
             items.append(
                 f'<li class="post" style="--accent:{p["accent"]}"><a href="{html.escape(p["url"])}">'
-                f'<img src="/ig/{html.escape(p["image"])}" alt="{html.escape(p["alt"])}" width="1080" height="1350" loading="{loading}">'
+                f'<img src="/ig/{html.escape(p["image"])}{image_version(p["image"])}" alt="{html.escape(p["alt"])}" width="1080" height="1350" loading="{loading}">'
                 f'<span class="go"><span>{html.escape(p["paper_name"])}</span><span>Read the story</span></span></a></li>')
         days.append(f'<section><h2>{nice_date(d)}</h2>\n<ul class="grid">\n' + "\n".join(items) + "\n</ul></section>")
     return PAGE.format(days="\n".join(days))
