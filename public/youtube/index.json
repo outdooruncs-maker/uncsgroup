@@ -1,17 +1,17 @@
 {
  "about": "Latest creator videos per paper, refreshed every 6 hours. One file per paper: /youtube/<paper>.json",
  "papers": {
-  "outdoor": 63,
-  "sports": 68,
-  "finance": 20,
-  "news": 50,
-  "game": 60,
-  "fun": 38,
-  "drip": 32,
-  "fashion": 35,
-  "casa": 50
+  "outdoor": 72,
+  "sports": 80,
+  "finance": 21,
+  "news": 53,
+  "game": 75,
+  "fun": 39,
+  "drip": 48,
+  "fashion": 40,
+  "casa": 51
  },
  "unresolved": [],
- "searches_day": "2026-12-06",
+ "searches_day": "2026-12-07",
  "searches_used": 10
 }
