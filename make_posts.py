@@ -75,7 +75,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-06"
+DATE = "2026-12-07"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -86,120 +86,119 @@ DATE = "2026-12-06"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-flood-watch-smokies-east-tennessee-kentucky-north-georgia-dec-6",
-        "kicker": "Flood watch",
+        "story": "s-hawaii-high-surf-warning-30-40-feet-pipe-masters-dec-7",
+        "kicker": "High surf warning",
         "stats": [
-            ("2–3 in.", "Of rain expected, locally near 5"),
-            ("Sun.", "Watches run through late Sunday night"),
-            ("Mon.", "The better day to hike, once creeks drop"),
+            ("30–40 ft", "Faces on north shores at the peak"),
+            ("Tue. 6 p.m.", "When the warning ends (HST)"),
+            ("Dec. 8–20", "Pipe Masters waiting period"),
         ],
         "caption": (
-            "If today's plan was a creek hike in the Smokies or the Red River Gorge, swap it. Flood watches cover "
-            "east Tennessee, the Smokies, southwest Virginia, Kentucky, north Georgia and north Alabama through "
-            "late Sunday night, with 2 to 3 inches of rain and locally near 5.\n\n"
-            "Skip trails with unbridged crossings, don't drive through water over a road, and watch the sky from "
-            "any creekside campsite. The better plan: hike Monday or Tuesday, once the creeks come back down.\n\n"
+            "Big week on the North Shore. Hawaii has a High Surf Warning on north and west shores through 6 p.m. "
+            "Tuesday, with faces building to 30 to 40 feet as an extra-large northwest swell fills in, just as the "
+            "Pipe Masters world-title finale opens its Dec. 8 to 20 window.\n\n"
+            "Unless you're on a big-wave crew, it's a stay-on-the-sand day: keep back from the shorebreak and wet "
+            "rocks, follow the lifeguards, and wait for the WSL's morning call before planning around a heat.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#smokymountains #redrivergorge #hiking #flashflood #outdoorunc"
+            "#pipemasters #northshore #oahu #bigwaves #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-disneyland-candlelight-processional-mandy-moore-dec-6-standby",
+        "story": "s-epcot-living-with-the-land-glimmering-greenhouses-115-minute-waits",
         "kicker": "Theme parks",
-        "headline": "Mandy Moore Narrates Disneyland's Candlelight Processional, and Tonight Is Your Last Shot",
+        "headline": "EPCOT's Slowest Boat Ride Just Had Disney World's Longest Line",
         "stats": [
-            ("7:45 p.m.", "Tonight's last show; the other is at 5:30"),
-            ("~4 p.m.", "When standby spots often fill"),
-            ("1958", "Disneyland's first Candlelight Processional"),
+            ("115 min", "Saturday night's posted wait"),
+            ("~18 min", "Average wait before 5 p.m."),
+            ("Jan. 6", "Glimmering Greenhouses ends"),
         ],
         "caption": (
-            "Rapunzel is reading the Christmas story. Mandy Moore narrates Disneyland's Candlelight Processional "
-            "this year, and tonight is the last chance, with shows at 5:30 and 7:45 p.m. on Main Street, U.S.A.\n\n"
-            "The seats are invite-only, and standby spots often fill by about 4 p.m.; a guest who was there "
-            "Saturday says there's much less standby room this year. The move: ask a cast member on Main Street "
-            "where standby opens, and get there early with a snack.\n\n"
+            "The ride you duck into to sit down for 15 minutes just had Disney World's longest line. Living with the "
+            "Land's holiday lights, Glimmering Greenhouses, posted 110 minutes Friday night and 115 on Saturday, "
+            "longer than Test Track and Cosmic Rewind.\n\n"
+            "The line is a nighttime thing: waits have averaged about 18 minutes before 5 p.m. and 47 after. Ride "
+            "early for a short line, or watch the app at dinner for a dip if you want the glow. On December Mondays "
+            "it's not part of Extended Evening Hours.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#disneyland #candlelightprocessional #mandymoore #disneychristmas #fununc"
+            "#epcot #disneyworld #livingwiththeland #disneychristmas #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-georgia-beats-texas-34-17-third-straight-sec-title",
-        "kicker": "College football",
+        "story": "s-pwhl-opening-weekend-sirens-sceptres-vanguards-win",
+        "kicker": "PWHL",
         "stats": [
-            ("3", "SEC titles in a row for Georgia"),
-            ("20 of 25", "Gunner Stockton, for 255 yards"),
-            ("Noon ET", "Playoff field revealed today on ESPN"),
+            ("2", "Goals for Sarah Fillier in a 3-1 win"),
+            ("5-4 OT", "Vegas beats Detroit in its debut"),
+            ("10,608", "Record crowd for Ottawa's opener"),
         ],
         "caption": (
-            "Georgia is SEC champion again. The No. 1 Bulldogs beat No. 3 Texas 34-17 in Atlanta for a third "
-            "straight title, in the 35th and final SEC championship game. Gunner Stockton went 20 of 25 for 255 "
-            "yards and a touchdown and ran for another.\n\n"
-            "Texas cut a 21-point lead to seven in the fourth quarter before Georgia put it away. The playoff "
-            "committee names its 12-team field today at noon Eastern on ESPN.\n\n"
+            "The PWHL is back. Sarah Fillier scored twice as the New York Sirens beat the Boston Fleet 3-1 before "
+            "8,008, snapping an 11-game skid against Boston. Toronto rallied from 2-0 down to win 3-2 in overtime "
+            "in Ottawa, in front of a record 10,608.\n\n"
+            "And in the first all-expansion game, the Vegas Vanguards beat the Detroit Clutch 5-4 on Natalie "
+            "Snodgrass's overtime breakaway. Hilary Knight scored the first goal in Clutch history.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#godawgs #georgiafootball #SEC #CFB #sportsunc"
+            "#pwhl #womenshockey #sarahfillier #hilaryknight #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-schumer-will-not-seek-reelection-2028",
-        "kicker": "Senate",
+        "story": "s-golden-globes-2027-nominations-the-odyssey-leads",
+        "kicker": "Golden Globes",
         "stats": [
-            ("76", "Schumer's age; first elected in 1974"),
-            ("2029", "When his fifth Senate term ends, Jan. 3"),
-            ("2", "Races it opens: his seat and party leader"),
+            ("9", "Nominations for 'The Odyssey'"),
+            ("7", "Each for 'La Bola Negra' and 'The Invite'"),
+            ("Jan. 10", "Ceremony, hosted by Nikki Glaser"),
         ],
         "caption": (
-            "Chuck Schumer won't run for a sixth Senate term in 2028. \"It's time to pass the torch,\" the "
-            "76-year-old New York Democrat told The New York Times, five days after Senate Democrats picked him to "
-            "lead the incoming majority.\n\n"
-            "His decision opens two races: for his New York seat, and for the next leader of Senate Democrats. Rep. "
-            "Alexandria Ocasio-Cortez praised his service and hasn't ruled out a 2028 Senate run. His term runs "
-            "through Jan. 3, 2029.\n\n"
+            "Christopher Nolan's \"The Odyssey\" leads the 84th Golden Globe nominations with nine, including best "
+            "drama, best director and best actor for Matt Damon. Netflix's Spanish-language \"La Bola Negra\" and "
+            "A24's \"The Invite\" got seven each, and \"Beef\" leads TV with five.\n\n"
+            "Also nominated: Tom Cruise for \"Digger\", Taylor Swift and Jack Antonoff's song from \"Toy Story 5\", "
+            "and host Nikki Glaser for her own special. The show is Jan. 10 on CBS and Paramount+.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#schumer #senate #newyork #politics #newsunc"
+            "#goldenglobes #theodyssey #christophernolan #movies #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-overwatch-hudson-gameplay-trailer-blinding-ultimate-season-6",
-        "kicker": "Video games",
+        "story": "s-star-wars-galactic-racer-speed-legends-free-update-podracers-private-lobbies",
+        "kicker": "Free update",
         "stats": [
-            ("Tue.", "Hudson arrives with Season 6, Dec. 8"),
-            ("55th", "Hero on the Overwatch roster"),
-            ("1st", "Blind in Overwatch's history"),
+            ("8", "Podracers on the grid now"),
+            ("6", "Players in a private lobby"),
+            ("$47.99", "On Steam today, 20% off"),
         ],
         "caption": (
-            "Overwatch's new detective has a grappling hook, a shotgun-pistol and the game's first-ever blind. "
-            "Blizzard's gameplay trailer shows Hudson, an Omnic private eye and the 55th hero, ahead of his Season 6 "
-            "launch Tuesday, Dec. 8.\n\n"
-            "His umbrella doubles as a shield, and his ultimate fires a missile that blinds enemies and trails smoke "
-            "behind them. Overwatch is free to play, so trying him costs only a patch download.\n\n"
+            "Two more Boonta Eve pilots just joined the grid. Star Wars: Galactic Racer's free Speed Legends update "
+            "is out today with Clegg Holdfast and Mawhonic, eight new podracing scenarios, private lobbies for up to "
+            "six players and full control rebinding.\n\n"
+            "Our call: buy. It's an 88 on Metacritic for PS5, and Steam has it at $47.99 today. Private lobbies make "
+            "this the week to start a podrace league with friends.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#overwatch #overwatch2 #hudson #blizzard #gameunc"
+            "#starwars #galacticracer #podracing #gaming #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-bitcoin-halves-in-a-month-ai-encryption-openai-anthropic",
-        "kicker": "Crypto",
+        "story": "s-tesla-spacex-end-merger-talks",
+        "kicker": "Investing",
         "stats": [
-            ("~50%", "Bitcoin's drop in a month"),
-            ("$40,907", "Saturday's low, the lowest since January 2024"),
-            ("2027", "When OpenAI and Anthropic plan to finish their switch"),
+            ("-8.3%", "Tesla shares, premarket Monday"),
+            ("+3%", "SpaceX shares, premarket"),
+            ("Nov. 30", "When the talks were first reported"),
         ],
         "caption": (
-            "Bitcoin has lost about half its value in a month. It touched $40,907 on Saturday, its lowest since "
-            "January 2024, after the NSA warned that advanced AI poses a threat to the encryption that protects "
-            "bank logins and crypto wallets. OpenAI and Anthropic now say they'll move their own systems to new "
-            "encryption by mid-2027.\n\n"
-            "A 50% fall in four weeks is why many savers keep crypto to a small slice of a diversified portfolio. "
-            "If you hold any, check that your exchange account uses strong passwords and two-factor sign-in. This "
-            "is news, not investment advice.\n\n"
+            "Tesla and SpaceX are done talking. Tesla said in a filing Monday that the two companies' special "
+            "committees couldn't agree on terms, including valuation, and ended merger talks. Tesla shares fell "
+            "8.3% before the open; SpaceX rose about 3%.\n\n"
+            "Both stocks had jumped Nov. 30 on the first reports of a deal. It's a reminder of how far one stock "
+            "can move on a deal that never happens, and why many savers keep any one company to a small slice of "
+            "their portfolio. Not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#bitcoin #crypto #cybersecurity #investing #financeunc"
+            "#tesla #spacex #stocks #investing #financeunc"
         ),
     },
 ]
