@@ -3,8 +3,12 @@
 The workspace folder holds ten repos from GitHub `outdooruncs-maker`: outdoor-unc,
 fununc, sportsunc, financeunc, newsunc, gameunc, dripunc, fashionaunt, casaaunt, and
 uncsgroup (this one, uncsgroup.com). Each day has one post per paper on @uncs_group, six in all
-(outdoor, fun, sports, news, game, finance). Drip Unc, Fashion Aunt and Casa Aunt get their own
-Instagram accounts; see "New papers" below.
+(outdoor, fun, sports, news, game, finance). Since Dec. 8, 2026 (owner's call, Dec. 7) a day has
+nine papers and eleven posts:
+- the six on @uncs_group, as before;
+- the same Fun and Game posts again on @fununc.og and @gameunc.og (`PAPERS[...]["ig_also"]`);
+- Drip Unc, Fashion Aunt and Casa Aunt on their own accounts only: @dripunc.og, @fashionaunt.og,
+  @casaaunt.og (`PAPERS[...]["ig"]`). See "Other accounts" and "New papers" below.
 
 ## Steps
 1. `git pull` all the repos. The sportsunc and financeunc pulls can be slow, so run them in the background.
@@ -23,7 +27,7 @@ Instagram accounts; see "New papers" below.
    and the /ig link page. Check every image before going on.
 6. Commit and push. Then confirm that https://www.uncsgroup.com/ig/ shows the new
    files. Cloudflare Pages deploys automatically.
-7. Show the user the six picks and wait for an explicit **go**.
+7. Show the user the day's picks (nine papers) and wait for an explicit **go**.
 8. Post through Meta Business Suite in the user's Chrome (Claude in Chrome):
    - Open `https://business.facebook.com/latest/composer/?asset_id=1418864637979933&business_id=1452046756500758`.
    - Upload the image and paste the full caption. The caption is
@@ -39,12 +43,28 @@ Instagram accounts; see "New papers" below.
      upload, wait ~3 s, then click the "Write into the dialogue box" combobox ref, "Publish" and "Maybe later" refs from `find`.
 9. Mark the day as done in `captions/published.json` with
    `json.dumps(d, ensure_ascii=False, indent=1)+"\n"`. Use indent **1**.
-   Each paper gets `"posted via Business Suite (Chrome)"`.
+   Each paper gets `"posted via Business Suite (Chrome)"`; for fun and game add which accounts,
+   e.g. `"posted via Business Suite (Chrome) to @uncs_group and @fununc.og"`.
    Running `make_posts.py --publish` should then print "Nothing to post". Commit and push.
 
+## Other accounts (found Dec. 7, 2026)
+All seven Instagram accounts are in the Uncs Group business portfolio (Settings > Instagram accounts):
+@uncs_group, @fununc.og, @gameunc.og, @dripunc.og, @fashionaunt.og, @casaaunt.og.
+Business Suite page ids (the `asset_id` the asset selector puts in the URL): fununc.og 1459107967291413,
+gameunc.og 1439437602595077, dripunc.og 1467518413116928, fashionaunt.og 1492071257321334,
+casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
+- **The composer's "Post to" follows the Instagram profile you're logged in as, not the URL.** Opening the
+  composer with another account's asset_id, or with that account chosen in the top-left asset selector,
+  still says "Post to uncs_group", and its dropdown offers only uncs_group. Before each post, check
+  that "Post to" shows the right handle; if it doesn't, don't publish.
+- To post as another account, switch profile under "Your profiles" (the avatar, top right). On Dec. 7
+  only uncs_group and casaaunt.og were saved there. Logging in to the other accounts ("Log in with
+  another account") is the user's job; never type a password.
+- Post order: the six @uncs_group posts first, then Fun and Game on their own accounts, then Drip,
+  Fashion and Casa. Switch back to uncs_group at the end.
+
 ## New papers: Drip Unc, Fashion Aunt, Casa Aunt (added Dec. 5, 2026)
-- **On hold (owner's call, Dec. 5):** no Instagram posts for these three until the owner says to start.
-  "Run today's" means the six @uncs_group papers only.
+- On hold Dec. 5 to 7; the owner started them on Dec. 7. From Dec. 8 they are part of "run today's".
 - They are in `make_posts.PAPERS` as `drip`, `fashion` and `casa`, with logos from each paper's own
   `assets/brand/` folder (the Dec. 6 wordmarks; `PAPERS[...]["logo"]`) and colors from the cards on www.uncsgroup.com. `make_posts.stories_for(paper, date)` reads all
   papers the same way, so `ig_candidates.py`, `ig_bodies.py` and `POSTS` work for them unchanged.
@@ -55,10 +75,8 @@ Instagram accounts; see "New papers" below.
   are its 15 newest articles. Casa stories without a credit show "Photo: Unsplash", as the site does.
 - Drip Unc hot-links most photos from other sites (Hypebeast, Engadget...). Those don't count as
   usable; don't download them. Use a story with a local photo or a freely licensed one.
-- Each posts to its OWN Instagram account, not @uncs_group. `PAPERS[<paper>]["ig"]` is that
-  account's Business Suite `asset_id`; open the composer with that asset_id instead of
-  1418864637979933. Until it is set (the user creates the account and links it in Business Suite
-  under Settings > Instagram accounts), don't post for that paper.
+- Each posts to its OWN Instagram account, not @uncs_group: `PAPERS[<paper>]["ig"]` is the handle.
+  See "Other accounts" for how to switch to it.
 - Check that the photo matches its alt text: Casa Aunt's own "earthy 2027 paint colors" story
   shows a window photo under a Dunn-Edwards living-room credit (reported Dec. 5).
 

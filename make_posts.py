@@ -48,7 +48,7 @@ PAPERS = {
                 "logo": "outdoor-unc/assets/brand/logo-wire.svg", "xband": (0.237, 0.578),
                 "card": "#fbfaf6", "edge": "#e6e2d8", "accent": "#d24a0b", "ink": "#17150f", "meta": "#5e584c"},
     "fun": {"name": "Fun Unc", "repo": "fununc", "url": "https://www.fununc.com",
-            "logo": "fununc/assets/brand/logo-wire.svg", "xband": (0.315, 0.495),
+            "logo": "fununc/assets/brand/logo-wire.svg", "ig_also": "@fununc.og", "xband": (0.315, 0.495),
             "card": "#f9fcfb", "edge": "#d6e6e3", "accent": "#0f766e", "ink": "#1f1a1c", "meta": "#5a5052"},
     "sports": {"name": "Sports Unc", "repo": "sportsunc", "url": "https://www.sportsunc.com",
                "logo": "sportsunc/assets/brand/logo-wire.svg", "xband": (0.33, 0.475),
@@ -60,20 +60,20 @@ PAPERS = {
              "logo": "newsunc/assets/brand/logo-wire.svg", "xband": (0.0, 1.0),
              "card": "#fbf6f4", "edge": "#e7d8d3", "accent": "#7a1f3d", "ink": "#2a1a20", "meta": "#62525a"},
     "game": {"name": "Game Unc", "repo": "gameunc", "url": "https://www.gameunc.com",
-             "logo": "gameunc/assets/brand/logo-wire.svg", "xband": (0.122, 0.625),
+             "logo": "gameunc/assets/brand/logo-wire.svg", "ig_also": "@gameunc.og", "xband": (0.122, 0.625),
              "card": "#fbfafd", "edge": "#e2ddee", "accent": "#5b3fd1", "ink": "#1f1a1c", "meta": "#5a5052"},
-    # Added Dec. 5, 2026. Each gets its own Instagram account (not @uncs_group); "ig" is the
-    # Business Suite asset_id for that account's composer, filled in once the account is linked.
+    # Added Dec. 5, 2026. Each posts to its own Instagram account ("ig"), not @uncs_group.
+    # Fun and Game post on @uncs_group AND their own account ("ig_also"). See CLAUDE.md.
     # "source" says how stories are stored: "editions" (default, content/editions/*.json),
     # "fashion" (_source/content/editions, id-based URLs) or "casa" (_build/content.py).
     "drip": {"name": "Drip Unc", "repo": "dripunc", "url": "https://www.dripunc.com", "urls": "drip",
-             "logo": "dripunc/assets/brand/logo-drip.svg", "ig": None,
+             "logo": "dripunc/assets/brand/logo-drip.svg", "ig": "@dripunc.og",
              "card": "#fafbfd", "edge": "#d9deea", "accent": "#2340ff", "ink": "#121212", "meta": "#4c5466"},
     "fashion": {"name": "Fashion Aunt", "repo": "fashionaunt", "url": "https://www.fashionaunt.com", "source": "fashion",
-                "logo": "fashionaunt/_source/assets/brand/logo-wordmark.svg", "ig": None,
+                "logo": "fashionaunt/_source/assets/brand/logo-wordmark.svg", "ig": "@fashionaunt.og",
                 "card": "#fdfbfa", "edge": "#ecdde3", "accent": "#c8215f", "ink": "#141414", "meta": "#4a4a4a"},
     "casa": {"name": "Casa Aunt", "repo": "casaaunt", "url": "https://www.casaaunt.com", "source": "casa",
-             "logo": "casaaunt/assets/brand/logo-wordmark.svg", "ig": None,
+             "logo": "casaaunt/assets/brand/logo-wordmark.svg", "ig": "@casaaunt.og",
              "card": "#f6f3ee", "edge": "#e2dcd2", "accent": "#6f8468", "ink": "#1e2420", "meta": "#4e5550"},
 }
 
