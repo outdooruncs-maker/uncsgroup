@@ -56,8 +56,8 @@ no profile switching is needed. (The old business_id 1452046756500758 and its as
   Facebook Page AND uncs_group together; untick the Page in "Post to" if only Instagram is wanted.
 - Instagram asset_ids: outdoorunc.og 17841411540996996, sportsunc.og 17841445596757999,
   newsunc.og 17841456424813063, financeunc.og 17841457482394116, gameunc.og 17841447024690527,
-  dripunc.og 17841421313225697, fashionaunt.og 17841423896536107, casaaunt.og 17841438427326248.
-  **fununc.og is not in this portfolio yet** (the user has to add it).
+  dripunc.og 17841421313225697, fashionaunt.og 17841423896536107, casaaunt.og 17841438427326248,
+  fununc.og 17841471925883202 (added by the user Dec. 8).
 - Opening `composer/?asset_id=<id>&business_id=3120713961605285` directly can keep the previous account.
   What worked every time: open the composer, click the avatar at the top left, click the portfolio name,
   type the handle in "Search for a business asset", click its row, wait ~6 s. Then check that "Post to"
@@ -65,7 +65,7 @@ no profile switching is needed. (The old business_id 1452046756500758 and its as
 - The page reloads after switching, so re-apply the file-input patch each time. "Add photo" opens a menu:
   click "Upload from desktop" (by ref), then `find` claude-file-input and `file_upload` the card.
 - After Publish the composer goes to the Planner by itself after ~15 s; no ad prompt came up on Dec. 8.
-- Dec. 8: every paper's own account got that day's card (all but Fun, which has no account here).
+- Dec. 8: every paper's own account got that day's card (Fun's at 1:13 p.m., after fununc.og was added).
   Dec. 7's cards were never posted on the own accounts.
 
 ## Other accounts (found Dec. 7, 2026; old portfolio 1452046756500758, see above)
@@ -118,5 +118,5 @@ The last day posted was 2026-12-08 (all nine on @uncs_group: on Dec. 8 the owner
 and Casa on @uncs_group too, so from now on all nine go on @uncs_group). Next is 2026-12-09.
 Dec. 8 own accounts: done (Outdoor, Sports, News, Finance, Game, Drip, Fashion, Casa each on its own
 .og account; see "Own accounts"). From Dec. 9 each day's card also goes on its paper's own account.
-Not posted: Fun on @fununc.og (not in the Facebook-login portfolio yet), and the Dec. 7 cards on the own
+Not posted: the Dec. 7 cards on the own
 accounts (the user hasn't asked for those). The cards are in public/ig/ and the captions in captions/<date>.md.
