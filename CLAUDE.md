@@ -90,7 +90,8 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
-The last day posted was 2026-12-08 (the six on @uncs_group). Next is 2026-12-09.
+The last day posted was 2026-12-08 (all nine on @uncs_group: on Dec. 8 the owner asked for Drip, Fashion
+and Casa on @uncs_group too, so from now on all nine go on @uncs_group). Next is 2026-12-09.
 Not posted yet, waiting for Business Suite to post as the other accounts (Facebook login, see "Other accounts"):
 Fun and Game copies on @fununc.og / @gameunc.og for 2026-12-07 and 2026-12-08, and Drip, Fashion and Casa
 for 2026-12-07 and 2026-12-08. The cards are in public/ig/ and the captions in captions/<date>.md.
