@@ -1,6 +1,45 @@
 [
  {
   "date": "2026-12-07",
+  "order": 8,
+  "paper": "casa",
+  "paper_name": "Casa Aunt",
+  "accent": "#6f8468",
+  "story": "toddler-friendly-christmas-decor-designer-tips",
+  "headline": "Decorating for Christmas With a Toddler: Soft Things Low, Glass Up High",
+  "url": "https://www.casaaunt.com/holiday/toddler-friendly-christmas-decor-designer-tips/",
+  "image": "2026-12-07-casa.jpg",
+  "alt": "Casa Aunt: Decorating for Christmas With a Toddler: Soft Things Low, Glass Up High. Photo: A Christmas tree hung with small red felt stocking ornaments, red glass baubles and fir branches",
+  "credit": "Photo: Annie Spratt, Unsplash"
+ },
+ {
+  "date": "2026-12-07",
+  "order": 7,
+  "paper": "fashion",
+  "paper_name": "Fashion Aunt",
+  "accent": "#c8215f",
+  "story": "s-layered-brown-hair-pinterest-3000-percent",
+  "headline": "Layered Brown Hair Is Up 3,000% on Pinterest: How to Ask for It, and What It Costs",
+  "url": "https://www.fashionaunt.com/beauty/layered-brown-hair-pinterest-3000-percent/",
+  "image": "2026-12-07-fashion.jpg",
+  "alt": "Fashion Aunt: Layered Brown Hair Is Up 3,000% on Pinterest: How to Ask for It, and What It Costs. Photo: A woman with long, wavy brown hair in soft layers, with face-framing pieces, against a beige wall",
+  "credit": "Photo: Michael Guertin / Unsplash"
+ },
+ {
+  "date": "2026-12-07",
+  "order": 6,
+  "paper": "drip",
+  "paper_name": "Drip Unc",
+  "accent": "#2340ff",
+  "story": "s-palace-carhartt-wip-holiday-26",
+  "headline": "Palace x Carhartt WIP run it back for Holiday '26, and it drops Fri, Dec 11",
+  "url": "https://www.dripunc.com/style/palace-x-carhartt-wip-run-it-back-for-holiday-26-and-it-drops-fri-dec-11/",
+  "image": "2026-12-07-drip.jpg",
+  "alt": "Drip Unc: Palace x Carhartt WIP run it back for Holiday '26, and it drops Fri, Dec 11. Photo: Campaign photo of a man in a navy Palace x Carhartt WIP chore coat and matching double-knee pants, leaning on a bridge railing by a river",
+  "credit": "Palace x Carhartt WIP via Hypebeast (photo: Justin Hogan)"
+ },
+ {
+  "date": "2026-12-07",
   "order": 5,
   "paper": "finance",
   "paper_name": "Finance Unc",

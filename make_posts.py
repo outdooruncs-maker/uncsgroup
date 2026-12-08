@@ -67,13 +67,13 @@ PAPERS = {
     # "source" says how stories are stored: "editions" (default, content/editions/*.json),
     # "fashion" (_source/content/editions, id-based URLs) or "casa" (_build/content.py).
     "drip": {"name": "Drip Unc", "repo": "dripunc", "url": "https://www.dripunc.com", "urls": "drip",
-             "logo": "dripunc/assets/brand/logo-drip.svg", "ig": "@dripunc.og",
+             "logo": "dripunc/assets/brand/logo-drip.svg", "xband": (0.19, 0.46), "ig": "@dripunc.og",
              "card": "#fafbfd", "edge": "#d9deea", "accent": "#2340ff", "ink": "#121212", "meta": "#4c5466"},
     "fashion": {"name": "Fashion Aunt", "repo": "fashionaunt", "url": "https://www.fashionaunt.com", "source": "fashion",
-                "logo": "fashionaunt/_source/assets/brand/logo-wordmark.svg", "ig": "@fashionaunt.og",
+                "logo": "fashionaunt/_source/assets/brand/logo-wordmark.svg", "xband": (0.268, 0.642), "ig": "@fashionaunt.og",
                 "card": "#fdfbfa", "edge": "#ecdde3", "accent": "#c8215f", "ink": "#141414", "meta": "#4a4a4a"},
     "casa": {"name": "Casa Aunt", "repo": "casaaunt", "url": "https://www.casaaunt.com", "source": "casa",
-             "logo": "casaaunt/assets/brand/logo-wordmark.svg", "ig": "@casaaunt.og",
+             "logo": "casaaunt/assets/brand/logo-wordmark.svg", "xband": (0.235, 0.762), "ig": "@casaaunt.og",
              "card": "#f6f3ee", "edge": "#e2dcd2", "accent": "#6f8468", "ink": "#1e2420", "meta": "#4e5550"},
 }
 
@@ -202,6 +202,68 @@ POSTS = [
             "their portfolio. Not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
             "#tesla #spacex #stocks #investing #financeunc"
+        ),
+    },
+    {
+        "paper": "drip",
+        "story": "s-palace-carhartt-wip-holiday-26",
+        "kicker": "Drop alert",
+        "stats": [
+            ("Dec. 11", "Drops Friday at 6 a.m. ET"),
+            ("4", "Hero pieces, from chore coat to duffle"),
+            ("TBA", "Prices, so budget like it's Palace"),
+        ],
+        "caption": (
+            "Palace x Carhartt WIP is back for Holiday '26, and this one's heavyweight. It drops Friday, Dec. 11 "
+            "at 6 a.m. ET through Palace, Dover Street Market and Carhartt WIP.\n\n"
+            "The hero pieces: the Milter Jacket, OG Chore Coat, Double Knee Pant and a duffle in denim and Dearborn "
+            "Canvas with Cordura panels, enzyme-washed to look broken in. Plus sweats, tees, cords and caps in browns, "
+            "indigos and Palace camo. No prices yet. Palace's own week-three drop lands the same morning, so set "
+            "an alarm.\n\n"
+            "Full story from Drip Unc: link in bio.\n\n"
+            "#palace #carharttwip #palaceskateboards #workwear #dripunc"
+        ),
+    },
+    {
+        "paper": "fashion",
+        "story": "s-layered-brown-hair-pinterest-3000-percent",
+        "focus": (0.5, 0.0),
+        "kicker": "Beauty",
+        "stats": [
+            ("3,000%", "Rise in Pinterest saves in a month"),
+            ("No. 3", "On Pinterest's trend list, Dec. 7"),
+            ("$15", "Gloss that fixes winter-flat brown"),
+        ],
+        "caption": (
+            "Layered brown hair is the fastest-rising beauty search on Pinterest: up 3,000% in saves in a month, "
+            "and No. 3 on its trend list today.\n\n"
+            "How to ask for it: bring two or three saved photos and ask for long, blended layers that start at the "
+            "cheekbones or chin, with the ends kept full. Fine hair needs fewer layers; curly hair needs the cut "
+            "adjusted for shrinkage. Our take: buy the haircut, not the gadgets. If your brown looks flat in winter "
+            "light, a $15 gloss is the cheapest fix in the store.\n\n"
+            "Full story from Fashion Aunt: link in bio.\n\n"
+            "#layeredhair #brownhair #haircut #hairtrends #fashionaunt"
+        ),
+    },
+    {
+        "paper": "casa",
+        "story": "toddler-friendly-christmas-decor-designer-tips",
+        "kicker": "Holiday",
+        "headline": "Decorating for Christmas With a Toddler: Soft Things Low, Glass Up High",
+        "stats": [
+            ("3 ft", "Below it, keep everything soft or unbreakable"),
+            ("Tassels", "On the outer branches, glass deep inside"),
+            ("Doors", "Garland on the frames, not the banister"),
+        ],
+        "caption": (
+            "You don't have to pack half the ornaments away when there's a toddler in the house. Designer Anastasia "
+            "Casey rethought where things go, not how much: soft tassels and shatterproof icicles on the outer "
+            "branches, glass tucked deep inside the tree.\n\n"
+            "She moved the garland from the banister, which little hands grab, to the door frames, and let her "
+            "daughter's wooden blocks stand in for the Christmas village. The idea to borrow: below about three feet, "
+            "keep everything soft, unbreakable or meant to be touched.\n\n"
+            "Full story from Casa Aunt: link in bio.\n\n"
+            "#christmasdecor #toddlermom #holidaydecor #christmastree #casaaunt"
         ),
     },
 ]
