@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-07"
+DATE = "2026-12-08"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,181 +89,185 @@ DATE = "2026-12-07"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-hawaii-high-surf-warning-30-40-feet-pipe-masters-dec-7",
-        "kicker": "High surf warning",
+        "story": "s-alaska-2027-draw-hunt-applications-close-dec-15",
+        "kicker": "Hunting",
         "stats": [
-            ("30–40 ft", "Faces on north shores at the peak"),
-            ("Tue. 6 p.m.", "When the warning ends (HST)"),
-            ("Dec. 8–20", "Pipe Masters waiting period"),
+            ("Dec. 15", "Applications close, 5 p.m. Alaska time"),
+            ("6", "Hunts you can apply for per species"),
+            ("0", "Points needed: Alaska has no point system"),
         ],
         "caption": (
-            "Big week on the North Shore. Hawaii has a High Surf Warning on north and west shores through 6 p.m. "
-            "Tuesday, with faces building to 30 to 40 feet as an extra-large northwest swell fills in, just as the "
-            "Pipe Masters world-title finale opens its Dec. 8 to 20 window.\n\n"
-            "Unless you're on a big-wave crew, it's a stay-on-the-sand day: keep back from the shorebreak and wet "
-            "rocks, follow the lifeguards, and wait for the WSL's morning call before planning around a heat.\n\n"
+            "If a Dall sheep ridge, a mountain goat or a Kodiak bear is on your someday list, this is the week. "
+            "Alaska's 2027 draw hunt applications close at 5 p.m. Alaska time on Tuesday, Dec. 15, and results are "
+            "due Feb. 19.\n\n"
+            "Applications are online only, final and non-refundable, and you need a valid Alaska hunting license "
+            "first. There's no point system, so a first-timer has the same shot as a ten-year veteran. Pick your "
+            "hunts from the Draw Supplement one evening this week and get it done.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#pipemasters #northshore #oahu #bigwaves #outdoorunc"
+            "#alaska #hunting #dallsheep #drawhunt #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-epcot-living-with-the-land-glimmering-greenhouses-115-minute-waits",
-        "kicker": "Theme parks",
-        "headline": "EPCOT's Slowest Boat Ride Just Had Disney World's Longest Line",
+        "story": "s-spring-break-2027-caribbean-flights-neighbor-airports-savings",
+        "kicker": "Spring break",
+        "headline": "Caribbean Spring Break: A Short Drive to Another Airport Can Save a Family of Four $1,576",
         "stats": [
-            ("115 min", "Saturday night's posted wait"),
-            ("~18 min", "Average wait before 5 p.m."),
-            ("Jan. 6", "Glimmering Greenhouses ends"),
+            ("$1,576", "Saved flying Baltimore, not Dulles, to Jamaica"),
+            ("35–65%", "More per mile at single-airline hubs"),
+            ("90 days", "Out: the window for March trips opens now"),
         ],
         "caption": (
-            "The ride you duck into to sit down for 15 minutes just had Disney World's longest line. Living with the "
-            "Land's holiday lights, Glimmering Greenhouses, posted 110 minutes Friday night and 115 on Saturday, "
-            "longer than Test Track and Cosmic Rewind.\n\n"
-            "The line is a nighttime thing: waits have averaged about 18 minutes before 5 p.m. and 47 after. Ride "
-            "early for a short line, or watch the app at dinner for a dip if you want the glow. On December Mondays "
-            "it's not part of Extended Evening Hours.\n\n"
+            "Planning a Caribbean spring break? Where you fly from may matter more than when. A new fare index "
+            "found a family of four can save up to $1,576 to Montego Bay by flying from Baltimore instead of "
+            "Washington Dulles, and $1,492 by picking Raleigh-Durham over Charlotte.\n\n"
+            "Hubs where one airline runs most international flights cost 35% to 65% more per mile. The 90-day "
+            "window for March trips opens now: price your home airport against the next one over, add gas and "
+            "parking, then book on the airline's own site.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#epcot #disneyworld #livingwiththeland #disneychristmas #fununc"
+            "#springbreak #caribbean #travelhacks #cheapflights #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-pwhl-opening-weekend-sirens-sceptres-vanguards-win",
-        "kicker": "PWHL",
+        "story": "s-seahawks-rout-cowboys-36-10-charbonnet-barner",
+        "photo": {"file": "assets/ig-photos/seahawks-charbonnet-cowboys-2026-12-07.jpg", "credit": "Photo: Seattle Seahawks"},
+        "focus": (0.5, 0.0),
+        "kicker": "Monday Night Football",
         "stats": [
-            ("2", "Goals for Sarah Fillier in a 3-1 win"),
-            ("5-4 OT", "Vegas beats Detroit in its debut"),
-            ("10,608", "Record crowd for Ottawa's opener"),
+            ("5 for 5", "Seattle scored on every first-half drive"),
+            ("111", "Rushing yards and 2 TDs for Charbonnet"),
+            ("208", "Seahawks rushing yards on the night"),
         ],
         "caption": (
-            "The PWHL is back. Sarah Fillier scored twice as the New York Sirens beat the Boston Fleet 3-1 before "
-            "8,008, snapping an 11-game skid against Boston. Toronto rallied from 2-0 down to win 3-2 in overtime "
-            "in Ottawa, in front of a record 10,608.\n\n"
-            "And in the first all-expansion game, the Vegas Vanguards beat the Detroit Clutch 5-4 on Natalie "
-            "Snodgrass's overtime breakaway. Hilary Knight scored the first goal in Clutch history.\n\n"
+            "Ballgame by halftime. The Seahawks scored on all five first-half possessions and ran over the Cowboys "
+            "36-10 on Monday Night Football. Zach Charbonnet had 111 yards and two touchdowns, and AJ Barner scored "
+            "twice on tush pushes.\n\n"
+            "Seattle ran for 208 yards and four touchdowns, its first four-TD night on the ground since 2014. The "
+            "defense forced a Dak Prescott fumble and picked him off twice. Seattle (7-5) hosts the Giants on Sunday; "
+            "Dallas (5-8) has lost three of four.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#pwhl #womenshockey #sarahfillier #hilaryknight #sportsunc"
+            "#seahawks #cowboys #mnf #nfl #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-golden-globes-2027-nominations-the-odyssey-leads",
-        "kicker": "Golden Globes",
+        "story": "s-supreme-court-arizona-proof-of-citizenship-voter-laws",
+        "kicker": "Supreme Court",
         "stats": [
-            ("9", "Nominations for 'The Odyssey'"),
-            ("7", "Each for 'La Bola Negra' and 'The Invite'"),
-            ("Jan. 10", "Ceremony, hosted by Nikki Glaser"),
+            ("2", "Arizona laws before the Court"),
+            ("90 days", "Before an election: when voter purges are barred"),
+            ("21.3M", "Americans who can't readily prove citizenship"),
         ],
         "caption": (
-            "Christopher Nolan's \"The Odyssey\" leads the 84th Golden Globe nominations with nine, including best "
-            "drama, best director and best actor for Matt Damon. Netflix's Spanish-language \"La Bola Negra\" and "
-            "A24's \"The Invite\" got seven each, and \"Beef\" leads TV with five.\n\n"
-            "Also nominated: Tom Cruise for \"Digger\", Taylor Swift and Jack Antonoff's song from \"Toy Story 5\", "
-            "and host Nikki Glaser for her own special. The show is Jan. 10 on CBS and Paramount+.\n\n"
+            "The Supreme Court hears arguments today on two 2022 Arizona laws: one requires documentary proof of "
+            "citizenship to register with the state's form, the other orders monthly citizenship checks of voter "
+            "rolls, even in the 90 days before an election.\n\n"
+            "Lower courts said they break the 1993 National Voter Registration Act. Republicans defending them say "
+            "states set voter eligibility. Noncitizen voting in federal elections is already illegal; a 2025 study "
+            "estimated 21.3 million Americans can't readily show proof of citizenship.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#goldenglobes #theodyssey #christophernolan #movies #newsunc"
+            "#supremecourt #votingrights #arizona #elections #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-star-wars-galactic-racer-speed-legends-free-update-podracers-private-lobbies",
-        "kicker": "Free update",
+        "story": "s-gta-vi-update-1-003-001-mission-fixes-heat-haze-autosaves",
+        "kicker": "Patch",
         "stats": [
-            ("8", "Podracers on the grid now"),
-            ("6", "Players in a private lobby"),
-            ("$47.99", "On Steam today, 20% off"),
+            ("3", "Story missions unstuck"),
+            ("~600MB", "Download on PS5 (1.77GB on Xbox)"),
+            ("3rd", "Patch since the Nov. 19 launch"),
         ],
         "caption": (
-            "Two more Boonta Eve pilots just joined the grid. Star Wars: Galactic Racer's free Speed Legends update "
-            "is out today with Clegg Holdfast and Mawhonic, eight new podracing scenarios, private lobbies for up to "
-            "six players and full control rebinding.\n\n"
-            "Our call: buy. It's an 88 on Metacritic for PS5, and Steam has it at $47.99 today. Private lobbies make "
-            "this the week to start a podrace league with friends.\n\n"
+            "Stuck on a GTA VI mission? Go back in. Update 1.003.001 is out today and fixes three missions that "
+            "could stop you cold: Fully Catered, Power Play and The Cartel Heist.\n\n"
+            "It also fixes autosaves, the shimmering heat haze, invisible player models and getting stuck in "
+            "Joey's Mod Shop. It's about 600MB on PS5 and 1.77GB on Xbox. No new content, just fewer walls "
+            "between you and the credits.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#starwars #galacticracer #podracing #gaming #gameunc"
+            "#gta6 #gtavi #rockstargames #gaming #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-tesla-spacex-end-merger-talks",
-        "kicker": "Investing",
+        "story": "s-fed-december-2026-meeting-begins-hike-expected",
+        "kicker": "Rates",
         "stats": [
-            ("-8.3%", "Tesla shares, premarket Monday"),
-            ("+3%", "SpaceX shares, premarket"),
-            ("Nov. 30", "When the talks were first reported"),
+            ("29 of 29", "Forecasters in a CNBC survey expect a hike"),
+            ("2 p.m. ET", "Wednesday: the Fed's decision"),
+            ("$311", "A year more on $10K at 3.50% vs. 0.39%"),
         ],
         "caption": (
-            "Tesla and SpaceX are done talking. Tesla said in a filing Monday that the two companies' special "
-            "committees couldn't agree on terms, including valuation, and ended merger talks. Tesla shares fell "
-            "8.3% before the open; SpaceX rose about 3%.\n\n"
-            "Both stocks had jumped Nov. 30 on the first reports of a deal. It's a reminder of how far one stock "
-            "can move on a deal that never happens, and why many savers keep any one company to a small slice of "
-            "their portfolio. Not financial advice.\n\n"
+            "The Fed's last meeting of 2026 started today, and a rate increase is widely expected Wednesday at "
+            "2 p.m. Eastern. All 29 forecasters in a CNBC survey expect a quarter-point hike, lifting the target "
+            "range from 3.75%-4.00% to 4.00%-4.25%.\n\n"
+            "What it means for you: card rates usually follow within a billing cycle or two, but a quarter point "
+            "adds only about $15 a year on a $6,000 balance. Savers can gain: $10,000 at 3.50% instead of the "
+            "0.39% national average earns about $311 more a year. Not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#tesla #spacex #stocks #investing #financeunc"
+            "#federalreserve #interestrates #savings #personalfinance #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-palace-carhartt-wip-holiday-26",
+        "story": "s-adidas-rick-owens-mastodon-pro-10y",
         "kicker": "Drop alert",
+        "headline": "adidas by Rick Owens Brings Back the Mastodon for Its 10th Birthday",
         "stats": [
-            ("Dec. 11", "Drops Friday at 6 a.m. ET"),
-            ("4", "Hero pieces, from chore coat to duffle"),
-            ("TBA", "Prices, so budget like it's Palace"),
+            ("Dec. 10", "Drops Thursday on CONFIRMED"),
+            ("1,000", "Numbered pairs worldwide"),
+            ("2016", "The year the Mastodon debuted"),
         ],
         "caption": (
-            "Palace x Carhartt WIP is back for Holiday '26, and this one's heavyweight. It drops Friday, Dec. 11 "
-            "at 6 a.m. ET through Palace, Dover Street Market and Carhartt WIP.\n\n"
-            "The hero pieces: the Milter Jacket, OG Chore Coat, Double Knee Pant and a duffle in denim and Dearborn "
-            "Canvas with Cordura panels, enzyme-washed to look broken in. Plus sweats, tees, cords and caps in browns, "
-            "indigos and Palace camo. No prices yet. Palace's own week-three drop lands the same morning, so set "
-            "an alarm.\n\n"
+            "The Mastodon turns 10. adidas by Rick Owens is dropping the MSTDN PRO 10Y on Thursday, Dec. 10 on adidas "
+            "CONFIRMED and Rick Owens' webstore, and it's 1,000 individually numbered pairs for the whole planet.\n\n"
+            "Same blueprint as 2016: adidas' Pro Model blown up with that thick sole and premium leather, in black "
+            "and cream. Price TBA. If it's been on your grail list for a decade, Thursday is the day fr. Retail "
+            "first, resale is a trap.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#palace #carharttwip #palaceskateboards #workwear #dripunc"
+            "#rickowens #adidas #mastodon #sneakers #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-layered-brown-hair-pinterest-3000-percent",
-        "focus": (0.5, 0.0),
-        "kicker": "Beauty",
+        "story": "s-coach-chelsea-brooklyn-it-bags-deal-check",
+        "kicker": "Bags",
+        "headline": "Coach's Chelsea and Brooklyn: The It-Bags Under $500, and Whether to Wait for a Sale",
         "stats": [
-            ("3,000%", "Rise in Pinterest saves in a month"),
-            ("No. 3", "On Pinterest's trend list, Dec. 7"),
-            ("$15", "Gloss that fixes winter-flat brown"),
+            ("$325", "Chelsea 30, our pick"),
+            ("$295", "Brooklyn 28 in suede"),
+            ("+16%", "Coach's revenue last quarter"),
         ],
         "caption": (
-            "Layered brown hair is the fastest-rising beauty search on Pinterest: up 3,000% in saves in a month, "
-            "and No. 3 on its trend list today.\n\n"
-            "How to ask for it: bring two or three saved photos and ask for long, blended layers that start at the "
-            "cheekbones or chin, with the ends kept full. Fine hair needs fewer layers; curly hair needs the cut "
-            "adjusted for shrinkage. Our take: buy the haircut, not the gadgets. If your brown looks flat in winter "
-            "light, a $15 gloss is the cheapest fix in the store.\n\n"
+            "Coach is having the year luxury houses want, and two bags are doing the work: the Chelsea, a neat flap "
+            "shoulder bag, and the Brooklyn, a slouchy hobo. Both are under $500 on Coach's site.\n\n"
+            "Our take: the Chelsea 30 at $325 is the better buy, structured and an everyday size. Get the Brooklyn "
+            "only if you like a bag that slumps a little. Neither is on sale right now, and don't pay a reseller "
+            "more than $425 for a sold-out Chelsea 36. Wait for a restock.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#layeredhair #brownhair #haircut #hairtrends #fashionaunt"
+            "#coach #coachbag #handbags #itbag #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "toddler-friendly-christmas-decor-designer-tips",
-        "kicker": "Holiday",
-        "headline": "Decorating for Christmas With a Toddler: Soft Things Low, Glass Up High",
+        "story": "pinterest-predicts-2027-home-trends-room-service-palazzo-pop-ancient-abodes",
+        "kicker": "Trends",
+        "headline": "Pinterest Predicts 2027: Hotel-Style Bedrooms, Italian Maximalism and Plaster Walls",
         "stats": [
-            ("3 ft", "Below it, keep everything soft or unbreakable"),
-            ("Tassels", "On the outer branches, glass deep inside"),
-            ("Doors", "Garland on the frames, not the banister"),
+            ("+220%", "Saves of \"bedside carafe\""),
+            ("+290%", "Saves of fringed velvet pillows"),
+            ("+320%", "Searches for \"rust patina\""),
         ],
         "caption": (
-            "You don't have to pack half the ornaments away when there's a toddler in the house. Designer Anastasia "
-            "Casey rethought where things go, not how much: soft tassels and shatterproof icicles on the outer "
-            "branches, glass tucked deep inside the tree.\n\n"
-            "She moved the garland from the banister, which little hands grab, to the door frames, and let her "
-            "daughter's wooden blocks stand in for the Christmas village. The idea to borrow: below about three feet, "
-            "keep everything soft, unbreakable or meant to be touched.\n\n"
+            "Pinterest's 2027 predictions are out, and the home trends are about real life: Room Service (your "
+            "favorite hotel stay, at home), Palazzo Pop (Italian maximalism in jewel tones) and Ancient Abodes "
+            "(raw plaster, stone and patina).\n\n"
+            "Easiest win: make the bed like a good hotel, with crisp white sheets, two layers of pillows and a "
+            "folded throw, then add a tray for your rings and a glass carafe. For Palazzo Pop, start with one "
+            "piece of colored glass and a fringed velvet pillow.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#christmasdecor #toddlermom #holidaydecor #christmastree #casaaunt"
+            "#pinterestpredicts #hometrends #bedroomdecor #interiordesign #casaaunt"
         ),
     },
 ]
