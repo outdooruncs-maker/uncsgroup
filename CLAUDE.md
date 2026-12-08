@@ -47,7 +47,28 @@ nine papers and eleven posts:
    e.g. `"posted via Business Suite (Chrome) to @uncs_group and @fununc.og"`.
    Running `make_posts.py --publish` should then print "Nothing to post". Commit and push.
 
-## Other accounts (found Dec. 7, 2026)
+## Own accounts: the Facebook-login portfolio (works since Dec. 8, 2026, afternoon)
+Chrome is now logged in to Business Suite with Facebook. That login sees a DIFFERENT portfolio, also named
+"Uncs Group": business_id **3120713961605285**. Its composer posts as whichever account is selected, so
+no profile switching is needed. (The old business_id 1452046756500758 and its asset_ids below now say
+"content isn't available" / "No Facebook Pages or Instagram profiles" from this login.)
+- uncs_group (with the Uncs Group Facebook Page): asset_id 1582530668268112. Its composer posts to the
+  Facebook Page AND uncs_group together; untick the Page in "Post to" if only Instagram is wanted.
+- Instagram asset_ids: outdoorunc.og 17841411540996996, sportsunc.og 17841445596757999,
+  newsunc.og 17841456424813063, financeunc.og 17841457482394116, gameunc.og 17841447024690527,
+  dripunc.og 17841421313225697, fashionaunt.og 17841423896536107, casaaunt.og 17841438427326248.
+  **fununc.og is not in this portfolio yet** (the user has to add it).
+- Opening `composer/?asset_id=<id>&business_id=3120713961605285` directly can keep the previous account.
+  What worked every time: open the composer, click the avatar at the top left, click the portfolio name,
+  type the handle in "Search for a business asset", click its row, wait ~6 s. Then check that "Post to"
+  shows the right handle before publishing.
+- The page reloads after switching, so re-apply the file-input patch each time. "Add photo" opens a menu:
+  click "Upload from desktop" (by ref), then `find` claude-file-input and `file_upload` the card.
+- After Publish the composer goes to the Planner by itself after ~15 s; no ad prompt came up on Dec. 8.
+- Dec. 8: every paper's own account got that day's card (all but Fun, which has no account here).
+  Dec. 7's cards were never posted on the own accounts.
+
+## Other accounts (found Dec. 7, 2026; old portfolio 1452046756500758, see above)
 All seven Instagram accounts are in the Uncs Group business portfolio (Settings > Instagram accounts):
 @uncs_group, @fununc.og, @gameunc.og, @dripunc.og, @fashionaunt.og, @casaaunt.og.
 Business Suite page ids (the `asset_id` the asset selector puts in the URL): fununc.og 1459107967291413,
@@ -95,6 +116,7 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 ## Status
 The last day posted was 2026-12-08 (all nine on @uncs_group: on Dec. 8 the owner asked for Drip, Fashion
 and Casa on @uncs_group too, so from now on all nine go on @uncs_group). Next is 2026-12-09.
-Not posted yet, waiting for Business Suite to post as the other accounts (Facebook login, see "Other accounts"):
-Fun and Game copies on @fununc.og / @gameunc.og for 2026-12-07 and 2026-12-08, and Drip, Fashion and Casa
-for 2026-12-07 and 2026-12-08. The cards are in public/ig/ and the captions in captions/<date>.md.
+Dec. 8 own accounts: done (Outdoor, Sports, News, Finance, Game, Drip, Fashion, Casa each on its own
+.og account; see "Own accounts"). From Dec. 9 each day's card also goes on its paper's own account.
+Not posted: Fun on @fununc.og (not in the Facebook-login portfolio yet), and the Dec. 7 cards on the own
+accounts (the user hasn't asked for those). The cards are in public/ig/ and the captions in captions/<date>.md.
