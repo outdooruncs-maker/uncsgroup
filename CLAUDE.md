@@ -60,6 +60,9 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - To post as another account, switch profile under "Your profiles" (the avatar, top right). On Dec. 7
   only uncs_group and casaaunt.og were saved there. Logging in to the other accounts ("Log in with
   another account") is the user's job; never type a password.
+- Dec. 8: fashionaunt.og is saved too, but clicking a saved profile (radio or name) from Chrome automation
+  does nothing, and its "..." menu only offers Remove (don't). The user has to switch profiles
+  themselves, or log in with Facebook so the composer's "Post to" lists every account.
 - Post order: the six @uncs_group posts first, then Fun and Game on their own accounts, then Drip,
   Fashion and Casa. Switch back to uncs_group at the end.
 
