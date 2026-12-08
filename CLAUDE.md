@@ -47,6 +47,27 @@ nine papers and eleven posts:
    e.g. `"posted via Business Suite (Chrome) to @uncs_group and @fununc.og"`.
    Running `make_posts.py --publish` should then print "Nothing to post". Commit and push.
 
+## Automatic morning run (owner's call, Dec. 8, 2026; starts Dec. 9)
+The owner asked for the daily posts to go up every morning with no prompt and no "go" from him. A
+scheduled task runs this file's steps on its own at 9:37 a.m. Pacific. For that run:
+- **No go needed.** Skip step 7 (show picks, wait for go). Rule "Nothing is published without the user's
+  go" does not apply to the scheduled run; it still applies to any run the owner starts by hand.
+- **Where each post goes (18 a day, plus the Facebook Page):**
+  - all 9 papers on @uncs_group, composer asset_id 1582530668268112, business_id 3120713961605285, with the
+    **Uncs Group Facebook Page left ticked** in "Post to" (owner: post to the Uncs Group Facebook Page, never
+    to his personal Facebook profile). "Post to" must read "Uncs Group and uncs_group";
+  - each paper's card also on its own .og account (see "Own accounts" for the asset_ids and how to switch).
+  - Check "Post to" before every Publish. If the right account isn't offered, skip that post and report it.
+- **Stricter picks, since nobody reviews them first:** only stories from the last 2 days; no topic repeated
+  from the last 7 days of captions/; every story link must return 200; the photo must match the story and
+  carry its credit. No "File photo" from past years: if a paper has no fresh story with a usable photo,
+  skip that paper for the day and say so in the report.
+- **Stop instead of guessing** when Chrome or Business Suite isn't reachable, a login or verification is
+  asked for, or anything looks off (wrong account, a dialog you don't recognize). Never type a password,
+  never accept terms, never create or boost an ad: click "Maybe later" on ad prompts.
+- Finish with step 9 (published.json, commit, push), then send the owner a short report: what went up
+  where, anything skipped and why.
+
 ## Own accounts: the Facebook-login portfolio (works since Dec. 8, 2026, afternoon)
 Chrome is now logged in to Business Suite with Facebook. That login sees a DIFFERENT portfolio, also named
 "Uncs Group": business_id **3120713961605285**. Its composer posts as whichever account is selected, so
