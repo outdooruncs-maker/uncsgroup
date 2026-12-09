@@ -139,5 +139,6 @@ The last day posted was 2026-12-08 (all nine on @uncs_group: on Dec. 8 the owner
 and Casa on @uncs_group too, so from now on all nine go on @uncs_group). Next is 2026-12-09.
 Dec. 8 own accounts: done (Outdoor, Sports, News, Finance, Game, Drip, Fashion, Casa each on its own
 .og account; see "Own accounts"). From Dec. 9 each day's card also goes on its paper's own account.
-Not posted: the Dec. 7 cards on the own
+Dec. 8 Facebook Page: all nine posted at 6:27-7:00 p.m., Facebook only (uncs_group unticked), each caption's
+"link in bio" replaced with the story's URL. Not posted: the Dec. 7 cards on the own
 accounts (the user hasn't asked for those). The cards are in public/ig/ and the captions in captions/<date>.md.
