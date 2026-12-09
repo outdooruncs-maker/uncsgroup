@@ -156,7 +156,7 @@ the method down. The first tries failed: Both fail every way: the asset selector
 "Sorry, this content isn't available right now"; opening `composer/?asset_id=<Instagram id>` shows the right
 "Post to" but the upload throws "Your Request Couldn't be Processed". The selector labels financeunc.og "Owned by
 Finance Unc", so these two look tied to their own Pages/portfolios; the owner needs to fix them in Business Settings.
-FIXED Dec. 9, 12:05 p.m.: "Browser 1" (Windows Chrome) Business Suite is now switched to the owner's Facebook profile
+FIXED Dec. 9, 12:05 p.m.: "Browser 1" (Windows Chrome; the owner says this IS the Omnibook, the same computer as "DT_OMNIBOOK", so there is one posting computer) Business Suite is now switched to the owner's Facebook profile
 ("David Teng" under Your profiles). With it, Settings open, and in portfolio 3120713961605285 all 10 Instagram profiles are
 "Owned by: Uncs Group" with David on full access and no partners. Opening `composer/?asset_id=17841447024690527&business_id=3120713961605285`
 shows "Post to gameunc.og" right away. Tested at 12:10 p.m. for Game and for Finance (17841457482394116): the image
