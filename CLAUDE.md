@@ -150,13 +150,15 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 ## Status
 2026-12-09: all nine cards on @uncs_group (6:49-7:15 a.m.) and on the Uncs Group Facebook Page (7:25-7:35 a.m.,
 "link in bio" replaced with the story URL); own accounts done for Outdoor, Fun, Sports, News (morning run) and Drip,
-Fashion, Casa (owner's "restart", 7:21-7:24 a.m.). Game on gameunc.og and Finance on financeunc.og were posted by the owner
-himself (he confirmed at 9:18 a.m.); the run couldn't post them. Both fail every way: the asset selector sends them to old page ids (1439437602595077, 1490356317500247) and shows
+Fashion, Casa (owner's "restart", 7:21-7:24 a.m.). Game on gameunc.og and Finance on financeunc.og went up later that morning
+from a Claude session using a different upload/post method that worked (owner, 9:19 a.m.); that session didn't write
+the method down. The first tries failed: Both fail every way: the asset selector sends them to old page ids (1439437602595077, 1490356317500247) and shows
 "Sorry, this content isn't available right now"; opening `composer/?asset_id=<Instagram id>` shows the right
 "Post to" but the upload throws "Your Request Couldn't be Processed". The selector labels financeunc.og "Owned by
 Finance Unc", so these two look tied to their own Pages/portfolios; the owner needs to fix them in Business Settings.
-Until then try each once; if it fails the same way, skip it (don't burn the run on retries) and say so in the report
-so the owner can post it himself. Dripunc, fashionaunt and casaaunt switch fine via the selector
+If they fail this way again, try another way to upload and post (one or two tries per account, not endless
+retries); if nothing works, skip them and say so in the report. WHEN A WORKAROUND WORKS, write the exact steps into
+this file right away, so later runs can reuse it. Dripunc, fashionaunt and casaaunt switch fine via the selector
 (they land on page ids 1467518413116928, 1492071257321334, 1421150227757648). Dec. 9 notes: two Chrome browsers were connected and
 none selected, so the run needed the owner to click Connect (switch_browser). A "Leave site?" guard after Publish can
 be skipped by running `window.addEventListener('beforeunload',e=>e.stopImmediatePropagation(),true)` before navigating.
