@@ -156,7 +156,14 @@ the method down. The first tries failed: Both fail every way: the asset selector
 "Sorry, this content isn't available right now"; opening `composer/?asset_id=<Instagram id>` shows the right
 "Post to" but the upload throws "Your Request Couldn't be Processed". The selector labels financeunc.og "Owned by
 Finance Unc", so these two look tied to their own Pages/portfolios; the owner needs to fix them in Business Settings.
-What the 9:19 note probably means (checked 11:55 a.m.): Game's and Finance's own-account posts are dated 8:28 and 8:29 a.m.
+FIXED Dec. 9, 12:05 p.m.: "Browser 1" (Windows Chrome) Business Suite is now switched to the owner's Facebook profile
+("David Teng" under Your profiles). With it, Settings open, and in portfolio 3120713961605285 all 10 Instagram profiles are
+"Owned by: Uncs Group" with David on full access and no partners. Opening `composer/?asset_id=17841447024690527&business_id=3120713961605285`
+shows "Post to gameunc.og" right away. The owner's login sees only two portfolios: Uncs Group (3120713961605285) and an empty
+"Game Unc" (1157159560625210) that is already scheduled for deletion (owner's choice; never click "Don't Delete Business").
+The old portfolio 1452046756500758 is gone. If Business Suite shows an Instagram profile (uncs_group) instead of David Teng,
+switch back under Your profiles. Settings are blocked under the Instagram profile.
+Earlier finding: What the 9:19 note probably means (checked 11:55 a.m.): Game's and Finance's own-account posts are dated 8:28 and 8:29 a.m.
 in Business Suite, and they show up when `latest/home?asset_id=<Instagram id>&business_id=3120713961605285` is opened
 in "Browser 1" (Windows Chrome). That browser is signed in to Business Suite as an Instagram user, not with Facebook,
 and its Settings are blocked ("Your request is pending": full-control access was requested Dec. 9). So for Game
