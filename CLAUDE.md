@@ -58,8 +58,16 @@ scheduled task runs this file's steps on its own at 6:40 a.m. Pacific. For that 
 - **No go needed.** Skip step 7 (show picks, wait for go). Rule "Nothing is published without the user's
   go" does not apply to the scheduled run; it still applies to any run the owner starts by hand.
 - **Where each post goes, in this order (owner's call, Dec. 8, 2026: all Instagram first, then Facebook):**
-  1. Instagram, @uncs_group: all 9 papers. Composer asset_id 1582530668268112, business_id 3120713961605285;
-     open "Post to" and **untick the Uncs Group Facebook Page**, so it reads "uncs_group" only.
+  1. Instagram, @uncs_group: **ONE carousel** (owner's call, Dec. 9, 2026; from Dec. 10), not nine posts.
+     Composer asset_id 1582530668268112, business_id 3120713961605285; open "Post to" and **untick the Uncs Group
+     Facebook Page**, so it reads "uncs_group" only. Slides, in order: `public/ig/<DATE>-cover.jpg` (made by
+     make_posts.py: the Uncs Group wordmark, the date and one row per paper), then every paper's card in POSTS order
+     (at most 10 slides in all, so at most 9 papers). Upload them all in one `file_upload` call with every path, in
+     order, through Add photo > Upload from desktop. Check that the preview shows a carousel in the right order with
+     the cover first. Caption = `make_posts.carousel_caption([(p, make_posts.load_story(p)) for p in POSTS])` (also
+     in captions/<DATE>.md under "@uncs_group carousel"). If a paper is skipped that day, leave it out of POSTS, so it's
+     not on the cover or in the carousel. In published.json record it as `"uncs_group": "carousel via Business Suite
+     (Chrome), N slides"`, plus each paper's own-account and Facebook lines as before.
   2. Instagram, each paper's own .og account: that paper's card (see "Own accounts" for the asset_ids and
      how to switch).
   3. Facebook, the Uncs Group Page: all 9 papers, only after every Instagram post is done. Same composer
@@ -148,6 +156,8 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
+2026-12-09 (afternoon): from Dec. 10, @uncs_group on Instagram gets one daily carousel (cover + 9 cards), not 9 posts.
+The own accounts and the Facebook Page are unchanged (each paper's card; Facebook keeps 9 posts with story links).
 2026-12-09: all nine cards on @uncs_group (6:49-7:15 a.m.) and on the Uncs Group Facebook Page (7:25-7:35 a.m.,
 "link in bio" replaced with the story URL); own accounts done for Outdoor, Fun, Sports, News (morning run) and Drip,
 Fashion, Casa (owner's "restart", 7:21-7:24 a.m.). Game on gameunc.og and Finance on financeunc.og went up later that morning

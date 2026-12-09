@@ -592,6 +592,109 @@ def render(post, story):
     return canvas
 
 
+# ------------------------------------------------------------ carousel (@uncs_group)
+# Since Dec. 10, 2026 (owner's call, Dec. 9): @uncs_group gets ONE carousel a day instead of nine posts.
+# Slide 1 is the cover (render_cover), then every paper's card in POSTS order. The caption is
+# carousel_caption(). Each paper's own .og account still gets its own card and caption.
+EMOJI = {"news": "📰", "finance": "💰", "sports": "🏈", "outdoor": "🏕️", "game": "🎮", "fun": "✈️",
+         "drip": "👟", "fashion": "💄", "casa": "🏡"}
+HANDLE = {"outdoor": "@outdoorunc.og", "fun": "@fununc.og", "sports": "@sportsunc.og", "news": "@newsunc.og",
+          "game": "@gameunc.og", "finance": "@financeunc.og", "drip": "@dripunc.og",
+          "fashion": "@fashionaunt.og", "casa": "@casaaunt.og"}
+GROUP_INK, GROUP_PAGE, GROUP_META, GROUP_RULE = "#16181b", "#fafaf8", "#5b6068", "#d9dbde"
+
+
+def short_date(d):
+    from datetime import date
+    y, m, dd = map(int, d.split("-"))
+    dt = date(y, m, dd)
+    mon = dt.strftime("%b") + ("." if dt.strftime("%b") != "May" else "")
+    return f"{dt.strftime('%A')}, {mon} {dd}"
+
+
+def render_cover(items):
+    """items: [(post, story)] in slide order. Returns the 1080x1350 cover slide."""
+    canvas = Image.new("RGB", (W, H), hex_rgb(GROUP_PAGE))
+    draw = ImageDraw.Draw(canvas)
+    ink, meta, rule = hex_rgb(GROUP_INK), hex_rgb(GROUP_META), hex_rgb(GROUP_RULE)
+
+    # Uncs Group wordmark
+    svg = (HERE / "public" / "assets" / "brand" / "uncsgroup-wordmark.svg").read_text(encoding="utf-8")
+    png = resvg_py.svg_to_bytes(svg_string=svg, height=140, font_dirs=[str(FONTS)])
+    wm = Image.open(io.BytesIO(bytes(png))).convert("RGBA")
+    wm = wm.crop(wm.getbbox())
+    wm = wm.resize((620, round(wm.height * 620 / wm.width)), Image.LANCZOS)
+    canvas.paste(wm, ((W - wm.width) // 2, 70), wm)
+    y = 70 + wm.height + 34
+    sub = f"{short_date(DATE).upper()}  ·  {len(items)} STORIES TODAY"
+    sf = barlow(34, "Bold")
+    draw.text((W / 2, y), sub, font=sf, fill=meta, anchor="ma")
+    y += 34 + 34
+    draw.line([PAD, y, W - PAD, y], fill=rule, width=2)
+
+    # one row per paper: accent bar, wordmark, headline
+    foot_h = 96
+    row_h = (H - foot_h - y - 10) / len(items)
+    logo_w = 250
+    hx = PAD + 22 + logo_w + 28
+    hw = W - PAD - hx
+    for i, (post, story) in enumerate(items):
+        p = PAPERS[post["paper"]]
+        top = y + 10 + i * row_h
+        mid = top + row_h / 2
+        accent = hex_rgb(p["accent"])
+        draw.rectangle([PAD, top + 14, PAD + 8, top + row_h - 14], fill=accent)
+        xtop, xh = p.get("xband", (0.0, 0.58))
+        logo = render_logo(post["paper"], round(24 / xh))  # lowercase letters 24 px tall on every logo
+        if logo.width > logo_w:
+            logo = logo.resize((logo_w, round(logo.height * logo_w / logo.width)), Image.LANCZOS)
+        ly = round(mid - (xtop + xh / 2) * logo.height)
+        canvas.paste(logo, (PAD + 22, ly), logo)
+        head = post.get("headline") or story["headline"]
+        for size in (34, 32, 30, 28):
+            hf = barlow(size, "Bold")
+            lines = wrap(head, hf, hw)
+            if len(lines) <= 2:
+                break
+        if len(lines) > 2:
+            lines = lines[:2]
+            while hf.getlength(lines[1] + "…") > hw:
+                lines[1] = lines[1].rsplit(" ", 1)[0]
+            lines[1] += "…"
+        lh = round(hf.size * 1.05)
+        ty = mid - lh * len(lines) / 2
+        for j, line in enumerate(lines):
+            draw.text((hx, ty + j * lh), line, font=hf, fill=ink, anchor="la")
+        if i < len(items) - 1:
+            draw.line([PAD + 22, top + row_h, W - PAD, top + row_h], fill=rule, width=1)
+
+    # footer
+    fy = H - foot_h
+    draw.line([PAD, fy, W - PAD, fy], fill=rule, width=2)
+    ff = barlow(36, "Bold")
+    swipe = f"Swipe for all {len(items)}"
+    draw.text((PAD, fy + foot_h / 2), swipe, font=ff, fill=ink, anchor="lm")
+    ax, ay = PAD + ff.getlength(swipe) + 18, fy + foot_h / 2 + 2  # arrow (Barlow has no → glyph)
+    draw.line([ax, ay, ax + 40, ay], fill=ink, width=5)
+    draw.polygon([(ax + 48, ay), (ax + 32, ay - 11), (ax + 32, ay + 11)], fill=ink)
+    draw.text((W - PAD, fy + foot_h / 2), "Full stories: link in bio", font=ff, fill=ink, anchor="rm")
+    return canvas
+
+
+def carousel_caption(items):
+    """The @uncs_group carousel caption: one line per paper (slide order), then credits."""
+    lines = [f"Today from the Uncs: {len(items)} stories, one swipe. 🧢", ""]
+    for post, story in items:
+        p = post["paper"]
+        head = post.get("headline") or story["headline"]
+        lines.append(f"{EMOJI.get(p, '•')} {PAPERS[p]['name']}: {head} ({HANDLE[p]})")
+    lines += ["", "Full stories at the link in bio. Follow each paper for more.", "",
+              "#uncsgroup #news #deals #outdoors #sports #gaming #travel #fashion #homedecor", "",
+              "Credits: " + "; ".join(f"{PAPERS[p['paper']]['name']} photo: " + re.sub(r"^(Photo|Image|Photos)s?:\s*", "", s['image']['credit'])
+                                     for p, s in items)]
+    return "\n".join(lines)
+
+
 # ---------------------------------------------------------------------- page
 PAGE = """<!doctype html>
 <html lang="en">
@@ -702,10 +805,11 @@ def main():
     old = json.loads(manifest.read_text(encoding="utf-8")) if manifest.exists() else []
     old = [p for p in old if p["date"] != DATE]
 
-    new, md = [], [f"# Instagram captions, {nice_date(DATE)}\n"]
+    new, md, items = [], [f"# Instagram captions, {nice_date(DATE)}\n"], []
     for i, post in enumerate(POSTS):
         assert len(post["stats"]) == 3, f"{post['paper']}: needs exactly three stats"
         story = load_story(post)
+        items.append((post, story))
         img = render(post, story)
         name = f"{DATE}-{post_key(post)}.jpg"
         img.save(OUT / name, "JPEG", quality=88, optimize=True, progressive=True)
@@ -719,6 +823,15 @@ def main():
         md.append(f"## {i + 1}. {p['name']}: {head}\n\nImage: `public/ig/{name}`  \nStory: {story['_url']}\n\n"
                   f"```\n{full_caption(post, story)}\n```\n")
         print(f"  {name}  ->  {story['_url']}")
+
+    # @uncs_group carousel: cover slide + every card, one caption
+    cover = f"{DATE}-cover.jpg"
+    render_cover(items).save(OUT / cover, "JPEG", quality=88, optimize=True, progressive=True)
+    slides = [cover] + [f"{DATE}-{post_key(p)}.jpg" for p, _ in items]
+    md.insert(1, "## @uncs_group carousel (Instagram)\n\nSlides, in order: "
+              + ", ".join(f"`public/ig/{s}`" for s in slides)
+              + f"\n\n```\n{carousel_caption(items)}\n```\n")
+    print(f"  {cover}  (carousel cover, {len(slides)} slides)")
 
     # POSTS is the order you post them in, so the last one is the newest: show it first
     posts = sorted(new + old, key=lambda p: (p["date"], p["order"]), reverse=True)
