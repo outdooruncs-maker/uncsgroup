@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-08"
+DATE = "2026-12-09"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,185 +89,183 @@ DATE = "2026-12-08"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-alaska-2027-draw-hunt-applications-close-dec-15",
-        "kicker": "Hunting",
+        "story": "s-cascades-winter-storm-watch-stevens-snoqualmie-white-pass-dec-10-11",
+        "kicker": "Snow",
         "stats": [
-            ("Dec. 15", "Applications close, 5 p.m. Alaska time"),
-            ("6", "Hunts you can apply for per species"),
-            ("0", "Points needed: Alaska has no point system"),
+            ("8–20 in.", "Possible in the Washington Cascades"),
+            ("14 in.", "Forecast high at Stevens Pass"),
+            ("50 mph", "Gusts in the Pierce and Lewis County Cascades"),
         ],
         "caption": (
-            "If a Dall sheep ridge, a mountain goat or a Kodiak bear is on your someday list, this is the week. "
-            "Alaska's 2027 draw hunt applications close at 5 p.m. Alaska time on Tuesday, Dec. 15, and results are "
-            "due Feb. 19.\n\n"
-            "Applications are online only, final and non-refundable, and you need a valid Alaska hunting license "
-            "first. There's no point system, so a first-timer has the same shot as a ten-year veteran. Pick your "
-            "hunts from the Draw Supplement one evening this week and get it done.\n\n"
+            "Here comes the refill. The Weather Service has Winter Storm Watches out for the Washington and northern "
+            "Oregon Cascades from Thursday afternoon, Dec. 10, through Friday evening, Dec. 11, with 8 to 20 inches "
+            "possible: up to 14 at Stevens Pass, 13 at White Pass and 12 at Snoqualmie.\n\n"
+            "Snow could fall near an inch an hour Thursday night, with gusts to 50 mph. Our plan: drive up Thursday "
+            "morning before it starts or wait for the plows Friday night, carry chains, and check the pass reports "
+            "and the avalanche forecast before you go.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#alaska #hunting #dallsheep #drawhunt #outdoorunc"
+            "#cascades #stevenspass #snoqualmie #powderday #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-spring-break-2027-caribbean-flights-neighbor-airports-savings",
-        "kicker": "Spring break",
-        "headline": "Caribbean Spring Break: A Short Drive to Another Airport Can Save a Family of Four $1,576",
+        "story": "s-aaa-year-end-holiday-travel-forecast-2026-best-worst-times-to-drive",
+        "kicker": "Holiday travel",
+        "headline": "AAA Expects 121.5 Million Holiday Travelers: The Best and Worst Times to Hit the Road",
         "stats": [
-            ("$1,576", "Saved flying Baltimore, not Dulles, to Jamaica"),
-            ("35–65%", "More per mile at single-airline hubs"),
-            ("90 days", "Out: the window for March trips opens now"),
+            ("121.5M", "Travelers Dec. 23 to Jan. 3, per AAA"),
+            ("108.4M", "Of them driving"),
+            ("3h 56m", "L.A. to Bakersfield on Dec. 23 at 5 p.m."),
         ],
         "caption": (
-            "Planning a Caribbean spring break? Where you fly from may matter more than when. A new fare index "
-            "found a family of four can save up to $1,576 to Montego Bay by flying from Baltimore instead of "
-            "Washington Dulles, and $1,492 by picking Raleigh-Durham over Charlotte.\n\n"
-            "Hubs where one airline runs most international flights cost 35% to 65% more per mile. The 90-day "
-            "window for March trips opens now: price your home airport against the next one over, add gas and "
-            "parking, then book on the airline's own site.\n\n"
+            "Holiday road trip? AAA expects 121.5 million Americans to travel 50 miles or more between Wednesday, "
+            "Dec. 23, and Sunday, Jan. 3, just shy of last year's record, and 108.4 million of them will drive.\n\n"
+            "The worst drive on INRIX's list: L.A. to Bakersfield on I-5 around 5 p.m. on Dec. 23, forecast at "
+            "3 hours 56 minutes. The move: roll out before 10 a.m. on Dec. 23 and Dec. 26, or drive on Christmas "
+            "or New Year's Day itself, when traffic should be light.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#springbreak #caribbean #travelhacks #cheapflights #fununc"
+            "#holidaytravel #roadtrip #aaa #traveltips #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-seahawks-rout-cowboys-36-10-charbonnet-barner",
-        "photo": {"file": "assets/ig-photos/seahawks-charbonnet-cowboys-2026-12-07.jpg", "credit": "Photo: Seattle Seahawks"},
-        "focus": (0.5, 0.0),
-        "kicker": "Monday Night Football",
+        "story": "s-australian-open-2027-entry-list-zverev-sinner-out",
+        "kicker": "Tennis",
         "stats": [
-            ("5 for 5", "Seattle scored on every first-half drive"),
-            ("111", "Rushing yards and 2 TDs for Charbonnet"),
-            ("208", "Seahawks rushing yards on the night"),
+            ("No. 1", "Zverev, set to be the top seed"),
+            ("22nd", "Australian Open main draw for Djokovic, a record"),
+            ("Jan. 17", "First ball in Melbourne"),
         ],
         "caption": (
-            "Ballgame by halftime. The Seahawks scored on all five first-half possessions and ran over the Cowboys "
-            "36-10 on Monday Night Football. Zach Charbonnet had 111 yards and two touchdowns, and AJ Barner scored "
-            "twice on tush pushes.\n\n"
-            "Seattle ran for 208 yards and four touchdowns, its first four-TD night on the ground since 2014. The "
-            "defense forced a Dak Prescott fumble and picked him off twice. Seattle (7-5) hosts the Giants on Sunday; "
-            "Dallas (5-8) has lost three of four.\n\n"
+            "The countdown to Melbourne is on. Alexander Zverev tops the men's entry list for the 2027 Australian "
+            "Open and will be the top seed. Defending champ Carlos Alcaraz is second, and Jannik Sinner is out "
+            "after knee surgery on Nov. 24.\n\n"
+            "Novak Djokovic, the 10-time champion, is set for his 22nd Australian Open main draw, passing Roger "
+            "Federer's record of 21. The draw is Jan. 14 and the first ball is Jan. 17.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#seahawks #cowboys #mnf #nfl #sportsunc"
+            "#australianopen #AO2027 #zverev #djokovic #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-supreme-court-arizona-proof-of-citizenship-voter-laws",
-        "kicker": "Supreme Court",
+        "story": "s-senate-rejects-bid-block-saudi-nuclear-deal-49-50",
+        "kicker": "Congress",
         "stats": [
-            ("2", "Arizona laws before the Court"),
-            ("90 days", "Before an election: when voter purges are barred"),
-            ("21.3M", "Americans who can't readily prove citizenship"),
+            ("49-50", "The vote against blocking the deal"),
+            ("30 years", "Length of the nuclear agreement"),
+            ("3", "Republicans who voted with Democrats"),
         ],
         "caption": (
-            "The Supreme Court hears arguments today on two 2022 Arizona laws: one requires documentary proof of "
-            "citizenship to register with the state's form, the other orders monthly citizenship checks of voter "
-            "rolls, even in the 90 days before an election.\n\n"
-            "Lower courts said they break the 1993 National Voter Registration Act. Republicans defending them say "
-            "states set voter eligibility. Noncitizen voting in federal elections is already illegal; a 2025 study "
-            "estimated 21.3 million Americans can't readily show proof of citizenship.\n\n"
+            "The Senate voted 49-50 on Tuesday against taking up a resolution that would have blocked the "
+            "30-year U.S.-Saudi nuclear cooperation agreement, leaving it on track to clear congressional review "
+            "in mid-December.\n\n"
+            "The deal would let U.S. companies supply reactors to Saudi Arabia. Critics say it doesn't rule out "
+            "uranium enrichment; the administration says it meets every nonproliferation requirement in U.S. law. "
+            "Sens. Collins, Kennedy and Paul voted with Democrats.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#supremecourt #votingrights #arizona #elections #newsunc"
+            "#senate #saudiarabia #nuclear #congress #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-gta-vi-update-1-003-001-mission-fixes-heat-haze-autosaves",
-        "kicker": "Patch",
+        "story": "s-game-awards-eve-witcher-4-xbox-store-injustice-3-leak-persona-6",
+        "kicker": "The Game Awards",
+        "headline": "The Game Awards Is Tomorrow, and The Witcher 4 Already Slipped Onto the Xbox Store",
         "stats": [
-            ("3", "Story missions unstuck"),
-            ("~600MB", "Download on PS5 (1.77GB on Xbox)"),
-            ("3rd", "Patch since the Nov. 19 launch"),
+            ("Dec. 10", "The Game Awards, 4:30 p.m. PT"),
+            ("~3.5 hrs", "How long the show usually runs"),
+            ("4", "Leaked Injustice 3 images"),
         ],
         "caption": (
-            "Stuck on a GTA VI mission? Go back in. Update 1.003.001 is out today and fixes three missions that "
-            "could stop you cold: Fully Catered, Power Play and The Cartel Heist.\n\n"
-            "It also fixes autosaves, the shimmering heat haze, invisible player models and getting stuck in "
-            "Joey's Mod Shop. It's about 600MB on PS5 and 1.77GB on Xbox. No new content, just fewer walls "
-            "between you and the credits.\n\n"
+            "One more sleep. The Game Awards streams Thursday, Dec. 10 at 4:30 p.m. PT, and the leaks started early: "
+            "a Witcher 4 listing popped up on the Xbox store Wednesday morning before it was pulled.\n\n"
+            "Four images that appear to show NetherRealm's unannounced Injustice 3 leaked overnight too, and "
+            "Persona 6's Steam page got its first update since June. None of it is confirmed, so it's rumor mill "
+            "until the show. Get the group chat ready.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#gta6 #gtavi #rockstargames #gaming #gameunc"
+            "#thegameawards #TGA2026 #witcher4 #injustice3 #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-fed-december-2026-meeting-begins-hike-expected",
-        "kicker": "Rates",
+        "story": "s-lululemon-q3-2026-cuts-outlook-exits-footwear",
+        "kicker": "Earnings",
         "stats": [
-            ("29 of 29", "Forecasters in a CNBC survey expect a hike"),
-            ("2 p.m. ET", "Wednesday: the Fed's decision"),
-            ("$311", "A year more on $10K at 3.50% vs. 0.39%"),
+            ("−9%", "Q3 revenue, to $2.34 billion"),
+            ("−7% to −8%", "Full-year revenue outlook"),
+            ("1H 2027", "When it stops selling footwear"),
         ],
         "caption": (
-            "The Fed's last meeting of 2026 started today, and a rate increase is widely expected Wednesday at "
-            "2 p.m. Eastern. All 29 forecasters in a CNBC survey expect a quarter-point hike, lifting the target "
-            "range from 3.75%-4.00% to 4.00%-4.25%.\n\n"
-            "What it means for you: card rates usually follow within a billing cycle or two, but a quarter point "
-            "adds only about $15 a year on a $6,000 balance. Savers can gain: $10,000 at 3.50% instead of the "
-            "0.39% national average earns about $311 more a year. Not financial advice.\n\n"
+            "Lululemon said Tuesday that third-quarter revenue fell 9% to $2.34 billion, with Americas revenue down "
+            "16% and international up 8%. It now expects full-year revenue to fall 7% to 8%, citing softer sales "
+            "over the Cyber Five shopping days.\n\n"
+            "It also plans to stop selling footwear in the first half of 2027. The board added $1 billion to its "
+            "buyback, but buybacks don't change the sales trend, and guidance can miss either way. News, not "
+            "financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#federalreserve #interestrates #savings #personalfinance #financeunc"
+            "#lululemon #earnings #stocks #investing #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-adidas-rick-owens-mastodon-pro-10y",
+        "story": "s-nothing-ear-note-199-drops-dec-15",
         "kicker": "Drop alert",
-        "headline": "adidas by Rick Owens Brings Back the Mastodon for Its 10th Birthday",
+        "headline": "Nothing's Ear (note) AI Earbuds Drop Dec. 15 at $199 With a Year of Essential Unlimited",
         "stats": [
-            ("Dec. 10", "Drops Thursday on CONFIRMED"),
-            ("1,000", "Numbered pairs worldwide"),
-            ("2016", "The year the Mastodon debuted"),
+            ("$199", "Launch bundle, down from $249"),
+            ("16 ft", "How far the case's recorder hears"),
+            ("Dec. 15", "Drops on nothing.tech, waitlist first"),
         ],
         "caption": (
-            "The Mastodon turns 10. adidas by Rick Owens is dropping the MSTDN PRO 10Y on Thursday, Dec. 10 on adidas "
-            "CONFIRMED and Rick Owens' webstore, and it's 1,000 individually numbered pairs for the whole planet.\n\n"
-            "Same blueprint as 2016: adidas' Pro Model blown up with that thick sole and premium leather, in black "
-            "and cream. Price TBA. If it's been on your grail list for a decade, Thursday is the day fr. Retail "
-            "first, resale is a trap.\n\n"
+            "Nothing's first AI gadget has a date. The Ear (note) drops Tuesday, Dec. 15 on nothing.tech at $199 "
+            "with 12 months of Essential Unlimited, marked down from $249. Waitlist first, so get on it fr.\n\n"
+            "The flex is the case: machined aluminum with TALK and RECORD buttons, and it turns into a tabletop "
+            "recorder that hears voices up to 16 feet away, no phone needed. No full reviews yet, so no verdict "
+            "from us.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#rickowens #adidas #mastodon #sneakers #dripunc"
+            "#nothing #nothingear #earbuds #techdrops #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-coach-chelsea-brooklyn-it-bags-deal-check",
-        "kicker": "Bags",
-        "headline": "Coach's Chelsea and Brooklyn: The It-Bags Under $500, and Whether to Wait for a Sale",
+        "story": "d-jcrew-chainlink-brooch-32",
+        "edition": "2026-12-07.json",
+        "kicker": "Trend Pulse",
+        "headline": "Shoulder Jewelry Is Up 10,001% on Pinterest: J.Crew's Chainlink Brooch Is $32.50",
         "stats": [
-            ("$325", "Chelsea 30, our pick"),
-            ("$295", "Brooklyn 28 in suede"),
-            ("+16%", "Coach's revenue last quarter"),
+            ("+10,001%", "Pinterest saves for shoulder jewelry"),
+            ("$32.50", "Down from $59.50 at J.Crew"),
+            ("45%", "Off, no code needed"),
         ],
         "caption": (
-            "Coach is having the year luxury houses want, and two bags are doing the work: the Chelsea, a neat flap "
-            "shoulder bag, and the Brooklyn, a slouchy hobo. Both are under $500 on Coach's site.\n\n"
-            "Our take: the Chelsea 30 at $325 is the better buy, structured and an everyday size. Get the Brooklyn "
-            "only if you like a bag that slumps a little. Neither is on sale right now, and don't pay a reseller "
-            "more than $425 for a sold-out Chelsea 36. Wait for a restock.\n\n"
+            "Darling, the brooch is back. Pinterest shows \"neckline and shoulder jewelry\" up 10,001% in saves "
+            "month over month, and the easiest way in is J.Crew's Chainlink brooch in shiny matte gold: $32.50, "
+            "down from $59.50, when we checked Dec. 9.\n\n"
+            "Pin it at the collar of a button-up, on a lapel, or high on the shoulder of a sweater. Under $35 is "
+            "the right price to test a trend, and a gold brooch outlasts it anyway.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#coach #coachbag #handbags #itbag #fashionaunt"
+            "#brooch #jewelrytrends #jcrew #pinteresttrends #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "pinterest-predicts-2027-home-trends-room-service-palazzo-pop-ancient-abodes",
+        "story": "1970s-style",
         "kicker": "Trends",
-        "headline": "Pinterest Predicts 2027: Hotel-Style Bedrooms, Italian Maximalism and Plaster Walls",
+        "headline": "1970s Style Is Back for 2027: Brown Velvet, Chrome and Glazed Ceramics",
         "stats": [
-            ("+220%", "Saves of \"bedside carafe\""),
-            ("+290%", "Saves of fringed velvet pillows"),
-            ("+320%", "Searches for \"rust patina\""),
+            ("Ochre", "The '70s color to treat as a neutral"),
+            ("3", "Textures per room: velvet, shag, glaze"),
+            ("1", "Statement piece per room, no more"),
         ],
         "caption": (
-            "Pinterest's 2027 predictions are out, and the home trends are about real life: Room Service (your "
-            "favorite hotel stay, at home), Palazzo Pop (Italian maximalism in jewel tones) and Ancient Abodes "
-            "(raw plaster, stone and patina).\n\n"
-            "Easiest win: make the bed like a good hotel, with crisp white sheets, two layers of pillows and a "
-            "folded throw, then add a tray for your rings and a glass carafe. For Palazzo Pop, start with one "
-            "piece of colored glass and a fringed velvet pillow.\n\n"
+            "The 1970s are walking back into the living room. HKliving's 2027 outlook, published Dec. 8, says it's "
+            "time to be \"a little bolder\": organic shapes, warm color, sculptural lamps and reactive-glaze "
+            "ceramics.\n\n"
+            "To keep it from looking like a time capsule: calm walls when the furniture is loud, one statement "
+            "piece per room, and three textures, like velvet, shag and glaze. Renting? Start with glazed mugs, a "
+            "paper globe pendant and a rust velvet pillow.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#pinterestpredicts #hometrends #bedroomdecor #interiordesign #casaaunt"
+            "#70sdecor #retrohome #hometrends #interiordesign #casaaunt"
         ),
     },
 ]
