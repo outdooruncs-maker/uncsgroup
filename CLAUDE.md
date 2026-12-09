@@ -52,12 +52,19 @@ The owner asked for the daily posts to go up every morning with no prompt and no
 scheduled task runs this file's steps on its own at 6:40 a.m. Pacific. For that run:
 - **No go needed.** Skip step 7 (show picks, wait for go). Rule "Nothing is published without the user's
   go" does not apply to the scheduled run; it still applies to any run the owner starts by hand.
-- **Where each post goes (18 a day, plus the Facebook Page):**
-  - all 9 papers on @uncs_group, composer asset_id 1582530668268112, business_id 3120713961605285, with the
-    **Uncs Group Facebook Page left ticked** in "Post to" (owner: post to the Uncs Group Facebook Page, never
-    to his personal Facebook profile). "Post to" must read "Uncs Group and uncs_group";
-  - each paper's card also on its own .og account (see "Own accounts" for the asset_ids and how to switch).
+- **Where each post goes, in this order (owner's call, Dec. 8, 2026: all Instagram first, then Facebook):**
+  1. Instagram, @uncs_group: all 9 papers. Composer asset_id 1582530668268112, business_id 3120713961605285;
+     open "Post to" and **untick the Uncs Group Facebook Page**, so it reads "uncs_group" only.
+  2. Instagram, each paper's own .og account: that paper's card (see "Own accounts" for the asset_ids and
+     how to switch).
+  3. Facebook, the Uncs Group Page: all 9 papers, only after every Instagram post is done. Same composer
+     (asset_id 1582530668268112); open "Post to" and **untick uncs_group**, so it reads "Uncs Group" only.
+     Never his personal Facebook profile. The Facebook caption is the same caption with
+     "Full story from <Paper>: link in bio." replaced by "Full story from <Paper>: <story URL>" (the "url" in
+     public/ig/posts.json), so readers get a clickable link. Click "Maybe later" on the ad prompt that follows.
   - Check "Post to" before every Publish. If the right account isn't offered, skip that post and report it.
+  - If the composer hangs on "Publishing your post", check Content > Posts & reels (published_posts) in a new
+    tab before retrying; it has gone through every time so far.
 - **Stricter picks, since nobody reviews them first:** only stories from the last 2 days; no topic repeated
   from the last 7 days of captions/; every story link must return 200; the photo must match the story and
   carry its credit. No "File photo" from past years: if a paper has no fresh story with a usable photo,
