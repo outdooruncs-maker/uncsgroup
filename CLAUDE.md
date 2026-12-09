@@ -156,7 +156,14 @@ the method down. The first tries failed: Both fail every way: the asset selector
 "Sorry, this content isn't available right now"; opening `composer/?asset_id=<Instagram id>` shows the right
 "Post to" but the upload throws "Your Request Couldn't be Processed". The selector labels financeunc.og "Owned by
 Finance Unc", so these two look tied to their own Pages/portfolios; the owner needs to fix them in Business Settings.
-If they fail this way again, try another way to upload and post (one or two tries per account, not endless
+What the 9:19 note probably means (checked 11:55 a.m.): Game's and Finance's own-account posts are dated 8:28 and 8:29 a.m.
+in Business Suite, and they show up when `latest/home?asset_id=<Instagram id>&business_id=3120713961605285` is opened
+in "Browser 1" (Windows Chrome). That browser is signed in to Business Suite as an Instagram user, not with Facebook,
+and its Settings are blocked ("Your request is pending": full-control access was requested Dec. 9). So for Game
+and Finance, open that home URL directly and post from its Create post button, and don't use the asset selector.
+In the selector, financeunc.og says "Owned by Finance Unc": a separate business portfolio owns it and only shares it with Uncs
+Group. Game and Drip have no such label. Drip's Instagram login on instagram.com fails ("Login failed"), even
+though Business Suite can post to it. If they fail this way again, try another way to upload and post (one or two tries per account, not endless
 retries); if nothing works, skip them and say so in the report. WHEN A WORKAROUND WORKS, write the exact steps into
 this file right away, so later runs can reuse it. Dripunc, fashionaunt and casaaunt switch fine via the selector
 (they land on page ids 1467518413116928, 1492071257321334, 1421150227757648). Dec. 9 notes: two Chrome browsers were connected and
