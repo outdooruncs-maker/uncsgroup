@@ -14,7 +14,12 @@ nine papers and eleven posts:
 1. `git pull` all the repos. The sportsunc and financeunc pulls can be slow, so run them in the background.
 2. List the candidate stories: `python tools/ig_candidates.py <workspace> <YYYY-MM-DD>`.
    Read the bodies of the stories you're considering with `tools/ig_bodies.py <workspace> <date> <ids...>`.
-3. Pick the best story for each paper. Avoid repeating a topic from recent days
+3. Pick the best story for each paper. **Fashion Aunt goes by the Trend Pulse** (owner's rule, Dec. 8, 2026):
+   run `python tools/fashion_trend_pick.py <workspace> <YYYY-MM-DD>`. It ranks the live Trend Pulse rows by the
+   site's own heat score and picks the hottest trend that has a story or deal with a photo and wasn't Fashion's
+   post in the last 7 days, trying the 2nd and 3rd hottest if the 1st is a repeat; if none of the top 3 works,
+   it falls back to the leading story. Use its pick (the story can be a few days old, since the trend is
+   current; for a deal, confirm on the site that it's still live). After posting, run it again with `--record`. Avoid repeating a topic from recent days
    (check `captions/` and `public/ig/posts.json`). Every link must return 200.
 4. Edit `DATE` and `POSTS` in `make_posts.py`. Each post can set these keys:
    - `paper`, `story`, `kicker`, `stats` (three entries: value and label)
@@ -65,7 +70,8 @@ scheduled task runs this file's steps on its own at 6:40 a.m. Pacific. For that 
   - Check "Post to" before every Publish. If the right account isn't offered, skip that post and report it.
   - If the composer hangs on "Publishing your post", check Content > Posts & reels (published_posts) in a new
     tab before retrying; it has gone through every time so far.
-- **Stricter picks, since nobody reviews them first:** only stories from the last 2 days; no topic repeated
+- **Stricter picks, since nobody reviews them first:** only stories from the last 2 days (Fashion Aunt: the
+  Trend Pulse pick from step 3, whatever its story date); no topic repeated
   from the last 7 days of captions/; every story link must return 200; the photo must match the story and
   carry its credit. No "File photo" from past years: if a paper has no fresh story with a usable photo,
   skip that paper for the day and say so in the report.
