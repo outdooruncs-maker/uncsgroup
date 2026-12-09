@@ -159,7 +159,13 @@ Finance Unc", so these two look tied to their own Pages/portfolios; the owner ne
 FIXED Dec. 9, 12:05 p.m.: "Browser 1" (Windows Chrome) Business Suite is now switched to the owner's Facebook profile
 ("David Teng" under Your profiles). With it, Settings open, and in portfolio 3120713961605285 all 10 Instagram profiles are
 "Owned by: Uncs Group" with David on full access and no partners. Opening `composer/?asset_id=17841447024690527&business_id=3120713961605285`
-shows "Post to gameunc.og" right away. The owner's login sees only two portfolios: Uncs Group (3120713961605285) and an empty
+shows "Post to gameunc.og" right away. Tested at 12:10 p.m. for Game and for Finance (17841457482394116): the image
+uploaded, the preview was right, and Publish was enabled (cancelled, nothing posted). So for every own account, open
+`composer/?asset_id=<Instagram id>&business_id=3120713961605285` directly. The upload patch must also attach the detached
+input: `HTMLInputElement.prototype.click=function(){if(this.type==='file'){this.setAttribute('aria-label','claude-file-input');
+if(!this.isConnected){this.style.display='none';document.body.appendChild(this);}return;}return orig.call(this)}`.
+Then Add photo > Upload from desktop, `find` claude-file-input, and `file_upload`. If a tab refuses scripts ("a saved password may have
+been filled"), open a new tab. The owner's login sees only two portfolios: Uncs Group (3120713961605285) and an empty
 "Game Unc" (1157159560625210) that is already scheduled for deletion (owner's choice; never click "Don't Delete Business").
 The old portfolio 1452046756500758 is gone. If Business Suite shows an Instagram profile (uncs_group) instead of David Teng,
 switch back under Your profiles. Settings are blocked under the Instagram profile.
