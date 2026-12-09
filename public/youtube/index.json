@@ -3,15 +3,15 @@
  "papers": {
   "outdoor": 80,
   "sports": 80,
-  "finance": 45,
-  "news": 68,
+  "finance": 53,
+  "news": 77,
   "game": 80,
-  "fun": 47,
-  "drip": 69,
-  "fashion": 51,
-  "casa": 64
+  "fun": 54,
+  "drip": 78,
+  "fashion": 57,
+  "casa": 71
  },
  "unresolved": [],
- "searches_day": "2026-12-08",
+ "searches_day": "2026-12-09",
  "searches_used": 10
 }
