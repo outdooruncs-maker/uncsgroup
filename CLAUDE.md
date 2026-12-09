@@ -148,10 +148,15 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
-The last day posted was 2026-12-08 (all nine on @uncs_group: on Dec. 8 the owner asked for Drip, Fashion
-and Casa on @uncs_group too, so from now on all nine go on @uncs_group). Next is 2026-12-09.
-Dec. 8 own accounts: done (Outdoor, Sports, News, Finance, Game, Drip, Fashion, Casa each on its own
-.og account; see "Own accounts"). From Dec. 9 each day's card also goes on its paper's own account.
-Dec. 8 Facebook Page: all nine posted at 6:27-7:00 p.m., Facebook only (uncs_group unticked), each caption's
-"link in bio" replaced with the story's URL. Not posted: the Dec. 7 cards on the own
-accounts (the user hasn't asked for those). The cards are in public/ig/ and the captions in captions/<date>.md.
+2026-12-09 (automatic run, partial): all nine cards on @uncs_group (6:49-7:15 a.m.); own accounts done for Outdoor,
+Fun, Sports and News only. NOT yet posted: Game, Finance, Drip, Fashion, Casa on their .og accounts, and all nine on
+the Uncs Group Facebook Page (see captions/published.json). Why: after four own-account posts, switching to
+gameunc.og and financeunc.og in the asset selector went to "Sorry, this content isn't available right now", and
+opening `composer/?asset_id=<Instagram id>` (e.g. 17841457482394116) loads with the right "Post to" but the upload
+throws "Your Request Couldn't be Processed". Then the owner's chosen Chrome (DT_OMNIBOOK) dropped off; only another
+connected browser ("Browser 1") remained, so posting stopped. Dec. 9 notes: two Chrome browsers were connected and
+none selected, so the run needed the owner to click Connect (switch_browser). A "Leave site?" guard after Publish can
+be skipped by running `window.addEventListener('beforeunload',e=>e.stopImmediatePropagation(),true)` before navigating.
+Dec. 8: all nine on @uncs_group, every own account, and the Facebook Page (6:27-7:00 p.m., "link in bio" replaced
+with the story URL). Not posted: the Dec. 7 cards on the own accounts (the user hasn't asked for those). The cards
+are in public/ig/ and the captions in captions/<date>.md.
