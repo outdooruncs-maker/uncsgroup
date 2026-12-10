@@ -156,6 +156,14 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
+2026-12-10 (midday): per-paper link pages are live at uncsgroup.com/ig/<paper>/ (outdoor, fun, sports, news, game, finance,
+drip, fashion, casa), rebuilt by make_posts.py with /ig/. Each .og account's bio link should point there; Business Suite
+can't edit bios ("Verify account to edit profile"), so the owner changes them in the Instagram app. Instagram Stories with a
+clickable link work in Business Suite (tested on sportsunc.og, cancelled, nothing posted):
+`latest/story_composer/?asset_id=<Instagram id>&business_id=3120713961605285`, Add photo/video (file-input patch, then
+`file_upload`), Edit > More stickers > Link: a "Link" URL field plus optional sticker text (e.g. "Read the story"), Apply,
+then Share. Stories are not part of the daily run yet (offered to the owner). A Story image should be 1080x1920.
+tools/make_reels.py renders a 10 s vertical Reel per post (preview only, not in the daily run yet).
 2026-12-10: first carousel day. All went up from the morning run: the @uncs_group carousel (10 slides), all nine own accounts
 (6:51-6:58 a.m., each opened directly with `composer/?asset_id=<Instagram id>&business_id=3120713961605285`, Add photo >
 Upload from desktop; the refs were the same every time: file input ref_148, text ref_35, Publish ref_60), then all nine on the
