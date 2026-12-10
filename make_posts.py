@@ -626,7 +626,7 @@ def render_cover(items):
     wm = wm.resize((620, round(wm.height * 620 / wm.width)), Image.LANCZOS)
     canvas.paste(wm, ((W - wm.width) // 2, 70), wm)
     y = 70 + wm.height + 34
-    sub = f"{short_date(DATE).upper()}  ·  {len(items)} STORIES TODAY"
+    sub = f"{short_date(DATE).upper()}  ·  TODAY'S TOP STORY FROM EACH PAPER"
     sf = barlow(34, "Bold")
     draw.text((W / 2, y), sub, font=sf, fill=meta, anchor="ma")
     y += 34 + 34
@@ -683,7 +683,7 @@ def render_cover(items):
 
 def carousel_caption(items):
     """The @uncs_group carousel caption: one line per paper (slide order), then credits."""
-    lines = [f"Today from the Uncs: {len(items)} stories, one swipe. 🧢", ""]
+    lines = [f"Today's top story from each of our {len(items)} papers, one swipe. 🧢", ""]
     for post, story in items:
         p = post["paper"]
         head = post.get("headline") or story["headline"]
