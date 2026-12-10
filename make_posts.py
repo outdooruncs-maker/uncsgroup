@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-09"
+DATE = "2026-12-10"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,183 +89,183 @@ DATE = "2026-12-09"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-cascades-winter-storm-watch-stevens-snoqualmie-white-pass-dec-10-11",
-        "kicker": "Snow",
+        "story": "s-death-valley-badwater-road-first-17-miles-reopen-dec-9",
+        "kicker": "Trail reports",
+        "headline": "Death Valley Reopens Badwater Road, and Lake Manly Is Back",
         "stats": [
-            ("8–20 in.", "Possible in the Washington Cascades"),
-            ("14 in.", "Forecast high at Stevens Pass"),
-            ("50 mph", "Gusts in the Pierce and Lewis County Cascades"),
+            ("17 mi", "Of Badwater Road open again"),
+            ("1.73 in.", "Storm rain at Furnace Creek"),
+            ("~80%", "Of a normal year's rain"),
         ],
         "caption": (
-            "Here comes the refill. The Weather Service has Winter Storm Watches out for the Washington and northern "
-            "Oregon Cascades from Thursday afternoon, Dec. 10, through Friday evening, Dec. 11, with 8 to 20 inches "
-            "possible: up to 14 at Stevens Pass, 13 at White Pass and 12 at Snoqualmie.\n\n"
-            "Snow could fall near an inch an hour Thursday night, with gusts to 50 mph. Our plan: drive up Thursday "
-            "morning before it starts or wait for the plows Friday night, carry chains, and check the pass reports "
-            "and the avalanche forecast before you go.\n\n"
+            "Move the desert trip up. Death Valley reopened the first 17 miles of Badwater Road on Wednesday, Dec. 9, "
+            "so you can drive to Badwater Basin again, where the Dec. 1-2 storm brought back Lake Manly, the shallow "
+            "lake that only shows up after big rain.\n\n"
+            "It's only a few inches deep, so no boats, and don't drag paddleboards across the salt flats. Artists "
+            "Drive, Dantes View, Ubehebe and most dirt roads are still closed. Check the park's road table the "
+            "morning you go, and bring a warm layer for sunrise.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#cascades #stevenspass #snoqualmie #powderday #outdoorunc"
+            "#deathvalley #lakemanly #badwater #nationalparks #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-aaa-year-end-holiday-travel-forecast-2026-best-worst-times-to-drive",
-        "kicker": "Holiday travel",
-        "headline": "AAA Expects 121.5 Million Holiday Travelers: The Best and Worst Times to Hit the Road",
+        "story": "s-brightline-mears-connect-disney-world-hotel-shuttle-17-dollars",
+        "kicker": "Trips",
+        "headline": "Brightline to Disney World: A $17 Mears Shuttle Now Runs From the Train to Three Hotels",
         "stats": [
-            ("121.5M", "Travelers Dec. 23 to Jan. 3, per AAA"),
-            ("108.4M", "Of them driving"),
-            ("3h 56m", "L.A. to Bakersfield on Dec. 23 at 5 p.m."),
+            ("$17", "Per person, each way"),
+            ("3", "Disney hotels served"),
+            ("36 hrs", "Book at least this far ahead"),
         ],
         "caption": (
-            "Holiday road trip? AAA expects 121.5 million Americans to travel 50 miles or more between Wednesday, "
-            "Dec. 23, and Sunday, Jan. 3, just shy of last year's record, and 108.4 million of them will drive.\n\n"
-            "The worst drive on INRIX's list: L.A. to Bakersfield on I-5 around 5 p.m. on Dec. 23, forecast at "
-            "3 hours 56 minutes. The move: roll out before 10 a.m. on Dec. 23 and Dec. 26, or drive on Christmas "
-            "or New Year's Day itself, when traffic should be light.\n\n"
+            "Riding Brightline to Disney World? You can now add a $17-per-person, each-way Mears Connect shuttle "
+            "when you book the train, to Pop Century, Art of Animation and Port Orleans Riverside.\n\n"
+            "Walk from the train in Terminal C to the Mears counter on Level 1, and the shuttle leaves when the "
+            "train gets in. A family of four pays $68 each way, before train fare. Book at least 36 hours ahead, "
+            "because it won't be offered later than that.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#holidaytravel #roadtrip #aaa #traveltips #fununc"
+            "#brightline #disneyworld #waltdisneyworld #disneytips #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-australian-open-2027-entry-list-zverev-sinner-out",
-        "kicker": "Tennis",
+        "story": "s-f1-v8-return-2030-confirmed-fia-wmsc-2027-start-times",
+        "kicker": "Formula 1",
         "stats": [
-            ("No. 1", "Zverev, set to be the top seed"),
-            ("22nd", "Australian Open main draw for Djokovic, a record"),
-            ("Jan. 17", "First ball in Melbourne"),
+            ("2.1L", "Turbocharged V8 on sustainable fuel"),
+            ("100 kW", "Electric power, plus 100 kW Overtake Mode"),
+            ("2030", "First season with the new engines"),
         ],
         "caption": (
-            "The countdown to Melbourne is on. Alexander Zverev tops the men's entry list for the 2027 Australian "
-            "Open and will be the top seed. Defending champ Carlos Alcaraz is second, and Jannik Sinner is out "
-            "after knee surgery on Nov. 24.\n\n"
-            "Novak Djokovic, the 10-time champion, is set for his 22nd Australian Open main draw, passing Roger "
-            "Federer's record of 21. The draw is Jan. 14 and the first ball is Jan. 17.\n\n"
+            "The V8 is back. The FIA World Motor Sport Council approved Formula 1's 2030 engine framework on "
+            "Thursday in Shanghai: a 2.1-liter turbocharged V8 on sustainable fuel, about 100 kW of electric power "
+            "and a 100 kW Overtake Mode.\n\n"
+            "The teams and all the engine makers had already signed off unanimously in November. The full engine "
+            "rules are due in June 2027. Before that, the 2027 season opens in Bahrain on March 12.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#australianopen #AO2027 #zverev #djokovic #sportsunc"
+            "#F1 #formula1 #V8 #FIA #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-senate-rejects-bid-block-saudi-nuclear-deal-49-50",
-        "kicker": "Congress",
+        "story": "s-ai-attacks-17-states-unemployment-systems",
+        "kicker": "Cybersecurity",
         "stats": [
-            ("49-50", "The vote against blocking the deal"),
-            ("30 years", "Length of the nuclear agreement"),
-            ("3", "Republicans who voted with Democrats"),
+            ("17+", "States hit since Dec. 4"),
+            ("7+", "States that took claim portals offline"),
+            ("9", "State sites offline Wednesday night, per AP"),
         ],
         "caption": (
-            "The Senate voted 49-50 on Tuesday against taking up a resolution that would have blocked the "
-            "30-year U.S.-Saudi nuclear cooperation agreement, leaving it on track to clear congressional review "
-            "in mid-December.\n\n"
-            "The deal would let U.S. companies supply reactors to Saudi Arabia. Critics say it doesn't rule out "
-            "uranium enrichment; the administration says it meets every nonproliferation requirement in U.S. law. "
-            "Sens. Collins, Kennedy and Paul voted with Democrats.\n\n"
+            "Attacks using AI tools have hit unemployment insurance systems in at least 17 states since Friday, "
+            "Dec. 4, and at least seven states took their claim portals offline, an official told the AP. The "
+            "Labor Department says a criminal investigation is underway.\n\n"
+            "States saw claims filed in the names of people who have died and unusual changes to claimants' email "
+            "and bank details. It's not yet known who is behind it. If you have a claim, check your state labor "
+            "department's website or phone line for notices.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#senate #saudiarabia #nuclear #congress #newsunc"
+            "#cybersecurity #unemployment #AI #hacking #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-game-awards-eve-witcher-4-xbox-store-injustice-3-leak-persona-6",
-        "kicker": "The Game Awards",
-        "headline": "The Game Awards Is Tomorrow, and The Witcher 4 Already Slipped Onto the Xbox Store",
+        "story": "s-kotor-remake-leaks-microsoft-store-game-pass-game-awards-tonight",
+        "kicker": "Video games",
         "stats": [
-            ("Dec. 10", "The Game Awards, 4:30 p.m. PT"),
-            ("~3.5 hrs", "How long the show usually runs"),
-            ("4", "Leaked Injustice 3 images"),
+            ("2021", "When the KOTOR Remake was first announced"),
+            ("Game Pass", "Named in the leaked trailer"),
+            ("4:30 p.m.", "The Game Awards tonight, PT"),
         ],
         "caption": (
-            "One more sleep. The Game Awards streams Thursday, Dec. 10 at 4:30 p.m. PT, and the leaks started early: "
-            "a Witcher 4 listing popped up on the Xbox store Wednesday morning before it was pulled.\n\n"
-            "Four images that appear to show NetherRealm's unannounced Injustice 3 leaked overnight too, and "
-            "Persona 6's Steam page got its first update since June. None of it is confirmed, so it's rumor mill "
-            "until the show. Get the group chat ready.\n\n"
+            "The Jedi are stirring. A Microsoft Store page for Star Wars: Knights of the Old Republic Remake went "
+            "up early Thursday with a trailer naming Xbox Series X|S, PC, cloud and Xbox Game Pass, then got "
+            "pulled. Saber Interactive is now the developer.\n\n"
+            "Sony announced it in 2021 as a timed PS5 exclusive, so this is a big switch, though a PS5 version "
+            "isn't ruled out. It looks set for its official return at The Game Awards tonight at 4:30 p.m. PT. "
+            "Until then, treat it as a leak.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#thegameawards #TGA2026 #witcher4 #injustice3 #gameunc"
+            "#kotor #starwars #thegameawards #gamepass #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-lululemon-q3-2026-cuts-outlook-exits-footwear",
-        "kicker": "Earnings",
+        "story": "s-november-cpi-down-0-1-percent-gasoline",
+        "kicker": "Inflation",
         "stats": [
-            ("−9%", "Q3 revenue, to $2.34 billion"),
-            ("−7% to −8%", "Full-year revenue outlook"),
-            ("1H 2027", "When it stops selling footwear"),
+            ("−0.1%", "CPI in November, seasonally adjusted"),
+            ("3.7%", "Higher than a year earlier"),
+            ("−8.6%", "Gasoline in the month"),
         ],
         "caption": (
-            "Lululemon said Tuesday that third-quarter revenue fell 9% to $2.34 billion, with Americas revenue down "
-            "16% and international up 8%. It now expects full-year revenue to fall 7% to 8%, citing softer sales "
-            "over the Cyber Five shopping days.\n\n"
-            "It also plans to stop selling footwear in the first half of 2027. The board added $1 billion to its "
-            "buyback, but buybacks don't change the sales trend, and guidance can miss either way. News, not "
-            "financial advice.\n\n"
+            "Consumer prices fell 0.1% in November, the Bureau of Labor Statistics said Thursday, as gasoline "
+            "dropped 8.6% in the month. Prices are still 3.7% higher than a year ago, and core prices, without "
+            "food and energy, rose 0.2%.\n\n"
+            "Groceries went the other way, up 0.6%. One cheap month at the pump isn't the end of inflation: at "
+            "3.7%, $10,000 in savings has to earn about $370 a year just to keep up. News, not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#lululemon #earnings #stocks #investing #financeunc"
+            "#inflation #CPI #economy #gasprices #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-nothing-ear-note-199-drops-dec-15",
+        "story": "s-google-intelligent-eyewear-on-sale-dec-10",
         "kicker": "Drop alert",
-        "headline": "Nothing's Ear (note) AI Earbuds Drop Dec. 15 at $199 With a Year of Essential Unlimited",
+        "headline": "Google's Gemini Glasses Are on Sale Today: From $395 at Warby Parker, $449 at Gentle Monster",
         "stats": [
-            ("$199", "Launch bundle, down from $249"),
-            ("16 ft", "How far the case's recorder hears"),
-            ("Dec. 15", "Drops on nothing.tech, waitlist first"),
+            ("$395", "Warby Parker frames, starting price"),
+            ("$449", "Gentle Monster frames, starting price"),
+            ("41 g", "About what they weigh, per Google"),
         ],
         "caption": (
-            "Nothing's first AI gadget has a date. The Ear (note) drops Tuesday, Dec. 15 on nothing.tech at $199 "
-            "with 12 months of Essential Unlimited, marked down from $249. Waitlist first, so get on it fr.\n\n"
-            "The flex is the case: machined aluminum with TALK and RECORD buttons, and it turns into a tabletop "
-            "recorder that hears voices up to 16 feet away, no phone needed. No full reviews yet, so no verdict "
-            "from us.\n\n"
+            "It's launch day. Google's Gemini glasses, designed by Warby Parker and Gentle Monster and built by "
+            "Samsung, go on sale today, Thu, Dec. 10: from $395 at Warby Parker and from $449 at Gentle Monster.\n\n"
+            "Check your phone before you cop: they need a Pixel 7 or newer, a recent Galaxy, or an iPhone 13 Pro "
+            "or newer. 12MP camera, up to nine hours of battery, no screen in the lens. No full reviews yet, so no "
+            "verdict from us.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#nothing #nothingear #earbuds #techdrops #dripunc"
+            "#smartglasses #warbyparker #gentlemonster #gemini #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "d-jcrew-chainlink-brooch-32",
-        "edition": "2026-12-07.json",
+        "story": "s-christmasparty-tiktok-canada-australia-party-look-50-148",
+        "edition": "2026-12-09.json",
         "kicker": "Trend Pulse",
-        "headline": "Shoulder Jewelry Is Up 10,001% on Pinterest: J.Crew's Chainlink Brooch Is $32.50",
+        "headline": "#ChristmasParty Is Climbing TikTok: The Party Look at Three Prices, $49.99 to $148",
         "stats": [
-            ("+10,001%", "Pinterest saves for shoulder jewelry"),
-            ("$32.50", "Down from $59.50 at J.Crew"),
-            ("45%", "Off, no code needed"),
+            ("5.7M", "Views for #christmasoutfit in Mexico"),
+            ("No. 1", "#christmasparty in Australia"),
+            ("$49.99", "Red velvet blazer, down from $129"),
         ],
         "caption": (
-            "Darling, the brooch is back. Pinterest shows \"neckline and shoulder jewelry\" up 10,001% in saves "
-            "month over month, and the easiest way in is J.Crew's Chainlink brooch in shiny matte gold: $32.50, "
-            "down from $59.50, when we checked Dec. 9.\n\n"
-            "Pin it at the collar of a button-up, on a lapel, or high on the shoulder of a sweater. Under $35 is "
-            "the right price to test a trend, and a gold brooch outlasts it anyway.\n\n"
+            "Party season has a hashtag, darling. #christmasparty is No. 2 on TikTok's Apparel and Accessories list "
+            "in Canada and No. 1 in Australia, and #christmasoutfit has 5.7M views in Mexico. It's a rise abroad, "
+            "not a U.S. breakout yet.\n\n"
+            "The look at three prices, seen Dec. 9: Steve Madden's red velvet blazer at $49.99, a black satin midi "
+            "at $58, a champagne sequin maxi at $148. Buy the blazer, not the costume: over a white tee it works "
+            "through February.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#brooch #jewelrytrends #jcrew #pinteresttrends #fashionaunt"
+            "#christmasparty #partyoutfit #holidayoutfit #velvetblazer #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "1970s-style",
-        "kicker": "Trends",
-        "headline": "1970s Style Is Back for 2027: Brown Velvet, Chrome and Glazed Ceramics",
+        "story": "dolly-parton-heart-home-collection-dollar-general-quilts-throws-kitchen",
+        "kicker": "New collection",
+        "headline": "Dolly Parton's Heart & Home Collection at Dollar General Adds Quilts, Throws and Kitchen Pieces From $1",
         "stats": [
-            ("Ochre", "The '70s color to treat as a neutral"),
-            ("3", "Textures per room: velvet, shag, glaze"),
-            ("1", "Statement piece per room, no more"),
+            ("$12", "The plush guitar throw"),
+            ("$1–$15", "New kitchen pieces"),
+            ("60%+", "Of the housewares $5 or less"),
         ],
         "caption": (
-            "The 1970s are walking back into the living room. HKliving's 2027 outlook, published Dec. 8, says it's "
-            "time to be \"a little bolder\": organic shapes, warm color, sculptural lamps and reactive-glaze "
-            "ceramics.\n\n"
-            "To keep it from looking like a time capsule: calm walls when the furniture is loud, one statement "
-            "piece per room, and three textures, like velvet, shag and glaze. Renting? Start with glazed mugs, a "
-            "paper globe pendant and a rust velvet pillow.\n\n"
+            "Dolly's coming home for the holidays. Dollar General is expanding Dolly's Heart & Home Collection "
+            "with quilts, throws, pillows and comforter sets from $12 to $35, plus kitchen pieces from $1 to $15.\n\n"
+            "The look is Nashville granny chic: guitars, butterflies and patchwork in pink and blue. To keep it "
+            "grown-up, ground the pink with blue and warm wood, one print per surface, and add one solid. A $12 "
+            "throw plus potholders makes an easy gift for the Dolly fan on your list.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#70sdecor #retrohome #hometrends #interiordesign #casaaunt"
+            "#dollyparton #dollargeneral #grannychic #homedecor #casaaunt"
         ),
     },
 ]
