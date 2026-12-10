@@ -779,7 +779,9 @@ def image_version(name):
     return f"?v={hashlib.md5(f.read_bytes()).hexdigest()[:8]}" if f.exists() else ""
 
 
-def build_page(posts):
+def build_page(posts, paper=None):
+    """The link-in-bio page. With paper=<key>, that paper's own page at /ig/<key>/ (owner's call, Dec. 10, 2026):
+    each paper's Instagram bio links there, so "link in bio" lands on its newest story first."""
     days, by_day = [], {}
     for p in posts:
         by_day.setdefault(p["date"], []).append(p)
@@ -794,7 +796,19 @@ def build_page(posts):
                 f'<img src="/ig/{html.escape(p["image"])}{image_version(p["image"])}" alt="{html.escape(p["alt"])}" width="1080" height="1350" loading="{loading}">'
                 f'<span class="go"><span>{html.escape(p["paper_name"])}</span><span>Read the story</span></span></a></li>')
         days.append(f'<section><h2>{nice_date(d)}</h2>\n<ul class="grid">\n' + "\n".join(items) + "\n</ul></section>")
-    return PAGE.format(days="\n".join(days))
+    page = PAGE.format(days="\n".join(days))
+    if paper:
+        name = next((p["paper_name"] for p in posts), paper)
+        page = (page.replace('<link rel="canonical" href="https://www.uncsgroup.com/ig/">',
+                             f'<link rel="canonical" href="https://www.uncsgroup.com/ig/{paper}/">')
+                    .replace('<meta property="og:url" content="https://www.uncsgroup.com/ig/">',
+                             f'<meta property="og:url" content="https://www.uncsgroup.com/ig/{paper}/">')
+                    .replace("<title>Uncs Group on Instagram: the stories we've posted</title>",
+                             f"<title>{html.escape(name)} on Instagram: the stories we've posted</title>")
+                    .replace("<p>The stories from our Instagram, newest first. Tap one to read it.</p>",
+                             f"<p>{html.escape(name)}'s stories from Instagram, newest first. Tap one to read it. "
+                             f'<a href="/ig/">All papers</a></p>'))
+    return page
 
 
 # ---------------------------------------------------------------------- main
@@ -837,6 +851,9 @@ def main():
     posts = sorted(new + old, key=lambda p: (p["date"], p["order"]), reverse=True)
     manifest.write_text(json.dumps(posts, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (OUT / "index.html").write_text(build_page(posts), encoding="utf-8")
+    for key in sorted({p["paper"] for p in posts}):  # /ig/<paper>/ for each paper's own Instagram bio
+        (OUT / key).mkdir(exist_ok=True)
+        (OUT / key / "index.html").write_text(build_page([p for p in posts if p["paper"] == key], key), encoding="utf-8")
     (CAPTIONS / f"{DATE}.md").write_text("\n".join(md), encoding="utf-8")
     print(f"  public/ig/index.html ({len(posts)} posts), captions/{DATE}.md")
 
