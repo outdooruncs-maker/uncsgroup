@@ -592,6 +592,76 @@ def render(post, story):
     return canvas
 
 
+# ------------------------------------------------------------ Facebook Page (from Dec. 11, 2026)
+# Owner's call, Dec. 10, 2026, after looking at SFGATE's Page: on Facebook each paper gets a photo-first card
+# (big photo, slim dark strip with a small logo and the headline), a one-line hook as the post text, and the
+# story link as the Page's FIRST COMMENT ("Read more: <url>"), not in the post. The nine posts are scheduled
+# across the day (FB_SLOTS, Los Angeles time) instead of all going up at once. Set "fb_hook" on each post
+# (one curiosity line, no hashtags, no link); "fb_time" ("HH:MM") overrides its slot.
+FB_W, FB_H = 1080, 1350
+FB_SLOTS = ["08:00", "09:00", "11:00", "12:00", "14:00", "15:00", "17:00", "18:00", "20:00"]
+
+
+def fb_time(post, i):
+    return post.get("fb_time") or FB_SLOTS[i % len(FB_SLOTS)]
+
+
+def fb_caption(post, story):
+    return (post.get("fb_hook") or post.get("headline") or story["headline"]).strip()
+
+
+def fb_comment(story):
+    return f"Read more: {story['_url']}"
+
+
+def render_fb(post, story):
+    p = PAPERS[post["paper"]]
+    accent = hex_rgb(p["accent"])
+    head = post.get("headline") or story["headline"]
+    # headline first, so the strip is exactly as tall as it needs
+    for size in range(76, 47, -2):
+        hf = barlow(size)
+        lines = wrap(head, hf, FB_W - 2 * PAD)
+        if len(lines) <= 3:
+            break
+    lh = round(hf.size * 1.04)
+    chip_h = 64
+    strip_h = 36 + chip_h + 26 + lh * len(lines) + 44
+    photo_h = FB_H - strip_h
+    canvas = Image.new("RGB", (FB_W, FB_H), (17, 17, 17))
+    photo = ImageOps.exif_transpose(Image.open(story["_photo"])).convert("RGB")
+    photo = ImageOps.fit(photo, (FB_W, photo_h), Image.LANCZOS, centering=post.get("focus", (0.5, 0.5)))
+    canvas.paste(photo, (0, 0))
+    draw = ImageDraw.Draw(canvas)
+    draw.rectangle([0, photo_h, FB_W, photo_h + 6], fill=accent)
+
+    # credit, small, bottom right of the photo
+    credit = story["image"]["credit"]
+    cf = serif(19, 500)
+    while cf.getlength(credit) > FB_W - 80 and cf.size > 13:
+        cf = serif(cf.size - 1, 500)
+    tw = cf.getlength(credit)
+    box = [FB_W - 20 - tw - 24, photo_h - 18 - 34, FB_W - 20, photo_h - 18]
+    ov = Image.new("RGBA", (FB_W, FB_H), (0, 0, 0, 0))
+    ImageDraw.Draw(ov).rounded_rectangle(box, radius=8, fill=(0, 0, 0, 150))
+    canvas.paste(ov, (0, 0), ov)
+    draw = ImageDraw.Draw(canvas)
+    draw.text((box[0] + 12, (box[1] + box[3]) / 2), credit, font=cf, fill=(255, 255, 255), anchor="lm")
+
+    # small logo chip, then the headline in white
+    xtop, xh = p.get("xband", (0.0, 0.58))
+    logo = render_logo(post["paper"], round(30 / xh))
+    cy = photo_h + 6 + 30
+    chip = [PAD - 16, cy, PAD + logo.width + 16, cy + chip_h]
+    draw.rounded_rectangle(chip, radius=12, fill=hex_rgb(p["card"]))
+    ly = round(cy + chip_h / 2 - (xtop + xh / 2) * logo.height)
+    canvas.paste(logo, (PAD, ly), logo)
+    hy = chip[3] + 26
+    for j, line in enumerate(lines):
+        draw.text((PAD, hy + j * lh), line, font=hf, fill=(255, 255, 255), anchor="la")
+    return canvas
+
+
 # ------------------------------------------------------------ carousel (@uncs_group)
 # Since Dec. 10, 2026 (owner's call, Dec. 9): @uncs_group gets ONE carousel a day instead of nine posts.
 # Slide 1 is the cover (render_cover), then every paper's card in POSTS order. The caption is
@@ -836,7 +906,12 @@ def main():
                     "credit": story["image"]["credit"]})
         md.append(f"## {i + 1}. {p['name']}: {head}\n\nImage: `public/ig/{name}`  \nStory: {story['_url']}\n\n"
                   f"```\n{full_caption(post, story)}\n```\n")
-        print(f"  {name}  ->  {story['_url']}")
+        fb_name = f"{DATE}-{post_key(post)}-fb.jpg"
+        render_fb(post, story).save(OUT / fb_name, "JPEG", quality=88, optimize=True, progressive=True)
+        new[-1]["fb_image"], new[-1]["fb_time"] = fb_name, fb_time(post, i)
+        md.append(f"Facebook ({fb_time(post, i)} PT): `public/ig/{fb_name}`\n\n```\n{fb_caption(post, story)}\n```\n\n"
+                  f"First comment:\n\n```\n{fb_comment(story)}\n```\n")
+        print(f"  {name}  ->  {story['_url']}  (Facebook {fb_time(post, i)})")
 
     # @uncs_group carousel: cover slide + every card, one caption
     cover = f"{DATE}-cover.jpg"

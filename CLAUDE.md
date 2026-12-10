@@ -83,11 +83,33 @@ scheduled task runs this file's steps on its own at 6:40 a.m. Pacific. For that 
        public/ig/posts.json; sticker text "Read the story". Apply, then Share. If the link sticker isn't offered,
        skip the Story for that paper and say so.
      - published.json: `"<paper>": "reel + story via Business Suite (Chrome) to @<handle>"` (or say what was left out).
-  3. Facebook, the Uncs Group Page: all 9 papers, only after every Instagram post is done. Same composer
-     (asset_id 1582530668268112); open "Post to" and **untick uncs_group**, so it reads "Uncs Group" only.
-     Never his personal Facebook profile. The Facebook caption is the same caption with
-     "Full story from <Paper>: link in bio." replaced by "Full story from <Paper>: <story URL>" (the "url" in
-     public/ig/posts.json), so readers get a clickable link. Click "Maybe later" on the ad prompt that follows.
+  3. Facebook, the Uncs Group Page: all 9 papers, only after every Instagram post is done. **New format from
+     Dec. 11, 2026** (owner's call, Dec. 10, after comparing with SFGATE's Page):
+     - **Card:** `public/ig/<DATE>-<paper>-fb.jpg` (make_posts.render_fb: big photo, slim dark strip with a small
+       logo and the headline, 1080x1350), not the Instagram card.
+     - **Text:** one hook line only, `make_posts.fb_caption(post, story)` = the post's `"fb_hook"`. Write an
+       `"fb_hook"` for every post in POSTS: one sentence, under ~110 characters, that makes people curious or feel
+       something (local pride, money and deals, food, people vs. big companies, a first-person test). It must be true
+       to the story: no made-up claims, no bait the story doesn't pay off, no hashtags, no link, at most one emoji.
+       Examples of the style: "This Napa Valley winery wants you back so bad, it got rid of its tasting fee." /
+       "Death Valley has a lake again, and you can drive right up to it."
+     - **Spread across the day:** schedule, don't publish at once. Slot = `make_posts.fb_time(post, i)` (FB_SLOTS:
+       8, 9, 11 a.m., 12, 2, 3, 5, 6, 8 p.m. Pacific, in POSTS order). Put the two strongest hooks at 12:00 and 18:00
+       with `"fb_time"`, swapping the slots of the posts they displace. In the composer (asset_id 1582530668268112,
+       "Post to" with **uncs_group unticked** so it reads "Uncs Group" only), turn on Schedule > "Set date and time".
+       The date field shows today. In the time field, click the hour, type it (e.g. `08`), press ArrowRight, type the
+       minutes `00`, press ArrowRight, type `A` or `P`. Zoom in to check that it reads right, then click
+       **Schedule** (the Publish button turns into Schedule). Check Planner > Scheduled afterward: nine posts at the
+       right times. Never his personal Facebook profile; never Boost.
+     - **Link in the first comment:** the composer has no first-comment field, so the scheduled task "Uncs Group:
+       Facebook first comments" runs at 5 past each slot and comments on each new post as the Page:
+       `make_posts.fb_comment(story)` = "Read more: <story URL>". How: Business Suite Content > Posts & reels
+       (`latest/posts/published_posts?asset_id=1582530668268112&business_id=3120713961605285`), click the post's
+       title. The URL gets `content_id=<id>`. Open `https://www.facebook.com/<id>`, click the textbox "Comment as Uncs
+       Group", type the comment, press Enter. Skip any post that already has a "Read more:" comment from Uncs Group.
+       The morning run's published.json entry gives each paper `"fb_time"` and `"fb_url"` (the story URL), and the
+       comment task adds `"fb_comment": "done <time>"`.
+     - published.json line for a paper: `"... ; Facebook scheduled <HH:MM> via Business Suite (Chrome)"`.
   - Check "Post to" before every Publish. If the right account isn't offered, skip that post and report it.
   - If the composer hangs on "Publishing your post", check Content > Posts & reels (published_posts) in a new
     tab before retrying; it has gone through every time so far.
