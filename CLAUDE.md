@@ -156,6 +156,17 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
+2026-12-10: first carousel day. All went up from the morning run: the @uncs_group carousel (10 slides), all nine own accounts
+(6:51-6:58 a.m., each opened directly with `composer/?asset_id=<Instagram id>&business_id=3120713961605285`, Add photo >
+Upload from desktop; the refs were the same every time: file input ref_148, text ref_35, Publish ref_60), then all nine on the
+Facebook Page (6:59-7:06 a.m.). Owner's call, Dec. 10: the cover line now reads "<DATE> · TODAY'S TOP STORY FROM EACH PAPER" and
+the carousel caption opens "Today's top story from each of our N papers, one swipe.", because each paper runs many more stories
+than the one card. The 6:50 a.m. carousel with the old "9 STORIES TODAY" cover was deleted at the owner's request (Content >
+Posts & reels > search the caption > ... > Manage post > Delete post) and reposted at 7:09 a.m.
+Facebook composer tips: after "Maybe later", run the beforeunload stopper and navigate the same tab back to the composer. In "Post
+to", uncs_group is the second row (untick it for Facebook-only), and the Uncs Group Page is the first row (untick it for the
+Instagram-only carousel). Add photo/video sometimes takes a second to create the file input: if `find` shows no
+claude-file-input, click Add photo/video again.
 2026-12-09 (afternoon): from Dec. 10, @uncs_group on Instagram gets one daily carousel (cover + 9 cards), not 9 posts.
 The own accounts and the Facebook Page are unchanged (each paper's card; Facebook keeps 9 posts with story links).
 2026-12-09: all nine cards on @uncs_group (6:49-7:15 a.m.) and on the Uncs Group Facebook Page (7:25-7:35 a.m.,
