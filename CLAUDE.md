@@ -68,8 +68,21 @@ scheduled task runs this file's steps on its own at 6:40 a.m. Pacific. For that 
      in captions/<DATE>.md under "@uncs_group carousel"). If a paper is skipped that day, leave it out of POSTS, so it's
      not on the cover or in the carousel. In published.json record it as `"uncs_group": "carousel via Business Suite
      (Chrome), N slides"`, plus each paper's own-account and Facebook lines as before.
-  2. Instagram, each paper's own .og account: that paper's card (see "Own accounts" for the asset_ids and
-     how to switch).
+  2. Instagram, each paper's own .og account: **a Reel plus a Story with a link** (owner's call, Dec. 10, 2026; from
+     Dec. 11), in place of the still card post. After make_posts.py, run `python3 tools/make_reels.py` (about 45 s per
+     paper). It writes, in the gitignored out/reels/, `<DATE>-<paper>-reel.mp4` (10 s, 1080x1350) and
+     `<DATE>-<paper>-story.jpg` (1080x1920). Look at a frame of each Reel and at each Story image before posting.
+     - Reel: open `composer/?asset_id=<Instagram id>&business_id=3120713961605285` (see "Own accounts"), apply the
+       file-input patch, then **Add video** > Upload from desktop, `find` claude-file-input, and `file_upload` the mp4.
+       The composer says "Video posts on Instagram will be shared as reels". The video must be 4:5: a 9:16 video
+       shows "Wrong aspect ratio" and Publish stays disabled (tested Dec. 10). The /reels_composer/ URL fails
+       ("Your Request Couldn't be Processed"), so don't use it. Caption = the same full_caption as the card. Don't
+       touch the Boost switch. If the Reel won't upload or publish, post the still card the old way and say so in the report.
+     - Story: open `latest/story_composer/?asset_id=<Instagram id>&business_id=3120713961605285`, apply the patch, then
+       Add photo/video, `file_upload` the story jpg, Edit > More stickers > Link. Link = the story's "url" in
+       public/ig/posts.json; sticker text "Read the story". Apply, then Share. If the link sticker isn't offered,
+       skip the Story for that paper and say so.
+     - published.json: `"<paper>": "reel + story via Business Suite (Chrome) to @<handle>"` (or say what was left out).
   3. Facebook, the Uncs Group Page: all 9 papers, only after every Instagram post is done. Same composer
      (asset_id 1582530668268112); open "Post to" and **untick uncs_group**, so it reads "Uncs Group" only.
      Never his personal Facebook profile. The Facebook caption is the same caption with
@@ -163,7 +176,7 @@ clickable link work in Business Suite (tested on sportsunc.og, cancelled, nothin
 `latest/story_composer/?asset_id=<Instagram id>&business_id=3120713961605285`, Add photo/video (file-input patch, then
 `file_upload`), Edit > More stickers > Link: a "Link" URL field plus optional sticker text (e.g. "Read the story"), Apply,
 then Share. Stories are not part of the daily run yet (offered to the owner). A Story image should be 1080x1920.
-tools/make_reels.py renders a 10 s vertical Reel per post (preview only, not in the daily run yet).
+tools/make_reels.py renders the Reels and Story images; from Dec. 11 they are part of the morning run (see step 2 above).
 2026-12-10: first carousel day. All went up from the morning run: the @uncs_group carousel (10 slides), all nine own accounts
 (6:51-6:58 a.m., each opened directly with `composer/?asset_id=<Instagram id>&business_id=3120713961605285`, Add photo >
 Upload from desktop; the refs were the same every time: file input ref_148, text ref_35, Publish ref_60), then all nine on the

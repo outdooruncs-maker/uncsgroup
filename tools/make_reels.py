@@ -1,11 +1,11 @@
-"""Render a 10-second vertical Reel (1080x1920, 30 fps, no audio) for each post in make_posts.POSTS.
+"""Render a 10-second Reel (1080x1350, 4:5, 30 fps, no audio) for each post in make_posts.POSTS.
 
 Preview built Dec. 10, 2026 at the owner's request ("create preview reel what it would look like for each site").
 Timeline: photo with a slow zoom the whole time; paper logo and credit from the start; kicker and headline rise in at
 0.6 s; the three stats appear one by one from 3.5 s; an end card (logo, "Full story: link in bio", handle) from 7.5 s.
 Instagram adds music in the app, so the file has no audio.
 
-    python3 tools/make_reels.py [OUTDIR] [--stills]
+    python3 tools/make_reels.py [OUTDIR] [--stills] [papers...]   (default OUTDIR: out/reels, gitignored; also writes <DATE>-<paper>-story.jpg)
 """
 import subprocess
 import sys
@@ -18,7 +18,10 @@ from PIL import Image, ImageDraw, ImageFilter, ImageOps
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import make_posts as m  # noqa: E402
 
-RW, RH, FPS, SECS = 1080, 1920, 30, 10
+# The Reel is 4:5 (1080x1350): Business Suite's Instagram composer only takes videos from 4:5 to 16:9
+# (a 9:16 upload shows "Wrong aspect ratio", tested Dec. 10, 2026). The Story image stays 1080x1920.
+REEL_H = 1350
+RW, RH, FPS, SECS = 1080, REEL_H, 30, 10
 N = FPS * SECS
 PAD = 72
 
@@ -86,7 +89,7 @@ def build(post, story):
     nf = m.barlow(nsize)
     nlab = max(len(m.wrap(lab, lf, col_w - 20)[:4]) for _, lab in post["stats"])
     panel_h = nsize + 24 + 18 + nlab * round(lf.size * 1.3) + 30
-    stats_top = RH - 210 - panel_h
+    stats_top = RH - (210 if RH > 1600 else 110) - panel_h
 
     # kicker + headline (rise in)
     head_l = rgba_layer()
@@ -128,7 +131,7 @@ def build(post, story):
     big = m.render_logo(post["paper"], round(70 / xh))
     if big.width > RW - 2 * PAD:
         big = big.resize((RW - 2 * PAD, round(big.height * (RW - 2 * PAD) / big.width)), Image.LANCZOS)
-    by = 760 - big.height // 2
+    by = round(RH * 0.40) - big.height // 2
     end.paste(big, ((RW - big.width) // 2, by), big)
     ff = m.barlow(64, "Bold")
     cta = "Full story: link in bio"
@@ -172,15 +175,26 @@ def frame_at(L, i):
 
 
 def main():
-    outdir = Path(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else "/tmp/reels")
+    outdir = Path(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else Path(__file__).resolve().parent.parent / "out" / "reels")
     outdir.mkdir(parents=True, exist_ok=True)
     stills = "--stills" in sys.argv
     only = [a for a in sys.argv[2:] if not a.startswith("--")]
     for post in m.POSTS:
         if only and post["paper"] not in only:
             continue
-        L = build(post, m.load_story(post))
+        global RH
+        story_data = m.load_story(post)
         name = m.post_key(post)
+        if not stills:
+            # Story image (1080x1920): the full frame just before the end card.
+            RH = 1920
+            Ls = build(post, story_data)
+            story = outdir / f"{m.DATE}-{name}-story.jpg"
+            cv2.imwrite(str(story), frame_at(Ls, int(7.2 * FPS)), [cv2.IMWRITE_JPEG_QUALITY, 90])
+            print("wrote", story)
+            del Ls
+        RH = REEL_H
+        L = build(post, story_data)
         if stills:
             for t in (1.5, 5.5, 9.0):
                 cv2.imwrite(str(outdir / f"{name}-{t}.jpg"), frame_at(L, int(t * FPS)), [cv2.IMWRITE_JPEG_QUALITY, 85])
