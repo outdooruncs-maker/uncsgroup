@@ -85,6 +85,11 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
        **Next** enables (Create > Edit > Share steps; tested to Next on Dec. 11, not yet published, so note the
        Share-step refs when you first publish). The video must be 4:5 (a 9:16 video showed "Wrong aspect ratio" on Dec. 10). Caption = the same full_caption as the card. Don't
        touch the Boost switch. If the Reel won't upload or publish, post the still card the old way and say so in the report.
+       REEL SAFE ZONE (owner's rule, Dec. 11, 2026: the 11:20 extras showed the headline cut off in the profile's Reels
+       grid): Instagram crops a 4:5 Reel to 9:16 in the Reels grid and the full-screen Reels feed (only x ~160-920 of 1080
+       stays), and the phone's caption, handle and buttons cover the bottom. tools/make_reels.py (build) keeps the logo,
+       credit, kicker, headline, stats and end card inside x 175-905 and at least 260 px above the bottom (SAFE_X0/SAFE_X1/
+       SAFE_BOTTOM); only the photo runs full frame. When you check a Reel frame, confirm no text sits outside that box.
      - Story: open `latest/story_composer/?asset_id=<Instagram id>&business_id=3120713961605285`, apply the patch, then
        Add photo/video, `file_upload` the story jpg, Edit > More stickers > Link. Link = the story's "url" in
        public/ig/posts.json; sticker text "Read the story". Apply, then Share. If the link sticker isn't offered,

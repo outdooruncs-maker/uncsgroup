@@ -25,6 +25,12 @@ REEL_H = 1350
 RW, RH, FPS, SECS = 1080, REEL_H, 30, 10
 N = FPS * SECS
 PAD = 72
+# Instagram safe zone for the Reel (owner's call, Dec. 11, 2026: the 11:20 extras showed the headline cut off).
+# The profile's Reels grid and the full-screen Reels feed crop a 4:5 Reel to 9:16 (only x ~160-920 of 1080 stays),
+# and the phone's caption, handle and like buttons sit over the bottom. So every word, the logo and the stats stay
+# inside x SAFE_X0..SAFE_X1 and end SAFE_BOTTOM px above the bottom; only the photo runs full frame.
+SAFE_X0, SAFE_X1, SAFE_BOTTOM = 175, 905, 260
+SAFE_W = SAFE_X1 - SAFE_X0
 
 
 def rgba_layer():
@@ -71,47 +77,50 @@ def build(post, story):
     d = ImageDraw.Draw(top_l)
     xtop, xh = p.get("xband", (0.0, 0.58))
     logo = m.render_logo(post["paper"], round(34 / xh))
-    chip = [PAD - 22, 110, PAD + logo.width + 22, 110 + logo.height + 36]
+    if logo.width > SAFE_W - 44:
+        logo = logo.resize((SAFE_W - 44, round(logo.height * (SAFE_W - 44) / logo.width)), Image.LANCZOS)
+    chip = [SAFE_X0, 110, SAFE_X0 + logo.width + 44, 110 + logo.height + 36]
     d.rounded_rectangle(chip, radius=22, fill=card + (240,))
-    top_l.paste(logo, (PAD, 128), logo)
+    top_l.paste(logo, (SAFE_X0 + 22, 128), logo)
     credit = story["image"]["credit"]
     cf = m.serif(24, 500)
-    while cf.getlength(credit) > RW - 2 * PAD and cf.size > 15:
+    while cf.getlength(credit) > SAFE_W and cf.size > 18:
         cf = m.serif(cf.size - 1, 500)
-    d.text((RW - PAD, chip[3] + 30), credit, font=cf, fill=(255, 255, 255, 230), anchor="ra")
+    for j, line in enumerate(m.wrap(credit, cf, SAFE_W)[:2]):
+        d.text((SAFE_X1, chip[3] + 30 + j * round(cf.size * 1.25)), line, font=cf, fill=(255, 255, 255, 230), anchor="ra")
     top_l = shadowed(top_l, 6)
 
-    col_gap = 30
-    col_w = (RW - 2 * PAD - 2 * col_gap) / 3
-    lf = m.serif(28, 450)
+    col_gap = 18
+    col_w = (SAFE_W - 2 * col_gap) / 3
+    lf = m.serif(25, 450)
     nsize = 104
-    while any(m.barlow(nsize).getlength(v) > col_w for v, _ in post["stats"]):
+    while any(m.barlow(nsize).getlength(v) > col_w - 24 for v, _ in post["stats"]):
         nsize -= 2
     nf = m.barlow(nsize)
     nlab = max(len(m.wrap(lab, lf, col_w - 20)[:4]) for _, lab in post["stats"])
     panel_h = nsize + 24 + 18 + nlab * round(lf.size * 1.3) + 30
-    stats_top = RH - (210 if RH > 1600 else 110) - panel_h
+    stats_top = RH - SAFE_BOTTOM - panel_h
 
     # kicker + headline (rise in)
     head_l = rgba_layer()
     d = ImageDraw.Draw(head_l)
     head = post.get("headline") or story["headline"]
-    for size in range(96, 56, -2):
+    for size in range(84, 48, -2):
         hf = m.barlow(size)
-        lines = m.wrap(head, hf, RW - 2 * PAD)
+        lines = m.wrap(head, hf, SAFE_W)
         if len(lines) <= 4:
             break
     lh = round(hf.size * 1.04)
-    hy = stats_top - 70 - lh * len(lines)
+    hy = stats_top - 50 - lh * len(lines)
     kicker = (post.get("kicker") or story.get("eyebrow") or story.get("kicker") or "").upper()
     kf = m.barlow(38, "Bold")
-    x = PAD
-    d.rectangle([PAD, hy - 92, PAD + 70, hy - 84], fill=accent + (255,))
+    x = SAFE_X0
+    d.rectangle([SAFE_X0, hy - 92, SAFE_X0 + 70, hy - 84], fill=accent + (255,))
     for ch in kicker:
         d.text((x, hy - 30), ch, font=kf, fill=(255, 255, 255, 255), anchor="ls")
         x += kf.getlength(ch) + 3
     for j, line in enumerate(lines):
-        d.text((PAD, hy + j * lh), line, font=hf, fill=(255, 255, 255, 255), anchor="la")
+        d.text((SAFE_X0, hy + j * lh), line, font=hf, fill=(255, 255, 255, 255), anchor="la")
     head_l = shadowed(head_l)
 
     # stats, one layer each (appear one by one)
@@ -119,19 +128,19 @@ def build(post, story):
     for i, (value, label) in enumerate(post["stats"]):
         L = rgba_layer()
         d = ImageDraw.Draw(L)
-        x0 = PAD + i * (col_w + col_gap)
-        d.rounded_rectangle([x0 - 14, stats_top, x0 + col_w + 4, stats_top + panel_h], radius=20, fill=card + (235,))
-        d.text((x0 + 8, stats_top + 24), value, font=nf, fill=accent + (255,), anchor="la")
+        x0 = SAFE_X0 + i * (col_w + col_gap)
+        d.rounded_rectangle([x0, stats_top, x0 + col_w, stats_top + panel_h], radius=20, fill=card + (235,))
+        d.text((x0 + 14, stats_top + 24), value, font=nf, fill=accent + (255,), anchor="la")
         for j, line in enumerate(m.wrap(label, lf, col_w - 20)[:4]):
-            d.text((x0 + 8, stats_top + 24 + nsize + 18 + j * round(lf.size * 1.3)), line, font=lf, fill=meta + (255,), anchor="la")
+            d.text((x0 + 14, stats_top + 24 + nsize + 18 + j * round(lf.size * 1.3)), line, font=lf, fill=meta + (255,), anchor="la")
         stat_ls.append(L)
 
     # end card
     end = Image.new("RGBA", (RW, RH), card + (255,))
     d = ImageDraw.Draw(end)
     big = m.render_logo(post["paper"], round(70 / xh))
-    if big.width > RW - 2 * PAD:
-        big = big.resize((RW - 2 * PAD, round(big.height * (RW - 2 * PAD) / big.width)), Image.LANCZOS)
+    if big.width > SAFE_W:
+        big = big.resize((SAFE_W, round(big.height * SAFE_W / big.width)), Image.LANCZOS)
     by = round(RH * 0.40) - big.height // 2
     end.paste(big, ((RW - big.width) // 2, by), big)
     ff = m.barlow(64, "Bold")
