@@ -209,6 +209,23 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
+2026-12-11 (morning run, 5:04 a.m.): two Chromes were connected and none selected, so the run waited for the owner's Connect
+(switch_browser, picked "DT_OMNIBOOK") at about 5:20. Carousel on @uncs_group (10 slides) at 5:13 a.m. **Reels failed on every
+own account:** in `composer/?asset_id=<Instagram id>`, Add video > Upload from desktop takes the mp4 (Facebook's input handler
+sees `video/mp4`, ~1 MB, 1080x1350 H.264) but nothing is attached and no error shows; with the paper's Facebook Page still ticked,
+opening Add video shows "Your Request Couldn't be Processed"; the console once said "composerConfig cannot be null in business
+composer". A copy with a silent AAC track (out/reels/a/) failed the same way. "Bulk upload reels" in the Planner's Create menu
+is for the Facebook Page, not Instagram, and an Instagram account's home page has no Create reel button. So each own account got
+the still card (fallback) + a Story. Photos upload fine in the same composer. Still open: a working Reel path.
+Own-account composers now open with BOTH the paper's Facebook Page and its .og Instagram ticked ("Outdoor Unc and
+outdoorunc.og"): open "Post to" and untick the first row (the Page) so it reads the handle only; same in the Story composer's
+"Share to". Story flow that worked 9 times: story_composer URL, patch, untick Page, Add photo/video (no menu, the input appears at
+once), `file_upload` the story jpg, `find` "Edit" and click it by ref, `find` "More stickers" and click by ref, click the Link
+sticker at the top of the sticker list, type the URL in "Link", "Read the story" in "Custom sticker text", Apply (popup), Apply
+(dialog), wait ~8 s for "Uploading media", Share. Clicking Edit by screen position once landed on Crop > Horizontal; if the
+editor preview turns wide, open Crop and pick Original. Facebook Page composer (asset 1582530668268112): the refs were the same
+for all nine posts (file input ref_314, text ref_128, "Set date and time" ref_173); time field hour at about (408, 536) after
+scroll_to ref_173; Schedule at the bottom right; then "Maybe later" on the boost prompt.
 2026-12-10 (midday): per-paper link pages are live at uncsgroup.com/ig/<paper>/ (outdoor, fun, sports, news, game, finance,
 drip, fashion, casa), rebuilt by make_posts.py with /ig/. Each .og account's bio link should point there; Business Suite
 can't edit bios ("Verify account to edit profile"), so the owner changes them in the Instagram app. Instagram Stories with a
