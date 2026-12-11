@@ -203,6 +203,15 @@
    "posted": "card + story via Business Suite (Chrome) to @casaaunt.og (Reel upload failed, still card instead); Facebook scheduled 12:00 via Business Suite (Chrome)",
    "fb_time": "12:00",
    "fb_url": "https://www.casaaunt.com/kitchens/nutribullet-blender-recall-31-5-million-600-900-series/"
-  }
+  },
+  "outdoor-am": "extra reel via Business Suite (Chrome) to @outdoorunc.og",
+  "fun-am": "extra reel via Business Suite (Chrome) to @fununc.og",
+  "sports-am": "extra reel via Business Suite (Chrome) to @sportsunc.og",
+  "finance-am": "extra reel via Business Suite (Chrome) to @financeunc.og",
+  "news-am": "extra reel via Business Suite (Chrome) to @newsunc.og",
+  "game-am": "extra reel via Business Suite (Chrome) to @gameunc.og",
+  "fashion-am": "extra reel via Business Suite (Chrome) to @fashionaunt.og",
+  "casa-am": "extra reel via Business Suite (Chrome) to @casaaunt.og",
+  "drip-am": "skipped: no fresh Drip story with a usable photo (only the Gemini glasses verdict, a repeat of Dec. 10's lead topic)"
  }
 }
