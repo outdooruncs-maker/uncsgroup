@@ -101,6 +101,15 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
        drops in the center. In the editor, after Apply on the link popup, drag the sticker's "resize" handle toward the
        center so the sticker is about 60% of its default width, keep it centered in the band, then zoom on the preview:
        it must sit on the dark fade below the photo's subject, not on the subject, headline or stats.
+       HOW TO SHRINK IT (worked on all nine, Dec. 11, 2026): a screen drag on the handle does nothing. Run this JS (pointer
+       events on the handle), wait ~1 s, zoom on the preview; the FIRST run only selects the sticker, so run it a SECOND time,
+       which shrinks it to ~60%. Never a third time. `const h=document.querySelector('[aria-label="resize"]');const r=h.getBoundingClientRect();
+       let x=r.x+r.width/2,y=r.y+r.height/2;const o=(x,y,u)=>({bubbles:true,cancelable:true,clientX:x,clientY:y,pointerId:1,pointerType:'mouse',
+       isPrimary:true,button:0,buttons:u?0:1,view:window});h.dispatchEvent(new PointerEvent('pointerdown',o(x,y)));h.dispatchEvent(new MouseEvent('mousedown',o(x,y)));
+       for(let i=1;i<=12;i++){for(const t of [h,document,window]){t.dispatchEvent(new PointerEvent('pointermove',o(x-i*3,y+i)));t.dispatchEvent(new MouseEvent('mousemove',o(x-i*3,y+i)));}
+       await new Promise(r=>setTimeout(r,30));}for(const t of [h,document,window]){t.dispatchEvent(new PointerEvent('pointerup',o(x-36,y+12,1)));t.dispatchEvent(new MouseEvent('mouseup',o(x-36,y+12,1)));}`
+       NO REPEATS (owner, Dec. 11): when a Story is replaced, delete the old one on instagram.com (switch account, open
+       /stories/<handle>/, pick the old one by age and look, pause-free: open "..." at once > Delete > Delete).
      - published.json: `"<paper>": "reel + story via Business Suite (Chrome) to @<handle>"` (or say what was left out).
   3. Facebook, the Uncs Group Page: all 9 papers, only after every Instagram post is done. **New format from
      Dec. 11, 2026** (owner's call, Dec. 10, after comparing with SFGATE's Page):
