@@ -201,7 +201,7 @@ def build_story_image(post, story):
     col_w = (SW - 2 * PAD - 2 * col_gap) / 3
     lf = m.serif(28, 450)
     nsize = 96
-    while any(m.barlow(nsize).getlength(v) > col_w for v, _ in post["stats"]):
+    while any(m.barlow(nsize).getlength(v) > col_w - 28 for v, _ in post["stats"]):
         nsize -= 2
     nf = m.barlow(nsize)
     nlab = max(len(m.wrap(lab, lf, col_w - 20)[:3]) for _, lab in post["stats"])
