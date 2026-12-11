@@ -97,7 +97,7 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
        STICKER PLACEMENT (owner's rules, Dec. 11, 2026: the sticker must never cover the photo's subject, as it hid the
        shoes on Drip; keep the morning's full-photo look, since a small photo panel "doesn't look as good"; make the sticker
        smaller): the story jpg from tools/make_reels.py (build_story_image) runs the photo edge to edge over the top half,
-       fading into the dark by y ~930, and leaves the band y 880-1040 of 1920 free for the sticker, which Business Suite
+       fading into the dark by y ~930, and leaves the band y 880-1040 of 1920 free for the sticker; the stats end 110 px above the bottom (STORY_BOTTOM; owner, Dec. 11: no blank strip at the bottom, since on the phone the reply bar sits below the Story), which Business Suite
        drops in the center. In the editor, after Apply on the link popup, drag the sticker's "resize" handle toward the
        center so the sticker is about 60% of its default width, keep it centered in the band, then zoom on the preview:
        it must sit on the dark fade below the photo's subject, not on the subject, headline or stats.

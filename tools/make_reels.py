@@ -167,7 +167,10 @@ STICKER_BAND = (880, 1040)
 PHOTO_H, FADE_FROM = 930, 700  # photo fully visible down to FADE_FROM, gone by PHOTO_H
 # Instagram draws its header (account name, pause, menu) over the top ~220 px and the reply bar over the bottom
 # ~240 px of a Story (seen on instagram.com, Dec. 11, 2026), so the logo starts and the stats end inside those lines.
-SAFE_TOP, SAFE_BOTTOM = 230, 250
+SAFE_TOP = 230  # (the Reel keeps its own SAFE_BOTTOM above)
+# On the phone app the reply bar sits BELOW the Story, not over it, so a 250 px margin left a blank strip (owner, Dec. 11):
+# the stats end STORY_BOTTOM px above the bottom, and the headline and stats are a bit bigger to use the space.
+STORY_BOTTOM = 110
 
 
 def build_story_image(post, story):
@@ -217,14 +220,14 @@ def build_story_image(post, story):
     d = ImageDraw.Draw(txt)
     col_gap = 30
     col_w = (SW - 2 * PAD - 2 * col_gap) / 3
-    lf = m.serif(28, 450)
-    nsize = 104
+    lf = m.serif(30, 450)
+    nsize = 112
     while any(m.barlow(nsize).getlength(v) > col_w - 28 for v, _ in post["stats"]):
         nsize -= 2
     nf = m.barlow(nsize)
     nlab = max(len(m.wrap(lab, lf, col_w - 20)[:3]) for _, lab in post["stats"])
     panel_h = nsize + 24 + 18 + nlab * round(lf.size * 1.3) + 26
-    stats_top = SH - SAFE_BOTTOM - panel_h
+    stats_top = SH - STORY_BOTTOM - panel_h
     for i, (value, label) in enumerate(post["stats"]):
         x0 = PAD + i * (col_w + col_gap)
         d.rounded_rectangle([x0 - 14, stats_top, x0 + col_w + 4, stats_top + panel_h], radius=20, fill=card + (240,))
@@ -236,8 +239,8 @@ def build_story_image(post, story):
     head = post.get("headline") or story["headline"]
     avail_top, avail_bot = STICKER_BAND[1] + 30, stats_top - 40
     kicker = (post.get("kicker") or story.get("eyebrow") or story.get("kicker") or "").upper()
-    kf = m.barlow(38, "Bold")
-    for size in range(96, 48, -2):
+    kf = m.barlow(40, "Bold")
+    for size in range(104, 48, -2):
         hf = m.barlow(size)
         lines = m.wrap(head, hf, SW - 2 * PAD)
         lh = round(hf.size * 1.04)
