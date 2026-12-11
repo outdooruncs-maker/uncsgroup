@@ -54,7 +54,7 @@ nine papers and eleven posts:
 
 ## Automatic morning run (owner's call, Dec. 8, 2026; starts Dec. 9)
 The owner asked for the daily posts to go up every morning with no prompt and no "go" from him. A
-scheduled task runs this file's steps on its own at 6:40 a.m. Pacific. For that run:
+scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved from 6:40 on Dec. 10, 2026; the papers' morning updates now finish by about 4:45 a.m.; the check runs at 5:47, 6:47 and 7:47). For that run:
 - **No go needed.** Skip step 7 (show picks, wait for go). Rule "Nothing is published without the user's
   go" does not apply to the scheduled run; it still applies to any run the owner starts by hand.
 - **Where each post goes, in this order (owner's call, Dec. 8, 2026: all Instagram first, then Facebook):**
