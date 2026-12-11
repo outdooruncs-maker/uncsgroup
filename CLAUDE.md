@@ -72,11 +72,18 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
      Dec. 11), in place of the still card post. After make_posts.py, run `python3 tools/make_reels.py` (about 45 s per
      paper). It writes, in the gitignored out/reels/, `<DATE>-<paper>-reel.mp4` (10 s, 1080x1350) and
      `<DATE>-<paper>-story.jpg` (1080x1920). Look at a frame of each Reel and at each Story image before posting.
-     - Reel: open `composer/?asset_id=<Instagram id>&business_id=3120713961605285` (see "Own accounts"), apply the
-       file-input patch, then **Add video** > Upload from desktop, `find` claude-file-input, and `file_upload` the mp4.
-       The composer says "Video posts on Instagram will be shared as reels". The video must be 4:5: a 9:16 video
-       shows "Wrong aspect ratio" and Publish stays disabled (tested Dec. 10). The /reels_composer/ URL fails
-       ("Your Request Couldn't be Processed"), so don't use it. Caption = the same full_caption as the card. Don't
+     - Reel (WORKING METHOD since Dec. 11, 2026; the post composer's Add video no longer attaches videos since each .og
+       account got its own Facebook Page): use the REEL composer opened with the paper's **Facebook Page id**, not the
+       Instagram id: `latest/reels_composer/?asset_id=<Page id>&business_id=3120713961605285`. Page ids: sports
+       1501775046355230, outdoor 1537455382780486; for any other paper, open the post composer
+       `composer/?asset_id=<Instagram id>&business_id=3120713961605285`, wait ~6 s, and read it with JS:
+       `document.documentElement.innerHTML.match(/"page_ids":\["(\d+)"\]/)[1]` (then add it to this list). The reels
+       composer with an Instagram id fails ("Your Request Couldn't be Processed"). In the Reel composer: apply the
+       file-input patch, open "Post to" (it reads "<Paper> and <handle>"), untick the Page row so it reads the handle only,
+       Escape, click **Add Video** (no menu), `find` claude-file-input, `file_upload` the mp4. The preview switches to
+       "Instagram reel preview" and the bar reaches 100% in ~10 s; "Checking for copyrighted content" runs; then
+       **Next** enables (Create > Edit > Share steps; tested to Next on Dec. 11, not yet published, so note the
+       Share-step refs when you first publish). The video must be 4:5 (a 9:16 video showed "Wrong aspect ratio" on Dec. 10). Caption = the same full_caption as the card. Don't
        touch the Boost switch. If the Reel won't upload or publish, post the still card the old way and say so in the report.
      - Story: open `latest/story_composer/?asset_id=<Instagram id>&business_id=3120713961605285`, apply the patch, then
        Add photo/video, `file_upload` the story jpg, Edit > More stickers > Link. Link = the story's "url" in
@@ -209,6 +216,10 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
+2026-12-11 (6:45 a.m., hand session): **Reel fix found** (see "Automatic morning run" item 2, Reel): the Reel
+composer opened with the paper's Facebook Page id, Page unticked in "Post to", Add Video, file_upload: the 4:5 mp4 attached,
+reached 100%, Instagram reel preview, Next enabled (sportsunc.og, cancelled, nothing posted). The extra-posts task falls back to
+the still card if a Reel still fails.
 2026-12-11 (morning run, 5:04 a.m.): two Chromes were connected and none selected, so the run waited for the owner's Connect
 (switch_browser, picked "DT_OMNIBOOK") at about 5:20. Carousel on @uncs_group (10 slides) at 5:13 a.m. **Reels failed on every
 own account:** in `composer/?asset_id=<Instagram id>`, Add video > Upload from desktop takes the mp4 (Facebook's input handler
