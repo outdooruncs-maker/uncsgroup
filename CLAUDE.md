@@ -221,6 +221,17 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
+2026-12-11 (11:20 a.m. extras run): **Reels PUBLISH now** (first real ones: outdoorunc.og 11:32 a.m., sportsunc.og, fununc.og).
+Exact steps: `latest/reels_composer/?asset_id=<Facebook Page id>&business_id=3120713961605285`, wait ~6 s, file-input patch, click the
+"Post to" combobox (find "Post to combobox"; its y moves: ~297 with the "All videos ... are now reels" banner, ~197 without), untick
+the first row (the Page; the row sits ~82 px below the combobox), Escape, check the combobox label reads "Post to <handle>", click
+"Add Video" by ref, `find` claude-file-input, `file_upload` the mp4 (100% in ~8 s, "Instagram reel preview"), click the caption textbox
+by ref, ClipboardEvent paste, Next (bottom right) goes straight to the Share step ("Share now" is preselected; Who-can-see radios are
+disabled, leave them), click the "Share" button by ref, "Reel processing" dialog > Done. It shows in Content > Posts & reels within a
+minute as type "Reel". Facebook Page ids (from the post composer's page_ids): sports 1501775046355230, outdoor 1537455382780486,
+fun 1474560679078307, news 1505773432619242, game 1489923114205895, finance 1520607797802345, fashion 1400196829854688,
+casa 1498420503353005 (drip not looked up yet). Two Chromes were again connected with none selected; switch_browser got
+"DT_OMNIBOOK" right away.
 2026-12-11 (6:45 a.m., hand session): **Reel fix found** (see "Automatic morning run" item 2, Reel): the Reel
 composer opened with the paper's Facebook Page id, Page unticked in "Post to", Add Video, file_upload: the 4:5 mp4 attached,
 reached 100%, Instagram reel preview, Next enabled (sportsunc.og, cancelled, nothing posted). The extra-posts task falls back to
