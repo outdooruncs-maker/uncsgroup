@@ -5,7 +5,8 @@ Timeline: photo with a slow zoom the whole time; paper logo and credit from the 
 0.6 s; the three stats appear one by one from 3.5 s; an end card (logo, "Full story: link in bio", handle) from 7.5 s.
 Instagram adds music in the app, so the file has no audio.
 
-    python3 tools/make_reels.py [OUTDIR] [--stills] [papers...]   (default OUTDIR: out/reels, gitignored; also writes <DATE>-<paper>-story.jpg)
+    python3 tools/make_reels.py [OUTDIR] [--stills] [papers...]   (default OUTDIR: out/reels, gitignored; also writes <DATE>-<paper>-story.jpg,
+    with an empty center band where the Story's "Read the story" link sticker goes)
 """
 import subprocess
 import sys
@@ -147,6 +148,95 @@ def build(post, story):
                 stats=[to_np(s) for s in stat_ls], end=to_np(end))
 
 
+# Story image (1080x1920), owner's call Dec. 11, 2026: the "Read the story" link sticker lands in the CENTER of a
+# Story, so it must never cover the photo. Layout: logo on top, the whole photo (never cropped tight) in the top
+# panel, an EMPTY band around the center (y 880-1040) where the sticker sits, then kicker, headline and stats.
+SW, SH = 1080, 1920
+STICKER_BAND = (880, 1040)
+
+
+def build_story_image(post, story):
+    p = m.PAPERS[post["paper"]]
+    accent, card, meta = (m.hex_rgb(p[k]) for k in ("accent", "card", "meta"))
+    photo = ImageOps.exif_transpose(Image.open(story["_photo"])).convert("RGB")
+
+    # background: the same photo, blurred and darkened
+    bg = ImageOps.fit(photo, (SW, SH), Image.LANCZOS).filter(ImageFilter.GaussianBlur(40))
+    bg = Image.blend(bg, Image.new("RGB", (SW, SH), (8, 10, 14)), 0.62).convert("RGBA")
+    d = ImageDraw.Draw(bg)
+
+    # logo chip
+    xtop, xh = p.get("xband", (0.0, 0.58))
+    logo = m.render_logo(post["paper"], round(34 / xh))
+    chip = [PAD - 22, 96, PAD + logo.width + 22, 96 + logo.height + 36]
+    d.rounded_rectangle(chip, radius=22, fill=card + (240,))
+    bg.paste(logo, (PAD, 114), logo)
+
+    # photo panel: the whole photo, fitted inside the box (contain), rounded corners
+    top, bottom = chip[3] + 36, STICKER_BAND[0] - 52
+    box_w, box_h = SW - 2 * PAD, bottom - top
+    ph = photo.copy()
+    ph.thumbnail((box_w, box_h), Image.LANCZOS)
+    if ph.width < box_w * 0.8 and ph.height < box_h * 0.8:  # small source: scale up to fill the box
+        k = min(box_w / ph.width, box_h / ph.height)
+        ph = photo.resize((round(photo.width * k), round(photo.height * k)), Image.LANCZOS)
+    px, py = (SW - ph.width) // 2, top + (box_h - ph.height) // 2
+    mask = Image.new("L", ph.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, ph.width - 1, ph.height - 1], radius=28, fill=255)
+    shadow = Image.new("RGBA", (SW, SH), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle([px, py + 10, px + ph.width, py + ph.height + 10], radius=28, fill=(0, 0, 0, 150))
+    bg = Image.alpha_composite(bg, shadow.filter(ImageFilter.GaussianBlur(18)))
+    bg.paste(ph, (px, py), mask)
+    d = ImageDraw.Draw(bg)
+    credit = story["image"]["credit"]
+    cf = m.serif(24, 500)
+    while cf.getlength(credit) > SW - 2 * PAD and cf.size > 15:
+        cf = m.serif(cf.size - 1, 500)
+    d.text((SW - PAD, py + ph.height + 14), credit, font=cf, fill=(255, 255, 255, 210), anchor="ra")
+
+    # (STICKER_BAND is left empty on purpose)
+
+    # stats panel at the bottom
+    col_gap = 30
+    col_w = (SW - 2 * PAD - 2 * col_gap) / 3
+    lf = m.serif(28, 450)
+    nsize = 96
+    while any(m.barlow(nsize).getlength(v) > col_w for v, _ in post["stats"]):
+        nsize -= 2
+    nf = m.barlow(nsize)
+    nlab = max(len(m.wrap(lab, lf, col_w - 20)[:3]) for _, lab in post["stats"])
+    panel_h = nsize + 24 + 18 + nlab * round(lf.size * 1.3) + 26
+    stats_top = SH - 96 - panel_h
+    for i, (value, label) in enumerate(post["stats"]):
+        x0 = PAD + i * (col_w + col_gap)
+        d.rounded_rectangle([x0 - 14, stats_top, x0 + col_w + 4, stats_top + panel_h], radius=20, fill=card + (240,))
+        d.text((x0 + 8, stats_top + 24), value, font=nf, fill=accent + (255,), anchor="la")
+        for j, line in enumerate(m.wrap(label, lf, col_w - 20)[:3]):
+            d.text((x0 + 8, stats_top + 24 + nsize + 18 + j * round(lf.size * 1.3)), line, font=lf, fill=meta + (255,), anchor="la")
+
+    # kicker + headline between the sticker band and the stats
+    head = post.get("headline") or story["headline"]
+    avail_top, avail_bot = STICKER_BAND[1] + 40, stats_top - 40
+    kicker = (post.get("kicker") or story.get("eyebrow") or story.get("kicker") or "").upper()
+    kf = m.barlow(36, "Bold")
+    for size in range(88, 48, -2):
+        hf = m.barlow(size)
+        lines = m.wrap(head, hf, SW - 2 * PAD)
+        lh = round(hf.size * 1.04)
+        if len(lines) <= 4 and 70 + lh * len(lines) <= avail_bot - avail_top:
+            break
+    block = 70 + lh * len(lines)
+    ky = avail_top + max(0, (avail_bot - avail_top - block) // 2)
+    d.rectangle([PAD, ky, PAD + 70, ky + 8], fill=accent + (255,))
+    x = PAD
+    for ch in kicker:
+        d.text((x, ky + 52), ch, font=kf, fill=(255, 255, 255, 255), anchor="ls")
+        x += kf.getlength(ch) + 3
+    for j, line in enumerate(lines):
+        d.text((PAD, ky + 70 + j * lh), line, font=hf, fill=(255, 255, 255, 255), anchor="la")
+    return bg.convert("RGB")
+
+
 def over(frame, layer, k=1.0, dy=0):
     rgb, a = layer
     if k <= 0:
@@ -195,13 +285,10 @@ def main():
         story_data = m.load_story(post)
         name = m.post_key(post)
         if not stills:
-            # Story image (1080x1920): the full frame just before the end card.
-            RH = 1920
-            Ls = build(post, story_data)
+            # Story image (1080x1920): photo on top, empty center band for the link sticker (build_story_image).
             story = outdir / f"{m.DATE}-{name}-story.jpg"
-            cv2.imwrite(str(story), frame_at(Ls, int(7.2 * FPS)), [cv2.IMWRITE_JPEG_QUALITY, 90])
+            build_story_image(post, story_data).save(story, quality=90)
             print("wrote", story)
-            del Ls
         RH = REEL_H
         L = build(post, story_data)
         if stills:
