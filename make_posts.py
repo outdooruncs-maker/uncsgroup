@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-10"
+DATE = "2026-12-11"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,183 +89,198 @@ DATE = "2026-12-10"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-death-valley-badwater-road-first-17-miles-reopen-dec-9",
-        "kicker": "Trail reports",
-        "headline": "Death Valley Reopens Badwater Road, and Lake Manly Is Back",
+        "story": "s-central-coast-high-surf-18-feet-sneaker-waves-through-dec-12",
+        "kicker": "Surf alert",
         "stats": [
-            ("17 mi", "Of Badwater Road open again"),
-            ("1.73 in.", "Storm rain at Furnace Creek"),
-            ("~80%", "Of a normal year's rain"),
+            ("18 ft", "Breakers, locally, on the Central Coast"),
+            ("15-20 ft", "Breaking waves, Point Reyes to Big Sur"),
+            ("9 p.m. Sat.", "When the advisory ends"),
         ],
+        "fb_hook": "Waves up to 18 feet are hitting the Central Coast through Saturday. Watch from the bluffs, not the sand.",
         "caption": (
-            "Move the desert trip up. Death Valley reopened the first 17 miles of Badwater Road on Wednesday, Dec. 9, "
-            "so you can drive to Badwater Basin again, where the Dec. 1-2 storm brought back Lake Manly, the shallow "
-            "lake that only shows up after big rain.\n\n"
-            "It's only a few inches deep, so no boats, and don't drag paddleboards across the salt flats. Artists "
-            "Drive, Dantes View, Ubehebe and most dirt roads are still closed. Check the park's road table the "
-            "morning you go, and bring a warm layer for sunrise.\n\n"
+            "Keep the beach walk on the bluffs this weekend. The National Weather Service has a High Surf Advisory "
+            "for San Luis Obispo and Santa Barbara County beaches until 9 p.m. Saturday, Dec. 12: breakers of 10 to "
+            "16 feet, locally 18, with dangerous rip currents.\n\n"
+            "Up north, from San Francisco and Point Reyes down to Big Sur, waves of 15 to 20 feet and sneaker waves "
+            "that run far up the sand without warning. Stay off rocks and jetties, and never turn your back on the "
+            "ocean.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#deathvalley #lakemanly #badwater #nationalparks #outdoorunc"
+            "#highsurf #centralcoast #bigsur #californiacoast #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-brightline-mears-connect-disney-world-hotel-shuttle-17-dollars",
-        "kicker": "Trips",
-        "headline": "Brightline to Disney World: A $17 Mears Shuttle Now Runs From the Train to Three Hotels",
+        "story": "s-kalia-theatre-wai-tapu-luau-waikiki-opens-dec-26",
+        "kicker": "Shows & events",
+        "headline": "A Lūʻau You Can Walk To: Waikīkī's Kālia Theatre Opens Dec. 26",
         "stats": [
-            ("$17", "Per person, each way"),
-            ("3", "Disney hotels served"),
-            ("36 hrs", "Book at least this far ahead"),
+            ("Dec. 26", "Opening night"),
+            ("$130–$280", "Per seat"),
+            ("680", "Seats, open-air on Kalākaua"),
         ],
+        "fb_hook": "Waikīkī is getting a lūʻau you can walk to, and it opens the day after Christmas.",
         "caption": (
-            "Riding Brightline to Disney World? You can now add a $17-per-person, each-way Mears Connect shuttle "
-            "when you book the train, to Pop Century, Art of Animation and Port Orleans Riverside.\n\n"
-            "Walk from the train in Terminal C to the Mears counter on Level 1, and the shuttle leaves when the "
-            "train gets in. A family of four pays $68 each way, before train fare. Book at least 36 hours ahead, "
-            "because it won't be offered later than that.\n\n"
+            "A lūʻau right on Kalākaua Avenue. Kālia Theatre, a new 680-seat open-air venue at 2055 Kalākaua Ave., "
+            "opens Saturday, Dec. 26 as the nightly home of Tihati Productions' Wai Tapu Lūʻau. Tickets run $130 to "
+            "$280, and doors open at 5:15 p.m.\n\n"
+            "Lei making and tatau first, the imu unveiled at sunset, then 30 performers telling the story of water's "
+            "journey across Polynesia. Pick your seat by how much dinner you want, and if you're staying in "
+            "Waikīkī, walk over: the theater asks guests to come on foot, by taxi or by rideshare.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#brightline #disneyworld #waltdisneyworld #disneytips #fununc"
+            "#waikiki #luau #honolulu #hawaiitravel #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-f1-v8-return-2030-confirmed-fia-wmsc-2027-start-times",
-        "kicker": "Formula 1",
+        "story": "s-iowa-state-beats-iowa-73-61-cy-hawk-bond-15-steals",
+        "kicker": "College basketball",
         "stats": [
-            ("2.1L", "Turbocharged V8 on sustainable fuel"),
-            ("100 kW", "Electric power, plus 100 kW Overtake Mode"),
-            ("2030", "First season with the new engines"),
+            ("73-61", "Final at Carver-Hawkeye Arena"),
+            ("15", "Iowa State steals"),
+            ("22", "Points off Iowa's 17 turnovers"),
         ],
+        "fb_hook": "Iowa State went into Iowa City and took the Cy-Hawk game with 15 steals.",
         "caption": (
-            "The V8 is back. The FIA World Motor Sport Council approved Formula 1's 2030 engine framework on "
-            "Thursday in Shanghai: a 2.1-liter turbocharged V8 on sustainable fuel, about 100 kW of electric power "
-            "and a 100 kW Overtake Mode.\n\n"
-            "The teams and all the engine makers had already signed off unanimously in November. The full engine "
-            "rules are due in June 2027. Before that, the 2027 season opens in Bahrain on March 12.\n\n"
+            "Road win in the rivalry. Iowa State beat Iowa 73-61 at Carver-Hawkeye Arena on Thursday night, and the "
+            "defense did it: 15 steals and 22 points off 17 Hawkeye turnovers. Leon Bond III scored 15, 10 of them "
+            "after halftime.\n\n"
+            "Iowa led by three early in the second half before the Cyclones outscored them 21-8 over the next eight "
+            "minutes. Iowa State has won three straight and hosts North Carolina Central on Sunday.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#F1 #formula1 #V8 #FIA #sportsunc"
+            "#cyclones #cyhawk #iowastate #collegebasketball #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-ai-attacks-17-states-unemployment-systems",
-        "kicker": "Cybersecurity",
+        "story": "s-russian-strikes-kill-12-ukraine-kyiv-bridge",
+        "kicker": "World",
         "stats": [
-            ("17+", "States hit since Dec. 4"),
-            ("7+", "States that took claim portals offline"),
-            ("9", "State sites offline Wednesday night, per AP"),
+            ("12+", "Killed across Ukraine"),
+            ("16", "Ballistic missiles in an hour, per Zelenskyy"),
+            ("5", "Ukrainian regions hit"),
         ],
+        "fb_hook": "Russian strikes killed at least 12 across Ukraine and hit a Kyiv bridge over the Dnipro.",
+        "fb_time": "20:00",
         "caption": (
-            "Attacks using AI tools have hit unemployment insurance systems in at least 17 states since Friday, "
-            "Dec. 4, and at least seven states took their claim portals offline, an official told the AP. The "
-            "Labor Department says a criminal investigation is underway.\n\n"
-            "States saw claims filed in the names of people who have died and unusual changes to claimants' email "
-            "and bank details. It's not yet known who is behind it. If you have a claim, check your state labor "
-            "department's website or phone line for notices.\n\n"
+            "Russian missile and drone strikes overnight and into Friday, Dec. 11, killed at least 12 people across "
+            "Ukraine, hit Kyiv's Southern Bridge over the Dnipro and struck power plants as temperatures fell below "
+            "freezing, Ukrainian officials said. Zelenskyy said Russia fired 16 ballistic missiles within an hour at "
+            "Kyiv and Dnipro.\n\n"
+            "Separately, a car explosion in central Kyiv killed four; officials haven't said what caused it. The "
+            "strikes came a day after Putin called taking all of the Donetsk region \"inevitable\" as U.S.-brokered "
+            "talks go on.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#cybersecurity #unemployment #AI #hacking #newsunc"
+            "#ukraine #kyiv #russia #worldnews #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-kotor-remake-leaks-microsoft-store-game-pass-game-awards-tonight",
+        "story": "s-the-duskbloods-march-18-2027-limited-edition-switch-2-amiibo",
         "kicker": "Video games",
+        "headline": "The Duskbloods Lands March 18 With Its Own $519.99 Switch 2",
         "stats": [
-            ("2021", "When the KOTOR Remake was first announced"),
-            ("Game Pass", "Named in the leaked trailer"),
-            ("4:30 p.m.", "The Game Awards tonight, PT"),
+            ("Mar. 18", "2027 launch, Switch 2 only"),
+            ("$519.99", "Limited-edition Switch 2"),
+            ("$189.99", "Collector's Edition"),
         ],
+        "fb_hook": "FromSoftware's next game gets its own blood-red Switch 2, and it costs $519.99.",
+        "fb_time": "18:00",
         "caption": (
-            "The Jedi are stirring. A Microsoft Store page for Star Wars: Knights of the Old Republic Remake went "
-            "up early Thursday with a trailer naming Xbox Series X|S, PC, cloud and Xbox Game Pass, then got "
-            "pulled. Saber Interactive is now the developer.\n\n"
-            "Sony announced it in 2021 as a timed PS5 exclusive, so this is a big switch, though a PS5 version "
-            "isn't ruled out. It looks set for its official return at The Game Awards tonight at 4:30 p.m. PT. "
-            "Until then, treat it as a leak.\n\n"
+            "Mark it in blood red. FromSoftware's Switch 2 exclusive The Duskbloods launches Thursday, March 18, "
+            "2027, Nintendo revealed at The Game Awards, with a $519.99 limited-edition Switch 2 (blood-red Joy-Con "
+            "2, game not included), a $189.99 Collector's Edition and a Pteromus amiibo. Pre-orders are open.\n\n"
+            "The catches: the game is $69.99, the physical copy is a Game Key Card, not the full game on a cartridge, "
+            "and you need Nintendo Switch Online to play. It's a PvPvE game, so grab your squad.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#kotor #starwars #thegameawards #gamepass #gameunc"
+            "#theduskbloods #fromsoftware #nintendoswitch2 #thegameawards #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-november-cpi-down-0-1-percent-gasoline",
-        "kicker": "Inflation",
+        "story": "s-costco-first-quarter-fiscal-2027-results",
+        "kicker": "Earnings",
         "stats": [
-            ("−0.1%", "CPI in November, seasonally adjusted"),
-            ("3.7%", "Higher than a year earlier"),
-            ("−8.6%", "Gasoline in the month"),
+            ("$74.36B", "Net sales in 12 weeks"),
+            ("+12.7%", "From a year earlier"),
+            ("$5.66", "Earnings per share"),
         ],
+        "fb_hook": "Costco sold $74 billion of stuff in 12 weeks, up 12.7% from a year ago.",
         "caption": (
-            "Consumer prices fell 0.1% in November, the Bureau of Labor Statistics said Thursday, as gasoline "
-            "dropped 8.6% in the month. Prices are still 3.7% higher than a year ago, and core prices, without "
-            "food and energy, rose 0.2%.\n\n"
-            "Groceries went the other way, up 0.6%. One cheap month at the pump isn't the end of inflation: at "
-            "3.7%, $10,000 in savings has to earn about $370 a year just to keep up. News, not financial advice.\n\n"
+            "Costco's net sales rose 12.7% to $74.36 billion in the 12 weeks ended Nov. 22, and net income climbed "
+            "to $2.51 billion, or $5.66 a share, from $2.00 billion. Without gas prices and currency moves, U.S. "
+            "comparable sales still rose 8.3%.\n\n"
+            "Part of the profit won't repeat: tax benefits and tariff refunds. Without them, earnings were about "
+            "$4.93 a share, up roughly 14%, by Finance Unc's math. One strong quarter says little about where a "
+            "stock goes next. News, not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#inflation #CPI #economy #gasprices #financeunc"
+            "#costco #earnings #stocks #retail #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-google-intelligent-eyewear-on-sale-dec-10",
-        "kicker": "Drop alert",
-        "headline": "Google's Gemini Glasses Are on Sale Today: From $395 at Warby Parker, $449 at Gentle Monster",
+        "story": "b-jordan-retro-stock-cut-fall-2027",
+        "kicker": "The chatter",
+        "headline": "Rumor: Jordan Brand Cuts Stock on Some Air Jordan Retros Starting Fall 2027",
         "stats": [
-            ("$395", "Warby Parker frames, starting price"),
-            ("$449", "Gentle Monster frames, starting price"),
-            ("41 g", "About what they weigh, per Google"),
+            ("Fall '27", "When the cuts would start"),
+            ("5", "OG retros already linked to Fall 2027"),
+            ("Oct. 1", "When Nike's CEO said fewer retros are coming"),
         ],
+        "fb_hook": "Jordan Brand is rumored to make some retro Jordans harder to get, starting Fall 2027.",
         "caption": (
-            "It's launch day. Google's Gemini glasses, designed by Warby Parker and Gentle Monster and built by "
-            "Samsung, go on sale today, Thu, Dec. 10: from $395 at Warby Parker and from $449 at Gentle Monster.\n\n"
-            "Check your phone before you cop: they need a Pixel 7 or newer, a recent Galaxy, or an iPhone 13 Pro "
-            "or newer. 12MP camera, up to nine hours of battery, no screen in the lens. No full reviews yet, so no "
-            "verdict from us.\n\n"
+            "Rumor, not confirmed. Jordan Brand is said to start cutting stock on select Air Jordan retros in Fall "
+            "2027, per a Sneaker Bar Detroit report citing leakers. It fits what Nike CEO Elliott Hill said on the "
+            "Oct. 1 earnings call about fewer, smaller Jordan Retro releases.\n\n"
+            "OGs already linked to Fall 2027: the AJ6 \"Sport Blue,\" 9 \"Charcoal,\" 4 \"Fire Red,\" 10 \"Knicks\" and "
+            "5 \"Black Cat.\" Nike hasn't confirmed pair counts. Translation: fewer outlet-rack Jordans, more L's on "
+            "release day.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#smartglasses #warbyparker #gentlemonster #gemini #dripunc"
+            "#airjordan #jordanretro #sneakernews #sneakerhead #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-christmasparty-tiktok-canada-australia-party-look-50-148",
-        "edition": "2026-12-09.json",
-        "kicker": "Trend Pulse",
-        "headline": "#ChristmasParty Is Climbing TikTok: The Party Look at Three Prices, $49.99 to $148",
+        "story": "s-lyst-year-in-fashion-2026-aqua-jelly-toes-ai-shoppers",
+        "kicker": "Trends",
+        "headline": "Lyst's 2026 in Fashion: Aqua, Jelly and Toes Won, and Sneakers Lost 28%",
         "stats": [
-            ("5.7M", "Views for #christmasoutfit in Mexico"),
-            ("No. 1", "#christmasparty in Australia"),
-            ("$49.99", "Red velvet blazer, down from $129"),
+            ("−28%", "Sneaker demand on Lyst"),
+            ("+11%", "Boots, footwear's biggest gain"),
+            ("4x", "Shoppers arriving from AI chatbots"),
         ],
+        "fb_hook": "Sneakers lost 28% on Lyst this year. Here's what shoppers bought instead.",
+        "fb_time": "14:00",
         "caption": (
-            "Party season has a hashtag, darling. #christmasparty is No. 2 on TikTok's Apparel and Accessories list "
-            "in Canada and No. 1 in Australia, and #christmasoutfit has 5.7M views in Mexico. It's a rise abroad, "
-            "not a U.S. breakout yet.\n\n"
-            "The look at three prices, seen Dec. 9: Steve Madden's red velvet blazer at $49.99, a black satin midi "
-            "at $58, a champagne sequin maxi at $148. Buy the blazer, not the costume: over a white tee it works "
-            "through February.\n\n"
+            "The year in one sentence, darling: aqua, jelly and toes. Lyst's 2026 Year in Fashion, built on 160 "
+            "million shoppers, crowned no single It-item, but for the first time proper shoes beat sneakers: sneaker "
+            "demand fell 28% while loafers, ballet flats and lace-ups gained and boots rose 11%.\n\n"
+            "Archival It-bags were up 93%, and shoppers arriving from AI chatbots grew fourfold. Aunt's take: buy "
+            "proper shoes on sale, not another pair of sneakers, and try aqua in one small thing before a whole coat.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#christmasparty #partyoutfit #holidayoutfit #velvetblazer #fashionaunt"
+            "#lyst #fashiontrends #balletflats #yearinreview #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "dolly-parton-heart-home-collection-dollar-general-quilts-throws-kitchen",
-        "kicker": "New collection",
-        "headline": "Dolly Parton's Heart & Home Collection at Dollar General Adds Quilts, Throws and Kitchen Pieces From $1",
+        "story": "nutribullet-blender-recall-31-5-million-600-900-series",
+        "kicker": "Recall",
+        "headline": "31.5 Million Nutribullet Blenders Recalled: Check the Cup Rim on Your 600 or 900",
         "stats": [
-            ("$12", "The plush guitar throw"),
-            ("$1–$15", "New kitchen pieces"),
-            ("60%+", "Of the housewares $5 or less"),
+            ("31.5M", "Blenders recalled in the U.S."),
+            ("330+", "Reported cuts or burns"),
+            ("2012–2026", "Years they were sold"),
         ],
+        "fb_hook": "31.5 million Nutribullet blenders are recalled. Here's how to check yours.",
+        "fb_time": "12:00",
         "caption": (
-            "Dolly's coming home for the holidays. Dollar General is expanding Dolly's Heart & Home Collection "
-            "with quilts, throws, pillows and comforter sets from $12 to $35, plus kitchen pieces from $1 to $15.\n\n"
-            "The look is Nashville granny chic: guitars, butterflies and patchwork in pink and blue. To keep it "
-            "grown-up, ground the pink with blue and warm wood, one print per surface, and add one solid. A $12 "
-            "throw plus potholders makes an easy gift for the Dolly fan on your list.\n\n"
+            "Check your smoothie corner. About 31.5 million Nutribullet 600 and 900 series personal blenders are "
+            "recalled, the CPSC said Dec. 10: with a damaged cup rim they can over-pressurize and separate, and more "
+            "than 330 people reported cuts or burns.\n\n"
+            "Look for \"600W\" or \"900W\" under the base, then check the rim of every cup for dents or notches. If "
+            "one is damaged, stop using it, photograph the rim and register for a free replacement cup. Don't toss "
+            "the cup until your photo is approved.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#dollyparton #dollargeneral #grannychic #homedecor #casaaunt"
+            "#recall #nutribullet #kitchensafety #homesafety #casaaunt"
         ),
     },
 ]
