@@ -175,11 +175,20 @@ def frame_at(L, i):
 
 
 def main():
+    if "--posts" in sys.argv[1:2]:
+        sys.argv.insert(1, "--")
     outdir = Path(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else Path(__file__).resolve().parent.parent / "out" / "reels")
     outdir.mkdir(parents=True, exist_ok=True)
     stills = "--stills" in sys.argv
+    posts = m.POSTS
+    if "--posts" in sys.argv:  # a slot's extra posts (see make_posts.main_extras)
+        import json
+        f = sys.argv[sys.argv.index("--posts") + 1]
+        data = json.loads(Path(f).read_text(encoding="utf-8"))
+        m.DATE, posts = data["date"], data["posts"]
+        sys.argv.remove(f)
     only = [a for a in sys.argv[2:] if not a.startswith("--")]
-    for post in m.POSTS:
+    for post in posts:
         if only and post["paper"] not in only:
             continue
         global RH

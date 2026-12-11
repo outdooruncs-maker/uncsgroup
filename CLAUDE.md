@@ -124,6 +124,24 @@ scheduled task runs this file's steps on its own at 6:40 a.m. Pacific. For that 
 - Finish with step 9 (published.json, commit, push), then send the owner a short report: what went up
   where, anything skipped and why.
 
+## Extra Reels through the day (owner's call, Dec. 10, 2026; from Dec. 11)
+@uncs_group posts only each paper's lead (the morning carousel). Each paper's OWN Instagram (.og) posts **2 more
+of its stories a day as Reels**, from the scheduled task "Uncs Group: paper accounts' extra Reels" at about
+11:20 a.m. ("am") and 5:20 p.m. ("pm") Pacific, on the Omnibook.
+- Pick per paper: its best story from today or yesterday with a usable photo and credit, NOT that day's lead and
+  not posted in the last 7 days (check public/ig/posts.json, captions/, captions/extras/). Same stricter rules as
+  the morning run; Fashion Aunt may use its 2nd-hottest Trend Pulse trend. No fresh story with a photo: skip
+  that paper for the slot.
+- Write `captions/extras/<DATE>-<slot>.json` (format in make_posts.main_extras; key `<paper>-am`/`<paper>-pm`,
+  kicker, three stats, caption in the paper's usual Instagram style ending "Full story: link in bio."), then
+  `python -X utf8 make_posts.py --extras <file>` (cards + /ig/ link pages) and
+  `python3 tools/make_reels.py --posts <file>` (Reels in out/reels/). Check a frame of each Reel. Commit and push
+  BEFORE posting, so /ig/<paper>/ lists the story when someone taps the bio link.
+- Post each Reel to its paper's own account exactly like the morning Reels ("Automatic morning run" item 2,
+  Reel part; caption = make_posts.full_caption(post, story)). No Story, no carousel, no Facebook for extras.
+- Record in captions/published.json under the date: `"<paper>-am": "extra reel via Business Suite (Chrome) to
+  @<handle>"` (or `-pm`). Commit and push.
+
 ## Own accounts: the Facebook-login portfolio (works since Dec. 8, 2026, afternoon)
 Chrome is now logged in to Business Suite with Facebook. That login sees a DIFFERENT portfolio, also named
 "Uncs Group": business_id **3120713961605285**. Its composer posts as whichever account is selected, so

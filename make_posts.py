@@ -887,7 +887,7 @@ def main():
     CAPTIONS.mkdir(exist_ok=True)
     manifest = OUT / "posts.json"
     old = json.loads(manifest.read_text(encoding="utf-8")) if manifest.exists() else []
-    old = [p for p in old if p["date"] != DATE]
+    old = [p for p in old if p["date"] != DATE or p.get("extra")]  # keep the day's extra posts
 
     new, md, items = [], [f"# Instagram captions, {nice_date(DATE)}\n"], []
     for i, post in enumerate(POSTS):
@@ -1073,6 +1073,50 @@ def publish(go, carousel):
         time.sleep(3)
 
 
+# ------------------------------------------------------------ extra posts (from Dec. 11, 2026)
+# Owner's call, Dec. 10, 2026: @uncs_group posts each paper's lead once a day (the carousel), and each paper's
+# own Instagram posts 2 MORE of its stories through the day as Reels (about 11:20 a.m. and 5:20 p.m.). The
+# scheduled task "Uncs Group: paper accounts' extra Reels" writes captions/extras/<DATE>-<slot>.json:
+#   {"date": "YYYY-MM-DD", "slot": "am"|"pm", "posts": [ {post like POSTS, plus "key": "<paper>-am"|"<paper>-pm",
+#    and "caption"} ]}
+# and runs `python -X utf8 make_posts.py --extras <file>`: it renders each card (for the /ig/ link pages), adds
+# the posts to public/ig/posts.json (marked "extra") and rebuilds /ig/ and /ig/<paper>/, so "link in bio" finds
+# them. Then `python3 tools/make_reels.py --posts <file>` renders the Reels.
+def main_extras(path):
+    global DATE
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    DATE = data["date"]
+    manifest = OUT / "posts.json"
+    old = json.loads(manifest.read_text(encoding="utf-8")) if manifest.exists() else []
+    keys = {post_key(p) for p in data["posts"]}
+    old = [p for p in old if not (p["date"] == DATE and p.get("key") in keys)]
+    new, md = [], [f"# Extra posts, {nice_date(DATE)} ({data.get('slot', '')})\n"]
+    for i, post in enumerate(data["posts"]):
+        assert post.get("key"), "extra posts need a key, e.g. sports-am"
+        assert len(post["stats"]) == 3, f"{post['key']}: needs exactly three stats"
+        story = load_story(post)
+        name = f"{DATE}-{post_key(post)}.jpg"
+        render(post, story).save(OUT / name, "JPEG", quality=88, optimize=True, progressive=True)
+        p = PAPERS[post["paper"]]
+        head = post.get("headline") or story["headline"]
+        new.append({"date": DATE, "order": 100 + (50 if data.get("slot") == "pm" else 0) + i, "paper": post["paper"],
+                    "paper_name": p["name"], "accent": p["accent"], "story": post["story"], "headline": head,
+                    "url": story["_url"], "image": name, "key": post_key(post), "extra": True,
+                    "alt": f"{p['name']}: {head}. Photo: {story['image'].get('alt', '')}".strip(),
+                    "credit": story["image"]["credit"]})
+        md.append(f"## {p['name']} ({post_key(post)}): {head}\n\nStory: {story['_url']}\n\n"
+                  f"```\n{full_caption(post, story)}\n```\n")
+        print(f"  {name}  ->  {story['_url']}")
+    posts = sorted(new + old, key=lambda p: (p["date"], p["order"]), reverse=True)
+    manifest.write_text(json.dumps(posts, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (OUT / "index.html").write_text(build_page(posts), encoding="utf-8")
+    for key in sorted({p["paper"] for p in posts}):
+        (OUT / key).mkdir(exist_ok=True)
+        (OUT / key / "index.html").write_text(build_page([p for p in posts if p["paper"] == key], key), encoding="utf-8")
+    (CAPTIONS / "extras").mkdir(exist_ok=True)
+    (CAPTIONS / "extras" / f"{DATE}-{data.get('slot', 'x')}.md").write_text("\n".join(md), encoding="utf-8")
+
+
 if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -1080,8 +1124,11 @@ if __name__ == "__main__":
                     help="post today's images to Instagram instead of rendering (a dry run unless --go)")
     ap.add_argument("--go", action="store_true", help="with --publish: really post")
     ap.add_argument("--carousel", action="store_true", help="with --publish: one carousel post instead of six")
+    ap.add_argument("--extras", metavar="FILE", help="add a slot's extra posts (captions/extras/<date>-<slot>.json)")
     args = ap.parse_args()
-    if args.publish:
+    if args.extras:
+        main_extras(args.extras)
+    elif args.publish:
         publish(args.go, args.carousel)
     else:
         main()
