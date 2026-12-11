@@ -237,6 +237,11 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
+2026-12-11 (12:00-12:45 p.m., hand session): owner disliked the band Story look; Story image is back to the full-bleed photo,
+smaller link sticker (see STICKER PLACEMENT), all nine Stories reposted and the earlier ones deleted. The eight 11:20 extra Reels
+were deleted on instagram.com (profile > Reels tab > open > More options > Delete > Delete) and reposted in the safe-zone
+layout. Owner's rule: NO DUPLICATES. When replacing a post, delete the old one (old first for Reels/posts, so two copies are
+never up at once) and check the profile afterward. Business Suite file_upload only accepts files under /home/claude (not /tmp).
 2026-12-11 (11:20 a.m. extras run): **Reels PUBLISH now** (first real ones: outdoorunc.og 11:32 a.m., sportsunc.og, fununc.og).
 Exact steps: `latest/reels_composer/?asset_id=<Facebook Page id>&business_id=3120713961605285`, wait ~6 s, file-input patch, click the
 "Post to" combobox (find "Post to combobox"; its y moves: ~297 with the "All videos ... are now reels" banner, ~197 without), untick
