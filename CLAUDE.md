@@ -94,11 +94,13 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
        Add photo/video, `file_upload` the story jpg, Edit > More stickers > Link. Link = the story's "url" in
        public/ig/posts.json; sticker text "Read the story". Apply, then Share. If the link sticker isn't offered,
        skip the Story for that paper and say so.
-       STICKER PLACEMENT (owner's rule, Dec. 11, 2026: the sticker must never cover the photo; on Drip it hid the shoes):
-       the story jpg from tools/make_reels.py (build_story_image) keeps the photo in the top half and leaves an EMPTY
-       band across the middle (y 880-1040 of 1920) for the sticker, which Business Suite drops in the center. Before
-       Share, zoom on the editor preview: the sticker must sit in that empty band, not on the photo, headline or
-       stats. If it doesn't, drag it into the band (it's centered by default), check again, and note it in Status.
+       STICKER PLACEMENT (owner's rules, Dec. 11, 2026: the sticker must never cover the photo's subject, as it hid the
+       shoes on Drip; keep the morning's full-photo look, since a small photo panel "doesn't look as good"; make the sticker
+       smaller): the story jpg from tools/make_reels.py (build_story_image) runs the photo edge to edge over the top half,
+       fading into the dark by y ~930, and leaves the band y 880-1040 of 1920 free for the sticker, which Business Suite
+       drops in the center. In the editor, after Apply on the link popup, drag the sticker's "resize" handle toward the
+       center so the sticker is about 60% of its default width, keep it centered in the band, then zoom on the preview:
+       it must sit on the dark fade below the photo's subject, not on the subject, headline or stats.
      - published.json: `"<paper>": "reel + story via Business Suite (Chrome) to @<handle>"` (or say what was left out).
   3. Facebook, the Uncs Group Page: all 9 papers, only after every Instagram post is done. **New format from
      Dec. 11, 2026** (owner's call, Dec. 10, after comparing with SFGATE's Page):

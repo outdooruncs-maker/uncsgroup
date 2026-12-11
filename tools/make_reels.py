@@ -157,11 +157,14 @@ def build(post, story):
                 stats=[to_np(s) for s in stat_ls], end=to_np(end))
 
 
-# Story image (1080x1920), owner's call Dec. 11, 2026: the "Read the story" link sticker lands in the CENTER of a
-# Story, so it must never cover the photo. Layout: logo on top, the whole photo (never cropped tight) in the top
-# panel, an EMPTY band around the center (y 880-1040) where the sticker sits, then kicker, headline and stats.
+# Story image (1080x1920). Owner's calls, Dec. 11, 2026: (1) the "Read the story" link sticker lands in the CENTER of
+# a Story and must never cover the photo's subject (on Drip it hid the shoes); (2) keep the morning's full-bleed look
+# (a small photo panel in an empty frame "doesn't look as good"). Layout: the photo runs edge to edge over the top
+# half (cropped around `focus`) and fades into a blurred, darkened copy of itself; the sticker sits in STICKER_BAND,
+# on that fade, below the photo's subject; kicker, headline and stats below it. The sticker is shrunk in the editor.
 SW, SH = 1080, 1920
 STICKER_BAND = (880, 1040)
+PHOTO_H, FADE_FROM = 930, 700  # photo fully visible down to FADE_FROM, gone by PHOTO_H
 # Instagram draws its header (account name, pause, menu) over the top ~220 px and the reply bar over the bottom
 # ~240 px of a Story (seen on instagram.com, Dec. 11, 2026), so the logo starts and the stats end inside those lines.
 SAFE_TOP, SAFE_BOTTOM = 230, 250
@@ -171,48 +174,51 @@ def build_story_image(post, story):
     p = m.PAPERS[post["paper"]]
     accent, card, meta = (m.hex_rgb(p[k]) for k in ("accent", "card", "meta"))
     photo = ImageOps.exif_transpose(Image.open(story["_photo"])).convert("RGB")
+    focus = post.get("focus", (0.5, 0.5))
 
     # background: the same photo, blurred and darkened
-    bg = ImageOps.fit(photo, (SW, SH), Image.LANCZOS).filter(ImageFilter.GaussianBlur(40))
-    bg = Image.blend(bg, Image.new("RGB", (SW, SH), (8, 10, 14)), 0.62).convert("RGBA")
-    d = ImageDraw.Draw(bg)
+    bg = ImageOps.fit(photo, (SW, SH), Image.LANCZOS, centering=focus).filter(ImageFilter.GaussianBlur(40))
+    bg = Image.blend(bg, Image.new("RGB", (SW, SH), (8, 10, 14)), 0.6)
 
-    # logo chip
+    # the photo, edge to edge over the top, fading out by PHOTO_H
+    top = ImageOps.fit(photo, (SW, PHOTO_H), Image.LANCZOS, centering=focus)
+    ramp = np.ones(PHOTO_H, np.float32)
+    ramp[FADE_FROM:] = np.linspace(1, 0, PHOTO_H - FADE_FROM) ** 1.4
+    mask = Image.fromarray((np.repeat(ramp[:, None], SW, 1) * 255).astype(np.uint8), "L")
+    bg.paste(top, (0, 0), mask)
+    bg = bg.convert("RGBA")
+
+    # shade: light at the very top (Instagram's header, logo), dark from the band down (text)
+    g = np.zeros((SH, SW, 4), np.uint8)
+    y = np.arange(SH, dtype=np.float32)
+    a = np.clip(1 - y / 380, 0, 1) * 110 + np.clip((y - 640) / 420, 0, 1) ** 1.3 * 200
+    g[:, :, 3] = np.clip(a, 0, 255).astype(np.uint8)[:, None]
+    bg = Image.alpha_composite(bg, Image.fromarray(g, "RGBA"))
+
+    # logo chip + credit
+    over_l = Image.new("RGBA", (SW, SH), (0, 0, 0, 0))
+    d = ImageDraw.Draw(over_l)
     xtop, xh = p.get("xband", (0.0, 0.58))
     logo = m.render_logo(post["paper"], round(34 / xh))
     chip = [PAD - 22, SAFE_TOP, PAD + logo.width + 22, SAFE_TOP + logo.height + 36]
     d.rounded_rectangle(chip, radius=22, fill=card + (240,))
-    bg.paste(logo, (PAD, SAFE_TOP + 18), logo)
-
-    # photo panel: the whole photo, fitted inside the box (contain), rounded corners
-    top, bottom = chip[3] + 28, STICKER_BAND[0] - 52
-    box_w, box_h = SW - 2 * PAD, bottom - top
-    ph = photo.copy()
-    ph.thumbnail((box_w, box_h), Image.LANCZOS)
-    if ph.width < box_w * 0.8 and ph.height < box_h * 0.8:  # small source: scale up to fill the box
-        k = min(box_w / ph.width, box_h / ph.height)
-        ph = photo.resize((round(photo.width * k), round(photo.height * k)), Image.LANCZOS)
-    px, py = (SW - ph.width) // 2, top + (box_h - ph.height) // 2
-    mask = Image.new("L", ph.size, 0)
-    ImageDraw.Draw(mask).rounded_rectangle([0, 0, ph.width - 1, ph.height - 1], radius=28, fill=255)
-    shadow = Image.new("RGBA", (SW, SH), (0, 0, 0, 0))
-    ImageDraw.Draw(shadow).rounded_rectangle([px, py + 10, px + ph.width, py + ph.height + 10], radius=28, fill=(0, 0, 0, 150))
-    bg = Image.alpha_composite(bg, shadow.filter(ImageFilter.GaussianBlur(18)))
-    bg.paste(ph, (px, py), mask)
-    d = ImageDraw.Draw(bg)
+    over_l.paste(logo, (PAD, SAFE_TOP + 18), logo)
     credit = story["image"]["credit"]
     cf = m.serif(24, 500)
     while cf.getlength(credit) > SW - 2 * PAD and cf.size > 15:
         cf = m.serif(cf.size - 1, 500)
-    d.text((SW - PAD, py + ph.height + 14), credit, font=cf, fill=(255, 255, 255, 210), anchor="ra")
+    d.text((SW - PAD, chip[3] + 26), credit, font=cf, fill=(255, 255, 255, 230), anchor="ra")
+    bg = Image.alpha_composite(bg, shadowed(over_l, 6))
 
-    # (STICKER_BAND is left empty on purpose)
+    # (STICKER_BAND is left free on purpose)
 
-    # stats panel at the bottom
+    # stats at the bottom
+    txt = Image.new("RGBA", (SW, SH), (0, 0, 0, 0))
+    d = ImageDraw.Draw(txt)
     col_gap = 30
     col_w = (SW - 2 * PAD - 2 * col_gap) / 3
     lf = m.serif(28, 450)
-    nsize = 96
+    nsize = 104
     while any(m.barlow(nsize).getlength(v) > col_w - 28 for v, _ in post["stats"]):
         nsize -= 2
     nf = m.barlow(nsize)
@@ -226,26 +232,26 @@ def build_story_image(post, story):
         for j, line in enumerate(m.wrap(label, lf, col_w - 20)[:3]):
             d.text((x0 + 8, stats_top + 24 + nsize + 18 + j * round(lf.size * 1.3)), line, font=lf, fill=meta + (255,), anchor="la")
 
-    # kicker + headline between the sticker band and the stats
+    # kicker + headline between the sticker band and the stats, sitting just above the stats
     head = post.get("headline") or story["headline"]
-    avail_top, avail_bot = STICKER_BAND[1] + 40, stats_top - 40
+    avail_top, avail_bot = STICKER_BAND[1] + 30, stats_top - 40
     kicker = (post.get("kicker") or story.get("eyebrow") or story.get("kicker") or "").upper()
-    kf = m.barlow(36, "Bold")
-    for size in range(84, 44, -2):
+    kf = m.barlow(38, "Bold")
+    for size in range(96, 48, -2):
         hf = m.barlow(size)
         lines = m.wrap(head, hf, SW - 2 * PAD)
         lh = round(hf.size * 1.04)
-        if len(lines) <= 4 and 70 + lh * len(lines) <= avail_bot - avail_top:
+        if len(lines) <= 4 and 74 + lh * len(lines) <= avail_bot - avail_top:
             break
-    block = 70 + lh * len(lines)
-    ky = avail_top + max(0, (avail_bot - avail_top - block) // 2)
+    ky = avail_bot - (74 + lh * len(lines))
     d.rectangle([PAD, ky, PAD + 70, ky + 8], fill=accent + (255,))
     x = PAD
     for ch in kicker:
-        d.text((x, ky + 52), ch, font=kf, fill=(255, 255, 255, 255), anchor="ls")
+        d.text((x, ky + 54), ch, font=kf, fill=(255, 255, 255, 255), anchor="ls")
         x += kf.getlength(ch) + 3
     for j, line in enumerate(lines):
-        d.text((PAD, ky + 70 + j * lh), line, font=hf, fill=(255, 255, 255, 255), anchor="la")
+        d.text((PAD, ky + 74 + j * lh), line, font=hf, fill=(255, 255, 255, 255), anchor="la")
+    bg = Image.alpha_composite(bg, shadowed(txt))
     return bg.convert("RGB")
 
 
