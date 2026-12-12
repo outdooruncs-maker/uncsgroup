@@ -232,32 +232,50 @@
  "2026-12-12": {
   "uncs_group": "carousel via Business Suite (Chrome), 10 slides (5:47 a.m.)",
   "outdoor": {
-   "ig": "reel + story via Business Suite (Chrome) to @outdoorunc.og"
+   "posted": "reel + story via Business Suite (Chrome) to @outdoorunc.og; Facebook scheduled 07:00 via Business Suite (Chrome)",
+   "fb_time": "07:00",
+   "fb_url": "https://www.outdoorunc.com/snow/mt-bachelor-timberline-and-mt-hood-meadows-open-saturday/"
   },
   "fun": {
-   "ig": "reel + story via Business Suite (Chrome) to @fununc.og"
+   "posted": "reel + story via Business Suite (Chrome) to @fununc.og; Facebook scheduled 08:00 via Business Suite (Chrome)",
+   "fb_time": "08:00",
+   "fb_url": "https://www.fununc.com/deals/12-days-of-denny-s-starts-today-buy-one-entree-get-one-free-on-dec-16/"
   },
   "sports": {
-   "ig": "reel + story via Business Suite (Chrome) to @sportsunc.og"
+   "posted": "reel + story via Business Suite (Chrome) to @sportsunc.og; Facebook scheduled 09:00 via Business Suite (Chrome)",
+   "fb_time": "09:00",
+   "fb_url": "https://www.sportsunc.com/soccer/circle-saturday-four-teams-two-finals-one-first-time-mls-champion-coming/"
   },
   "news": {
-   "ig": "reel + story via Business Suite (Chrome) to @newsunc.og"
+   "posted": "reel + story via Business Suite (Chrome) to @newsunc.og; Facebook scheduled 10:00 via Business Suite (Chrome)",
+   "fb_time": "10:00",
+   "fb_url": "https://www.newsunc.com/world/explosions-at-serbian-explosives-plant-kill-several-injure-about-700/"
   },
   "game": {
-   "ig": "reel + story via Business Suite (Chrome) to @gameunc.og"
+   "posted": "reel + story via Business Suite (Chrome) to @gameunc.og; Facebook scheduled 11:00 via Business Suite (Chrome)",
+   "fb_time": "11:00",
+   "fb_url": "https://www.gameunc.com/video-games/007-first-light-passes-5-million-sales-and-it-s-half-off-on-steam/"
   },
   "finance": {
-   "ig": "reel + story via Business Suite (Chrome) to @financeunc.og"
+   "posted": "reel + story via Business Suite (Chrome) to @financeunc.og; Facebook scheduled 12:00 via Business Suite (Chrome)",
+   "fb_time": "12:00",
+   "fb_url": "https://www.financeunc.com/metals/texas-buys-nearly-500-million-in-gold-bars-for-its-rainy-day-fund/"
   },
   "drip": {
-   "ig": "reel + story via Business Suite (Chrome) to @dripunc.og"
+   "posted": "reel + story via Business Suite (Chrome) to @dripunc.og; Facebook scheduled 13:00 via Business Suite (Chrome)",
+   "fb_time": "13:00",
+   "fb_url": "https://www.dripunc.com/style/bape-x-avengers-doomsday-drops-today-sat-dec-12-a-steel-gray-patent-bape-sta-wit/"
   },
   "fashion": {
-   "ig": "reel + story via Business Suite (Chrome) to @fashionaunt.og",
+   "posted": "reel + story via Business Suite (Chrome) to @fashionaunt.og; Facebook scheduled 15:00 via Business Suite (Chrome)",
+   "fb_time": "15:00",
+   "fb_url": "https://www.fashionaunt.com/beauty/shoulder-length-hair-pinterest-7000-percent/",
    "trend": "Shoulder-length hair (Trend Pulse No. 3 by heat; No. 2 was a repeat)"
   },
   "casa": {
-   "ig": "reel + story via Business Suite (Chrome) to @casaaunt.og"
+   "posted": "reel + story via Business Suite (Chrome) to @casaaunt.og; Facebook scheduled 17:00 via Business Suite (Chrome)",
+   "fb_time": "17:00",
+   "fb_url": "https://www.casaaunt.com/paint/wall-colors-designers-leaving-behind-2026-what-to-paint-instead-2027/"
   }
  }
 }

@@ -241,6 +241,15 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
+2026-12-12 (morning run, fired 5:41 a.m.): two Chromes again connected with none selected; switch_browser got "DT_OMNIBOOK" at once.
+Carousel 5:47 a.m. (10 slides), then all nine Reels + Stories (5:49-6:08) and nine Facebook posts scheduled 7:00-17:00; no failures.
+Notes: the Reel composer has a new "Add a poll" section on the Share step and the footer Next/Share refs sometimes change; clicking
+by position (Next and Share both at about (1272, 775) in a 1376x834 window) worked every time. In the Story editor, refs from earlier
+papers don't carry over (one run's ref click opened Crop or Mention instead); positions worked on every paper: Edit (597, 299), More
+stickers (240, 390), Link sticker (484, 215), Link field (484, 406), sticker text (460, 496), popup Apply (613, 549), dialog Apply
+(1229, 729). Facebook composer refs were identical for all nine (Add photo/video ref_22, file input ref_307, text ref_36, Set date and
+time ref_81; hour at (408, 537) after scroll_to ref_81; Schedule (619, 781); Maybe later (920, 611)). shell can't reach the papers'
+sites (proxy 403), so links were checked in Chrome (performance navigation responseStatus = 200 for all nine).
 2026-12-11 (12:00-12:45 p.m., hand session): owner disliked the band Story look; Story image is back to the full-bleed photo,
 smaller link sticker (see STICKER PLACEMENT), all nine Stories reposted and the earlier ones deleted. The eight 11:20 extra Reels
 were deleted on instagram.com (profile > Reels tab > open > More options > Delete > Delete) and reposted in the safe-zone
