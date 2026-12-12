@@ -251,7 +251,10 @@ by ref, ClipboardEvent paste, Next (bottom right) goes straight to the Share ste
 disabled, leave them), click the "Share" button by ref, "Reel processing" dialog > Done. It shows in Content > Posts & reels within a
 minute as type "Reel". Facebook Page ids (from the post composer's page_ids): sports 1501775046355230, outdoor 1537455382780486,
 fun 1474560679078307, news 1505773432619242, game 1489923114205895, finance 1520607797802345, fashion 1400196829854688,
-casa 1498420503353005 (drip not looked up yet). Two Chromes were again connected with none selected; switch_browser got
+casa 1498420503353005, drip 1501853666341005 (found Dec. 11, 5:20 p.m. run). The 5:20 p.m. extras on Dec. 11 published all nine
+Reels this way with no failures; after a fresh composer load the refs were the same every time (Post to ref_26, Add Video ref_34,
+caption ref_50, Next ref_81, Share ref_238, Done ref_247; the Page row to untick at about (320, 262)). Press Escape only once after
+unticking, or the Add Video click is swallowed and no claude-file-input appears (click Add Video again). Two Chromes were again connected with none selected; switch_browser got
 "DT_OMNIBOOK" right away.
 2026-12-11 (6:45 a.m., hand session): **Reel fix found** (see "Automatic morning run" item 2, Reel): the Reel
 composer opened with the paper's Facebook Page id, Page unticked in "Post to", Add Video, file_upload: the 4:5 mp4 attached,
