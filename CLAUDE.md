@@ -68,11 +68,8 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
      in captions/<DATE>.md under "@uncs_group carousel"). If a paper is skipped that day, leave it out of POSTS, so it's
      not on the cover or in the carousel. In published.json record it as `"uncs_group": "carousel via Business Suite
      (Chrome), N slides"`, plus each paper's own-account and Facebook lines as before.
-  2. Instagram, each paper's own .og account: **the still card post, a Reel and a Story with a link** (Reel and Story
-     from Dec. 11, owner's call Dec. 10; owner's call Dec. 11, 2026: "Each Instagram should still have a card", so the
-     card is NOT replaced by the Reel). Order per account: card first (post composer
-     `composer/?asset_id=<Instagram id>&business_id=3120713961605285`, Page unticked in "Post to", Add photo > Upload from
-     desktop, `public/ig/<DATE>-<paper>.jpg`, caption = full_caption), then the Reel, then the Story. After make_posts.py, run `python3 tools/make_reels.py` (about 45 s per
+  2. Instagram, each paper's own .og account: **a Reel plus a Story with a link** (owner's call, Dec. 10, 2026; from
+     Dec. 11), in place of the still card post. After make_posts.py, run `python3 tools/make_reels.py` (about 45 s per
      paper). It writes, in the gitignored out/reels/, `<DATE>-<paper>-reel.mp4` (10 s, 1080x1350) and
      `<DATE>-<paper>-story.jpg` (1080x1920). Look at a frame of each Reel and at each Story image before posting.
      - Reel (WORKING METHOD since Dec. 11, 2026; the post composer's Add video no longer attaches videos since each .og
@@ -113,8 +110,7 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
        await new Promise(r=>setTimeout(r,30));}for(const t of [h,document,window]){t.dispatchEvent(new PointerEvent('pointerup',o(x-36,y+12,1)));t.dispatchEvent(new MouseEvent('mouseup',o(x-36,y+12,1)));}`
        NO REPEATS (owner, Dec. 11): when a Story is replaced, delete the old one on instagram.com (switch account, open
        /stories/<handle>/, pick the old one by age and look, pause-free: open "..." at once > Delete > Delete).
-     - published.json: `"<paper>": "card + reel + story via Business Suite (Chrome) to @<handle>"` (or say what was left out).
-       If the Reel fails, the card is already up: don't post the card a second time.
+     - published.json: `"<paper>": "reel + story via Business Suite (Chrome) to @<handle>"` (or say what was left out).
   3. Facebook, the Uncs Group Page: all 9 papers, only after every Instagram post is done. **New format from
      Dec. 11, 2026** (owner's call, Dec. 10, after comparing with SFGATE's Page):
      - **Card:** `public/ig/<DATE>-<paper>-fb.jpg` (make_posts.render_fb: big photo, slim dark strip with a small
