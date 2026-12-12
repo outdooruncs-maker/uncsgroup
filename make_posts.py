@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-11"
+DATE = "2026-12-12"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,198 +89,197 @@ DATE = "2026-12-11"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-central-coast-high-surf-18-feet-sneaker-waves-through-dec-12",
-        "kicker": "Surf alert",
+        "story": "s-oregon-ski-season-opens-mt-bachelor-timberline-meadows-dec-12",
+        "kicker": "Opening day",
         "stats": [
-            ("18 ft", "Breakers, locally, on the Central Coast"),
-            ("15-20 ft", "Breaking waves, Point Reyes to Big Sur"),
-            ("9 p.m. Sat.", "When the advisory ends"),
+            ("3", "Oregon ski areas open Saturday"),
+            ("16 in", "New snow at Timberline in 24 hours"),
+            ("Dec. 14", "Mt. Bachelor day tickets start"),
         ],
-        "fb_hook": "Waves up to 18 feet are hitting the Central Coast through Saturday. Watch from the bluffs, not the sand.",
+        "fb_hook": "Oregon's ski season starts today: three mountains open after this week's big storm.",
         "caption": (
-            "Keep the beach walk on the bluffs this weekend. The National Weather Service has a High Surf Advisory "
-            "for San Luis Obispo and Santa Barbara County beaches until 9 p.m. Saturday, Dec. 12: breakers of 10 to "
-            "16 feet, locally 18, with dangerous rip currents.\n\n"
-            "Up north, from San Francisco and Point Reyes down to Big Sur, waves of 15 to 20 feet and sneaker waves "
-            "that run far up the sand without warning. Stay off rocks and jetties, and never turn your back on the "
-            "ocean.\n\n"
+            "Set the alarm. Mt. Bachelor, Timberline and Mt. Hood Meadows all open for the season today, Saturday, "
+            "Dec. 12, after a storm that dropped 16 inches at Timberline and 9 at Meadows in a day. Mt. Bachelor "
+            "logged a foot of new snow and a 20-inch base.\n\n"
+            "It's opening weekend, so terrain is limited: Mt. Bachelor is passholders only until day tickets go on "
+            "sale Monday, Dec. 14, while Meadows and Timberline sell to everyone, 9 a.m. to 4 p.m. Stay on open runs "
+            "and check ODOT TripCheck for chains before you drive up.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#highsurf #centralcoast #bigsur #californiacoast #outdoorunc"
+            "#mtbachelor #mthood #timberline #oregonskiing #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-kalia-theatre-wai-tapu-luau-waikiki-opens-dec-26",
-        "kicker": "Shows & events",
-        "headline": "A Lūʻau You Can Walk To: Waikīkī's Kālia Theatre Opens Dec. 26",
+        "story": "s-dennys-12-days-of-dennys-rewards-deals-dec-12-23-2026",
+        "kicker": "Deals",
+        "headline": "12 Days of Denny's Starts Today: BOGO Entrées Dec. 16, Kids Eat Free Dec. 22",
         "stats": [
-            ("Dec. 26", "Opening night"),
-            ("$130–$280", "Per seat"),
-            ("680", "Seats, open-air on Kalākaua"),
+            ("12", "Days of deals, Dec. 12–23"),
+            ("Dec. 16", "Buy one entrée, get one free"),
+            ("Dec. 22", "Kids eat free with an adult entrée"),
         ],
-        "fb_hook": "Waikīkī is getting a lūʻau you can walk to, and it opens the day after Christmas.",
+        "fb_hook": "Denny's has a new deal every day for 12 days, and next Wednesday's is buy one entrée, get one free.",
         "caption": (
-            "A lūʻau right on Kalākaua Avenue. Kālia Theatre, a new 680-seat open-air venue at 2055 Kalākaua Ave., "
-            "opens Saturday, Dec. 26 as the nightly home of Tihati Productions' Wai Tapu Lūʻau. Tickets run $130 to "
-            "$280, and doors open at 5:15 p.m.\n\n"
-            "Lei making and tatau first, the imu unveiled at sunset, then 30 performers telling the story of water's "
-            "journey across Polynesia. Pick your seat by how much dinner you want, and if you're staying in "
-            "Waikīkī, walk over: the theater asks guests to come on foot, by taxi or by rideshare.\n\n"
+            "A deal a day at Denny's. 12 Days of Denny's runs today, Dec. 12, through Wednesday, Dec. 23, with a new "
+            "offer each day for Denny's Rewards members, which is free to join. Every offer works in the restaurant "
+            "or online.\n\n"
+            "The two to circle: buy one entrée, get one free on Wednesday, Dec. 16, and kids eat free with an adult "
+            "entrée on Tuesday, Dec. 22. Today it's double BoothBucks. Here's the move: join Rewards now so you "
+            "don't miss the BOGO.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#waikiki #luau #honolulu #hawaiitravel #fununc"
+            "#dennys #holidaydeals #fooddeals #grandslam #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-iowa-state-beats-iowa-73-61-cy-hawk-bond-15-steals",
-        "kicker": "College basketball",
+        "story": "s-mls-conference-finals-revolution-charlotte-whitecaps-st-louis",
+        "kicker": "MLS playoffs",
+        "headline": "MLS Conference Finals Tonight: Four Teams, One First-Time Champion Coming",
         "stats": [
-            ("73-61", "Final at Carver-Hawkeye Arena"),
-            ("15", "Iowa State steals"),
-            ("22", "Points off Iowa's 17 turnovers"),
+            ("6:30 ET", "Charlotte at New England"),
+            ("9 ET", "St. Louis at Vancouver"),
+            ("Dec. 18", "MLS Cup, a first-time winner"),
         ],
-        "fb_hook": "Iowa State went into Iowa City and took the Cy-Hawk game with 15 steals.",
+        "fb_hook": "Four teams that have never won MLS Cup play tonight. One of them will be champion next week.",
         "caption": (
-            "Road win in the rivalry. Iowa State beat Iowa 73-61 at Carver-Hawkeye Arena on Thursday night, and the "
-            "defense did it: 15 steals and 22 points off 17 Hawkeye turnovers. Leon Bond III scored 15, 10 of them "
-            "after halftime.\n\n"
-            "Iowa led by three early in the second half before the Cyclones outscored them 21-8 over the next eight "
-            "minutes. Iowa State has won three straight and hosts North Carolina Central on Sunday.\n\n"
+            "Circle Saturday. Charlotte FC visits the New England Revolution at 6:30 p.m. ET at Gillette Stadium, "
+            "then St. Louis CITY SC visits the Vancouver Whitecaps at 9 p.m. ET at BC Place, both on Apple TV. None "
+            "of the four has won MLS Cup, so a first-time champion is crowned Friday, Dec. 18.\n\n"
+            "Carles Gil has two goals and three assists in these playoffs for New England. Vancouver came back from "
+            "2-1 down to beat San Jose 4-2 behind two from Thomas Müller, but St. Louis won 3-1 at BC Place in "
+            "September.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#cyclones #cyhawk #iowastate #collegebasketball #sportsunc"
+            "#mls #mlscupplayoffs #whitecaps #nerevs #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-russian-strikes-kill-12-ukraine-kyiv-bridge",
+        "story": "s-serbia-prva-iskra-explosives-plant-blast-baric",
         "kicker": "World",
         "stats": [
-            ("12+", "Killed across Ukraine"),
-            ("16", "Ballistic missiles in an hour, per Zelenskyy"),
-            ("5", "Ukrainian regions hit"),
+            ("~700", "Injured, Serbian officials say"),
+            ("3 a.m.", "First blast, local time"),
+            ("6,600", "Barič residents ordered out"),
         ],
-        "fb_hook": "Russian strikes killed at least 12 across Ukraine and hit a Kyiv bridge over the Dnipro.",
-        "fb_time": "20:00",
+        "fb_hook": "Explosions at a Serbian explosives plant injured about 700 people and forced a whole town to evacuate.",
         "caption": (
-            "Russian missile and drone strikes overnight and into Friday, Dec. 11, killed at least 12 people across "
-            "Ukraine, hit Kyiv's Southern Bridge over the Dnipro and struck power plants as temperatures fell below "
-            "freezing, Ukrainian officials said. Zelenskyy said Russia fired 16 ballistic missiles within an hour at "
-            "Kyiv and Dnipro.\n\n"
-            "Separately, a car explosion in central Kyiv killed four; officials haven't said what caused it. The "
-            "strikes came a day after Putin called taking all of the Donetsk region \"inevitable\" as U.S.-brokered "
-            "talks go on.\n\n"
+            "A series of explosions tore through the Prva Iskra explosives plant in Barič, southwest of Belgrade, "
+            "early Saturday, Dec. 12, killing several people and injuring about 700, Serbian officials said. A "
+            "firefighter is among the dead; no death toll has been given, and dozens of children are among the "
+            "injured.\n\n"
+            "Barič, a town of about 6,600, is being evacuated, and a state of emergency was declared in Obrenovac. "
+            "The cause isn't known; the defense minister said sabotage isn't ruled out.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#ukraine #kyiv #russia #worldnews #newsunc"
+            "#serbia #belgrade #explosion #worldnews #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-the-duskbloods-march-18-2027-limited-edition-switch-2-amiibo",
+        "story": "s-007-first-light-5-million-sales-crown-of-aleph-switch-2",
         "kicker": "Video games",
-        "headline": "The Duskbloods Lands March 18 With Its Own $519.99 Switch 2",
         "stats": [
-            ("Mar. 18", "2027 launch, Switch 2 only"),
-            ("$519.99", "Limited-edition Switch 2"),
-            ("$189.99", "Collector's Edition"),
+            ("5M+", "Copies sold, all platforms"),
+            ("$39.99", "On Steam, 50% off, through Dec. 16"),
+            ("Mar. 18", "Switch 2 version, 2027"),
         ],
-        "fb_hook": "FromSoftware's next game gets its own blood-red Switch 2, and it costs $519.99.",
-        "fb_time": "18:00",
+        "fb_hook": "007 First Light just passed 5 million sales, and right now it's half off on Steam.",
         "caption": (
-            "Mark it in blood red. FromSoftware's Switch 2 exclusive The Duskbloods launches Thursday, March 18, "
-            "2027, Nintendo revealed at The Game Awards, with a $519.99 limited-edition Switch 2 (blood-red Joy-Con "
-            "2, game not included), a $189.99 Collector's Edition and a Pteromus amiibo. Pre-orders are open.\n\n"
-            "The catches: the game is $69.99, the physical copy is a Game Key Card, not the full game on a cartridge, "
-            "and you need Nintendo Switch Online to play. It's a PvPvE game, so grab your squad.\n\n"
+            "Bond is a best-seller. IO Interactive says 007 First Light has sold over 5 million copies across all "
+            "platforms, up from 4 million in August.\n\n"
+            "More is coming: the Doja Cat mission 'Crown of Aleph' lands in February 2027 and the Switch 2 version "
+            "on March 18, 2027. Still haven't earned your number? The PC game is $39.99 on Steam, half off, until "
+            "Dec. 16 at 10 a.m. Pacific.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#theduskbloods #fromsoftware #nintendoswitch2 #thegameawards #gameunc"
+            "#007firstlight #jamesbond #ioi #steamsale #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-costco-first-quarter-fiscal-2027-results",
-        "kicker": "Earnings",
+        "story": "s-texas-buys-gold-500-million-rainy-day-fund",
+        "kicker": "Metals",
         "stats": [
-            ("$74.36B", "Net sales in 12 weeks"),
-            ("+12.7%", "From a year earlier"),
-            ("$5.66", "Earnings per share"),
+            ("~$500M", "Spent from the rainy-day fund"),
+            ("133,000", "Troy ounces of gold"),
+            ("<2%", "Of the $27.5B fund"),
         ],
-        "fb_hook": "Costco sold $74 billion of stuff in 12 weeks, up 12.7% from a year ago.",
+        "fb_hook": "Texas just bought nearly $500 million in gold bars and put them in its own vault.",
+        "fb_time": "12:00",
         "caption": (
-            "Costco's net sales rose 12.7% to $74.36 billion in the 12 weeks ended Nov. 22, and net income climbed "
-            "to $2.51 billion, or $5.66 a share, from $2.00 billion. Without gas prices and currency moves, U.S. "
-            "comparable sales still rose 8.3%.\n\n"
-            "Part of the profit won't repeat: tax benefits and tariff refunds. Without them, earnings were about "
-            "$4.93 a share, up roughly 14%, by Finance Unc's math. One strong quarter says little about where a "
-            "stock goes next. News, not financial advice.\n\n"
+            "Texas now owns gold in its own name. The state bought about 133,000 troy ounces, 334 standard bars, for "
+            "nearly $500 million from its $27.5 billion rainy-day fund, the comptroller's office said Dec. 11. The "
+            "bars sit in the Texas Bullion Depository in Leander.\n\n"
+            "That's less than 2% of the fund, bought in a year when gold fell 16% through November, per the World "
+            "Gold Council. Gold pays no interest, and this year shows how far it can drop. News, not financial "
+            "advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#costco #earnings #stocks #retail #financeunc"
+            "#gold #texas #preciousmetals #investing #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "b-jordan-retro-stock-cut-fall-2027",
-        "kicker": "The chatter",
-        "headline": "Rumor: Jordan Brand Cuts Stock on Some Air Jordan Retros Starting Fall 2027",
+        "story": "s-bape-sta-doctor-doom-drops-today",
+        "kicker": "Drops today",
+        "headline": "BAPE x Avengers: Doomsday Drops Today, With Doctor Doom's Mask Molded Into the STA",
         "stats": [
-            ("Fall '27", "When the cuts would start"),
-            ("5", "OG retros already linked to Fall 2027"),
-            ("Oct. 1", "When Nike's CEO said fewer retros are coming"),
+            ("Today", "BAPE.com and select BAPE STOREs"),
+            ("16", "Tees in the lineup"),
+            ("TBD", "STA retail, per Sole Retriever"),
         ],
-        "fb_hook": "Jordan Brand is rumored to make some retro Jordans harder to get, starting Fall 2027.",
+        "fb_hook": "BAPE molded Doctor Doom's mask right into the toe of a sneaker, and it drops today.",
         "caption": (
-            "Rumor, not confirmed. Jordan Brand is said to start cutting stock on select Air Jordan retros in Fall "
-            "2027, per a Sneaker Bar Detroit report citing leakers. It fits what Nike CEO Elliott Hill said on the "
-            "Oct. 1 earnings call about fewer, smaller Jordan Retro releases.\n\n"
-            "OGs already linked to Fall 2027: the AJ6 \"Sport Blue,\" 9 \"Charcoal,\" 4 \"Fire Red,\" 10 \"Knicks\" and "
-            "5 \"Black Cat.\" Nike hasn't confirmed pair counts. Translation: fewer outlet-rack Jordans, more L's on "
-            "release day.\n\n"
+            "Doom szn is here. The Marvel x BAPE Avengers: Doomsday collection drops today, Sat, Dec. 12, at BAPE.com "
+            "and select BAPE STORE locations: a BAPE STA in two shades of steel-gray patent with Doctor Doom's mask "
+            "worked right into the toe, green on the lining and outsole, boxed in blister packaging like a toy.\n\n"
+            "No drop time or price posted yet, so check BAPE's site before you lock in, plus a 16-tee lineup with "
+            "Baby Milo in the Doom mask. Cop at retail and skip the resale links.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#airjordan #jordanretro #sneakernews #sneakerhead #dripunc"
+            "#bape #bapesta #doctordoom #sneakernews #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-lyst-year-in-fashion-2026-aqua-jelly-toes-ai-shoppers",
-        "kicker": "Trends",
-        "headline": "Lyst's 2026 in Fashion: Aqua, Jelly and Toes Won, and Sneakers Lost 28%",
+        "story": "s-shoulder-length-hair-pinterest-7000-percent",
+        "edition": "2026-12-11.json",
+        "kicker": "Trend Pulse",
+        "headline": "Shoulder-Length Hair Is Up 7,000% on Pinterest: How to Ask for the Cut",
         "stats": [
-            ("−28%", "Sneaker demand on Lyst"),
-            ("+11%", "Boots, footwear's biggest gain"),
-            ("4x", "Shoppers arriving from AI chatbots"),
+            ("+7,000%", "Pinterest saves, month over month"),
+            ("No. 1", "In Pinterest's Trends in the spotlight"),
+            ("$16", "Kitsch rollers, the cheap finish"),
         ],
-        "fb_hook": "Sneakers lost 28% on Lyst this year. Here's what shoppers bought instead.",
-        "fb_time": "14:00",
+        "fb_hook": "Pinterest saves for shoulder-length hair jumped 7,000% in a month. Here's how to ask for the cut.",
         "caption": (
-            "The year in one sentence, darling: aqua, jelly and toes. Lyst's 2026 Year in Fashion, built on 160 "
-            "million shoppers, crowned no single It-item, but for the first time proper shoes beat sneakers: sneaker "
-            "demand fell 28% while loafers, ballet flats and lace-ups gained and boots rose 11%.\n\n"
-            "Archival It-bags were up 93%, and shoppers arriving from AI chatbots grew fourfold. Aunt's take: buy "
-            "proper shoes on sale, not another pair of sneakers, and try aqua in one small thing before a whole coat.\n\n"
+            "Darling, the length of the season is the in-between one. \"Shoulder-Length Hairstyles\" hit No. 1 on "
+            "Pinterest's Trends in the spotlight on Dec. 11, up 7,000% in saves month over month: a cut between the "
+            "shoulders and the collarbone.\n\n"
+            "How to ask: bring two or three saved photos and say exactly where it lands. Hair right on the shoulders "
+            "flips out on its own, so go a little above or below if you don't want the flip. Aunt's take: buy the $16 "
+            "rollers before the $170 tool. A good cut does most of the work.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#lyst #fashiontrends #balletflats #yearinreview #fashionaunt"
+            "#shoulderlengthhair #haircut #hairtrends #pinterestpredicts #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "nutribullet-blender-recall-31-5-million-600-900-series",
-        "kicker": "Recall",
-        "headline": "31.5 Million Nutribullet Blenders Recalled: Check the Cup Rim on Your 600 or 900",
+        "story": "wall-colors-designers-leaving-behind-2026-what-to-paint-instead-2027",
+        "kicker": "Paint · 2027",
+        "headline": "The 5 Wall Colors Designers Are Leaving Behind, and What They're Painting Instead",
         "stats": [
-            ("31.5M", "Blenders recalled in the U.S."),
-            ("330+", "Reported cuts or burns"),
-            ("2012–2026", "Years they were sold"),
+            ("5", "Wall colors designers are done with"),
+            ("Sage", "Swap for red-based terracotta"),
+            ("Navy", "Swap for a muted mineral blue"),
         ],
-        "fb_hook": "31.5 million Nutribullet blenders are recalled. Here's how to check yours.",
-        "fb_time": "12:00",
+        "fb_hook": "Designers say these 5 wall colors are on their way out for 2027, and sage green is one of them.",
+        "fb_time": "17:00",
         "caption": (
-            "Check your smoothie corner. About 31.5 million Nutribullet 600 and 900 series personal blenders are "
-            "recalled, the CPSC said Dec. 10: with a damaged cup rim they can over-pressurize and separate, and more "
-            "than 330 people reported cuts or burns.\n\n"
-            "Look for \"600W\" or \"900W\" under the base, then check the rim of every cup for dents or notches. If "
-            "one is damaged, stop using it, photograph the rim and register for a free replacement cup. Don't toss "
-            "the cup until your photo is approved.\n\n"
+            "Five wall colors are on their way out for 2027, designers told Livingetc on Dec. 12: soft pink living "
+            "rooms, inky navy, sage green, bright red and cool gray neutrals. If you love yours, keep it; the point "
+            "is what's replacing them.\n\n"
+            "The swaps: a mid-tone blue for pink, a muted mineral blue for navy, red-based terracotta for sage and a "
+            "muddy blue-green for bright red. Not repainting? Keep the sage and give it terracotta pillows and "
+            "unlacquered brass. Sample big and look at night first.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#recall #nutribullet #kitchensafety #homesafety #casaaunt"
+            "#paintcolors #interiordesign #2027trends #homedecor #casaaunt"
         ),
     },
 ]
