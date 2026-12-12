@@ -173,7 +173,13 @@ SAFE_TOP = 230  # (the Reel keeps its own SAFE_BOTTOM above)
 STORY_BOTTOM = 110
 
 
-def build_story_image(post, story):
+def build_story_image(post, story, card=False):
+    """The Story image (1080x1920, empty band for the link sticker). card=True gives the same look as a 4:5 feed
+    card (1080x1350) with no sticker band: the fallback post when a Reel can't go up (owner's call, Dec. 12, 2026)."""
+    if card:
+        SH, PHOTO_H, FADE_FROM, TOP, BOTTOM, TEXT_TOP, SHADE0 = 1350, 780, 560, 64, 72, 600, 420
+    else:
+        SH, PHOTO_H, FADE_FROM, TOP, BOTTOM, TEXT_TOP, SHADE0 = 1920, globals()["PHOTO_H"], globals()["FADE_FROM"], SAFE_TOP, STORY_BOTTOM, STICKER_BAND[1] + 30, 640
     p = m.PAPERS[post["paper"]]
     accent, card, meta = (m.hex_rgb(p[k]) for k in ("accent", "card", "meta"))
     photo = ImageOps.exif_transpose(Image.open(story["_photo"])).convert("RGB")
@@ -194,7 +200,7 @@ def build_story_image(post, story):
     # shade: light at the very top (Instagram's header, logo), dark from the band down (text)
     g = np.zeros((SH, SW, 4), np.uint8)
     y = np.arange(SH, dtype=np.float32)
-    a = np.clip(1 - y / 380, 0, 1) * 110 + np.clip((y - 640) / 420, 0, 1) ** 1.3 * 200
+    a = np.clip(1 - y / 380, 0, 1) * 110 + np.clip((y - SHADE0) / 420, 0, 1) ** 1.3 * 200
     g[:, :, 3] = np.clip(a, 0, 255).astype(np.uint8)[:, None]
     bg = Image.alpha_composite(bg, Image.fromarray(g, "RGBA"))
 
@@ -203,9 +209,9 @@ def build_story_image(post, story):
     d = ImageDraw.Draw(over_l)
     xtop, xh = p.get("xband", (0.0, 0.58))
     logo = m.render_logo(post["paper"], round(34 / xh))
-    chip = [PAD - 22, SAFE_TOP, PAD + logo.width + 22, SAFE_TOP + logo.height + 36]
+    chip = [PAD - 22, TOP, PAD + logo.width + 22, TOP + logo.height + 36]
     d.rounded_rectangle(chip, radius=22, fill=card + (240,))
-    over_l.paste(logo, (PAD, SAFE_TOP + 18), logo)
+    over_l.paste(logo, (PAD, TOP + 18), logo)
     credit = story["image"]["credit"]
     cf = m.serif(24, 500)
     while cf.getlength(credit) > SW - 2 * PAD and cf.size > 15:
@@ -227,7 +233,7 @@ def build_story_image(post, story):
     nf = m.barlow(nsize)
     nlab = max(len(m.wrap(lab, lf, col_w - 20)[:3]) for _, lab in post["stats"])
     panel_h = nsize + 24 + 18 + nlab * round(lf.size * 1.3) + 26
-    stats_top = SH - STORY_BOTTOM - panel_h
+    stats_top = SH - BOTTOM - panel_h
     for i, (value, label) in enumerate(post["stats"]):
         x0 = PAD + i * (col_w + col_gap)
         d.rounded_rectangle([x0 - 14, stats_top, x0 + col_w + 4, stats_top + panel_h], radius=20, fill=card + (240,))
@@ -237,7 +243,7 @@ def build_story_image(post, story):
 
     # kicker + headline between the sticker band and the stats, sitting just above the stats
     head = post.get("headline") or story["headline"]
-    avail_top, avail_bot = STICKER_BAND[1] + 30, stats_top - 40
+    avail_top, avail_bot = TEXT_TOP, stats_top - 40
     kicker = (post.get("kicker") or story.get("eyebrow") or story.get("kicker") or "").upper()
     kf = m.barlow(40, "Bold")
     for size in range(104, 48, -2):
@@ -310,6 +316,10 @@ def main():
             story = outdir / f"{m.DATE}-{name}-story.jpg"
             build_story_image(post, story_data).save(story, quality=90)
             print("wrote", story)
+            # Fallback feed card in the same look (4:5, no sticker band), posted only if the Reel can't go up.
+            cardf = outdir / f"{m.DATE}-{name}-card.jpg"
+            build_story_image(post, story_data, card=True).save(cardf, quality=90)
+            print("wrote", cardf)
         RH = REEL_H
         L = build(post, story_data)
         if stills:

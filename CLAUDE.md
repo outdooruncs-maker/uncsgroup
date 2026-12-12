@@ -84,7 +84,11 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
        "Instagram reel preview" and the bar reaches 100% in ~10 s; "Checking for copyrighted content" runs; then
        **Next** enables (Create > Edit > Share steps; tested to Next on Dec. 11, not yet published, so note the
        Share-step refs when you first publish). The video must be 4:5 (a 9:16 video showed "Wrong aspect ratio" on Dec. 10). Caption = the same full_caption as the card. Don't
-       touch the Boost switch. If the Reel won't upload or publish, post the still card the old way and say so in the report.
+       touch the Boost switch. If the Reel won't upload or publish, post the FALLBACK CARD instead and say so in the report:
+       `out/reels/<DATE>-<key>-card.jpg` from tools/make_reels.py (build_story_image(card=True); owner's call, Dec. 12, 2026: same
+       full-bleed look as the Story, 1080x1350, no sticker gap since a feed post can't carry a link), never the older
+       public/ig card. Post it from `composer/?asset_id=<Instagram id>&business_id=3120713961605285` (Page row unticked),
+       Add photo > Upload from desktop, same caption. This applies to the extra Reels too (key = <paper>-am / <paper>-pm).
        REEL SAFE ZONE (owner's rule, Dec. 11, 2026: the 11:20 extras showed the headline cut off in the profile's Reels
        grid): Instagram crops a 4:5 Reel to 9:16 in the Reels grid and the full-screen Reels feed (only x ~160-920 of 1080
        stays), and the phone's caption, handle and buttons cover the bottom. tools/make_reels.py (build) keeps the logo,
