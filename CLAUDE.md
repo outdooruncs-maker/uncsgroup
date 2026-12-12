@@ -241,6 +241,11 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
+2026-12-12 (extras "am", 11:04 a.m. run, reusing the 9:14 picks): all eight Reels published 11:20-11:50 a.m. (drip skipped). switch_browser timed out
+once, then on the 2nd try picked a browser named "FalconNW-Arc" (window 1267x952). Same Reel flow as Dec. 11; in that window: Page row to untick at
+(230, 231), Add Video needed TWO clicks every time before claude-file-input appeared (click it twice in one batch), Next and Share both at
+(1125/1120, 903), Done = ref_247. Each was confirmed in Content > Posts & reels for its account afterward. The repo clones here were left on a
+detached HEAD; `git checkout main && git reset --hard origin/main` before committing.
 2026-12-12 (extras "am", fired early at 9:14 a.m.): picks, cards, link pages and Reels were built and pushed
 (captions/extras/2026-12-12-am.json: outdoor steelhead, fun Disney World storms, sports Kumstat, news Punch, game Spyro,
 finance stopgap, fashion Tibi sweater, casa skincare chair; drip skipped, no fresh story with a local photo). NOTHING POSTED:
