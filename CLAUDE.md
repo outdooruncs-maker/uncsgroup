@@ -241,6 +241,11 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
+2026-12-12 (extras "am", fired early at 9:14 a.m.): picks, cards, link pages and Reels were built and pushed
+(captions/extras/2026-12-12-am.json: outdoor steelhead, fun Disney World storms, sports Kumstat, news Punch, game Spyro,
+finance stopgap, fashion Tibi sweater, casa skincare chair; drip skipped, no fresh story with a local photo). NOTHING POSTED:
+two Chromes ("Browser 1", "Browser 2", both Windows) were connected with none selected, and switch_browser timed out twice
+(no one clicked Connect). The 11:20 run can reuse that JSON: rerun make_reels.py --posts on it (out/ is gitignored), then post.
 2026-12-12 (morning run, fired 5:41 a.m.): two Chromes again connected with none selected; switch_browser got "DT_OMNIBOOK" at once.
 Carousel 5:47 a.m. (10 slides), then all nine Reels + Stories (5:49-6:08) and nine Facebook posts scheduled 7:00-17:00; no failures.
 Notes: the Reel composer has a new "Add a poll" section on the Share step and the footer Next/Share refs sometimes change; clicking
