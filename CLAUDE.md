@@ -122,7 +122,7 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
        Examples of the style: "This Napa Valley winery wants you back so bad, it got rid of its tasting fee." /
        "Death Valley has a lake again, and you can drive right up to it."
      - **Spread across the day:** schedule, don't publish at once. Slot = `make_posts.fb_time(post, i)` (FB_SLOTS:
-       8, 9, 11 a.m., 12, 2, 3, 5, 6, 8 p.m. Pacific, in POSTS order). Put the two strongest hooks at 12:00 and 18:00
+       7, 8, 9, 10, 11 a.m., 12, 1, 3, 5 p.m. Pacific, in POSTS order; owner's call, Dec. 11, 2026: nothing after 5 p.m.). Put the two strongest hooks at 12:00 and 17:00
        with `"fb_time"`, swapping the slots of the posts they displace. In the composer (asset_id 1582530668268112,
        "Post to" with **uncs_group unticked** so it reads "Uncs Group" only), turn on Schedule > "Set date and time".
        The date field shows today. In the time field, click the hour, type it (e.g. `08`), press ArrowRight, type the

@@ -614,7 +614,7 @@ def render(post, story):
 # across the day (FB_SLOTS, Los Angeles time) instead of all going up at once. Set "fb_hook" on each post
 # (one curiosity line, no hashtags, no link); "fb_time" ("HH:MM") overrides its slot.
 FB_W, FB_H = 1080, 1350
-FB_SLOTS = ["08:00", "09:00", "11:00", "12:00", "14:00", "15:00", "17:00", "18:00", "20:00"]
+FB_SLOTS = ["07:00", "08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "15:00", "17:00"]
 
 
 def fb_time(post, i):
