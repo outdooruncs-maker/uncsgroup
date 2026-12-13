@@ -2,6 +2,21 @@
  "paper": "finance",
  "videos": [
   {
+   "id": "M6_iu1q-FOE",
+   "url": "https://www.youtube.com/watch?v=M6_iu1q-FOE",
+   "title": "Guild CEO on the responsibility she will never delegate to AI",
+   "channel": "CNBC Television",
+   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-13T14:00:04Z",
+   "thumb": "https://i.ytimg.com/vi/M6_iu1q-FOE/maxresdefault.jpg",
+   "description": "Bijal Shah, CEO of Guild, talks with CNBC’s Julia Boorstin about the responsibilities she will never delegate to AI.\n\nWatch the full interview on the CNBC Changemakers podcast in related video.",
+   "source": "@CNBCtelevision",
+   "seconds": 40,
+   "short": true,
+   "views": 1480
+  },
+  {
    "id": "l7pE40IdoNE",
    "url": "https://www.youtube.com/watch?v=l7pE40IdoNE",
    "title": "Scott Boras on if the MLB will miss games this season",
@@ -1185,21 +1200,6 @@
    "seconds": 180,
    "short": false,
    "views": 8600
-  },
-  {
-   "id": "eL4JATet7x4",
-   "url": "https://www.youtube.com/watch?v=eL4JATet7x4",
-   "title": "The Autism-Therapy Company That Billed $30K for 70 Minutes | WSJ",
-   "channel": "The Wall Street Journal",
-   "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
-   "channelThumb": "https://yt3.ggpht.com/zbPzRWTIiIg_sNPoAgBf4COWvAoac3vgbiTEu1dfpqH3YPDNvnxMjDtAGftuw5EPx8wfSjMzr2I=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-07T13:00:24Z",
-   "thumb": "https://i.ytimg.com/vi/eL4JATet7x4/maxresdefault.jpg",
-   "description": "Autism therapy is among the fastest-growing areas of U.S. healthcare spending, and companies are rushing to cash in. Since we began investigating the industry early this year, our reporting has prompted state officials to bar a provider called Piece by Piece Autism Centers that overbilled Medicaid just weeks after our report on its conduct. \n\nWe later revealed that the FBI is investigating the Per",
-   "source": "@WSJ",
-   "seconds": 1617,
-   "short": false,
-   "views": 47350
   }
  ]
 }
