@@ -308,40 +308,49 @@
  "2026-12-13": {
   "uncs_group": "carousel via Business Suite (Chrome), 10 slides",
   "outdoor": {
-   "ig": "reel + story via Business Suite (Chrome) to @outdoorunc.og",
-   "fbpage": "reel to the Outdoor Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @outdoorunc.og; reel to the Outdoor Unc Facebook Page; Facebook scheduled 07:00 via Business Suite (Chrome)",
+   "fb_time": "07:00",
+   "fb_url": "https://www.outdoorunc.com/snow/avalanche-danger-is-high-near-girdwood-considerable-across-the-cascades/"
   },
   "fun": {
-   "ig": "reel + story via Business Suite (Chrome) to @fununc.og",
-   "fbpage": "reel to the Fun Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @fununc.og; reel to the Fun Unc Facebook Page; Facebook scheduled 12:00 via Business Suite (Chrome)",
+   "fb_time": "12:00",
+   "fb_url": "https://www.fununc.com/trips/when-is-the-busiest-day-to-fly-this-christmas-friday-dec-18-on-american/"
   },
   "sports": {
-   "ig": "reel + story via Business Suite (Chrome) to @sportsunc.og",
-   "fbpage": "reel to the Sports Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @sportsunc.og; reel to the Sports Unc Facebook Page; Facebook scheduled 09:00 via Business Suite (Chrome)",
+   "fb_time": "09:00",
+   "fb_url": "https://www.sportsunc.com/football/circle-sunday-chiefs-at-bengals-bills-at-lambeau-rams-at-49ers/"
   },
   "news": {
-   "ig": "reel + story via Business Suite (Chrome) to @newsunc.og",
-   "fbpage": "reel to the News Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @newsunc.og; reel to the News Unc Facebook Page; Facebook scheduled 10:00 via Business Suite (Chrome)",
+   "fb_time": "10:00",
+   "fb_url": "https://www.newsunc.com/world/trump-says-putin-will-join-miami-g20-by-video-zelenskyy-not-invited/"
   },
   "game": {
-   "ig": "reel + story via Business Suite (Chrome) to @gameunc.og",
-   "fbpage": "reel to the Game Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @gameunc.og; reel to the Game Unc Facebook Page; Facebook scheduled 11:00 via Business Suite (Chrome)",
+   "fb_time": "11:00",
+   "fb_url": "https://www.gameunc.com/deals/buy-wait-or-skip-armored-core-vi-at-29-99-is-a-buy/"
   },
   "finance": {
-   "ig": "reel + story via Business Suite (Chrome) to @financeunc.og",
-   "fbpage": "reel to the Finance Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @financeunc.og; reel to the Finance Unc Facebook Page; Facebook scheduled 08:00 via Business Suite (Chrome)",
+   "fb_time": "08:00",
+   "fb_url": "https://www.financeunc.com/trade-tariffs/canada-and-india-conclude-a-trade-deal-covering-over-95-of-trade/"
   },
   "drip": {
-   "ig": "reel + story via Business Suite (Chrome) to @dripunc.og",
-   "fbpage": "reel to the Drip Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @dripunc.og; reel to the Drip Unc Facebook Page; Facebook scheduled 17:00 via Business Suite (Chrome)",
+   "fb_time": "17:00",
+   "fb_url": "https://www.dripunc.com/sneakers/ald-x-new-balance-993-horween-hits-newbalance-com-tue-dec-15-at-10-a-m-et-two-al/"
   },
   "fashion": {
-   "ig": "reel + story via Business Suite (Chrome) to @fashionaunt.og",
-   "fbpage": "reel to the Fashion Aunt Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @fashionaunt.og; reel to the Fashion Aunt Facebook Page; Facebook scheduled 13:00 via Business Suite (Chrome)",
+   "fb_time": "13:00",
+   "fb_url": "https://www.fashionaunt.com/trends/depop-2027-trends-unfound-self-ballet-flats-henleys/"
   },
   "casa": {
-   "ig": "reel + story via Business Suite (Chrome) to @casaaunt.og",
-   "fbpage": "reel to the Casa Aunt Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @casaaunt.og; reel to the Casa Aunt Facebook Page; Facebook scheduled 15:00 via Business Suite (Chrome)",
+   "fb_time": "15:00",
+   "fb_url": "https://www.casaaunt.com/outside/which-trees-to-prune-in-december-oak-apple-pear-maple-crabapple-sycamore/"
   }
  }
 }
