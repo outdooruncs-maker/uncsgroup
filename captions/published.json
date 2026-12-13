@@ -308,31 +308,40 @@
  "2026-12-13": {
   "uncs_group": "carousel via Business Suite (Chrome), 10 slides",
   "outdoor": {
-   "ig": "reel + story via Business Suite (Chrome) to @outdoorunc.og"
+   "ig": "reel + story via Business Suite (Chrome) to @outdoorunc.og",
+   "fbpage": "reel to the Outdoor Unc Facebook Page"
   },
   "fun": {
-   "ig": "reel + story via Business Suite (Chrome) to @fununc.og"
+   "ig": "reel + story via Business Suite (Chrome) to @fununc.og",
+   "fbpage": "reel to the Fun Unc Facebook Page"
   },
   "sports": {
-   "ig": "reel + story via Business Suite (Chrome) to @sportsunc.og"
+   "ig": "reel + story via Business Suite (Chrome) to @sportsunc.og",
+   "fbpage": "reel to the Sports Unc Facebook Page"
   },
   "news": {
-   "ig": "reel + story via Business Suite (Chrome) to @newsunc.og"
+   "ig": "reel + story via Business Suite (Chrome) to @newsunc.og",
+   "fbpage": "reel to the News Unc Facebook Page"
   },
   "game": {
-   "ig": "reel + story via Business Suite (Chrome) to @gameunc.og"
+   "ig": "reel + story via Business Suite (Chrome) to @gameunc.og",
+   "fbpage": "reel to the Game Unc Facebook Page"
   },
   "finance": {
-   "ig": "reel + story via Business Suite (Chrome) to @financeunc.og"
+   "ig": "reel + story via Business Suite (Chrome) to @financeunc.og",
+   "fbpage": "reel to the Finance Unc Facebook Page"
   },
   "drip": {
-   "ig": "reel + story via Business Suite (Chrome) to @dripunc.og"
+   "ig": "reel + story via Business Suite (Chrome) to @dripunc.og",
+   "fbpage": "reel to the Drip Unc Facebook Page"
   },
   "fashion": {
-   "ig": "reel + story via Business Suite (Chrome) to @fashionaunt.og"
+   "ig": "reel + story via Business Suite (Chrome) to @fashionaunt.og",
+   "fbpage": "reel to the Fashion Aunt Facebook Page"
   },
   "casa": {
-   "ig": "reel + story via Business Suite (Chrome) to @casaaunt.og"
+   "ig": "reel + story via Business Suite (Chrome) to @casaaunt.og",
+   "fbpage": "reel to the Casa Aunt Facebook Page"
   }
  }
 }
