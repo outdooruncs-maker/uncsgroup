@@ -115,6 +115,8 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
        NO REPEATS (owner, Dec. 11): when a Story is replaced, delete the old one on instagram.com (switch account, open
        /stories/<handle>/, pick the old one by age and look, pause-free: open "..." at once > Delete > Delete).
      - published.json: `"<paper>": "reel + story via Business Suite (Chrome) to @<handle>"` (or say what was left out).
+  2b. Each paper's OWN Facebook Page: the same Reel, only after every Instagram post above is done. See "Paper
+     Facebook Pages" below.
   3. Facebook, the Uncs Group Page: all 9 papers, only after every Instagram post is done. **New format from
      Dec. 11, 2026** (owner's call, Dec. 10, after comparing with SFGATE's Page):
      - **Card:** `public/ig/<DATE>-<paper>-fb.jpg` (make_posts.render_fb: big photo, slim dark strip with a small
@@ -170,9 +172,29 @@ of its stories a day as Reels**, from the scheduled task "Uncs Group: paper acco
   `python3 tools/make_reels.py --posts <file>` (Reels in out/reels/). Check a frame of each Reel. Commit and push
   BEFORE posting, so /ig/<paper>/ lists the story when someone taps the bio link.
 - Post each Reel to its paper's own account exactly like the morning Reels ("Automatic morning run" item 2,
-  Reel part; caption = make_posts.full_caption(post, story)). No Story, no carousel, no Facebook for extras.
+  Reel part; caption = make_posts.full_caption(post, story)). No Story, no carousel, no Uncs Group Facebook post for extras.
+- After ALL the slot's Instagram Reels are up, post the same Reels to each paper's own Facebook Page ("Paper Facebook
+  Pages" below).
 - Record in captions/published.json under the date: `"<paper>-am": "extra reel via Business Suite (Chrome) to
-  @<handle>"` (or `-pm`). Commit and push.
+  @<handle>; reel to the <Paper> Facebook Page"` (or `-pm`). Commit and push.
+
+## Paper Facebook Pages (owner's call, Dec. 12, 2026; from the 5:20 p.m. extras that day)
+Each paper has its own Facebook Page (Page ids in Status, Dec. 11). Every Reel that goes to a paper's .og Instagram
+(the morning lead Reel and the 11:20 / 5:20 extras) also goes to that paper's Facebook Page, as a SEPARATE step that
+starts only after every Instagram post of that run is done (owner: "after we finish posting Instagram posts").
+Reels only: no Stories on the paper Pages, and the Uncs Group Page keeps its own nine scheduled posts as before.
+- Composer: `latest/reels_composer/?asset_id=<Facebook Page id>&business_id=3120713961605285`, wait ~6 s, file-input
+  patch. Open "Post to" and this time keep the Page row ticked and untick the .og Instagram row, so it reads the Page
+  name only (e.g. "Sports Unc"). Escape once, Add Video, `find` claude-file-input, `file_upload` the same mp4.
+- Caption: make_posts.full_caption(post, story) with "link in bio" swapped for the story URL (e.g. "Full story:
+  <url>"), since a Facebook Page has no bio link. Then Next > Share > Done, as for Instagram. Never Boost; "Maybe later"
+  on ad prompts. Publish now (no scheduling).
+- If the Reel fails, post the fallback card (out/reels/<DATE>-<key>-card.jpg) from
+  `composer/?asset_id=<Page id>&business_id=3120713961605285` with only the Page ticked, same caption.
+- If the paper's Page isn't offered in "Post to", skip it and report it. Check Content > Posts & reels for that Page
+  afterward.
+- published.json: add `; reel to the <Paper> Facebook Page` (or `; card to the <Paper> Facebook Page`, or say what
+  was skipped) to that paper's line for the run.
 
 ## Own accounts: the Facebook-login portfolio (works since Dec. 8, 2026, afternoon)
 Chrome is now logged in to Business Suite with Facebook. That login sees a DIFFERENT portfolio, also named
