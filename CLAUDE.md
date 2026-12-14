@@ -52,6 +52,21 @@ nine papers and eleven posts:
    e.g. `"posted via Business Suite (Chrome) to @uncs_group and @fununc.og"`.
    Running `make_posts.py --publish` should then print "Nothing to post". Commit and push.
 
+## Which browser posts (owner's call, Dec. 14, 2026)
+Posting can run from EITHER computer's Chrome. Try the desktop first, then fall back to the laptop:
+1. `list_connected_browsers`. First choice is the DESKTOP, "FalconNW-Arc" (Windows; on Dec. 14 its Chrome was
+   deviceId 1d20dc55-d4c1-4f16-82b6-c92336762425, listed as "Browser 1"; Claude app names for it have included
+   "DT_Omnibook" and "FalconNW-Arc"). `select_browser` it, open Business Suite and check it's postable (signed in as
+   David Teng, the composer loads, "Post to" lists the accounts).
+2. If the desktop's Chrome isn't connected or isn't postable, fall back to the OMNIBOOK LAPTOP's Chrome (the other
+   connected browser) and check it the same way. Say in the report which computer posted.
+3. Only if neither is connected and postable: stop and notify the owner.
+The old rule "never use the laptop" is withdrawn. Device ids change when Chrome or the extension is reinstalled, so
+update the ids here when they change.
+When the Claude desktop app is offline, the scheduled tasks can't start at all (fire_trigger: "The computer this routine
+runs on isn't connected"); a chat session can still run the whole post itself through whichever Chrome is connected
+(Dec. 14: the morning post was run that way from a chat at about 8:45 a.m.).
+
 ## Automatic morning run (owner's call, Dec. 8, 2026; starts Dec. 9)
 The owner asked for the daily posts to go up every morning with no prompt and no "go" from him. A
 scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved from 6:40 on Dec. 10, 2026; the papers' morning updates now finish by about 4:45 a.m.; the check runs at 5:47, 6:47 and 7:47). For that run:

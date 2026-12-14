@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-13"
+DATE = "2026-12-14"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,200 +89,205 @@ DATE = "2026-12-13"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-avalanche-danger-high-chugach-considerable-cascades-utah-dec-13",
-        "kicker": "Avalanche watch",
+        "story": "s-forest-service-grazing-rule-comments-close-dec-14",
+        "kicker": "Last call",
+        "headline": "Comments on the Forest Service's Grazing Rule Rewrite Close Today",
         "stats": [
-            ("3", "Alaska zones at High, 4 of 5"),
-            ("19", "Zones at Considerable, 3 of 5"),
-            ("30°", "Stay off slopes steeper than this"),
+            ("96M", "Acres of national forest allotments"),
+            ("1977", "Last full rewrite of the rules"),
+            ("3,158", "Comments posted by Monday morning"),
         ],
-        "fb_hook": "Fresh snow has the backcountry looking perfect, and avalanche danger is High in three Alaska zones today.",
+        "fb_hook": "The rules for cattle on 96 million acres of national forest haven't been rewritten since 1977. Comments close today.",
+        "fb_time": "10:00",
         "caption": (
-            "Read the forecast before the skin track. Avalanche danger is High, level 4 of 5, in three Alaska zones "
-            "around Turnagain Pass, Girdwood, Summit Lake and Seward this Sunday, Dec. 13, and 19 more zones from the "
-            "Washington Cascades and Mt. Hood to Salt Lake, Ogden and Logan sit at Considerable, by Outdoor Unc's count "
-            "of avalanche.org forecasts.\n\n"
-            "Considerable is the rating where most avalanche deaths happen. Heading out of bounds? Beacon, shovel, "
-            "probe, one at a time on steep slopes, and stay off and out from under anything steeper than about 30 "
-            "degrees. Or ski the resort today and save the big lines.\n\n"
+            "Last call. Comments on the Agriculture Department's rewrite of the Forest Service's grazing rules close "
+            "today, Monday, Dec. 14. The rules cover livestock on about 96 million acres of national forest "
+            "allotments and haven't had a full revision since 1977, the department says.\n\n"
+            "If you hunt or camp in range country, these decide when the cattle are out there with you and how fast "
+            "they come off after a fire or drought. Search docket FS-2026-0199 on Regulations.gov to weigh in, for or "
+            "against. 3,158 comments were posted as of Monday morning.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#avalanche #backcountry #skitouring #pnwsnow #outdoorunc"
+            "#publiclands #nationalforest #grazing #huntingseason #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-american-airlines-holiday-2026-busiest-day-friday-dec-18",
-        "kicker": "Holiday travel",
-        "headline": "The Busiest Day to Fly This Christmas on American: Friday, Dec. 18",
+        "story": "s-blue-man-group-orlando-icon-park-final-show-dec-31-2026",
+        "kicker": "Last call",
+        "headline": "Blue Man Group's Last Orlando Show Is Thursday, Dec. 31",
         "stats": [
-            ("~6,850", "American flights on Fri, Dec. 18"),
-            ("12.4M", "Holiday customers, Dec. 17–Jan. 5"),
-            ("1,152", "Planes aloft at the Dec. 20 peak"),
+            ("Dec. 31", "Final show at ICON Park"),
+            ("<8 mo.", "Since the May 1 opening"),
+            ("90–105", "Minutes, no intermission"),
         ],
-        "fb_hook": "Flying American for Christmas? Here's the one day to avoid if you can.",
+        "fb_hook": "Blue Man Group is leaving Orlando again, less than eight months after it came back.",
         "fb_time": "12:00",
         "caption": (
-            "Brace for Friday. American Airlines' busiest day of the holidays is Friday, Dec. 18, with nearly 6,850 "
-            "flights, the airline said Dec. 11. From Dec. 17 to Jan. 5, American and its regional partners expect "
-            "nearly 12.4 million customers on about 130,000 flights, a takeoff every 13 seconds.\n\n"
-            "The peak of the peak: Sunday, Dec. 20, at 11 a.m. Central, with 1,152 planes in the air at once. Here's "
-            "the move: book the earliest flight you can on those days, so there are more later flights to rebook onto "
-            "if something goes sideways.\n\n"
+            "Paint's drying for good. Blue Man Group's final Orlando show at ICON Park is Thursday, Dec. 31, 2026, "
+            "News 6 reported, citing the company. The run opened May 1, so it ends less than eight months in. It's "
+            "the show's second Orlando goodbye, after its long Universal CityWalk run ended in 2020.\n\n"
+            "Here's the move: buy on Blue Man Group's own Orlando ticket page, not a resale site, and pick an earlier "
+            "December date, since the week between Christmas and New Year's is packed. Shows run 90 to 105 minutes "
+            "with no intermission.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#holidaytravel #americanairlines #christmastravel #traveltips #fununc"
+            "#bluemangroup #orlando #iconpark #thingstodoinorlando #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-nfl-week-14-sunday-preview-chiefs-bengals-bills-packers-rams-49ers",
-        "kicker": "NFL Week 14",
+        "story": "s-ferrari-vasseur-resigns-team-principal-vigna-interim",
+        "kicker": "Formula 1",
         "stats": [
-            ("1 ET", "Chiefs at Bengals, Fox"),
-            ("4:25 ET", "Rams at 49ers, Fox"),
-            ("8:20 ET", "Bills at Packers, NBC"),
+            ("4", "Seasons as team principal"),
+            ("8", "Grand Prix wins"),
+            ("51", "Podium finishes"),
         ],
-        "fb_hook": "Six NFL teams with nine or more wins all play today. Here's the order to watch them in.",
+        "fb_hook": "Eight wins, 51 podiums, no title: Ferrari's boss is out after four seasons.",
+        "fb_time": "11:00",
         "caption": (
-            "Circle Sunday. NFL Week 14 opens with Kansas City (9-3) at Cincinnati (8-4) at 1 p.m. ET on Fox: Burrow "
-            "has 30 TD passes, Mahomes 22, and a Bengals win pulls them level at 9-4. The Rams (7-5) visit the 49ers "
-            "(11-1) at 4:25 p.m. ET on Fox.\n\n"
-            "Sunday Night Football is Buffalo (10-2) at Green Bay (7-5) at Lambeau, 8:20 p.m. ET on NBC, with James "
-            "Cook's 1,230 rushing yards against Jordan Love's 24 TD passes. Six teams with nine or more wins all play "
-            "today, per ESPN's scoreboard.\n\n"
+            "Eight wins, 51 podiums, no title. Fred Vasseur is out as Ferrari team principal after four seasons, "
+            "\"for personal reasons,\" per Ferrari's statement via F1. CEO Benedetto Vigna runs the team for now, and "
+            "Ferrari says a new boss will be named before the 2027 opener.\n\n"
+            "Ferrari finished runner-up in the constructors' standings in 2024 and 2026 under Vasseur, and the title "
+            "drought now runs back to 2008. Leclerc and Hamilton stay. Who should get the job?\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#nfl #chiefs #bengals #bills #packers #sportsunc"
+            "#f1 #ferrari #formula1 #scuderiaferrari #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-g20-miami-doral-putin-video-zelenskyy-not-invited",
-        "kicker": "World",
+        "story": "s-streaming-subscription-revenue-overtakes-pay-tv-ampere",
+        "kicker": "Entertainment",
+        "headline": "Streaming Will Out-Earn Pay TV Worldwide for the First Time",
         "stats": [
-            ("Dec. 14–15", "G20 leaders at Doral, Miami"),
-            ("By video", "Putin, Trump says; Lavrov in person"),
-            ("~85%", "Of world output in the G20"),
+            ("$175B", "Streaming subscription revenue, 2026"),
+            ("$164B", "Pay TV revenue, 2026"),
+            ("2.5", "Subscriptions per household"),
         ],
-        "fb_hook": "The G20 meets at Trump's Doral resort Monday. Putin will join by video; Zelenskyy wasn't invited.",
+        "fb_hook": "For the first time, the world will pay more for streaming than for cable this year.",
+        "fb_time": "11:30",
         "caption": (
-            "World leaders head to Miami. The G20 summit opens Monday, Dec. 14, at Trump National Doral Miami and runs "
-            "through Tuesday. President Trump said Saturday that Vladimir Putin will take part by video and Russian "
-            "Foreign Minister Sergey Lavrov in person; Moscow hadn't confirmed it.\n\n"
-            "Ukraine, not a G20 member, wasn't invited, and Zelenskyy said that means Ukraine isn't at the center of "
-            "the agenda. Trump hosts China's Xi Jinping for dinner Tuesday, with a U.S.-China trade truce set to "
-            "expire Jan. 10.\n\n"
+            "Cable just lost the crown. Streaming subscription revenue will top traditional pay TV worldwide for the "
+            "first time this year, Ampere Analysis said Monday, per The Hollywood Reporter: a record $175 billion "
+            "versus $164 billion.\n\n"
+            "Cheaper ad-supported plans drove almost 80% of the growth over the past two years. The average home "
+            "still has 2.5 subscriptions, Ampere says, so the growth is coming from new households, not people "
+            "stacking more services.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#g20 #miami #worldnews #ukraine #newsunc"
+            "#streaming #netflix #cordcutting #tvnews #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-verdict-armored-core-vi-29-99-steam-buy",
-        "kicker": "Buy, wait or skip",
+        "story": "s-xbox-reverses-gta-vi-achievement-suspensions",
+        "kicker": "Video games",
+        "headline": "Xbox Undoes Suspensions Over a Rude GTA VI Achievement",
         "stats": [
-            ("$29.99", "On Steam, was $59.99"),
-            ("Dec. 17", "When the deal ends"),
-            ("93%", "Positive Steam reviews"),
+            ("Ch. 2", "Achievement that got players banned"),
+            ("2 days", "Suspension length, players said"),
+            ("~8,900", "Upvotes on the Reddit warning"),
         ],
-        "fb_hook": "One of FromSoftware's best-reviewed games is half off until Thursday. Our call: buy it.",
+        "fb_hook": "Xbox suspended players for unlocking a GTA VI achievement. Now it's taking the bans back.",
+        "fb_time": "13:00",
         "caption": (
-            "Our call: buy. Armored Core VI: Fires of Rubicon is $29.99 on Steam, half its $59.99 price, until "
-            "Thursday, Dec. 17. It holds an 86 Metascore on PC and 93% of its 41,489 English Steam reviews are "
-            "positive.\n\n"
-            "Good timing too: FromSoftware just announced Armored Core: Prisoner's Vigil with co-op wingmates for "
-            "2027. Heads up, VI is a solo campaign plus online PvP, no co-op, so learn your mech builds now.\n\n"
+            "Finishing a chapter shouldn't get you benched. Xbox Support said Monday that some accounts were "
+            "\"incorrectly suspended\" after a profanity-laced GTA VI achievement, earned for finishing Chapter 2's "
+            "main missions, auto-shared to their profiles and got reported. It has issued a fix and is removing those "
+            "suspensions.\n\n"
+            "Players said the bans lasted two days and counted as a strike; Xbox hasn't said whether the strikes come "
+            "off. Want to be safe? Profile & system > Settings > Preferences > Activity feed, and turn sharing off.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#armoredcore #fromsoftware #steamsale #pcgaming #gameunc"
+            "#gta6 #xbox #gtavi #gamingnews #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-canada-india-cepa-trade-deal-concluded",
-        "kicker": "Trade & tariffs",
+        "story": "s-nasdaq-100-reconstitution-anthropic-gm-hilton-dec-21",
+        "kicker": "Investing",
+        "headline": "Anthropic, GM, Hilton, Kimberly-Clark and Medline Join the Nasdaq-100",
         "stats": [
-            ("95%+", "Of trade with barriers cut or removed"),
-            ("C$30.3B", "Two-way trade in 2025"),
-            ("2027", "When both aim to sign it"),
+            ("5", "Companies in, 5 out"),
+            ("Dec. 21", "Changes take effect"),
+            ("$800B+", "In funds tracking the index"),
         ],
-        "fb_hook": "Canada and India just struck a trade deal covering over 95% of their trade, with U.S. tariffs in the background.",
-        "fb_time": "08:00",
+        "fb_hook": "If you own a Nasdaq-100 fund, five new companies land in it next Monday, Anthropic included.",
+        "fb_time": "14:00",
         "caption": (
-            "A new trade deal, without the U.S. Canada and India concluded talks on a Comprehensive Economic "
-            "Partnership Agreement on Dec. 12 in Ottawa that will cut or remove barriers on over 95% of their trade "
-            "once fully in force. It's not in force yet: both sides aim to sign in 2027.\n\n"
-            "Two-way trade was C$30.3 billion in 2025, and the leaders want C$70 billion by 2030. Both countries are "
-            "looking past the U.S. after its tariffs rose, Reuters reported. Any effect on markets comes slowly, "
-            "after signing and ratification. News, not financial advice.\n\n"
+            "Your index fund is getting new roommates. Anthropic, General Motors, Hilton, Kimberly-Clark and Medline "
+            "join the Nasdaq-100 before the open on Monday, Dec. 21, Nasdaq said. Alnylam, CoreWeave, DexCom, "
+            "Microchip and Old Dominion leave.\n\n"
+            "More than $800 billion sits in funds that track the index, and they rebalance on their own, so there's "
+            "nothing for a fund holder to do. Anthropic gets in about a month after its Nov. 19 IPO under Nasdaq's "
+            "Fast Entry rule. News, not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#trade #canada #india #tariffs #financeunc"
+            "#nasdaq100 #investing #indexfunds #stockmarket #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-ald-new-balance-993-horween-newbalance-dec-15",
-        "kicker": "Drops Tuesday",
-        "headline": "ALD x New Balance 993 Horween Hits NewBalance.com Tuesday at 10 a.m. ET",
+        "story": "s-marvel-kith-doctor-doom-dec-14",
+        "kicker": "Drops today",
+        "headline": "Marvel | Kith for Doctor Doom Drops Today at 11 a.m.",
         "stats": [
-            ("$399.99", "A pair, members only"),
-            ("10 a.m. ET", "Tue, Dec. 15, NewBalance.com"),
-            ("2", "All-leather colorways"),
+            ("$275", "The DOOM bomber"),
+            ("$70", "Vintage tees"),
+            ("$695", "Modernica shell chair"),
         ],
-        "fb_hook": "Aimé Leon Dore made the New Balance 993 in full Horween leather, and you get a second shot Tuesday.",
-        "fb_time": "17:00",
+        "fb_hook": "Kith made a $695 Doctor Doom chair, and it drops today with the rest of the collection.",
+        "fb_time": "10:30",
         "caption": (
-            "Second shot. The Aimé Leon Dore x New Balance 993 Made in USA \"Horween Leather\" pack hits "
-            "NewBalance.com Tuesday, Dec. 15, at 10 a.m. ET for $399.99 a pair, in Black and Brown. Members only, one "
-            "pair per order, no returns, per New Balance.\n\n"
-            "The flex is the leather: full Horween, the Chicago tannery behind NFL footballs, in place of the usual "
-            "suede and mesh. $400 is grail money for a runner, fr, but this one wears like a dress shoe. Order by 11 "
-            "a.m. ET for delivery by Dec. 24, NB says.\n\n"
+            "Doom szn continues. Marvel | Kith for Doctor Doom drops today, Mon, Dec. 14, at 11 a.m. local in Kith "
+            "shops, on kith.com and in the Kith App, four days before Avengers: Doomsday hits theaters, per Kith.\n\n"
+            "The black satin DOOM bomber is $275, vintage tees are $70 and hats $55 to $60, per Kith's listings. The "
+            "real flex is home goods: a $695 Doctor Doom shell chair with Modernica. Villain arc for your living "
+            "room, fr.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#newbalance #aimeleondore #nb993 #sneakers #dripunc"
+            "#kith #doctordoom #marvel #streetwear #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-depop-2027-trends-unfound-self-ballet-flats-henleys",
-        "kicker": "Trends · 2027",
-        "headline": "Depop's 2027 Report: Henleys, Brooches and Ballet Flats Are Coming Back",
+        "story": "d-skims-featherweight-cashmere-cardigan-egret-99",
+        "kicker": "Holiday hauls",
+        "headline": "SKIMS' Featherweight Cashmere Cardigan Is $99, Half Off",
         "stats": [
-            ("+224%", "Depop searches for Henley tops"),
-            ("+186%", "Searches for ballet flats"),
-            ("40%", "Often dress up with nowhere to go"),
+            ("$99", "Down from $198"),
+            ("100%", "Grade A cashmere"),
+            ("S–4X", "Sizes in stock Dec. 14"),
         ],
-        "fb_hook": "Depop says Gen Z will dress like a librarian in 2027, and Henley searches are already up 224%.",
-        "fb_time": "13:00",
+        "fb_hook": "A real cashmere cardigan for $99, in sizes up to 4X. That's rare.",
+        "fb_time": "17:00",
         "caption": (
-            "Darling, the classics are back, and they're being bought secondhand. Depop's 2027 report, \"The (Un)found "
-            "Self,\" names four trends backed by its own searches: Henley tops up 224%, brooches up 124%, ballet flats "
-            "up 186% and \"2010–2012 style\" up 390%.\n\n"
-            "Aunt's take: the library look is worth it, since a loafer and a good cardigan outlast any forecast. Try "
-            "the dressed-up-for-nothing trend the cheap way, with one brooch on a coat. Skip the ironic wired "
-            "headphones; they'll pass.\n\n"
+            "Darling, this is the layer. SKIMS has its Featherweight Cashmere Cardigan in Egret, an off-white, at $99, "
+            "down from $198, when we checked Dec. 14. It's 100% Grade A cashmere, lightweight and semi-sheer, in "
+            "stock from S to 4X.\n\n"
+            "Aunt's take: thin enough to go under a coat without bulk, and real cashmere in a 4X under $100 doesn't "
+            "come around often. It's final sale, so check the size chart first, and choose what goes under it on "
+            "purpose.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#depop #2027trends #balletflats #thrifting #fashionaunt"
+            "#skims #cashmere #holidayhaul #fashiondeals #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "which-trees-to-prune-in-december-oak-apple-pear-maple-crabapple-sycamore",
-        "kicker": "Outside · How-to",
-        "headline": "Which Trees to Prune in December: Oaks, Apples, Pears, Maples and More",
+        "story": "sherwin-williams-relic-bronze-sw-6132-december-2026-color-of-the-month",
+        "kicker": "Color of the Month",
+        "headline": "Sherwin-Williams' December Color Is Relic Bronze, an Olive-Tinged Ochre",
         "stats": [
-            ("6", "Trees to prune this month"),
-            ("<20%", "Of a pear tree, at most"),
-            ("3", "Cuts to take off a big limb"),
+            ("SW 6132", "Relic Bronze"),
+            ("4", "Pairings from Sherwin-Williams"),
+            ("12×12 in.", "Smallest sample to test"),
         ],
-        "fb_hook": "December is the right month to prune six common trees, and oaks are one of them. Here's why.",
+        "fb_hook": "Sherwin-Williams' color for December looks like an old brass doorknob, in the best way.",
         "fb_time": "15:00",
         "caption": (
-            "Bare branches, best time. December works for pruning apples, pears, crabapples, oaks, maples and "
-            "sycamores: the trees are dormant and you can finally see the branch structure, Homes & Gardens reported "
-            "Dec. 13. Pick a mild, dry day, never frozen ground.\n\n"
-            "Oaks are safest now because the beetles that spread oak wilt aren't active. Keep pear cuts under about "
-            "20% of the tree. For a big limb, use three cuts: undercut, top cut, then just outside the branch collar, "
-            "never flush with the trunk.\n\n"
+            "Think old brass, not sunny yellow. Sherwin-Williams named Relic Bronze SW 6132 its December Color of the "
+            "Month, a deep golden ochre with slight olive undertones inspired by aged metal. It suits living rooms, "
+            "dining rooms and bedrooms, and the brand suggests closets and alcoves too.\n\n"
+            "Pair it with Warm Oats or White Snow for a softer room, Iron Ore for moody, or Tarragon to pick up the "
+            "olive. Test a 12-by-12-inch sample on two walls, day and night, since ochre swings from gold to brown.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#gardening #pruning #wintergarden #yardwork #casaaunt"
+            "#sherwinwilliams #paintcolors #colorofthemonth #interiordesign #casaaunt"
         ),
     },
 ]
