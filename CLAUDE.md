@@ -54,10 +54,12 @@ nine papers and eleven posts:
 
 ## Which browser posts (owner's call, Dec. 14, 2026)
 Posting can run from EITHER computer's Chrome. Try the desktop first, then fall back to the laptop:
-1. `list_connected_browsers`. First choice is the DESKTOP, "FalconNW-Arc" (Windows; on Dec. 14 its Chrome was
-   deviceId 1d20dc55-d4c1-4f16-82b6-c92336762425, listed as "Browser 1"; Claude app names for it have included
-   "DT_Omnibook" and "FalconNW-Arc"). `select_browser` it, open Business Suite and check it's postable (signed in as
-   David Teng, the composer loads, "Post to" lists the accounts).
+1. `list_connected_browsers`. First choice is the DESKTOP, named "FalconNW-Arc" (Windows; on Dec. 14 its Chrome was
+   deviceId 1d20dc55-d4c1-4f16-82b6-c92336762425, listed as "Browser 1"). `select_browser` it, open Business Suite and
+   check it's postable (signed in as David Teng, the composer loads, "Post to" lists the accounts).
+   NAMES (owner, Dec. 14, 2026): the desktop is FalconNW-Arc. "DT_Omnibook" / "dt-omnibook" is NOT the desktop; older
+   notes below that call the desktop DT_Omnibook, and that call deviceId 24b0ddf3-56d2-4bb7-b69a-c5c053574267 "the
+   desktop's Chrome", are wrong. Treat 24b0ddf3-... as the other (laptop) Chrome unless the owner says otherwise.
 2. If the desktop's Chrome isn't connected or isn't postable, fall back to the OMNIBOOK LAPTOP's Chrome (the other
    connected browser) and check it the same way. Say in the report which computer posted.
 3. Only if neither is connected and postable: stop and notify the owner.
