@@ -383,31 +383,49 @@
  "2026-12-14": {
   "uncs_group": "carousel via Business Suite (Chrome, desktop FalconNW-Arc, from a chat session at the owner's request after the 5:04 run was skipped), 10 slides",
   "outdoor": {
-   "posted": "reel + story via Business Suite (Chrome) to @outdoorunc.og; reel to the Outdoor Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @outdoorunc.og; reel to the Outdoor Unc Facebook Page; Facebook scheduled 10:00 via Business Suite (Chrome)",
+   "fb_time": "10:00",
+   "fb_url": "https://www.outdoorunc.com/public-land/comments-on-the-forest-service-s-grazing-rule-rewrite-close-today/"
   },
   "fun": {
-   "posted": "reel + story via Business Suite (Chrome) to @fununc.og; reel to the Fun Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @fununc.og; reel to the Fun Unc Facebook Page; Facebook scheduled 12:00 via Business Suite (Chrome)",
+   "fb_time": "12:00",
+   "fb_url": "https://www.fununc.com/shows-events/when-is-blue-man-group-s-last-orlando-show-thursday-dec-31-2026-when/"
   },
   "sports": {
-   "posted": "reel + story via Business Suite (Chrome) to @sportsunc.og; reel to the Sports Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @sportsunc.og; reel to the Sports Unc Facebook Page; Facebook scheduled 11:00 via Business Suite (Chrome)",
+   "fb_time": "11:00",
+   "fb_url": "https://www.sportsunc.com/motorsport/fred-vasseur-resigns-as-ferrari-team-principal-after-four-seasons/"
   },
   "news": {
-   "posted": "reel + story via Business Suite (Chrome) to @newsunc.og; reel to the News Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @newsunc.og; reel to the News Unc Facebook Page; Facebook scheduled 11:30 via Business Suite (Chrome)",
+   "fb_time": "11:30",
+   "fb_url": "https://www.newsunc.com/entertainment/streaming-will-out-earn-pay-tv-worldwide-for-first-time-ampere-says/"
   },
   "game": {
-   "posted": "reel + story via Business Suite (Chrome) to @gameunc.og; reel to the Game Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @gameunc.og; reel to the Game Unc Facebook Page; Facebook scheduled 13:00 via Business Suite (Chrome)",
+   "fb_time": "13:00",
+   "fb_url": "https://www.gameunc.com/video-games/xbox-undoes-suspensions-handed-out-over-a-rude-gta-vi-achievement/"
   },
   "finance": {
-   "posted": "reel + story via Business Suite (Chrome) to @financeunc.og; reel to the Finance Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @financeunc.og; reel to the Finance Unc Facebook Page; Facebook scheduled 14:00 via Business Suite (Chrome)",
+   "fb_time": "14:00",
+   "fb_url": "https://www.financeunc.com/investing/anthropic-gm-hilton-kimberly-clark-and-medline-join-the-nasdaq-100-dec/"
   },
   "drip": {
-   "posted": "reel + story via Business Suite (Chrome) to @dripunc.og; reel to the Drip Unc Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @dripunc.og; reel to the Drip Unc Facebook Page; Facebook scheduled 10:30 via Business Suite (Chrome)",
+   "fb_time": "10:30",
+   "fb_url": "https://www.dripunc.com/style/marvel-kith-for-doctor-doom-drops-today-mon-dec-14-at-11-a-m-a-275-doom-bomber-7/"
   },
   "fashion": {
-   "posted": "reel + story via Business Suite (Chrome) to @fashionaunt.og; reel to the Fashion Aunt Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @fashionaunt.og; reel to the Fashion Aunt Facebook Page; Facebook scheduled 17:00 via Business Suite (Chrome)",
+   "fb_time": "17:00",
+   "fb_url": "https://www.fashionaunt.com/deals/skims-featherweight-cashmere-cardigan-egret-99/"
   },
   "casa": {
-   "posted": "reel + story via Business Suite (Chrome) to @casaaunt.og; reel to the Casa Aunt Facebook Page"
+   "posted": "reel + story via Business Suite (Chrome) to @casaaunt.og; reel to the Casa Aunt Facebook Page; Facebook scheduled 15:00 via Business Suite (Chrome)",
+   "fb_time": "15:00",
+   "fb_url": "https://www.casaaunt.com/paint/sherwin-williams-relic-bronze-sw-6132-december-2026-color-of-the-month/"
   }
  }
 }
