@@ -98,7 +98,7 @@ POSTS = [
             ("99%", "Of Texas coastal prairie already lost"),
         ],
         "fb_hook": "One of the last big pieces of Texas coastal prairie just became public land: 7,500 acres on Matagorda Bay.",
-        "fb_time": "10:00",
+        "fb_time": "08:00",
         "caption": (
             "More room to roam on the Texas coast. Texas Parks and Wildlife and The Conservation Fund added 7,500 acres "
             "to Powderhorn Wildlife Management Area near Port O'Connor, TPWD said Tuesday, Dec. 15. The old West "
@@ -121,7 +121,7 @@ POSTS = [
             ("115", "Starred spots in five cities"),
         ],
         "fb_hook": "Only one restaurant got a third Michelin star in the Northeast this year, and it's on a farm.",
-        "fb_time": "10:30",
+        "fb_time": "09:00",
         "caption": (
             "New stars are out. Michelin's 2026 Northeast Cities guide, announced Monday night, Dec. 14, gave Dan "
             "Barber's Blue Hill at Stone Barns in Tarrytown, N.Y., its third star, the night's only three-star "
@@ -144,7 +144,7 @@ POSTS = [
             ("390", "Points for Buffalo, most in the AFC"),
         ],
         "fb_hook": "Two 11-2 teams, one Saturday night in Buffalo. Bears or Bills?",
-        "fb_time": "11:00",
+        "fb_time": "10:00",
         "caption": (
             "Circle Saturday. The 11-2 Chicago Bears, winners of eight straight, visit the 11-2 Buffalo Bills on "
             "Saturday, Dec. 19, at 8:20 p.m. ET on CBS. Buffalo holds the AFC's No. 1 seed and has scored 390 points, "
@@ -166,7 +166,7 @@ POSTS = [
             ("0", "Crew injured"),
         ],
         "fb_hook": "A third Qatari gas carrier has been hit in the Gulf in recent weeks, this time in the Strait of Hormuz.",
-        "fb_time": "11:30",
+        "fb_time": "11:00",
         "caption": (
             "Qatar's state gas shipper Nakilat said Tuesday, Dec. 15, that its LNG carrier Al Kharsaah was struck by an "
             "\"unidentified object\" while crossing the Strait of Hormuz on Monday. No crew were hurt. UKMTO placed the "
