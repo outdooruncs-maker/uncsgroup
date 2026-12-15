@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-14"
+DATE = "2026-12-15"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,205 +89,206 @@ DATE = "2026-12-14"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-forest-service-grazing-rule-comments-close-dec-14",
-        "kicker": "Last call",
-        "headline": "Comments on the Forest Service's Grazing Rule Rewrite Close Today",
+        "story": "s-powderhorn-wma-coloma-creek-unit-7500-acres-texas",
+        "kicker": "Public land",
+        "headline": "Texas Adds 7,500 Acres of Coastal Prairie to Powderhorn WMA",
         "stats": [
-            ("96M", "Acres of national forest allotments"),
-            ("1977", "Last full rewrite of the rules"),
-            ("3,158", "Comments posted by Monday morning"),
+            ("7,500", "Acres added on Matagorda Bay"),
+            ("6.8 mi", "Of Coloma Creek inside the new unit"),
+            ("99%", "Of Texas coastal prairie already lost"),
         ],
-        "fb_hook": "The rules for cattle on 96 million acres of national forest haven't been rewritten since 1977. Comments close today.",
+        "fb_hook": "One of the last big pieces of Texas coastal prairie just became public land: 7,500 acres on Matagorda Bay.",
         "fb_time": "10:00",
         "caption": (
-            "Last call. Comments on the Agriculture Department's rewrite of the Forest Service's grazing rules close "
-            "today, Monday, Dec. 14. The rules cover livestock on about 96 million acres of national forest "
-            "allotments and haven't had a full revision since 1977, the department says.\n\n"
-            "If you hunt or camp in range country, these decide when the cattle are out there with you and how fast "
-            "they come off after a fire or drought. Search docket FS-2026-0199 on Regulations.gov to weigh in, for or "
-            "against. 3,158 comments were posted as of Monday morning.\n\n"
+            "More room to roam on the Texas coast. Texas Parks and Wildlife and The Conservation Fund added 7,500 acres "
+            "to Powderhorn Wildlife Management Area near Port O'Connor, TPWD said Tuesday, Dec. 15. The old West "
+            "Powderhorn Ranch becomes the Coloma Creek Unit, with 6.8 miles of creek draining into Matagorda Bay.\n\n"
+            "TPWD says about 99% of the state's historic coastal prairie is gone, and this is one of the last big intact "
+            "pieces. Before you load the truck: no opening date or hunts have been announced yet, so watch TPWD's "
+            "Powderhorn WMA page.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#publiclands #nationalforest #grazing #huntingseason #outdoorunc"
+            "#publiclands #texashunting #coastalprairie #matagordabay #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-blue-man-group-orlando-icon-park-final-show-dec-31-2026",
-        "kicker": "Last call",
-        "headline": "Blue Man Group's Last Orlando Show Is Thursday, Dec. 31",
+        "story": "s-michelin-guide-northeast-cities-2026-blue-hill-three-stars-frevo-two",
+        "kicker": "Michelin stars",
+        "headline": "Blue Hill at Stone Barns Gets Three Michelin Stars, Frevo Gets Two",
         "stats": [
-            ("Dec. 31", "Final show at ICON Park"),
-            ("<8 mo.", "Since the May 1 opening"),
-            ("90–105", "Minutes, no intermission"),
+            ("3", "Stars for Blue Hill at Stone Barns"),
+            ("8", "Restaurants with a first star"),
+            ("115", "Starred spots in five cities"),
         ],
-        "fb_hook": "Blue Man Group is leaving Orlando again, less than eight months after it came back.",
-        "fb_time": "12:00",
+        "fb_hook": "Only one restaurant got a third Michelin star in the Northeast this year, and it's on a farm.",
+        "fb_time": "10:30",
         "caption": (
-            "Paint's drying for good. Blue Man Group's final Orlando show at ICON Park is Thursday, Dec. 31, 2026, "
-            "News 6 reported, citing the company. The run opened May 1, so it ends less than eight months in. It's "
-            "the show's second Orlando goodbye, after its long Universal CityWalk run ended in 2020.\n\n"
-            "Here's the move: buy on Blue Man Group's own Orlando ticket page, not a resale site, and pick an earlier "
-            "December date, since the week between Christmas and New Year's is packed. Shows run 90 to 105 minutes "
-            "with no intermission.\n\n"
+            "New stars are out. Michelin's 2026 Northeast Cities guide, announced Monday night, Dec. 14, gave Dan "
+            "Barber's Blue Hill at Stone Barns in Tarrytown, N.Y., its third star, the night's only three-star "
+            "promotion. Frevo in Greenwich Village moved up to two, and eight restaurants earned their first: six in New "
+            "York, All Well in Chicago and Rye Bunny in D.C.\n\n"
+            "Here's the move: book through the restaurant's own site or the reservation page it links to. Boston and "
+            "Philadelphia got no new stars.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#bluemangroup #orlando #iconpark #thingstodoinorlando #fununc"
+            "#michelinguide #michelinstar #nycfood #bluehill #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-ferrari-vasseur-resigns-team-principal-vigna-interim",
-        "kicker": "Formula 1",
+        "story": "s-nfl-week-15-preview-bears-bills-lions-vikings-49ers-chargers",
+        "kicker": "NFL Week 15",
+        "headline": "Circle Saturday: 11-2 Bears at 11-2 Bills Headlines Week 15",
         "stats": [
-            ("4", "Seasons as team principal"),
-            ("8", "Grand Prix wins"),
-            ("51", "Podium finishes"),
+            ("11-2", "Bears and Bills, both"),
+            ("8", "Straight wins for Chicago"),
+            ("390", "Points for Buffalo, most in the AFC"),
         ],
-        "fb_hook": "Eight wins, 51 podiums, no title: Ferrari's boss is out after four seasons.",
+        "fb_hook": "Two 11-2 teams, one Saturday night in Buffalo. Bears or Bills?",
         "fb_time": "11:00",
         "caption": (
-            "Eight wins, 51 podiums, no title. Fred Vasseur is out as Ferrari team principal after four seasons, "
-            "\"for personal reasons,\" per Ferrari's statement via F1. CEO Benedetto Vigna runs the team for now, and "
-            "Ferrari says a new boss will be named before the 2027 opener.\n\n"
-            "Ferrari finished runner-up in the constructors' standings in 2024 and 2026 under Vasseur, and the title "
-            "drought now runs back to 2008. Leclerc and Hamilton stay. Who should get the job?\n\n"
+            "Circle Saturday. The 11-2 Chicago Bears, winners of eight straight, visit the 11-2 Buffalo Bills on "
+            "Saturday, Dec. 19, at 8:20 p.m. ET on CBS. Buffalo holds the AFC's No. 1 seed and has scored 390 points, "
+            "most in the conference.\n\n"
+            "Sunday night is the NFC North pressure cooker: Lions at Vikings, both 10-3, one game behind Chicago. And "
+            "it all starts Thursday with the 12-1 49ers at the Chargers. Who takes Saturday?\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#f1 #ferrari #formula1 #scuderiaferrari #sportsunc"
+            "#nfl #bears #bills #week15 #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-streaming-subscription-revenue-overtakes-pay-tv-ampere",
-        "kicker": "Entertainment",
-        "headline": "Streaming Will Out-Earn Pay TV Worldwide for the First Time",
+        "story": "s-qatar-lng-carrier-al-kharsaah-hit-strait-of-hormuz",
+        "kicker": "World",
+        "headline": "Qatari LNG Carrier Al Kharsaah Hit in the Strait of Hormuz",
         "stats": [
-            ("$175B", "Streaming subscription revenue, 2026"),
-            ("$164B", "Pay TV revenue, 2026"),
-            ("2.5", "Subscriptions per household"),
+            ("3rd", "Qatari gas carrier hit in weeks"),
+            ("11 nm", "West of Khasab, Oman"),
+            ("0", "Crew injured"),
         ],
-        "fb_hook": "For the first time, the world will pay more for streaming than for cable this year.",
+        "fb_hook": "A third Qatari gas carrier has been hit in the Gulf in recent weeks, this time in the Strait of Hormuz.",
         "fb_time": "11:30",
         "caption": (
-            "Cable just lost the crown. Streaming subscription revenue will top traditional pay TV worldwide for the "
-            "first time this year, Ampere Analysis said Monday, per The Hollywood Reporter: a record $175 billion "
-            "versus $164 billion.\n\n"
-            "Cheaper ad-supported plans drove almost 80% of the growth over the past two years. The average home "
-            "still has 2.5 subscriptions, Ampere says, so the growth is coming from new households, not people "
-            "stacking more services.\n\n"
+            "Qatar's state gas shipper Nakilat said Tuesday, Dec. 15, that its LNG carrier Al Kharsaah was struck by an "
+            "\"unidentified object\" while crossing the Strait of Hormuz on Monday. No crew were hurt. UKMTO placed the "
+            "strike about 11 nautical miles west of Khasab, Oman, and said it started an engine-room fire.\n\n"
+            "It's the third Qatari gas carrier hit in the region in recent weeks, Al Jazeera reports. No group has "
+            "claimed it.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#streaming #netflix #cordcutting #tvnews #newsunc"
+            "#news #straitofhormuz #qatar #lng #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-xbox-reverses-gta-vi-achievement-suspensions",
-        "kicker": "Video games",
-        "headline": "Xbox Undoes Suspensions Over a Rude GTA VI Achievement",
+        "story": "s-palworld-side-by-side-1-1-out-now-tower-bosses-recruit",
+        "kicker": "Out now",
+        "headline": "Palworld's Free Side by Side Update Is Out, and Tower Bosses Can Join You",
         "stats": [
-            ("Ch. 2", "Achievement that got players banned"),
-            ("2 days", "Suspension length, players said"),
-            ("~8,900", "Upvotes on the Reddit warning"),
+            ("v1.1", "Free Side by Side update"),
+            ("22", "New Pal skins"),
+            ("$20.99", "On Steam until Dec. 17"),
         ],
-        "fb_hook": "Xbox suspended players for unlocking a GTA VI achievement. Now it's taking the bans back.",
+        "fb_hook": "Palworld's free update lets you recruit the bosses that used to wipe your team.",
         "fb_time": "13:00",
         "caption": (
-            "Finishing a chapter shouldn't get you benched. Xbox Support said Monday that some accounts were "
-            "\"incorrectly suspended\" after a profanity-laced GTA VI achievement, earned for finishing Chapter 2's "
-            "main missions, auto-shared to their profiles and got reported. It has issued a fix and is removing those "
-            "suspensions.\n\n"
-            "Players said the bans lasted two days and counted as a strike; Xbox hasn't said whether the strikes come "
-            "off. Want to be safe? Profile & system > Settings > Preferences > Activity feed, and turn sharing off.\n\n"
+            "The bosses are on your side now. Pocketpair released Palworld v1.1, \"Side by Side,\" on Tuesday, Dec. 15, "
+            "a free update that lets you recruit every Tower Boss as a companion. It also adds 22 Pal skins, an Extreme "
+            "difficulty, the Forbidden Laboratory expedition and a Production Queue for base builders.\n\n"
+            "Don't own it yet? Palworld is $20.99 on Steam, 30% off, until Thursday, Dec. 17. Who are you recruiting "
+            "first?\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#gta6 #xbox #gtavi #gamingnews #gameunc"
+            "#palworld #pocketpair #steam #gamingnews #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-nasdaq-100-reconstitution-anthropic-gm-hilton-dec-21",
-        "kicker": "Investing",
-        "headline": "Anthropic, GM, Hilton, Kimberly-Clark and Medline Join the Nasdaq-100",
+        "story": "s-principal-401k-systems-back-online-dec-14",
+        "kicker": "Retirement",
+        "headline": "Principal Says 401(k) Accounts Are Back Online After 12-Day Outage",
         "stats": [
-            ("5", "Companies in, 5 out"),
-            ("Dec. 21", "Changes take effect"),
-            ("$800B+", "In funds tracking the index"),
+            ("12", "Days since suspicious activity"),
+            ("11.3M", "Eligible plan participants"),
+            ("$625B", "In Principal-run plans"),
         ],
-        "fb_hook": "If you own a Nasdaq-100 fund, five new companies land in it next Monday, Anthropic included.",
-        "fb_time": "14:00",
+        "fb_hook": "Millions of savers couldn't touch their 401(k)s for 12 days. Principal says they're back. Check these first.",
+        "fb_time": "12:00",
         "caption": (
-            "Your index fund is getting new roommates. Anthropic, General Motors, Hilton, Kimberly-Clark and Medline "
-            "join the Nasdaq-100 before the open on Monday, Dec. 21, Nasdaq said. Alnylam, CoreWeave, DexCom, "
-            "Microchip and Old Dominion leave.\n\n"
-            "More than $800 billion sits in funds that track the index, and they rebalance on their own, so there's "
-            "nothing for a fund holder to do. Anthropic gets in about a month after its Nov. 19 IPO under Nasdaq's "
-            "Fast Entry rule. News, not financial advice.\n\n"
+            "Back online. Principal Financial Group said Monday, Dec. 14, that customers can again log in, see balances "
+            "and largely make transactions, 12 days after it found suspicious activity on Dec. 2. Principal runs plans "
+            "for 11.3 million eligible participants holding $625.3 billion.\n\n"
+            "What to check now: your balance against your last statement, every paycheck contribution since Dec. 3, "
+            "and your beneficiaries. And if anyone calls or texts about the outage asking for a password or code, hang "
+            "up. This is not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#nasdaq100 #investing #indexfunds #stockmarket #financeunc"
+            "#401k #retirement #principal #personalfinance #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-marvel-kith-doctor-doom-dec-14",
-        "kicker": "Drops today",
-        "headline": "Marvel | Kith for Doctor Doom Drops Today at 11 a.m.",
+        "story": "s-jacob-co-astronomia-doom-robert-downey-jr",
+        "kicker": "Watches",
+        "headline": "Jacob & Co. Made RDJ a One-of-One $432,000 Doctor Doom Watch",
         "stats": [
-            ("$275", "The DOOM bomber"),
-            ("$70", "Vintage tees"),
-            ("$695", "Modernica shell chair"),
+            ("1 of 1", "Made only for RDJ"),
+            ("$432K", "Listed retail value"),
+            ("44mm", "18K white-gold case"),
         ],
-        "fb_hook": "Kith made a $695 Doctor Doom chair, and it drops today with the rest of the collection.",
-        "fb_time": "10:30",
+        "fb_hook": "Robert Downey Jr. got a $432,000 Doctor Doom watch, and nobody else can buy one.",
+        "fb_time": "14:00",
         "caption": (
-            "Doom szn continues. Marvel | Kith for Doctor Doom drops today, Mon, Dec. 14, at 11 a.m. local in Kith "
-            "shops, on kith.com and in the Kith App, four days before Avengers: Doomsday hits theaters, per Kith.\n\n"
-            "The black satin DOOM bomber is $275, vintage tees are $70 and hats $55 to $60, per Kith's listings. The "
-            "real flex is home goods: a $695 Doctor Doom shell chair with Modernica. Villain arc for your living "
-            "room, fr.\n\n"
+            "Villain arc, but make it horology. Jacob & Co. built Robert Downey Jr. a one-of-one Astronomia \"Doom\" for "
+            "his Doctor Doom return in Avengers: Doomsday: a silver Doom mask under a green spinel dome, glowing eyes, a "
+            "flying tourbillon and a spinning globe, in a 44mm white-gold case. Listed retail value: $432,000, per "
+            "Hypebeast.\n\n"
+            "Nobody else gets one, ngl. Want Doom on your wrist for real money? Citizen's Eco-Drive Doctor Doom is "
+            "US$495.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#kith #doctordoom #marvel #streetwear #dripunc"
+            "#jacobandco #watches #doctordoom #avengersdoomsday #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "d-skims-featherweight-cashmere-cardigan-egret-99",
-        "kicker": "Holiday hauls",
-        "headline": "SKIMS' Featherweight Cashmere Cardigan Is $99, Half Off",
+        "story": "s-kitten-heels-after-ballet-flats-searches-up-50-percent",
+        "kicker": "Shoes",
+        "headline": "Kitten Heels Are the Shoe After Ballet Flats, With Searches Up 50%",
         "stats": [
-            ("$99", "Down from $198"),
-            ("100%", "Grade A cashmere"),
-            ("S–4X", "Sizes in stock Dec. 14"),
+            ("~50%", "Rise in kitten heel searches"),
+            ("5x", "Searched as often as wedges"),
+            ("$49.99", "Our cheapest pair"),
         ],
-        "fb_hook": "A real cashmere cardigan for $99, in sizes up to 4X. That's rare.",
-        "fb_time": "17:00",
+        "fb_hook": "Move over, ballet flats: searches for kitten heels are up about 50% this year.",
+        "fb_time": "15:00",
         "caption": (
-            "Darling, this is the layer. SKIMS has its Featherweight Cashmere Cardigan in Egret, an off-white, at $99, "
-            "down from $198, when we checked Dec. 14. It's 100% Grade A cashmere, lightweight and semi-sheer, in "
-            "stock from S to 4X.\n\n"
-            "Aunt's take: thin enough to go under a coat without bulk, and real cashmere in a 4X under $100 doesn't "
-            "come around often. It's final sale, so check the size chart first, and choose what goes under it on "
-            "purpose.\n\n"
+            "What comes after ballet flats? Kitten heels. Searches rose about 50% in 2026, and people look for them "
+            "nearly five times as often as wedges, per FashionUnited's Dec. 14 data analysis. Jil Sander, Loewe and Dior "
+            "all sent them down the runway.\n\n"
+            "Get the look at three prices, checked Dec. 15: Steve Madden's Triana at $49.99, Everlane's Studio Kitten "
+            "Heel at $107, or STAUD's feathered Freja at $225. Aunt's take: worth it. It's the ballet flat with a "
+            "promotion.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#skims #cashmere #holidayhaul #fashiondeals #fashionaunt"
+            "#kittenheels #shoetrends #balletflats #fashiontrends #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "sherwin-williams-relic-bronze-sw-6132-december-2026-color-of-the-month",
-        "kicker": "Color of the Month",
-        "headline": "Sherwin-Williams' December Color Is Relic Bronze, an Olive-Tinged Ochre",
+        "story": "what-makes-a-kitchen-look-dated-2027-matte-black-hardware-upper-cabinets-built-in-islands-pendants-gray",
+        "kicker": "Kitchens",
+        "headline": "5 Things That Make a Kitchen Look Dated in 2027",
         "stats": [
-            ("SW 6132", "Relic Bronze"),
-            ("4", "Pairings from Sherwin-Williams"),
-            ("12×12 in.", "Smallest sample to test"),
+            ("5", "Features designers say date a kitchen"),
+            ("2–3 hrs", "To swap the hardware"),
+            ("$17", "A brass knob, per H&G"),
         ],
-        "fb_hook": "Sherwin-Williams' color for December looks like an old brass doorknob, in the best way.",
-        "fb_time": "15:00",
+        "fb_hook": "Matte black hardware is out. Designers name 5 things that make a kitchen look dated in 2027.",
+        "fb_time": "17:00",
         "caption": (
-            "Think old brass, not sunny yellow. Sherwin-Williams named Relic Bronze SW 6132 its December Color of the "
-            "Month, a deep golden ochre with slight olive undertones inspired by aged metal. It suits living rooms, "
-            "dining rooms and bedrooms, and the brand suggests closets and alcoves too.\n\n"
-            "Pair it with Warm Oats or White Snow for a softer room, Iron Ore for moody, or Tarragon to pick up the "
-            "olive. Test a 12-by-12-inch sample on two walls, day and night, since ochre swings from gold to brown.\n\n"
+            "Is your kitchen giving 2019? Matte black hardware, walls of identical upper cabinets, plain built-in "
+            "islands, rows of big pendants and one color everywhere are what date a kitchen in 2027, designers told "
+            "Homes & Gardens on Dec. 15.\n\n"
+            "The fixes are warmer and more collected: burnished brass mixed with nickel, open shelves or glass fronts, an "
+            "island that looks like furniture. Swapping the hardware takes 2 to 3 hours; measure your screw-hole spacing "
+            "first. Renters: bag the landlord's knobs and swap them back.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#sherwinwilliams #paintcolors #colorofthemonth #interiordesign #casaaunt"
+            "#kitchendesign #kitchentrends #homedecor #kitchenremodel #casaaunt"
         ),
     },
 ]
