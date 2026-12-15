@@ -448,14 +448,50 @@
  },
  "2026-12-15": {
   "uncs_group": "carousel via Business Suite (Chrome), 10 slides",
-  "outdoor": "reel + story via Business Suite (Chrome) to @outdoorunc.og; reel to the Outdoor Unc Facebook Page",
-  "fun": "reel + story via Business Suite (Chrome) to @fununc.og; reel to the Fun Unc Facebook Page",
-  "sports": "reel + story via Business Suite (Chrome) to @sportsunc.og; reel to the Sports Unc Facebook Page",
-  "news": "reel + story via Business Suite (Chrome) to @newsunc.og; reel to the News Unc Facebook Page",
-  "game": "reel + story via Business Suite (Chrome) to @gameunc.og; reel to the Game Unc Facebook Page",
-  "finance": "reel + story via Business Suite (Chrome) to @financeunc.og; reel to the Finance Unc Facebook Page",
-  "drip": "reel + story via Business Suite (Chrome) to @dripunc.og; reel to the Drip Unc Facebook Page",
-  "fashion": "reel + story via Business Suite (Chrome) to @fashionaunt.og; reel to the Fashion Aunt Facebook Page",
-  "casa": "reel + story via Business Suite (Chrome) to @casaaunt.og; reel to the Casa Aunt Facebook Page"
+  "outdoor": {
+   "posted": "reel + story via Business Suite (Chrome) to @outdoorunc.og; reel to the Outdoor Unc Facebook Page; Facebook scheduled 08:00 via Business Suite (Chrome)",
+   "fb_time": "08:00",
+   "fb_url": "https://www.outdoorunc.com/public-land/texas-adds-7-500-acres-of-coastal-prairie-to-powderhorn-wma/"
+  },
+  "fun": {
+   "posted": "reel + story via Business Suite (Chrome) to @fununc.og; reel to the Fun Unc Facebook Page; Facebook scheduled 09:00 via Business Suite (Chrome)",
+   "fb_time": "09:00",
+   "fb_url": "https://www.fununc.com/food/michelin-s-2026-northeast-stars-blue-hill-at-stone-barns-gets-three/"
+  },
+  "sports": {
+   "posted": "reel + story via Business Suite (Chrome) to @sportsunc.og; reel to the Sports Unc Facebook Page; Facebook scheduled 10:00 via Business Suite (Chrome)",
+   "fb_time": "10:00",
+   "fb_url": "https://www.sportsunc.com/football/circle-saturday-11-2-bears-at-11-2-bills-headlines-nfl-week-15/"
+  },
+  "news": {
+   "posted": "reel + story via Business Suite (Chrome) to @newsunc.og; reel to the News Unc Facebook Page; Facebook scheduled 11:00 via Business Suite (Chrome)",
+   "fb_time": "11:00",
+   "fb_url": "https://www.newsunc.com/world/qatari-lng-carrier-al-kharsaah-hit-in-strait-of-hormuz/"
+  },
+  "game": {
+   "posted": "reel + story via Business Suite (Chrome) to @gameunc.og; reel to the Game Unc Facebook Page; Facebook scheduled 13:00 via Business Suite (Chrome)",
+   "fb_time": "13:00",
+   "fb_url": "https://www.gameunc.com/video-games/palworld-s-free-side-by-side-update-is-out-and-tower-bosses-can-join-you/"
+  },
+  "finance": {
+   "posted": "reel + story via Business Suite (Chrome) to @financeunc.og; reel to the Finance Unc Facebook Page; Facebook scheduled 12:00 via Business Suite (Chrome)",
+   "fb_time": "12:00",
+   "fb_url": "https://www.financeunc.com/retirement/principal-says-401-k-accounts-are-back-online-after-12-day-outage/"
+  },
+  "drip": {
+   "posted": "reel + story via Business Suite (Chrome) to @dripunc.og; reel to the Drip Unc Facebook Page; Facebook scheduled 14:00 via Business Suite (Chrome)",
+   "fb_time": "14:00",
+   "fb_url": "https://www.dripunc.com/watches/jacob-and-co-built-robert-downey-jr-a-one-of-one-astronomia-doom-a-432-000-docto/"
+  },
+  "fashion": {
+   "posted": "reel + story via Business Suite (Chrome) to @fashionaunt.og; reel to the Fashion Aunt Facebook Page; Facebook scheduled 15:00 via Business Suite (Chrome)",
+   "fb_time": "15:00",
+   "fb_url": "https://www.fashionaunt.com/shoes-bags/kitten-heels-after-ballet-flats-searches-up-50-percent/"
+  },
+  "casa": {
+   "posted": "reel + story via Business Suite (Chrome) to @casaaunt.og; reel to the Casa Aunt Facebook Page; Facebook scheduled 17:00 via Business Suite (Chrome)",
+   "fb_time": "17:00",
+   "fb_url": "https://www.casaaunt.com/kitchens/what-makes-a-kitchen-look-dated-2027-matte-black-hardware-upper-cabinets-built-in-islands-pendants-gray/"
+  }
  }
 }
