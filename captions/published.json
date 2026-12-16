@@ -498,14 +498,51 @@
  },
  "2026-12-16": {
   "uncs_group": "carousel via Business Suite (Chrome), 10 slides (7:09 a.m.)",
-  "outdoor": "reel + story via Business Suite (Chrome) to @outdoorunc.og; reel to the Outdoor Unc Facebook Page",
-  "fun": "reel + story via Business Suite (Chrome) to @fununc.og; reel to the Fun Unc Facebook Page",
-  "sports": "reel + story via Business Suite (Chrome) to @sportsunc.og; reel to the Sports Unc Facebook Page",
-  "news": "reel + story via Business Suite (Chrome) to @newsunc.og; reel to the News Unc Facebook Page",
-  "game": "reel + story via Business Suite (Chrome) to @gameunc.og; reel to the Game Unc Facebook Page",
-  "finance": "reel + story via Business Suite (Chrome) to @financeunc.og; reel to the Finance Unc Facebook Page",
-  "drip": "reel + story via Business Suite (Chrome) to @dripunc.og; reel to the Drip Unc Facebook Page",
-  "fashion": "reel + story via Business Suite (Chrome) to @fashionaunt.og; reel to the Fashion Aunt Facebook Page",
-  "casa": "reel + story via Business Suite (Chrome) to @casaaunt.og; reel to the Casa Aunt Facebook Page"
+  "outdoor": {
+   "posted": "reel + story via Business Suite (Chrome) to @outdoorunc.og; reel to the Outdoor Unc Facebook Page; Facebook scheduled 09:30 via Business Suite (Chrome)",
+   "fb_time": "09:30",
+   "fb_url": "https://www.outdoorunc.com/public-land/national-parks-set-five-fee-free-days-for-2027-for-u-s-residents-only/"
+  },
+  "fun": {
+   "posted": "reel + story via Business Suite (Chrome) to @fununc.og; reel to the Fun Unc Facebook Page; Facebook scheduled 10:00 via Business Suite (Chrome)",
+   "fb_time": "10:00",
+   "fb_url": "https://www.fununc.com/trips/u-s-news-best-vacations-for-2027-machu-picchu-is-no-1-in-the-world-maui/"
+  },
+  "sports": {
+   "posted": "reel + story via Business Suite (Chrome) to @sportsunc.og; reel to the Sports Unc Facebook Page; Facebook scheduled 10:30 via Business Suite (Chrome)",
+   "fb_time": "10:30",
+   "fb_url": "https://www.sportsunc.com/basketball/tonight-19-6-lakers-at-20-7-timberwolves-headlines-a-13-game-nba-night/"
+  },
+  "news": {
+   "posted": "reel + story via Business Suite (Chrome) to @newsunc.og; reel to the News Unc Facebook Page; Facebook scheduled 12:00 via Business Suite (Chrome)",
+   "fb_time": "12:00",
+   "fb_url": "https://www.newsunc.com/public-safety/police-recover-more-than-200-million-in-stolen-nvidia-chips/"
+  },
+  "game": {
+   "posted": "reel + story via Business Suite (Chrome) to @gameunc.og; reel to the Game Unc Facebook Page; Facebook scheduled 11:00 via Business Suite (Chrome)",
+   "fb_time": "11:00",
+   "fb_url": "https://www.gameunc.com/deals/steam-winter-sale-starts-thursday-and-steam-replay-shows-what-we-really/"
+  },
+  "finance": {
+   "posted": "reel + story via Business Suite (Chrome) to @financeunc.og; reel to the Finance Unc Facebook Page; Facebook scheduled 17:00 via Business Suite (Chrome)",
+   "fb_time": "17:00",
+   "fb_url": "https://www.financeunc.com/taxes/h-r-block-to-pay-5-million-over-steering-filers-away-from-free-file/"
+  },
+  "drip": {
+   "posted": "reel + story via Business Suite (Chrome) to @dripunc.og; reel to the Drip Unc Facebook Page; Facebook scheduled 11:30 via Business Suite (Chrome)",
+   "fb_time": "11:30",
+   "fb_url": "https://www.dripunc.com/rides/2027-lexus-tz-verdict-the-64-050-three-row-ev-is-late-to-the-party-but-the-first/"
+  },
+  "fashion": {
+   "posted": "reel + story via Business Suite (Chrome) to @fashionaunt.og; reel to the Fashion Aunt Facebook Page; Facebook scheduled 13:00 via Business Suite (Chrome)",
+   "fb_time": "13:00",
+   "fb_url": "https://www.fashionaunt.com/shop-the-look/shop-the-look-wool-trouser-fair-isle-cardigan-718/"
+  },
+  "casa": {
+   "posted": "reel + story via Business Suite (Chrome) to @casaaunt.og; reel to the Casa Aunt Facebook Page; Facebook scheduled 15:00 via Business Suite (Chrome)",
+   "fb_time": "15:00",
+   "fb_url": "https://www.casaaunt.com/trends/fringe-decor-trend-2027-lampshades-pillows-chairs-how-to-add-fringe/"
+  },
+  "computer": "desktop FalconNW-Arc (Chrome deviceId 1d20dc55-..., listed as Browser 2)"
  }
 }
