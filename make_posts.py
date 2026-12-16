@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-15"
+DATE = "2026-12-16"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,206 +89,205 @@ DATE = "2026-12-15"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-powderhorn-wma-coloma-creek-unit-7500-acres-texas",
+        "story": "s-national-parks-2027-fee-free-days-us-residents",
         "kicker": "Public land",
-        "headline": "Texas Adds 7,500 Acres of Coastal Prairie to Powderhorn WMA",
+        "headline": "National Parks Set Five Fee-Free Days for 2027",
         "stats": [
-            ("7,500", "Acres added on Matagorda Bay"),
-            ("6.8 mi", "Of Coloma Creek inside the new unit"),
-            ("99%", "Of Texas coastal prairie already lost"),
+            ("5", "Fee-free days in 2027"),
+            ("Feb. 15", "The first one, Presidents Day"),
+            ("$100", "Nonresident tour fee from Jan. 1"),
         ],
-        "fb_hook": "One of the last big pieces of Texas coastal prairie just became public land: 7,500 acres on Matagorda Bay.",
-        "fb_time": "08:00",
+        "fb_hook": "Mark your 2027 calendar: national parks will be free to enter on these five days.",
+        "fb_time": "09:30",
         "caption": (
-            "More room to roam on the Texas coast. Texas Parks and Wildlife and The Conservation Fund added 7,500 acres "
-            "to Powderhorn Wildlife Management Area near Port O'Connor, TPWD said Tuesday, Dec. 15. The old West "
-            "Powderhorn Ranch becomes the Coloma Creek Unit, with 6.8 miles of creek draining into Matagorda Bay.\n\n"
-            "TPWD says about 99% of the state's historic coastal prairie is gone, and this is one of the last big intact "
-            "pieces. Before you load the truck: no opening date or hunts have been announced yet, so watch TPWD's "
-            "Powderhorn WMA page.\n\n"
+            "Pencil in next year's park trips. The National Park Service will waive entrance fees for U.S. residents "
+            "on five days in 2027, the Interior Department said Dec. 14: Feb. 15, June 14, Aug. 25, Oct. 27 and "
+            "Nov. 11.\n\n"
+            "Read the fine print: only the entrance fee goes away, so camping, reservations and permits still cost the "
+            "usual. MLK Day and Juneteenth are off the list again. And from Jan. 1, nonresidents on road-based tours "
+            "at 11 busy parks pay the $100 nonresident fee. Presidents Day weekend is the first free shot.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#publiclands #texashunting #coastalprairie #matagordabay #outdoorunc"
+            "#nationalparks #feefreeday #publiclands #nps #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-michelin-guide-northeast-cities-2026-blue-hill-three-stars-frevo-two",
-        "kicker": "Michelin stars",
-        "headline": "Blue Hill at Stone Barns Gets Three Michelin Stars, Frevo Gets Two",
+        "story": "s-us-news-best-vacations-2027-machu-picchu-maui-grand-teton",
+        "edition": "2026-12-15.json",
+        "kicker": "Best vacations",
+        "headline": "Machu Picchu Is the World's Best Vacation for 2027, Per U.S. News",
         "stats": [
-            ("3", "Stars for Blue Hill at Stone Barns"),
-            ("8", "Restaurants with a first star"),
-            ("115", "Starred spots in five cities"),
+            ("No. 1", "Machu Picchu, a first"),
+            ("Maui", "Tops the U.S. list"),
+            ("Grand Teton", "Best affordable U.S. trip"),
         ],
-        "fb_hook": "Only one restaurant got a third Michelin star in the Northeast this year, and it's on a farm.",
-        "fb_time": "09:00",
+        "fb_hook": "U.S. News just named the best place to visit in 2027, and it's never been No. 1 before.",
+        "fb_time": "10:00",
         "caption": (
-            "New stars are out. Michelin's 2026 Northeast Cities guide, announced Monday night, Dec. 14, gave Dan "
-            "Barber's Blue Hill at Stone Barns in Tarrytown, N.Y., its third star, the night's only three-star "
-            "promotion. Frevo in Greenwich Village moved up to two, and eight restaurants earned their first: six in New "
-            "York, All Well in Chicago and Rye Bunny in D.C.\n\n"
-            "Here's the move: book through the restaurant's own site or the reservation page it links to. Boston and "
-            "Philadelphia got no new stars.\n\n"
+            "Where to go in 2027? U.S. News & World Report named Machu Picchu the world's best vacation on Tuesday, "
+            "Dec. 15, the first time it has topped the list. Tokyo is No. 2 and the Scottish Highlands No. 3. In the "
+            "U.S., Maui is No. 1, ahead of the Grand Canyon and Yellowstone.\n\n"
+            "On a budget? Grand Teton leads the affordable U.S. list, and Bratislava keeps Europe's top spot. "
+            "Bora Bora is the best honeymoon. Which one is on your list?\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#michelinguide #michelinstar #nycfood #bluehill #fununc"
+            "#travel2027 #machupicchu #maui #bucketlist #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-nfl-week-15-preview-bears-bills-lions-vikings-49ers-chargers",
-        "kicker": "NFL Week 15",
-        "headline": "Circle Saturday: 11-2 Bears at 11-2 Bills Headlines Week 15",
+        "story": "s-tonight-lakers-at-timberwolves-spurs-raptors-duke-ucla-women",
+        "kicker": "Tonight",
+        "headline": "Tonight: 19-6 Lakers at 20-7 Timberwolves Headlines the NBA",
         "stats": [
-            ("11-2", "Bears and Bills, both"),
-            ("8", "Straight wins for Chicago"),
-            ("390", "Points for Buffalo, most in the AFC"),
+            ("39", "Wins between them"),
+            ("9:30", "p.m. ET tip on ESPN"),
+            ("13", "NBA games tonight"),
         ],
-        "fb_hook": "Two 11-2 teams, one Saturday night in Buffalo. Bears or Bills?",
-        "fb_time": "10:00",
+        "fb_hook": "Two of the NBA's best records meet tonight in Minneapolis: Lakers or Timberwolves?",
+        "fb_time": "10:30",
         "caption": (
-            "Circle Saturday. The 11-2 Chicago Bears, winners of eight straight, visit the 11-2 Buffalo Bills on "
-            "Saturday, Dec. 19, at 8:20 p.m. ET on CBS. Buffalo holds the AFC's No. 1 seed and has scored 390 points, "
-            "most in the conference.\n\n"
-            "Sunday night is the NFC North pressure cooker: Lions at Vikings, both 10-3, one game behind Chicago. And "
-            "it all starts Thursday with the 12-1 49ers at the Chargers. Who takes Saturday?\n\n"
+            "Circle this one. The 19-6 Lakers visit the 20-7 Timberwolves at Target Center tonight at 9:30 p.m. ET on "
+            "ESPN: two of the NBA's best records, with 39 wins between them before Christmas.\n\n"
+            "Also on a 13-game night: the 22-5 Spurs, fresh off Wembanyama's 39, visit Toronto, and the Heat visit "
+            "Memphis. In the women's college game, No. 16 Duke meets unbeaten No. 10 UCLA in Phoenix. Who's your pick "
+            "in Minneapolis?\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#nfl #bears #bills #week15 #sportsunc"
+            "#nba #lakers #timberwolves #nbatonight #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-qatar-lng-carrier-al-kharsaah-hit-strait-of-hormuz",
-        "kicker": "World",
-        "headline": "Qatari LNG Carrier Al Kharsaah Hit in the Strait of Hormuz",
+        "story": "s-stolen-nvidia-chips-200-million-recovered-trailers",
+        "kicker": "Public safety",
+        "headline": "Police Recover More Than $200 Million in Stolen Nvidia Chips",
         "stats": [
-            ("3rd", "Qatari gas carrier hit in weeks"),
-            ("11 nm", "West of Khasab, Oman"),
-            ("0", "Crew injured"),
+            ("$200M+", "Police estimate of the chips"),
+            ("2", "Stolen tractor-trailers"),
+            ("2", "Men arrested"),
         ],
-        "fb_hook": "A third Qatari gas carrier has been hit in the Gulf in recent weeks, this time in the Strait of Hormuz.",
-        "fb_time": "11:00",
+        "fb_hook": "A traffic stop in Southern California turned up more than $200 million in stolen Nvidia chips.",
+        "fb_time": "12:00",
         "caption": (
-            "Qatar's state gas shipper Nakilat said Tuesday, Dec. 15, that its LNG carrier Al Kharsaah was struck by an "
-            "\"unidentified object\" while crossing the Strait of Hormuz on Monday. No crew were hurt. UKMTO placed the "
-            "strike about 11 nautical miles west of Khasab, Oman, and said it started an engine-room fire.\n\n"
-            "It's the third Qatari gas carrier hit in the region in recent weeks, Al Jazeera reports. No group has "
-            "claimed it.\n\n"
+            "A freeway stop led to a jackpot. Ontario police pulled over a stolen tractor-trailer last week, and that "
+            "led them to a second one in Palmdale. Inside: Nvidia chips police valued at more than $200 million, the "
+            "Fontana Police Department said, NBC News reported Wednesday, Dec. 16.\n\n"
+            "Two men have pleaded not guilty to charges including grand theft. Police haven't said where the chips "
+            "came from or where they were headed, and the investigation continues.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#news #straitofhormuz #qatar #lng #newsunc"
+            "#news #nvidia #inlandempire #california #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-palworld-side-by-side-1-1-out-now-tower-bosses-recruit",
-        "kicker": "Out now",
-        "headline": "Palworld's Free Side by Side Update Is Out, and Tower Bosses Can Join You",
+        "story": "s-steam-winter-sale-2026-december-17-january-4-steam-replay",
+        "focus": (0.15, 0.5),
+        "kicker": "Deals",
+        "headline": "Steam Winter Sale Starts Thursday, and Steam Replay Is Live",
         "stats": [
-            ("v1.1", "Free Side by Side update"),
-            ("22", "New Pal skins"),
-            ("$20.99", "On Steam until Dec. 17"),
+            ("Dec. 17", "Sale starts, 10 a.m. PT"),
+            ("18", "Days of deals"),
+            ("10%", "Of 2026 playtime went to 2026 games"),
         ],
-        "fb_hook": "Palworld's free update lets you recruit the bosses that used to wipe your team.",
-        "fb_time": "13:00",
+        "fb_hook": "Only 10% of all Steam playtime this year went to new games. The Winter Sale starts Thursday.",
+        "fb_time": "11:00",
         "caption": (
-            "The bosses are on your side now. Pocketpair released Palworld v1.1, \"Side by Side,\" on Tuesday, Dec. 15, "
-            "a free update that lets you recruit every Tower Boss as a companion. It also adds 22 Pal skins, an Extreme "
-            "difficulty, the Forbidden Laboratory expedition and a Production Queue for base builders.\n\n"
-            "Don't own it yet? Palworld is $20.99 on Steam, 30% off, until Thursday, Dec. 17. Who are you recruiting "
-            "first?\n\n"
+            "Wishlist tonight. The Steam Winter Sale runs Thursday, Dec. 17 at 10 a.m. PT to Monday, Jan. 4 at "
+            "10 a.m. PT, and Steam Awards voting opens at the same time.\n\n"
+            "Meanwhile Steam Replay 2026 is live, and Valve's numbers are wild: only 10% of all Steam playtime this "
+            "year went to games released in 2026, and 46% went to games eight or more years old. Same three games as "
+            "last year? You're in good company.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#palworld #pocketpair #steam #gamingnews #gameunc"
+            "#steam #steamwintersale #pcgaming #steamreplay #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-principal-401k-systems-back-online-dec-14",
-        "kicker": "Retirement",
-        "headline": "Principal Says 401(k) Accounts Are Back Online After 12-Day Outage",
+        "story": "s-hr-block-free-file-settlement-5-million-33-states",
+        "kicker": "Taxes",
+        "headline": "H&R Block to Pay $5 Million Over Steering Filers Away From Free File",
         "stats": [
-            ("12", "Days since suspicious activity"),
-            ("11.3M", "Eligible plan participants"),
-            ("$625B", "In Principal-run plans"),
+            ("$5M", "Settlement fund"),
+            ("$13.50", "Per qualifying return"),
+            ("33", "Attorneys general"),
         ],
-        "fb_hook": "Millions of savers couldn't touch their 401(k)s for 12 days. Principal says they're back. Check these first.",
-        "fb_time": "12:00",
+        "fb_hook": "Paid H&R Block when you could have filed free? You may be getting $13.50 back.",
+        "fb_time": "17:00",
         "caption": (
-            "Back online. Principal Financial Group said Monday, Dec. 14, that customers can again log in, see balances "
-            "and largely make transactions, 12 days after it found suspicious activity on Dec. 2. Principal runs plans "
-            "for 11.3 million eligible participants holding $625.3 billion.\n\n"
-            "What to check now: your balance against your last statement, every paycheck contribution since Dec. 3, "
-            "and your beneficiaries. And if anyone calls or texts about the outage asking for a password or code, hang "
-            "up. This is not financial advice.\n\n"
+            "Paid when it should have been free? H&R Block will put $5 million into a fund under a settlement with 33 "
+            "attorneys general, announced Dec. 15, over steering people away from IRS Free File.\n\n"
+            "Who qualifies: Free File-eligible filers for tax years 2016 to 2018 who started in H&R Block's free DIY "
+            "Online product, were told they didn't qualify and paid. Each qualifying return earns $13.50, paid "
+            "directly by an administrator, with no claim form announced. Anyone asking for a fee to release one is "
+            "likely a scam. This is not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#401k #retirement #principal #personalfinance #financeunc"
+            "#taxes #hrblock #freefile #personalfinance #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-jacob-co-astronomia-doom-robert-downey-jr",
-        "kicker": "Watches",
-        "headline": "Jacob & Co. Made RDJ a One-of-One $432,000 Doctor Doom Watch",
+        "story": "s-2027-lexus-tz-verdict",
+        "kicker": "Rides",
+        "headline": "2027 Lexus TZ: The $64,050 Three-Row EV Is Late, but Priced to Sell",
         "stats": [
-            ("1 of 1", "Made only for RDJ"),
-            ("$432K", "Listed retail value"),
-            ("44mm", "18K white-gold case"),
+            ("$64,050", "Starting price"),
+            ("315 mi", "Best range, Premium Touring"),
+            ("6", "Seats, captain's chairs only"),
         ],
-        "fb_hook": "Robert Downey Jr. got a $432,000 Doctor Doom watch, and nobody else can buy one.",
-        "fb_time": "14:00",
+        "fb_hook": "Lexus finally built a three-row electric SUV. Reviewers say it's late, but priced to sell.",
+        "fb_time": "11:30",
         "caption": (
-            "Villain arc, but make it horology. Jacob & Co. built Robert Downey Jr. a one-of-one Astronomia \"Doom\" for "
-            "his Doctor Doom return in Avengers: Doomsday: a silver Doom mask under a green spinel dome, glowing eyes, a "
-            "flying tourbillon and a spinning globe, in a 44mm white-gold case. Listed retail value: $432,000, per "
-            "Hypebeast.\n\n"
-            "Nobody else gets one, ngl. Want Doom on your wrist for real money? Citizen's Eco-Drive Doctor Doom is "
-            "US$495.\n\n"
+            "Late to the party, but dressed right. The 2027 Lexus TZ 450e is Lexus' first three-row EV, from $64,050 "
+            "to $80,550, and the first drives went live Dec. 15. Ranges run 253 to 315 miles, every trim seats six "
+            "with captain's chairs, and it's heavy.\n\n"
+            "Reviewers call it comfy and priced to sell. Drip Unc's call: cop it if you need three rows, and spend "
+            "the extra $8,000 on the Premium Touring for 62 more miles.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#jacobandco #watches #doctordoom #avengersdoomsday #dripunc"
+            "#lexus #lexustz #ev #electricsuv #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-kitten-heels-after-ballet-flats-searches-up-50-percent",
-        "kicker": "Shoes",
-        "headline": "Kitten Heels Are the Shoe After Ballet Flats, With Searches Up 50%",
+        "story": "s-shop-the-look-wool-trouser-fair-isle-cardigan-718",
+        "kicker": "Shop the look",
+        "headline": "Your Last Week Before Christmas Look, 53% Off",
         "stats": [
-            ("~50%", "Rise in kitten heel searches"),
-            ("5x", "Searched as often as wedges"),
-            ("$49.99", "Our cheapest pair"),
+            ("$717.99", "For all four pieces"),
+            ("53%", "Off full price"),
+            ("$190", "Wool trousers, 60% off"),
         ],
-        "fb_hook": "Move over, ballet flats: searches for kitten heels are up about 50% this year.",
-        "fb_time": "15:00",
+        "fb_hook": "Three lunches, one office party and a train to catch: the holiday-week outfit, all on sale.",
+        "fb_time": "13:00",
         "caption": (
-            "What comes after ballet flats? Kitten heels. Searches rose about 50% in 2026, and people look for them "
-            "nearly five times as often as wedges, per FashionUnited's Dec. 14 data analysis. Jil Sander, Loewe and Dior "
-            "all sent them down the runway.\n\n"
-            "Get the look at three prices, checked Dec. 15: Steve Madden's Triana at $49.99, Everlane's Studio Kitten "
-            "Heel at $107, or STAUD's feathered Freja at $225. Aunt's take: worth it. It's the ballet flat with a "
-            "promotion.\n\n"
+            "Three lunches, one office party, a train to catch: here's the outfit. Jenni Kayne's black wool Jones "
+            "Trouser, $190 (was $475); Frame's periwinkle Fair Isle cashmere cardigan, $299 (half off); Everlane's "
+            "cognac riding boot, $179; and Dolce Vita's brown suede Frankie bag, $49.99. All four, checked Dec. 16: "
+            "$717.99, 53% off.\n\n"
+            "Aunt's take: the trousers are the buy, the cardigan is the treat. Trousers and bag are final sale, so "
+            "measure first.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#kittenheels #shoetrends #balletflats #fashiontrends #fashionaunt"
+            "#shopthelook #holidayoutfit #fairisle #winterstyle #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "what-makes-a-kitchen-look-dated-2027-matte-black-hardware-upper-cabinets-built-in-islands-pendants-gray",
-        "kicker": "Kitchens",
-        "headline": "5 Things That Make a Kitchen Look Dated in 2027",
+        "story": "fringe-decor-trend-2027-lampshades-pillows-chairs-how-to-add-fringe",
+        "kicker": "Trends",
+        "headline": "Fringe Isn't Going Anywhere: Where Designers Put It Now",
         "stats": [
-            ("5", "Features designers say date a kitchen"),
-            ("2–3 hrs", "To swap the hardware"),
-            ("$17", "A brass knob, per H&G"),
+            ("5", "Fringe types to know"),
+            ("30 min", "To fringe a lampshade, no sewing"),
+            ("50 in", "Fringe for a 16-inch shade"),
         ],
-        "fb_hook": "Matte black hardware is out. Designers name 5 things that make a kitchen look dated in 2027.",
-        "fb_time": "17:00",
+        "fb_hook": "Fringe is back on lampshades and pillows, and you can add it to a lamp in 30 minutes.",
+        "fb_time": "15:00",
         "caption": (
-            "Is your kitchen giving 2019? Matte black hardware, walls of identical upper cabinets, plain built-in "
-            "islands, rows of big pendants and one color everywhere are what date a kitchen in 2027, designers told "
-            "Homes & Gardens on Dec. 15.\n\n"
-            "The fixes are warmer and more collected: burnished brass mixed with nickel, open shelves or glass fronts, an "
-            "island that looks like furniture. Swapping the hardware takes 2 to 3 hours; measure your screw-hole spacing "
-            "first. Renters: bag the landlord's knobs and swap them back.\n\n"
+            "Fringe is staying. With traditional design back, designers are putting it on lampshades, pillows, chairs, "
+            "ottomans and curtains, House Beautiful reported Dec. 15. The new move: one fringed piece as the surprise, "
+            "not a whole room of it.\n\n"
+            "Try it yourself: a 16-inch drum shade takes about 50 inches of fringe and 30 minutes with fabric glue, "
+            "no sewing. Pick it by contrast: gold on green, red on blue, or tone-on-tone to soften a boxy sofa.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#kitchendesign #kitchentrends #homedecor #kitchenremodel #casaaunt"
+            "#fringe #homedecor #decortrends #diydecor #casaaunt"
         ),
     },
 ]
