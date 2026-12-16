@@ -2,6 +2,36 @@
  "paper": "news",
  "videos": [
   {
+   "id": "-Bhm690j2tk",
+   "url": "https://www.youtube.com/watch?v=-Bhm690j2tk",
+   "title": "920hp Lamborghini Temerario vs 1,604hp Denza Z!",
+   "channel": "carwow",
+   "channelId": "UCUhFaUpnq31m6TNX2VKVSVA",
+   "channelThumb": "https://yt3.ggpht.com/-PtulUvAuaVV3-Wqix3BuogI8ql9c5braOWPScH1KKf0V0-DeSv-h2rZpi7K9K_kYpw33zH9=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-16T19:04:13Z",
+   "thumb": "https://i.ytimg.com/vi/-Bhm690j2tk/maxresdefault.jpg",
+   "description": "",
+   "source": "@carwow",
+   "seconds": 16,
+   "short": true,
+   "views": 14960
+  },
+  {
+   "id": "ewpg_osXQZ8",
+   "url": "https://www.youtube.com/watch?v=ewpg_osXQZ8",
+   "title": "Rivian is Coming After Tesla's FSD",
+   "channel": "Doug DeMuro",
+   "channelId": "UCsqjHFMB_JYTaEnf_vmTNqg",
+   "channelThumb": "https://yt3.ggpht.com/W6w6akkZXHRqm2u2RDjhENaOC2ToYUaxZCVS8zy_zJ3Teq0RlTdRRmw9EE_L8hDudLQ6dOz9=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-16T19:00:09Z",
+   "thumb": "https://i.ytimg.com/vi/ewpg_osXQZ8/maxresdefault.jpg",
+   "description": "",
+   "source": "@DougDeMuro",
+   "seconds": 89,
+   "short": false,
+   "views": 11721
+  },
+  {
    "id": "_DdudGAd9-U",
    "url": "https://www.youtube.com/watch?v=_DdudGAd9-U",
    "title": "2027 POLESTAR 4 SUV - First Drive Review - IS IT WORTH THE MONEY?",
@@ -1170,36 +1200,6 @@
    "seconds": 22,
    "short": true,
    "views": 44910
-  },
-  {
-   "id": "CsTpp1AGEUM",
-   "url": "https://www.youtube.com/watch?v=CsTpp1AGEUM",
-   "title": "Living With The 2027 BMW iX3",
-   "channel": "Technically Cars",
-   "channelId": "UChzTk6jCjg52ly-0UWFI-Dw",
-   "channelThumb": null,
-   "published": "2026-12-07T18:00:00Z",
-   "thumb": "https://i.ytimg.com/vi/CsTpp1AGEUM/maxresdefault.jpg",
-   "description": "After a quick first drive in Toronto, I finally got to spend a full week living with the 2027 BMW iX3 50 xDrive with the M Sport ...",
-   "source": "search: new car first drive review",
-   "seconds": 1334,
-   "short": false,
-   "views": 2178
-  },
-  {
-   "id": "v3ARZCwB3nA",
-   "url": "https://www.youtube.com/watch?v=v3ARZCwB3nA",
-   "title": "BYD Ti7 - Try NOT to want one.",
-   "channel": "Cars Uncovered ",
-   "channelId": "UCh3K3cRd7czmlAg6yjqilFA",
-   "channelThumb": null,
-   "published": "2026-12-07T17:30:24Z",
-   "thumb": "https://i.ytimg.com/vi/v3ARZCwB3nA/maxresdefault.jpg",
-   "description": "Let's go #BYDTi7 #BYDUK #Ti7BigSpace hotfoots it off to the studio for a sneak peek at BYD's first seven-seater in the UK, the ...",
-   "source": "search: new car first drive review",
-   "seconds": 409,
-   "short": false,
-   "views": 167551
   }
  ]
 }
