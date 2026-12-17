@@ -2,9 +2,24 @@
  "paper": "news",
  "videos": [
   {
+   "id": "pEm3Cgt5mk0",
+   "url": "https://www.youtube.com/watch?v=pEm3Cgt5mk0",
+   "title": "The GMA T.50 Is an $8 Million Dream Car",
+   "channel": "Doug DeMuro",
+   "channelId": "UCsqjHFMB_JYTaEnf_vmTNqg",
+   "channelThumb": "https://yt3.ggpht.com/W6w6akkZXHRqm2u2RDjhENaOC2ToYUaxZCVS8zy_zJ3Teq0RlTdRRmw9EE_L8hDudLQ6dOz9=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-17T19:00:09Z",
+   "thumb": "https://i.ytimg.com/vi/pEm3Cgt5mk0/maxresdefault.jpg",
+   "description": "",
+   "source": "@DougDeMuro",
+   "seconds": 90,
+   "short": false,
+   "views": 15657
+  },
+  {
    "id": "vX8BUxl7VsI",
    "url": "https://www.youtube.com/watch?v=vX8BUxl7VsI",
-   "title": "BYD v Land Rover: just a cheap copy?",
+   "title": "New BYD Ti 7: Why Land Rover is in trouble…",
    "channel": "carwow",
    "channelId": "UCUhFaUpnq31m6TNX2VKVSVA",
    "channelThumb": "https://yt3.ggpht.com/-PtulUvAuaVV3-Wqix3BuogI8ql9c5braOWPScH1KKf0V0-DeSv-h2rZpi7K9K_kYpw33zH9=s88-c-k-c0x00ffffff-no-rj",
@@ -1185,21 +1200,6 @@
    "seconds": 965,
    "short": false,
    "views": 133
-  },
-  {
-   "id": "wbifbNtISro",
-   "url": "https://www.youtube.com/watch?v=wbifbNtISro",
-   "title": "BMW 7 Series First Drive: All This Luxury, But Where&#39;s the V8?",
-   "channel": "AutoToday",
-   "channelId": "UCXNH-xGzW113X82Jk4q8urg",
-   "channelThumb": null,
-   "published": "2026-12-09T06:30:07Z",
-   "thumb": "https://i.ytimg.com/vi/wbifbNtISro/maxresdefault.jpg",
-   "description": "The new BMW 7 Series gets sharper styling, a more luxurious cabin and a massive 31-inch rear entertainment screen that can ...",
-   "source": "search: new car first drive review",
-   "seconds": 455,
-   "short": false,
-   "views": 54
   }
  ]
 }
