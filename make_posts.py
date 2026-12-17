@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-16"
+DATE = "2026-12-17"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,205 +89,206 @@ DATE = "2026-12-16"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-national-parks-2027-fee-free-days-us-residents",
+        "story": "s-nps-firearms-allowed-public-areas-park-visitor-centers",
         "kicker": "Public land",
-        "headline": "National Parks Set Five Fee-Free Days for 2027",
+        "headline": "National Parks Now Allow Lawfully Carried Guns in Visitor Centers",
         "stats": [
-            ("5", "Fee-free days in 2027"),
-            ("Feb. 15", "The first one, Presidents Day"),
-            ("$100", "Nonresident tour fee from Jan. 1"),
+            ("Dec. 16", "Park Service page updated"),
+            ("2010", "Since carry was allowed on park land"),
+            ("0", "Change to the no-shooting rule"),
         ],
-        "fb_hook": "Mark your 2027 calendar: national parks will be free to enter on these five days.",
-        "fb_time": "09:30",
+        "fb_hook": "A rule change at national parks: lawful gun carriers can now walk into visitor center lobbies.",
+        "fb_time": "09:00",
         "caption": (
-            "Pencil in next year's park trips. The National Park Service will waive entrance fees for U.S. residents "
-            "on five days in 2027, the Interior Department said Dec. 14: Feb. 15, June 14, Aug. 25, Oct. 27 and "
-            "Nov. 11.\n\n"
-            "Read the fine print: only the entrance fee goes away, so camping, reservations and permits still cost the "
-            "usual. MLK Day and Juneteenth are off the list again. And from Jan. 1, nonresidents on road-based tours "
-            "at 11 busy parks pay the $100 nonresident fee. Presidents Day weekend is the first free shot.\n\n"
+            "One rule change to know before your next park trip. Visitors who lawfully carry a firearm may now enter "
+            "public areas of National Park Service buildings, including visitor center lobbies, the Park Service says "
+            "on its firearms page, updated Dec. 16. Employee offices and other restricted areas are still off limits.\n\n"
+            "Everything else stays the same: follow federal, state and local gun laws, rules can change at a state "
+            "line, and firing a gun in a park is still prohibited. Not sure about a building? Call the park ahead.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#nationalparks #feefreeday #publiclands #nps #outdoorunc"
+            "#nationalparks #publiclands #nps #parkrules #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-us-news-best-vacations-2027-machu-picchu-maui-grand-teton",
-        "edition": "2026-12-15.json",
-        "kicker": "Best vacations",
-        "headline": "Machu Picchu Is the World's Best Vacation for 2027, Per U.S. News",
+        "story": "s-disneyland-new-entry-gates-scan-ticket-take-photo-app-upload",
+        "kicker": "Theme parks",
+        "headline": "Disneyland's Turnstiles Are Out: How the New Entry Gates Work",
         "stats": [
-            ("No. 1", "Machu Picchu, a first"),
-            ("Maui", "Tops the U.S. list"),
-            ("Grand Teton", "Best affordable U.S. trip"),
+            ("2", "Parks getting the new gates"),
+            ("1", "Photo per multi-day ticket"),
+            ("0", "Gate photos if you upload in the app"),
         ],
-        "fb_hook": "U.S. News just named the best place to visit in 2027, and it's never been No. 1 before.",
-        "fb_time": "10:00",
+        "fb_hook": "Disneyland just swapped its turnstiles for camera gates, and one app trick lets you skip the photo.",
+        "fb_time": "17:00",
         "caption": (
-            "Where to go in 2027? U.S. News & World Report named Machu Picchu the world's best vacation on Tuesday, "
-            "Dec. 15, the first time it has topped the list. Tokyo is No. 2 and the Scottish Highlands No. 3. In the "
-            "U.S., Maui is No. 1, ahead of the Grand Canyon and Yellowstone.\n\n"
-            "On a budget? Grand Teton leads the affordable U.S. list, and Bratislava keeps Europe's top spot. "
-            "Bora Bora is the best honeymoon. Which one is on your list?\n\n"
+            "The turnstiles are out. Disneyland Resort is putting new automated entry gates at both parks' main "
+            "entrances, Disney said Dec. 16: scan your ticket, tap the camera icon for a photo, and the gate opens.\n\n"
+            "Here's the move: upload your photo in the Disneyland app before your first visit and link it to your "
+            "ticket or Magic Key, and you skip the photo at the gate. Multi-day ticket? You only do it once. Gates fit "
+            "strollers, wheelchairs and ECVs.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#travel2027 #machupicchu #maui #bucketlist #fununc"
+            "#disneyland #disneylandtips #californiaadventure #magickey #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-tonight-lakers-at-timberwolves-spurs-raptors-duke-ucla-women",
-        "kicker": "Tonight",
-        "headline": "Tonight: 19-6 Lakers at 20-7 Timberwolves Headlines the NBA",
+        "story": "s-duke-beats-ucla-65-56-ends-41-game-winning-streak-crump",
+        "kicker": "Women's hoops",
+        "headline": "Streak Over: No. 16 Duke Ends UCLA's 41-Game Run, 65-56",
         "stats": [
-            ("39", "Wins between them"),
-            ("9:30", "p.m. ET tip on ESPN"),
-            ("13", "NBA games tonight"),
+            ("41", "Straight UCLA wins, snapped"),
+            ("19", "Career-high points for Crump"),
+            ("21", "UCLA turnovers"),
         ],
-        "fb_hook": "Two of the NBA's best records meet tonight in Minneapolis: Lakers or Timberwolves?",
-        "fb_time": "10:30",
+        "fb_hook": "UCLA hadn't lost in 41 games. Then No. 16 Duke showed up in Phoenix.",
+        "fb_time": "09:30",
         "caption": (
-            "Circle this one. The 19-6 Lakers visit the 20-7 Timberwolves at Target Center tonight at 9:30 p.m. ET on "
-            "ESPN: two of the NBA's best records, with 39 wins between them before Christmas.\n\n"
-            "Also on a 13-game night: the 22-5 Spurs, fresh off Wembanyama's 39, visit Toronto, and the Heat visit "
-            "Memphis. In the women's college game, No. 16 Duke meets unbeaten No. 10 UCLA in Phoenix. Who's your pick "
-            "in Minneapolis?\n\n"
+            "Forty-one straight, done. No. 16 Duke beat defending champion UCLA 65-56 in Phoenix on Wednesday night, "
+            "ending the 11th-longest winning streak in NCAA women's history.\n\n"
+            "Aaliyah Crump hit 5 of 9 threes for a career-high 19, Duke led 40-21 at the half and turned 21 UCLA "
+            "turnovers into 24 points. Next up Saturday in Las Vegas: Duke vs. No. 3 Texas, UCLA vs. No. 1 South "
+            "Carolina. Big Saturday.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#nba #lakers #timberwolves #nbatonight #sportsunc"
+            "#wbb #dukewbb #uclawbb #collegebasketball #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-stolen-nvidia-chips-200-million-recovered-trailers",
-        "kicker": "Public safety",
-        "headline": "Police Recover More Than $200 Million in Stolen Nvidia Chips",
+        "story": "s-trump-vetoes-epstein-files-transparency-act-ii",
+        "kicker": "Politics",
+        "headline": "Trump Vetoes Second Epstein Files Bill; House Plans Override Vote",
         "stats": [
-            ("$200M+", "Police estimate of the chips"),
-            ("2", "Stolen tractor-trailers"),
-            ("2", "Men arrested"),
+            ("419-4", "House vote on Dec. 1"),
+            ("3rd", "Veto since January 2025"),
+            ("2/3", "Needed in both chambers"),
         ],
-        "fb_hook": "A traffic stop in Southern California turned up more than $200 million in stolen Nvidia chips.",
-        "fb_time": "12:00",
+        "fb_hook": "The Epstein files bill passed the House 419-4. Trump vetoed it, and the House votes on an override today.",
+        "fb_time": "10:00",
         "caption": (
-            "A freeway stop led to a jackpot. Ontario police pulled over a stolen tractor-trailer last week, and that "
-            "led them to a second one in Palmdale. Inside: Nvidia chips police valued at more than $200 million, the "
-            "Fontana Police Department said, NBC News reported Wednesday, Dec. 16.\n\n"
-            "Two men have pleaded not guilty to charges including grand theft. Police haven't said where the chips "
-            "came from or where they were headed, and the investigation continues.\n\n"
+            "President Trump vetoed the second Epstein Files Transparency Act late Wednesday, minutes before it would "
+            "have become law without his signature, CBS News and Axios reported. The House had passed it 419-4 and the "
+            "Senate without objection.\n\n"
+            "The bill would let survivors, members of Congress and state attorneys general sue the Justice Department "
+            "over withheld records. Trump called it \"patently unconstitutional.\" Rep. Thomas Massie said the House "
+            "would debate an override Thursday morning; it needs two-thirds in both chambers.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#news #nvidia #inlandempire #california #newsunc"
+            "#news #epsteinfiles #congress #veto #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-steam-winter-sale-2026-december-17-january-4-steam-replay",
-        "focus": (0.15, 0.5),
-        "kicker": "Deals",
-        "headline": "Steam Winter Sale Starts Thursday, and Steam Replay Is Live",
+        "story": "s-squadron-42-release-date-june-30-2027-pc",
+        "kicker": "Release date",
+        "headline": "Squadron 42 Lands June 30, 2027, 14 Years After Its Reveal",
         "stats": [
-            ("Dec. 17", "Sale starts, 10 a.m. PT"),
-            ("18", "Days of deals"),
-            ("10%", "Of 2026 playtime went to 2026 games"),
+            ("June 30", "2027 release on PC"),
+            ("2012", "Year it was announced"),
+            ("VR", "Full support at launch"),
         ],
-        "fb_hook": "Only 10% of all Steam playtime this year went to new games. The Winter Sale starts Thursday.",
-        "fb_time": "11:00",
+        "fb_hook": "Announced in 2012, Squadron 42 finally has a release date, with Mark Hamill and Gary Oldman.",
+        "fb_time": "10:30",
         "caption": (
-            "Wishlist tonight. The Steam Winter Sale runs Thursday, Dec. 17 at 10 a.m. PT to Monday, Jan. 4 at "
-            "10 a.m. PT, and Steam Awards voting opens at the same time.\n\n"
-            "Meanwhile Steam Replay 2026 is live, and Valve's numbers are wild: only 10% of all Steam playtime this "
-            "year went to games released in 2026, and 46% went to games eight or more years old. Same three games as "
-            "last year? You're in good company.\n\n"
+            "It has a date. Squadron 42, the single-player story game set in the Star Citizen universe, launches June "
+            "30, 2027 on PC via Steam and RSI, Cloud Imperium Games announced Dec. 16. It was first revealed in October "
+            "2012.\n\n"
+            "You play a rookie in the UEE Navy: dogfights, on-foot combat and capital ships, with Mark Hamill, Gary "
+            "Oldman, Gillian Anderson and Henry Cavill in the cast. Full VR support at launch; no price yet. Wishlist "
+            "it, or wait and see?\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#steam #steamwintersale #pcgaming #steamreplay #gameunc"
+            "#squadron42 #starcitizen #pcgaming #steam #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-hr-block-free-file-settlement-5-million-33-states",
-        "kicker": "Taxes",
-        "headline": "H&R Block to Pay $5 Million Over Steering Filers Away From Free File",
+        "story": "s-google-ftc-1-billion-childrens-privacy-gemini-schools",
+        "kicker": "Consumer alert",
+        "headline": "Google to Pay $1 Billion in FTC Children's Privacy Settlement",
         "stats": [
-            ("$5M", "Settlement fund"),
-            ("$13.50", "Per qualifying return"),
-            ("33", "Attorneys general"),
+            ("$1B", "Largest COPPA settlement"),
+            ("$170M", "YouTube's 2019 settlement"),
+            ("13", "Age under which consent is required"),
         ],
-        "fb_hook": "Paid H&R Block when you could have filed free? You may be getting $13.50 back.",
-        "fb_time": "17:00",
+        "fb_hook": "Google will pay $1 billion over letting kids under 13 use Gemini. Here's what parents can check now.",
+        "fb_time": "12:00",
         "caption": (
-            "Paid when it should have been free? H&R Block will put $5 million into a fund under a settlement with 33 "
-            "attorneys general, announced Dec. 15, over steering people away from IRS Free File.\n\n"
-            "Who qualifies: Free File-eligible filers for tax years 2016 to 2018 who started in H&R Block's free DIY "
-            "Online product, were told they didn't qualify and paid. Each qualifying return earns $13.50, paid "
-            "directly by an administrator, with no claim form announced. Anyone asking for a fee to release one is "
-            "likely a scam. This is not financial advice.\n\n"
+            "A record for kids' privacy. Google will pay $1 billion to settle FTC allegations that it opened Gemini to "
+            "children under 13 without parental permission, an FTC official told Reuters on Dec. 16. Fortune called it "
+            "the largest settlement ever under the children's privacy law; YouTube's 2019 case was $170 million.\n\n"
+            "What parents can do now: open Family Link, review which Google apps and AI features your child's account "
+            "can use, and turn off anything you haven't approved. Schools get an AI-free Search option in the coming "
+            "months. This is news, not investment or legal advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#taxes #hrblock #freefile #personalfinance #financeunc"
+            "#google #privacy #parenting #consumeralert #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-2027-lexus-tz-verdict",
-        "kicker": "Rides",
-        "headline": "2027 Lexus TZ: The $64,050 Three-Row EV Is Late, but Priced to Sell",
+        "story": "s-street-souk-nike-air-force-1-slime-greens-dec-21",
+        "kicker": "Sneakers",
+        "headline": "Street Souk x Nike AF1 \"Slime Greens\" Hits SNKRS Dec. 21 for $130",
         "stats": [
-            ("$64,050", "Starting price"),
-            ("315 mi", "Best range, Premium Touring"),
-            ("6", "Seats, captain's chairs only"),
+            ("$130", "Retail on SNKRS"),
+            ("Dec. 21", "U.S. drop date"),
+            ("Lagos", "Where it drops first, Dec. 19"),
         ],
-        "fb_hook": "Lexus finally built a three-row electric SUV. Reviewers say it's late, but priced to sell.",
-        "fb_time": "11:30",
+        "fb_hook": "Nike's first sneaker with Lagos' Street Souk drops at home first. The U.S. gets it Monday for $130.",
+        "fb_time": "11:00",
         "caption": (
-            "Late to the party, but dressed right. The 2027 Lexus TZ 450e is Lexus' first three-row EV, from $64,050 "
-            "to $80,550, and the first drives went live Dec. 15. Ranges run 253 to 315 miles, every trim seats six "
-            "with captain's chairs, and it's heavy.\n\n"
-            "Reviewers call it comfy and priced to sell. Drip Unc's call: cop it if you need three rows, and spend "
-            "the extra $8,000 on the Premium Touring for 62 more miles.\n\n"
+            "Lagos first, the world second. The Street Souk x Nike Air Force 1 Low \"Slime Greens\" debuts at the "
+            "Street Souk convention in Lagos on Dec. 19, then hits SNKRS on Monday, Dec. 21 for $130, per Nike's "
+            "SNKRS page.\n\n"
+            "White croc-embossed leather, slime-green patent croc and a lizard mascot biting the Swoosh on the heel, "
+            "co-designed by Street Souk's founders, siblings Ireti and Teezee Zaccheaus. Set the reminder, keep it "
+            "retail, no cap.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#lexus #lexustz #ev #electricsuv #dripunc"
+            "#nike #airforce1 #streetsouk #sneakers #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-shop-the-look-wool-trouser-fair-isle-cardigan-718",
-        "kicker": "Shop the look",
-        "headline": "Your Last Week Before Christmas Look, 53% Off",
+        "story": "s-armani-sells-15-percent-loreal-essilorluxottica-armani-family",
+        "kicker": "News",
+        "headline": "Armani Sells 15% of the House to L'Oréal, EssilorLuxottica and the Family",
         "stats": [
-            ("$717.99", "For all four pieces"),
-            ("53%", "Off full price"),
-            ("$190", "Wool trousers, 60% off"),
+            ("15%", "Stake sold"),
+            ("10%", "To L'Oréal, plus a board seat"),
+            ("~€5.3B", "Reported company value"),
         ],
-        "fb_hook": "Three lunches, one office party and a train to catch: the holiday-week outfit, all on sale.",
+        "fb_hook": "For the first time, Giorgio Armani's company is selling a piece of itself. Here's who's buying.",
         "fb_time": "13:00",
         "caption": (
-            "Three lunches, one office party, a train to catch: here's the outfit. Jenni Kayne's black wool Jones "
-            "Trouser, $190 (was $475); Frame's periwinkle Fair Isle cashmere cardigan, $299 (half off); Everlane's "
-            "cognac riding boot, $179; and Dolce Vita's brown suede Frankie bag, $49.99. All four, checked Dec. 16: "
-            "$717.99, 53% off.\n\n"
-            "Aunt's take: the trousers are the buy, the cardigan is the treat. Trousers and bag are final sale, so "
-            "measure first.\n\n"
+            "A first for the house. The Giorgio Armani foundation said Dec. 16 it is selling 15% of Giorgio Armani "
+            "S.p.A.: 10% to L'Oréal with a board seat, 3% to the Armani heirs and 2% to EssilorLuxottica. Reuters put "
+            "the deal at just under €800 million, valuing the company at about €5.3 billion; neither side confirmed "
+            "that.\n\n"
+            "Aunt's take: nothing changes in the stores this season. Your foundation, sunglasses and suit come from "
+            "the same makers as last week. The deal is expected to close early in 2027.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#shopthelook #holidayoutfit #fairisle #winterstyle #fashionaunt"
+            "#armani #giorgioarmani #loreal #fashionnews #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "fringe-decor-trend-2027-lampshades-pillows-chairs-how-to-add-fringe",
-        "kicker": "Trends",
-        "headline": "Fringe Isn't Going Anywhere: Where Designers Put It Now",
+        "story": "plum-paint-2027-brinjal-222-amazon-soil-2115-30-how-to-use-smoky-plum",
+        "kicker": "Paint",
+        "headline": "Plum Is the Paint Color Designers Are Embracing for 2027",
         "stats": [
-            ("5", "Fringe types to know"),
-            ("30 min", "To fringe a lampshade, no sewing"),
-            ("50 in", "Fringe for a 16-inch shade"),
+            ("2", "Smoky plums to know"),
+            ("13.3", "LRV of Amazon Soil"),
+            ("2 ft", "Sample square to test"),
         ],
-        "fb_hook": "Fringe is back on lampshades and pillows, and you can add it to a lamp in 30 minutes.",
+        "fb_hook": "Designers say plum is the paint color for 2027. Here's how to try it without painting a whole room.",
         "fb_time": "15:00",
         "caption": (
-            "Fringe is staying. With traditional design back, designers are putting it on lampshades, pillows, chairs, "
-            "ottomans and curtains, House Beautiful reported Dec. 15. The new move: one fringed piece as the surprise, "
-            "not a whole room of it.\n\n"
-            "Try it yourself: a 16-inch drum shade takes about 50 inches of fringe and 30 minutes with fabric glue, "
-            "no sewing. Pick it by contrast: gold on green, red on blue, or tone-on-tone to soften a boxy sofa.\n\n"
+            "Plum is having a moment. Designers told Homes & Gardens on Dec. 17 that a rich, smoky plum is more "
+            "versatile than you'd think, and two paints lead: Farrow & Ball's Brinjal (No. 222) and Benjamin Moore's "
+            "Amazon Soil (2115-30).\n\n"
+            "Try it small first: paint built-ins, a door or an alcove, pair it with chartreuse, burnt orange or navy, "
+            "and test a two-foot square in morning and evening light. With an LRV of 13.3, Amazon Soil reads deep and "
+            "cozy.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#fringe #homedecor #decortrends #diydecor #casaaunt"
+            "#paintcolors #plum #interiordesign #homedecor #casaaunt"
         ),
     },
 ]
