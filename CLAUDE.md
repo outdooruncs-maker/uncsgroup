@@ -134,7 +134,7 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
      - published.json: `"<paper>": "reel + story via Business Suite (Chrome) to @<handle>"` (or say what was left out).
   2b. Each paper's OWN Facebook Page: the same Reel, only after every Instagram post above is done. See "Paper
      Facebook Pages" below.
-  3. Facebook, the Uncs Group Page: all 9 papers, only after every Instagram post is done. **New format from
+  3. Facebook, the Uncs Group Page: all 9 papers, published together right after the Instagram posts (owner, Dec. 17). **New format from
      Dec. 11, 2026** (owner's call, Dec. 10, after comparing with SFGATE's Page):
      - **Card:** `public/ig/<DATE>-<paper>-fb.jpg` (make_posts.render_fb: big photo, slim dark strip with a small
        logo and the headline, 1080x1350), not the Instagram card.
@@ -144,23 +144,27 @@ scheduled task runs this file's steps on its own at 5:04 a.m. Pacific (moved fro
        to the story: no made-up claims, no bait the story doesn't pay off, no hashtags, no link, at most one emoji.
        Examples of the style: "This Napa Valley winery wants you back so bad, it got rid of its tasting fee." /
        "Death Valley has a lake again, and you can drive right up to it."
-     - **Spread across the day:** schedule, don't publish at once. Slot = `make_posts.fb_time(post, i)` (FB_SLOTS:
-       7, 8, 9, 10, 11 a.m., 12, 1, 3, 5 p.m. Pacific, in POSTS order; owner's call, Dec. 11, 2026: nothing after 5 p.m.). Put the two strongest hooks at 12:00 and 17:00
-       with `"fb_time"`, swapping the slots of the posts they displace. In the composer (asset_id 1582530668268112,
-       "Post to" with **uncs_group unticked** so it reads "Uncs Group" only), turn on Schedule > "Set date and time".
-       The date field shows today. In the time field, click the hour, type it (e.g. `08`), press ArrowRight, type the
-       minutes `00`, press ArrowRight, type `A` or `P`. Zoom in to check that it reads right, then click
-       **Schedule** (the Publish button turns into Schedule). Check Planner > Scheduled afterward: nine posts at the
-       right times. Never his personal Facebook profile; never Boost.
-     - **Link in the first comment:** the composer has no first-comment field, so the scheduled task "Uncs Group:
-       Facebook first comments" runs at 5 past each slot and comments on each new post as the Page:
-       `make_posts.fb_comment(story)` = "Read more: <story URL>". How: Business Suite Content > Posts & reels
-       (`latest/posts/published_posts?asset_id=1582530668268112&business_id=3120713961605285`), click the post's
-       title. The URL gets `content_id=<id>`. Open `https://www.facebook.com/<id>`, click the textbox "Comment as Uncs
-       Group", type the comment, press Enter. Skip any post that already has a "Read more:" comment from Uncs Group.
-       The morning run's published.json entry gives each paper `"fb_time"` and `"fb_url"` (the story URL), and the
-       comment task adds `"fb_comment": "done <time>"`.
-     - published.json line for a paper: `"... ; Facebook scheduled <HH:MM> via Business Suite (Chrome)"`.
+     - **All nine at once, in the morning (owner's call, Dec. 17, 2026; replaces the Dec. 11 "spread across the day"
+       slots):** publish, don't schedule. Right after 2b, post the nine one after another in POSTS order from the
+       composer (asset_id 1582530668268112, "Post to" with **uncs_group unticked** so it reads "Uncs Group" only):
+       card, hook line, leave "Set date and time" OFF, click **Publish**, "Maybe later" on the boost prompt. FB_SLOTS,
+       make_posts.fb_time and "fb_time" slots are no longer used for timing. Never his personal Facebook profile;
+       never Boost. (If posts are ever found still scheduled for later, select the row's checkbox in Content >
+       Scheduled, then "Publish now" in the side panel > Publish; that's how Dec. 17's nine were moved up.)
+     - **Link in the first comment, right away, in the same run:** the composer has no first-comment field, so after
+       all nine are up, comment on each as the Page: `make_posts.fb_comment(story)` = "Read more: <story URL>". How
+       (worked on all nine, Dec. 17): open Content > Posts & reels
+       (`latest/posts/published_posts?asset_id=1582530668268112&business_id=3120713961605285`) and read the post ids
+       with JS: `[...new Set([...document.documentElement.innerHTML.matchAll(/12210\d{13}/g)].map(m=>m[0]))]` gives,
+       in table order (newest first), post id, photo id, post id, photo id... (or click a post's title: the URL gets
+       `content_id=<id>`). Open `https://www.facebook.com/<post id>`, zoom to check it's the Uncs Group post with that
+       hook, focus the box with `document.querySelector('[aria-label="Comment as Uncs Group"]').focus()` (if it says
+       "Comment as" anyone else, stop), type the comment, press Enter, wait ~6 s. Confirm afterward on each post with
+       `document.body.innerText.match(/Read more: \S+/g)`. The ids from the Scheduled list's side panel are NOT post
+       ids ("This content isn't available"). The task "Uncs Group: Facebook first comments" now runs only as a
+       morning backup and adds any comment that's missing.
+     - published.json for a paper: `"... ; Facebook published <HH:MM> via Business Suite (Chrome)"`, with `"fb_time"`
+       = the time it went up, `"fb_url"` = the story URL, and `"fb_comment": "done <HH:MM>"` once commented.
   - Check "Post to" before every Publish. If the right account isn't offered, skip that post and report it.
   - If the composer hangs on "Publishing your post", check Content > Posts & reels (published_posts) in a new
     tab before retrying; it has gone through every time so far.
@@ -280,6 +284,7 @@ casaaunt.og 1421150227757648 (uncs_group's composer link uses 1418864637979933).
 - Never create ads. Leave logins and accepting terms to the user.
 
 ## Status
+2026-12-17 (8:34-8:50 a.m., owner's call in chat: "no need to post throughout the day, can post all in the morning together"): the nine Uncs Group Facebook posts scheduled 9:00-17:00 were published at once (8:36-8:39 a.m.) from Content > Scheduled (row checkbox > Publish now > Publish), and each got its "Read more:" first comment right away (confirmed on all nine). From Dec. 18 the morning run publishes all nine at once and comments right after; see item 3.
 2026-12-17 (hand run from a CHAT, owner's "Kick off?" and "Go as is"; the daily task was suspended as device_absent and didn't fire): everything went up from the DESKTOP FalconNW-Arc (deviceId 1d20dc55-..., "Browser 1", the only browser connected; window 1176x1019). Carousel 6:59 a.m. (10 slides); nine Reels + Stories; nine paper-Page Reels; nine Uncs Group Facebook posts scheduled 9:00-17:00 (slots 9:00, 9:30, 10:00, 10:30, 11:00, 12:00, 13:00, 15:00, 17:00; Scheduled list confirmed all nine). Positions in 1176x1019: post composer Post to ref_15, Uncs Group row (101,258), uncs_group row (101,291), Add photo/video (146,312), file input ref_312, text ref_33, Set date and time ref_57 (scroll_to first), hour (339,730), Schedule/Publish (514,973), Maybe later (782,643). Reel composer: Post to (390,164) (wait 7 s), Page row (114,232), .og row (114,266), Add Video (142,284), file input ref_164 (IG) / ref_184 (Page) (the very first load gave ref_180/ref_50: always find first), caption ref_46 / ref_55, Next and Share (1082,971), Page Edit-step Next (1088,852), Done (788,416). Story composer: Share to (390,114), Page row (114,182), Add photo/video (390,365), file input ref_109, Edit (514,248), More stickers (220,475), Link (419,331), Link field (418,159), sticker text (398,236), popup Apply (525,279), resize JS twice, dialog Apply (1036,756), Share (1085,593). Fashion: Trend Pulse top 3 were repeats, so it fell back to the lead (Armani stake sale).
 2026-12-16 (morning run, fired 6:56 a.m.): everything went up from the DESKTOP FalconNW-Arc (select_browser 1d20dc55-..., listed as "Browser 2"; window 1399x868, same as Dec. 15's Reel positions). Carousel 7:09 a.m. (10 slides); nine Reels + Stories; nine paper-Page Reels; nine Uncs Group Facebook posts scheduled 9:30-17:00 (run started late, so slots 9:30, 10:00, 10:30, 11:00, 11:30, 12:00, 13:00, 15:00, 17:00; Scheduled list confirmed all nine). Positions that worked on every paper in 1399x868: Reel composer Post to (530,139) (wait ~7 s after load or the first click does nothing), Page row (300,197), .og row (300,225), Add Video (323,240) once, file input ref_164 (IG) / ref_184 (Page), caption ref_46 (IG) / ref_55 (Page), Next and Share (1117,827), Page Edit-step Next (1122,720), Done (868,330). Story composer: Share to (532,97), Page row (300,154), Add photo/video (532,309), file input ref_109, Edit (637,211), More stickers (387,381), Link sticker (557,259), Link field (555,393), sticker text (540,457), popup Apply (646,494), resize JS twice, dialog Apply (1079,619), Share (1121,501). Uncs Group Page composer: Post to ref_15, uncs_group row (85,247), Add photo/video (125,264), file input ref_310, text ref_33, Set date and time ref_57 (scroll_to first), hour (285,623), Schedule (434,830), Maybe later (862,521). The composer now shows a "Make this an ad post" switch under Post details: leave it off. Fun had no main Dec. 16 edition yet at 7 a.m. (only regional files), so its pick came from 2026-12-15.json via "edition". Fashion: the Trend Pulse top 3 were repeats, so it fell back to the lead (Shop the Look). Drip's lead was another Doctor Doom drop (Doom topics on Dec. 12, 14, 15), so it used the Lexus TZ verdict.
 2026-12-15 (morning run, fired 6:38 a.m.): everything went up from the DESKTOP FalconNW-Arc (select_browser 1d20dc55-..., listed as "Browser 2"; the window was 1399x868 at first and became 1418x840 partway through the Stories, so refs/positions below are for 1418x840 unless noted). Carousel 6:43 a.m. (10 slides); nine Reels (1399x868: Post to (530,139), Page row (367,197), Add Video (323,240), file input ref_164, caption ref_46, Next/Share (1117,827), Done (868,330)); nine Stories (1418x840: Share to (540,98), Page row (370,157), Add photo/video (539,313), file input ref_109 after a find, Edit (645,213), More stickers (345,371), Link sticker (565,247), Link field (563,382), sticker text (545,448), popup Apply (655,485), resize JS twice, dialog Apply (1093,612), Share (1136,508)); refs from find are only valid after a find in that same page load, and the More stickers/Link refs shift between loads, so use the positions. Nine paper-Page Reels (1418x840: Post to (540,141), .og row (375,228), Add Video (327,243), file input ref_184, Description ref_55, Next (1132,798), Edit-step Next (1137,730), Share (1130,798), Done (880,322)). Nine Uncs Group Facebook posts scheduled 8:00-17:00 (the run was done by ~7:20, so the 7:00 slot was skipped and the slots were 8, 9, 10, 11, 12, 13, 14, 15, 17); the browser's time zone is America/Los_Angeles, so the time field is Pacific (the Planner showed some items in another zone, ignore that). Composer: Post to ref_15, uncs_group row (155,250), Add photo/video (125,267), file input ref_310 (once ref_309), text ref_33, Set date and time ref_57 (scroll_to first), hour (290,591), Schedule (441,801), Maybe later (874,514). Fashion: the Trend Pulse tool's top 3 were all repeats, so it fell back to the lead (kitten heels).
