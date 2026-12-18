@@ -221,6 +221,6 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - Never create ads. Logins and accepting terms are the owner's job.
 
 ## Status
-2026-12-17: hand run from a chat, posted from the desktop FalconNW-Arc (window 1176x1019, the positions above).
-Everything went up. The nine Uncs Group Facebook posts were published together at 8:36-8:39 a.m., with link
-comments on all nine.
+2026-12-17 evening: owner's one-off second round (captions/extras/2026-12-17-eve.json, keys <paper>-eve), posted from the
+desktop FalconNW-Arc: carousel, 8 Reels + Stories, 8 Page Reels, 8 Uncs Group Facebook posts with link comments;
+Drip skipped (no fresh local-photo story). Window was 1568x722, not the 1176x1019 positions above.
