@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-22",
+ "type": "carousel",
+ "caption": "The final score lies. Eight stats tell you who actually won, and who keeps winning.\n\nWhich stat do you check first?\n\nSave it for game night. Live scores for your teams: link in bio.\n\n#sportsstats #nfl #nba #collegefootball #sportsunc",
+ "question": "Which stat do you check first? 👇",
+ "slides": [
+  {
+   "role": "hook",
+   "title": "The scoreboard lies. These 8 stats don't.",
+   "body": "Swipe. Win every sports argument."
+  },
+  {
+   "role": "value",
+   "title": "NFL: Turnover margin",
+   "body": "The team that wins the turnover battle wins most NFL games. Check it before you check the score."
+  },
+  {
+   "role": "value",
+   "title": "College football: Yards per play",
+   "body": "Total yards reward volume. Yards per play shows who is actually moving the ball. Texas Tech: 6.9 with Castellanos."
+  },
+  {
+   "role": "value",
+   "title": "NBA: True shooting %",
+   "body": "Points per shot, with threes and free throws counted. A better read than field goal % on who is really scoring."
+  },
+  {
+   "role": "value",
+   "title": "Soccer: xG (expected goals)",
+   "body": "The quality of every chance. It's how a team can lose 1-0 and still have played better."
+  },
+  {
+   "role": "value",
+   "title": "NHL: Save %",
+   "body": "A hot goalie can steal a series by himself. This is the number that shows it.",
+   "tag": "Save this for game night"
+  },
+  {
+   "role": "value",
+   "title": "MLB: OPS",
+   "body": "On-base plus slugging in one number. Batting average ignores walks and power. OPS doesn't."
+  },
+  {
+   "role": "value",
+   "title": "NBA teams: Net rating",
+   "body": "Points scored minus points allowed per 100 possessions. The best one-number read on a team."
+  },
+  {
+   "role": "value",
+   "title": "The closer: Point differential",
+   "body": "It predicts a team's future record better than its win-loss record does. Close wins don't last."
+  },
+  {
+   "role": "cta",
+   "title": "Save this. Use it on game night.",
+   "body": "Follow @sportsunc.og: we do the math, you win the argument. Live scores for your teams: link in bio."
+  }
+ ]
+}

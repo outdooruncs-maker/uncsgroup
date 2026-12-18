@@ -1,0 +1,307 @@
+{
+ "paper": "sports",
+ "handle": "@sportsunc.og",
+ "note": "Sports Unc 30-day Instagram calendar (owner approved Dec 18, 2026). Read by runbooks/sports-midday.md. 'confirm' = check the event date on the league or Sports Unc schedule before building; 'second_reel' = the pm extra Reel follows this day's theme.",
+ "days": [
+  {
+   "date": "2026-12-19",
+   "type": "reel",
+   "second_reel": true,
+   "confirm": false,
+   "theme": "CFP first round: No. 10 Texas Tech at No. 7 Miami",
+   "hook": "He sued to play tonight. Did it work?",
+   "main": "The Castellanos ruling and what Texas Tech's 40 points a game look like with or without him; 7:30 ET on TNT. 2nd reel (pm slot): Bears-Bills final.",
+   "question": "Does Tech win without him?"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": true,
+   "theme": "Women's volleyball national final",
+   "hook": "[Champion] finished it. One set decided the title.",
+   "main": "The final's deciding stat, after Penn State ended Nebraska's 34-0 run.",
+   "question": "Who's your pick for best team in college sports right now?"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "The weekend's wildest number",
+   "hook": "This number shouldn't be possible.",
+   "main": "One stat from the weekend (CFP, NFL Week 15, PWHL) shown huge, then the story behind it.",
+   "question": "Did you guess it before it showed?"
+  },
+  {
+   "date": "2026-12-22",
+   "type": "carousel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "The scoreboard lies: 8 stats that show who really played better",
+   "hook": "The scoreboard lies. These 8 stats don't.",
+   "main": "Use the slide plan in plans/carousels/2026-12-22-scoreboard-lies.json.",
+   "question": "Which stat do you check first?"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "image",
+   "second_reel": false,
+   "confirm": true,
+   "theme": "Christmas Day viewing guide",
+   "hook": "Your Christmas Day remote schedule.",
+   "main": "Every NBA and NFL Christmas game with time (ET/PT) and channel on one card. Only games confirmed on the league schedules.",
+   "question": "Which game are you watching first?"
+  },
+  {
+   "date": "2026-12-24",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "What every team wants for Christmas",
+   "hook": "What your team needs under the tree.",
+   "main": "5 quick gifts tied to real storylines: a team principal for Ferrari, a coach for the Fever, a healthy QB for a playoff hopeful.",
+   "question": "What does your team need?"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "reel",
+   "second_reel": true,
+   "confirm": true,
+   "theme": "Christmas Day results",
+   "hook": "Who won Christmas? The stats say...",
+   "main": "The day's best performance and the game that mattered most for the standings. 2nd reel (pm slot): the night game.",
+   "question": "Who won your Christmas?"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "carousel",
+   "second_reel": false,
+   "confirm": true,
+   "theme": "World Juniors start",
+   "hook": "Future NHL stars play tonight. Learn the names first.",
+   "main": "5 teenagers to watch, each with one stat and his NHL team.",
+   "question": "Who's the next superstar?"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": true,
+   "theme": "NFL Week 16",
+   "hook": "One stat ended a season today.",
+   "main": "The loss that knocked a team out, told through its key number.",
+   "question": "Who's next to fall?"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "image",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "Fraud or legit?",
+   "hook": "Fraud or legit: [team with a great record].",
+   "main": "3 stats for, 3 against, on one card.",
+   "question": "Fraud or legit, and why?"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "carousel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "2026 in numbers",
+   "hook": "10 numbers from 2026 you'll still be quoting.",
+   "main": "The year in stats across sports, niche ones included (34-0 ended, 16,216 in Detroit, 41 straight ended).",
+   "question": "Which number was your 2026?"
+  },
+  {
+   "date": "2026-12-30",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "The best 2026 moment you missed",
+   "hook": "You missed the best moment of 2026.",
+   "main": "One under-covered moment (the PWHL's record crowd in Detroit or Tournebize's first college dunk).",
+   "question": "What's your moment of the year?"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": true,
+   "theme": "CFP quarterfinals, New Year's Eve",
+   "hook": "Win today and they're two games from a title.",
+   "main": "The quarterfinal matchups with one edge stat each.",
+   "question": "Lock your pick: who advances?"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "reel",
+   "second_reel": true,
+   "confirm": false,
+   "theme": "Peach Bowl: No. 1 Georgia vs. the Indiana-BYU winner",
+   "hook": "Georgia waited three weeks for this.",
+   "main": "Rest vs. rhythm: the bye team against the team that just won. 2nd reel (pm slot): the result.",
+   "question": "Rest or rust?"
+  },
+  {
+   "date": "2027-01-02",
+   "type": "carousel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "CFP final four",
+   "hook": "Four teams left. One stat that favors each.",
+   "main": "A slide per semifinalist: its best number and its weakness.",
+   "question": "Who's winning it all?"
+  },
+  {
+   "date": "2027-01-03",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": true,
+   "theme": "NFL Week 17 clinches",
+   "hook": "Clinched. This number did it.",
+   "main": "The week's clinch or elimination told through one stat.",
+   "question": "Who's your playoff sleeper?"
+  },
+  {
+   "date": "2027-01-04",
+   "type": "image",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "Name the team",
+   "hook": "4 clues. Name the team.",
+   "main": "4 stat clues on one card; the answer goes in the next day's Story.",
+   "question": "Your guess?"
+  },
+  {
+   "date": "2027-01-05",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": true,
+   "theme": "World Juniors gold medal game",
+   "hook": "Gold. And the kid who won it is 18.",
+   "main": "The final's hero and the stat that sealed it.",
+   "question": "Who's the next star from this tournament?"
+  },
+  {
+   "date": "2027-01-06",
+   "type": "carousel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "NFL playoff seeding explained",
+   "hook": "How the NFL decides who gets in, in 6 slides.",
+   "main": "Seeds, byes, and the tiebreakers fans get wrong, in plain words. Check rules against NFL.com.",
+   "question": "Which tiebreaker surprised you?"
+  },
+  {
+   "date": "2027-01-07",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "Sports Unc's own scoreboard",
+   "hook": "Unc built a scoreboard for only your teams.",
+   "main": "Show sportsunc.com: pick My teams, pro or college, see only your scores. Use site screenshots as the photo, not other sites.",
+   "question": "Which teams would you add?"
+  },
+  {
+   "date": "2027-01-08",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": true,
+   "theme": "CFP semifinal night",
+   "hook": "One win from the title game. Who blinks?",
+   "main": "The semifinal's key matchup in two numbers.",
+   "question": "Pick it: who blinks?"
+  },
+  {
+   "date": "2027-01-09",
+   "type": "reel",
+   "second_reel": true,
+   "confirm": true,
+   "theme": "NFL Week 18: win and in",
+   "hook": "Win and in. Lose and go home.",
+   "main": "The win-and-in games and what each team needs. 2nd reel (pm slot): who got in.",
+   "question": "Who's sweating tonight?"
+  },
+  {
+   "date": "2027-01-10",
+   "type": "carousel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "Playoff field set",
+   "hook": "Every playoff team's scariest stat.",
+   "main": "A slide per contender, one stat each.",
+   "question": "Which team scares you most?"
+  },
+  {
+   "date": "2027-01-11",
+   "type": "image",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "Pickleball debate",
+   "hook": "What's one pickleball rule you'd change tomorrow?",
+   "main": "A one-question card.",
+   "question": "Your rule?"
+  },
+  {
+   "date": "2027-01-12",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "The best team you're not watching",
+   "hook": "The best team in hockey nobody talks about.",
+   "main": "The PWHL leader (or a women's college hoops team on a run) and its key number.",
+   "question": "Who's a team more people should watch?"
+  },
+  {
+   "date": "2027-01-13",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "Australian Open preview",
+   "hook": "No Sinner. Djokovic chasing a record. Melbourne's wide open.",
+   "main": "Zverev seeded first, Alcaraz defending, Djokovic set for a record 22nd main draw.",
+   "question": "Who wins Melbourne?"
+  },
+  {
+   "date": "2027-01-14",
+   "type": "carousel",
+   "second_reel": false,
+   "confirm": false,
+   "theme": "Australian Open draw",
+   "hook": "The draw's out. 5 matches to circle now.",
+   "main": "5 early-round traps and possible quarterfinals, one slide each (draw is Jan. 14).",
+   "question": "Which match are you circling?"
+  },
+  {
+   "date": "2027-01-15",
+   "type": "reel",
+   "second_reel": false,
+   "confirm": true,
+   "theme": "NFL Wild Card preview",
+   "hook": "One stat picks every Wild Card game.",
+   "main": "The same stat applied to each matchup, with the pick it gives.",
+   "question": "Drop your locks."
+  },
+  {
+   "date": "2027-01-16",
+   "type": "reel",
+   "second_reel": true,
+   "confirm": true,
+   "theme": "Wild Card Saturday + Australian Open eve",
+   "hook": "Season over. Here's the play that ended it.",
+   "main": "The day's upset or deciding drive, told in numbers. 2nd reel (pm slot): the night game.",
+   "question": "Who's next to go?"
+  },
+  {
+   "date": "2027-01-17",
+   "type": "carousel",
+   "second_reel": false,
+   "confirm": true,
+   "theme": "Wild Card weekend + Australian Open day 1",
+   "hook": "Wild Card weekend in 6 numbers.",
+   "main": "The weekend's stats plus the first upset from Melbourne.",
+   "question": "Who's your Super Bowl pick now?"
+  }
+ ]
+}

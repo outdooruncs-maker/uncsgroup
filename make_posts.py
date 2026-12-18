@@ -1136,8 +1136,9 @@ def page_reel_caption(post, story):
     return re.sub(r"link in bio", story["_url"], full_caption(post, story), flags=re.I)
 
 
-def publish(go=False, only=None, comments_only=False, rehearse=False):
-    """Post (or, without go, show) the morning run. rehearse: upload everything for real but publish nothing
+def publish(go=False, only=None, comments_only=False, rehearse=False, hold=None):
+    """Post (or, without go, show) the morning run. hold: papers whose .og Reel and Facebook Page Reel wait for a
+    later run (Sports Unc posts at midday from its calendar: runbooks/sports-midday.md). rehearse: upload everything for real but publish nothing
     (Instagram containers are left to expire; the Facebook drafts and unpublished photos are deleted)."""
     posts = [p for p in POSTS if not only or p["paper"] in only]
     items = [(p, load_story(p)) for p in posts]
@@ -1185,12 +1186,16 @@ def publish(go=False, only=None, comments_only=False, rehearse=False):
         for k in todo:
             if comments_only and k != "fb_comment":
                 continue
+            if hold and p["paper"] in hold and k in ("ig_reel", "page_reel"):
+                continue
             if not r.get(k):
                 todo[k].append((p, s))
         if not comments_only:
             reel = REELS / f"{DATE}-{post_key(p)}-reel.mp4"
             fb = OUT / f"{DATE}-{post_key(p)}-fb.jpg"
             for f, k in ((reel, "ig_reel"), (fb, "fb_post")):
+                if k == "ig_reel" and hold and p["paper"] in hold:
+                    continue
                 if not r.get(k) and not f.exists():
                     sys.exit(f"Missing {f.relative_to(HERE)}: run make_posts.py and tools/make_reels.py first.")
 
@@ -1284,6 +1289,11 @@ def publish(go=False, only=None, comments_only=False, rehearse=False):
             rec(p).update(ig_reel=media, handle=a["handle"])
             save()
             print(f"  {post_key(p)}: Reel on @{a['handle']} (media {media})")
+            if p.get("question"):  # the day's question as the account's own first comment (Sports Unc calendar)
+                graph("POST", f"{media}/comments", a["token"], message=p["question"])
+                rec(p)["ig_comment"] = f"done {la_now()}"
+                save()
+                print(f"  {post_key(p)}: question comment on @{a['handle']}")
         attempt(f"{post_key(p)} Instagram Reel", ig_reel)
 
     # 3. each paper's Facebook Page Reel (after every Instagram post)
@@ -1422,11 +1432,13 @@ if __name__ == "__main__":
                     help="with --publish: upload everything to Meta but publish nothing (a test)")
     ap.add_argument("--comments", action="store_true", help="with --publish: only the missing first comments")
     ap.add_argument("--only", nargs="+", metavar="PAPER", help="with --publish: just these papers (no carousel)")
+    ap.add_argument("--hold", nargs="+", metavar="PAPER",
+                    help="with --publish: leave these papers' .og Reel and Page Reel for a later run")
     ap.add_argument("--extras", metavar="FILE", help="add a slot's extra posts (captions/extras/<date>-<slot>.json)")
     args = ap.parse_args()
     if args.extras:
         main_extras(args.extras)
     elif args.publish:
-        sys.exit(publish(args.go, args.only, args.comments, args.rehearse))
+        sys.exit(publish(args.go, args.only, args.comments, args.rehearse, args.hold))
     else:
         main()

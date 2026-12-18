@@ -1,6 +1,8 @@
 """Render a 10-second Reel (1080x1350, 4:5, 30 fps, no audio) for each post in make_posts.POSTS.
 
 Preview built Dec. 10, 2026 at the owner's request ("create preview reel what it would look like for each site").
+With a "hook" (Sports Unc calendar, Dec. 18, 2026) the hook shows big from frame 0 to 1.8 s and the rest shifts
+later; a "question" goes on the end card.
 Timeline: photo with a slow zoom the whole time; paper logo and credit from the start; kicker and headline rise in at
 0.6 s; the three stats appear one by one from 3.5 s; an end card (logo, "Full story: link in bio", handle) from 7.5 s.
 Instagram adds music in the app, so the file has no audio.
@@ -123,6 +125,25 @@ def build(post, story):
         d.text((SAFE_X0, hy + j * lh), line, font=hf, fill=(255, 255, 255, 255), anchor="la")
     head_l = shadowed(head_l)
 
+    # hook (optional, owner's call Dec. 18, 2026 for Sports Unc's calendar): the hook line, big, on screen from the
+    # very first frame, because viewers decide in about a second; it gives way to the headline at HOOK_END.
+    hook_l = None
+    if post.get("hook"):
+        hook_l = rgba_layer()
+        d = ImageDraw.Draw(hook_l)
+        d.rectangle([0, 0, RW, RH], fill=(0, 0, 0, 120))
+        for size in range(112, 56, -4):
+            hf2 = m.barlow(size)
+            hl = m.wrap(post["hook"], hf2, SAFE_W)
+            if len(hl) <= 4:
+                break
+        lh2 = round(hf2.size * 1.08)
+        y0 = round(RH * 0.42) - lh2 * len(hl) // 2
+        d.rectangle([SAFE_X0, y0 - 46, SAFE_X0 + 90, y0 - 36], fill=accent + (255,))
+        for j, line in enumerate(hl):
+            d.text((SAFE_X0, y0 + j * lh2), line, font=hf2, fill=(255, 255, 255, 255), anchor="la")
+        hook_l = shadowed(hook_l)
+
     # stats, one layer each (appear one by one)
     stat_ls = []
     for i, (value, label) in enumerate(post["stats"]):
@@ -146,6 +167,12 @@ def build(post, story):
     ff = m.barlow(64, "Bold")
     cta = "Full story: link in bio"
     cy = by + big.height + 150
+    if post.get("question"):  # the day's question, also pinned as the first comment
+        qf = m.barlow(58, "Bold")
+        ql = m.wrap(post["question"], qf, SAFE_W)[:3]
+        qy = by - 70 - round(qf.size * 1.15) * len(ql)
+        for j, line in enumerate(ql):
+            d.text((RW / 2, qy + j * round(qf.size * 1.15)), line, font=qf, fill=accent + (255,), anchor="ma")
     d.text((RW / 2, cy), cta, font=ff, fill=ink + (255,), anchor="mm")
     tw = ff.getlength(cta)
     d.line([RW / 2 - tw / 2, cy + 46, RW / 2 + tw / 2, cy + 46], fill=accent + (255,), width=6)
@@ -154,7 +181,12 @@ def build(post, story):
     d.rectangle([0, RH - 24, RW, RH], fill=accent + (255,))
 
     return dict(photo=photo_bgr, grad=to_np(grad), top=to_np(top_l), head=to_np(head_l),
-                stats=[to_np(s) for s in stat_ls], end=to_np(end))
+                stats=[to_np(s) for s in stat_ls], end=to_np(end),
+                hook=to_np(hook_l) if hook_l else None)
+
+
+HOOK_END = 1.8  # with a hook: hook alone until here, then the usual timeline shifted by HOOK_SHIFT
+HOOK_SHIFT = 1.4
 
 
 # Story image (1080x1920). Owner's calls, Dec. 11, 2026: (1) the "Read the story" link sticker lands in the CENTER of
@@ -281,11 +313,17 @@ def frame_at(L, i):
     M = cv2.getRotationMatrix2D((RW / 2, RH * 0.45), 0, z)
     f = cv2.warpAffine(L["photo"], M, (RW, RH), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
     f = over(f, L["grad"])
-    f = over(f, L["top"], ease(t / 0.5))
-    k = ease((t - 0.6) / 0.6)
+    sh = 0.0
+    if L.get("hook") is not None:  # under the logo and credit, so the photo credit always reads
+        f = over(f, L["hook"], 1.0 - ease((t - HOOK_END) / 0.35))
+        sh = HOOK_SHIFT
+        f = over(f, L["top"])
+    else:
+        f = over(f, L["top"], ease(t / 0.5))
+    k = ease((t - 0.6 - sh) / 0.6)
     f = over(f, L["head"], k, int(60 * (1 - k)))
     for j, s in enumerate(L["stats"]):
-        k = ease((t - 3.5 - 0.6 * j) / 0.45)
+        k = ease((t - 3.5 - sh * 0.6 - 0.6 * j) / 0.45)
         f = over(f, s, k, int(40 * (1 - k)))
     f = over(f, L["end"], ease((t - 7.5) / 0.5))
     return np.clip(f, 0, 255).astype(np.uint8)

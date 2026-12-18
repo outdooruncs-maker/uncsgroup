@@ -6,6 +6,8 @@ outdoor, fun, sports, news, game, finance, drip, fashion, casa.
 
 ## Runbooks in this repo
 - This file: the daily social posts (the morning posting run and the extra Reels).
+- `runbooks/sports-midday.md`: Sports Unc's own accounts post at midday from the 30-day calendar
+  (`plans/sports-calendar.json`, Dec. 19, 2026 - Jan. 17, 2027).
 - `runbooks/facebook-comments.md`: the backup task that adds missed Facebook link comments.
 - `runbooks/deal-sweep.md`: the nightly deal freshness sweep across the sites.
 - Run times live only in the scheduled tasks.
@@ -14,6 +16,8 @@ outdoor, fun, sports, news, game, finance, drip, fashion, casa.
 1. **@uncs_group (Instagram):** ONE carousel. Slides: the cover, then each paper's card.
 2. **Each paper's .og Instagram:** a Reel and a Story with a "Read the story" link sticker.
 3. **Each paper's own Facebook Page:** the same Reel.
+   **Sports Unc exception (owner's call, Dec. 18, 2026):** Sports' .og Reel, Story and Page Reel are held for the
+   midday run (runbooks/sports-midday.md); Sports still goes on the carousel (1) and the Uncs Group Page (4) now.
 4. **Uncs Group Facebook Page:** nine posts, one per paper, **ALL PUBLISHED TOGETHER IN THE MORNING** right after
    steps 1-3 (no scheduling, no spreading across the day). Then a "Read more: <story URL>" first comment goes on each.
 
@@ -27,6 +31,7 @@ because the API can't add the link sticker.
 - A run the owner starts by hand (e.g. "Kick off?") is different: show him the nine picks and wait for his **go**.
 - "Uncs Group: Facebook first comments" runs at 7:05 and 9:05 a.m. as a backup. It only adds any link comment
   the morning run missed (`make_posts.py --publish --comments --go`).
+- "Sports Unc: midday Instagram post" runs at 11:41 a.m. and executes runbooks/sports-midday.md.
 - "Uncs Group: paper accounts' extra Reels" runs at about 11:20 a.m. and 5:20 p.m. (see "Extra Reels" below).
 - When the Claude desktop app is offline, scheduled tasks can't start. A chat session can still run everything:
   the Graph API part from any cloud session, the Stories through whichever Chrome is connected.
@@ -91,6 +96,11 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
    - **Fashion Aunt:** use `python tools/fashion_trend_pick.py <workspace> <date>` (hottest Trend Pulse trend not
      used in 7 days, else the lead story). After posting, run it again with `--record`.
    - **Drip Unc:** only stories with a local photo, not ones hot-linked from other sites.
+   - **Sports Unc:** read today's entry in `plans/sports-calendar.json` and pick the story that fits its theme
+     (else Sports' best story as usual). Give the Sports post `hook`, `question` and a short `caption` written by
+     the rules in runbooks/sports-midday.md ("Writing rules"); the Reel shows the hook from its first frame and
+     the question on its end card. On carousel and image days the morning still needs a Sports story for the
+     carousel and the Uncs Group Page.
    - Story storage:
      - Drip: `content/editions/<date>.json`.
      - Fashion: `_source/content/editions/<date>.json`.
@@ -121,8 +131,9 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
    the paper sites (proxy 403), so check story links in Chrome with
    `performance.getEntriesByType('navigation')[0].responseStatus`.
 9. Hand run only: show the picks and wait for **go**.
-10. Post (below): first `python -X utf8 make_posts.py --publish` (a dry run that lists what will go up), then
-    `python -X utf8 make_posts.py --publish --go`, then the .og Stories in Chrome. Record, commit and push, and
+10. Post (below): first `python -X utf8 make_posts.py --publish --hold sports` (a dry run that lists what will go
+    up), then `python -X utf8 make_posts.py --publish --hold sports --go`, then the .og Stories in Chrome for every
+    paper except Sports (its Story goes up at midday). Record, commit and push, and
     report to the owner.
 
 ## Keeping the posting run small
@@ -247,6 +258,9 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 
 ## Extra Reels (about 11:20 a.m. "am" and 5:20 p.m. "pm")
 - Each .og account gets 2 more of its paper's stories a day as Reels.
+- **Sports Unc:** no "am" extra (its midday calendar post takes that place). Its "pm" Reel follows the calendar:
+  on `second_reel: true` days it is the second reel the day's entry describes, with `hook` and `question` per
+  runbooks/sports-midday.md; on other days its best fresh story, also with a hook and a question.
 - Pick per paper: its best story from today or yesterday with a usable photo and credit. Not that day's lead, and
   not posted in the last 7 days (check posts.json, captions/, captions/extras/). Fashion may use its 2nd-hottest
   trend. If a paper has nothing fresh, skip it for the slot.
