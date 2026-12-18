@@ -58,8 +58,14 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
 | casa | 17841438427326248 | 1498420503353005 |
 
 ## Steps
-1. `git pull` all repos (run the sportsunc and financeunc pulls in the background; they're slow). In uncsgroup run
-   `git config user.name OGUnc` and `git config user.email ogunc@uncsgroup.com`.
+1. Clone or pull only uncsgroup in full, then fetch the nine papers with `python3 tools/fetch_papers.py <date>`.
+   It takes about 20 seconds and pulls only their story files, logos, Trend Pulse and the photos of the last
+   2 days, instead of several GB. Run it again to refresh. Never clone the papers in full for this job. In
+   uncsgroup run `git config user.name OGUnc` and `git config user.email ogunc@uncsgroup.com`. Install
+   Pillow and resvg-py (make_reels also needs opencv-python, numpy and ffmpeg). If resvg_py won't install,
+   put a `resvg_py.py` shim on PYTHONPATH whose `svg_to_bytes(svg_string, height=None, font_dirs=None, **kw)`
+   pipes through `rsvg-convert -f png -h <height>`, after copying tools/fonts/* to ~/.fonts and running
+   `fc-cache -f`.
    - Never commit with an anthropic.com address or any Co-Authored-By/Claude-Session trailer.
    - Check with `git log -1 --format='%an <%ae>'`.
 2. List candidates with `python tools/ig_candidates.py <workspace> <date>`. Read bodies with
@@ -90,13 +96,48 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
    - `captions/<DATE>.md` and the /ig/ link pages.
 6. Run `python3 tools/make_reels.py`. It writes, in out/reels/: `<DATE>-<paper>-reel.mp4` (4:5),
    `-story.jpg` (1080x1920) and `-card.jpg` (the fallback).
-7. Look at every card, Facebook card, the cover, one frame of each Reel and each Story image. Check that no Reel text
-   sits outside x 175-905 or lower than 260 px from the bottom.
+7. Check every card, Facebook card, the cover, one frame of each Reel and each Story image on contact sheets, not
+   one by one. Make three sheets:
+   - `python3 tools/peek.py public/ig/<DATE>-cover.jpg public/ig/<DATE>-<each paper>.jpg --out /tmp/cards.jpg`
+   - the same with the `-fb.jpg` files, `--out /tmp/fb.jpg`
+   - `python3 tools/peek.py out/reels/<DATE>-*-reel.mp4 out/reels/<DATE>-*-story.jpg --box 175,905,260 --out /tmp/reels.jpg`
+   
+   The magenta box marks where Reel text may sit (x 175-905, at least 260 px above the bottom). Open a single
+   file full size only when a sheet leaves a real doubt.
 8. Commit, push, and confirm https://www.uncsgroup.com/ig/ shows today's cards. The shell can't reach the sites
    (proxy 403), so check links and /ig/ in Chrome with
    `performance.getEntriesByType('navigation')[0].responseStatus`.
 9. Hand run only: show the picks and wait for **go**.
 10. Post (below), then record in published.json, commit and push, and report to the owner.
+
+## Keeping the posting run small
+Every screenshot, zoom and page read stays in the session, and all of it is resent on every later step, so one
+session posting 45 times costs far more per post at the end than at the start. So:
+- **Post through fresh helper agents, one batch at a time, never in parallel** (one Chrome). The main session
+  builds everything (Steps 1-8), then starts each batch with the Agent tool (general-purpose,
+  `run_in_background: false`) and waits for it before starting the next:
+  1. the @uncs_group carousel (Posting 1);
+  2. the .og Reels and Stories (Posting 2), three papers per agent, in POSTS order;
+  3. the paper Facebook Page Reels (Posting 3), three papers per agent;
+  4. the nine Uncs Group Facebook posts (Posting 4), one agent;
+  5. the first comments, one agent.
+- Give each agent everything it needs in its prompt, so it reads nothing else: the date, its papers with each
+  one's ids from the table, file paths, caption text (or the make_posts call that prints it), the story URL, which
+  browser to `select_browser`, and the instruction to read only "Posting" > General, Helpers and its own section
+  of this file. Tell it to reply with one line per paper (done, the time, or what failed) and nothing else.
+- After each agent, the main session writes the result into captions/published.json (Recording) before starting
+  the next batch. If an agent says a post failed, don't repeat it blind: check Business Suite first (No
+  duplicates).
+- If the Agent tool isn't available, or an agent can't reach Chrome, post in the main session, following the same
+  rules.
+- In Chrome:
+  - Confirm with the javascript tool (an element's `innerText`, `value` or `aria-checked`) wherever that settles
+    it.
+  - Screenshots only for what text can't show. Zoom to the small area in question rather than taking a
+    full-window shot, and take at most one per check.
+  - Never `read_page` or `get_page_text` a Business Suite or Facebook page (the pages are huge), and keep `find`
+    queries narrow.
+  - Don't print whole page HTML in javascript results; return only the short string you need.
 
 ## Posting (Meta Business Suite in Chrome)
 General:
@@ -104,7 +145,7 @@ General:
 - `file_upload` only accepts files under /home/claude.
 - Refs from `find` are only valid in that page load: always `find` again after a load.
 - Positions below are for a 1176x1019 window. If the window differs, use `find` refs and screenshots.
-- Check "Post to" before every Publish/Share: zoom in on it.
+- Check "Post to" before every Publish/Share: read its text with the javascript tool, or zoom in on just that box.
 - Never Boost, never turn on "Make this an ad post", always "Maybe later" on ad prompts.
 - Never type a password, accept terms, or post to David's personal profile.
 - Stop if a login, verification or unknown dialog appears.
@@ -207,9 +248,10 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
   trend. If a paper has nothing fresh, skip it for the slot.
 - Write `captions/extras/<DATE>-<slot>.json` (format in make_posts.main_extras): key `<paper>-am`/`<paper>-pm`,
   kicker, three stats, caption ending "Full story: link in bio."
-- Run `python -X utf8 make_posts.py --extras <file>` and `python3 tools/make_reels.py --posts <file>`. Check a frame
-  of each Reel, then commit and push BEFORE posting.
-- Post each Reel to its .og account (2, Reel part), then, after all of them, to each paper's Facebook Page (3).
+- Fetch the papers with `python3 tools/fetch_papers.py <date>` (Steps 1). Then run `python -X utf8 make_posts.py --extras <file>` and `python3 tools/make_reels.py --posts <file>`. Check a frame
+  of each Reel on one peek sheet (Steps 7), then commit and push BEFORE posting.
+- Post each Reel to its .og account (2, Reel part), then, after all of them, to each paper's Facebook Page (3),
+  through helper agents of three papers each ("Keeping the posting run small").
 - No Story, no carousel, no Uncs Group Facebook post for extras.
 - published.json: `"<paper>-am": "extra reel via Business Suite (Chrome) to @<handle>; reel to the <Paper> Facebook Page"`.
 - posts.json reuses keys like "outdoor-pm" across days, so filter by date.
