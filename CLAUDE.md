@@ -4,6 +4,12 @@ The workspace holds ten repos from GitHub `outdooruncs-maker`: uncsgroup (this o
 fununc, sportsunc, financeunc, newsunc, gameunc, dripunc, fashionaunt, casaaunt. Nine papers a day, in this order:
 outdoor, fun, sports, news, game, finance, drip, fashion, casa.
 
+## Runbooks in this repo
+- This file: the daily social posts (the morning posting run and the extra Reels).
+- `runbooks/facebook-comments.md`: the backup task that adds missed Facebook link comments.
+- `runbooks/deal-sweep.md`: the nightly deal freshness sweep across the sites.
+- Run times live only in the scheduled tasks.
+
 ## What goes up each day
 1. **@uncs_group (Instagram):** ONE carousel. Slides: the cover, then each paper's card.
 2. **Each paper's .og Instagram:** a Reel and a Story with a "Read the story" link sticker.
