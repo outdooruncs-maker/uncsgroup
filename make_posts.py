@@ -226,16 +226,18 @@ POSTS = [
         "kicker": "Sneakers",
         "headline": "JJJJound x New Balance 990v3 \"Beige Suede\" Hits NewBalance.com Dec. 22",
         "stats": [
-            ("$220", "Retail"),
-            ("Dec. 22", "NewBalance.com"),
-            ("0", "Mesh on the upper"),
+            ("$219.99", "Retail"),
+            ("10 a.m. ET", "Tue, Dec. 22"),
+            ("Members", "Only, NewBalance.com"),
         ],
-        "fb_hook": "JJJJound's all-suede New Balance 990v3 gets a wide release Tuesday, and there's no mesh this time.",
+        "fb_hook": "JJJJound's all-suede New Balance 990v3 gets a wider release Tuesday, but only for New Balance members.",
         "caption": (
             "Second shot. The JJJJound x New Balance 990v3 \"Beige Suede\" (U9904D8), first sold on JJJJound's own "
-            "site in October, hits NewBalance.com on Tuesday, Dec. 22 for $220, per Hypebeast.\n\n"
+            "site in October, hits NewBalance.com and select U.S. New Balance stores Tuesday, Dec. 22 at 10 a.m. ET "
+            "for $219.99, for New Balance members only.\n\n"
             "The switch-up is the build: no mesh this time, just tan suede over the whole upper with black N logos, "
-            "trim and outsole. Quiet suede on a dad-shoe chassis, lowkey the cleanest cop of Christmas week.\n\n"
+            "trim and outsole. New Balance says it can't be returned, so lock in your size first. Lowkey the cleanest "
+            "cop of Christmas week.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
             "#newbalance #jjjjound #990v3 #sneakers #dripunc"
         ),
