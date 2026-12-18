@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-17"
+DATE = "2026-12-18"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,206 +89,198 @@ DATE = "2026-12-17"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-nps-firearms-allowed-public-areas-park-visitor-centers",
-        "kicker": "Public land",
-        "headline": "National Parks Now Allow Lawfully Carried Guns in Visitor Centers",
+        "story": "s-oregon-north-coast-surf-30-feet-friday-dec-18",
+        "kicker": "Surfing",
+        "headline": "Surf Builds to 30 Feet From Mendocino to Washington Friday",
         "stats": [
-            ("Dec. 16", "Park Service page updated"),
-            ("2010", "Since carry was allowed on park land"),
-            ("0", "Change to the no-shooting rule"),
+            ("27-30 ft", "Breakers, southern Oregon"),
+            ("20 sec", "Swell period"),
+            ("25 min", "Between some sets"),
         ],
-        "fb_hook": "A rule change at national parks: lawful gun carriers can now walk into visitor center lobbies.",
-        "fb_time": "09:00",
+        "fb_hook": "Waves up to 30 feet hit the Northwest coast Friday, and the calm between sets is the dangerous part.",
         "caption": (
-            "One rule change to know before your next park trip. Visitors who lawfully carry a firearm may now enter "
-            "public areas of National Park Service buildings, including visitor center lobbies, the Park Service says "
-            "on its firearms page, updated Dec. 16. Employee offices and other restricted areas are still off limits.\n\n"
-            "Everything else stays the same: follow federal, state and local gun laws, rules can change at a state "
-            "line, and firing a gun in a park is still prohibited. Not sure about a building? Call the park ahead.\n\n"
+            "Stay back from the water this weekend. The National Weather Service has a High Surf Warning on the "
+            "southern Oregon coast for 27- to 30-foot breakers from 1 p.m. Friday to 4 p.m. Saturday, and advisories "
+            "for 25 to 30 feet from Mendocino up to the south Washington coast. NWS Portland calls the sneaker-wave "
+            "threat extreme.\n\n"
+            "The long swell is what fools people: up to 25 minutes between sets, so the beach looks calm, then a set "
+            "runs far up the sand. Watch from a high spot well back, keep kids and dogs on the landward side, stay off "
+            "rocks, jetties and logs, and never turn your back on the water.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#nationalparks #publiclands #nps #parkrules #outdoorunc"
+            "#highsurf #oregoncoast #sneakerwaves #pnw #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-disneyland-new-entry-gates-scan-ticket-take-photo-app-upload",
-        "kicker": "Theme parks",
-        "headline": "Disneyland's Turnstiles Are Out: How the New Entry Gates Work",
+        "story": "b-celebrity-cruises-nirvana-class-two-ships-2031-2033-179000-tons",
+        "edition": "2026-12-17.json",
+        "kicker": "Cruises",
+        "headline": "Celebrity Orders Its Biggest Ships Yet, Due in 2031 and 2033",
         "stats": [
-            ("2", "Parks getting the new gates"),
-            ("1", "Photo per multi-day ticket"),
-            ("0", "Gate photos if you upload in the app"),
+            ("179,000", "Gross tons each"),
+            ("2,100", "Staterooms each"),
+            ("27%", "Bigger than Celebrity Beyond"),
         ],
-        "fb_hook": "Disneyland just swapped its turnstiles for camera gates, and one app trick lets you skip the photo.",
-        "fb_time": "17:00",
+        "fb_hook": "Celebrity Cruises just ordered ships 27% bigger than anything it sails today.",
         "caption": (
-            "The turnstiles are out. Disneyland Resort is putting new automated entry gates at both parks' main "
-            "entrances, Disney said Dec. 16: scan your ticket, tap the camera icon for a photo, and the gate opens.\n\n"
-            "Here's the move: upload your photo in the Disneyland app before your first visit and link it to your "
-            "ticket or Magic Key, and you skip the photo at the gate. Multi-day ticket? You only do it once. Gates fit "
-            "strollers, wheelchairs and ECVs.\n\n"
+            "Celebrity is going big. Its parent, Royal Caribbean Group, ordered two Nirvana-class ships from "
+            "Chantiers de l'Atlantique in France for 2031 and 2033, with options for four more, Cruise Hive reported "
+            "Dec. 16. At about 179,000 gross tons and roughly 2,100 staterooms each, they'd be Celebrity's largest "
+            "ships, about 27% bigger than Xcel, Ascent and Beyond.\n\n"
+            "Nothing to book yet, and the order still depends on financing, but it shows where Celebrity is headed. "
+            "(Pictured: Celebrity Apex, sailing now.)\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#disneyland #disneylandtips #californiaadventure #magickey #fununc"
+            "#celebritycruises #cruise #cruiseship #cruisenews #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-duke-beats-ucla-65-56-ends-41-game-winning-streak-crump",
-        "kicker": "Women's hoops",
-        "headline": "Streak Over: No. 16 Duke Ends UCLA's 41-Game Run, 65-56",
+        "story": "s-tonight-indiana-at-byu-cfp-opens-gasparilla-boca-mls-cup",
+        "kicker": "College football",
+        "headline": "Tonight: Champion Indiana Opens the Playoff at BYU",
         "stats": [
-            ("41", "Straight UCLA wins, snapped"),
-            ("19", "Career-high points for Crump"),
-            ("21", "UCLA turnovers"),
+            ("8 p.m. ET", "Indiana at BYU, ESPN"),
+            ("7-0", "BYU at home this season"),
+            ("9 p.m. ET", "MLS Cup in Vancouver"),
         ],
-        "fb_hook": "UCLA hadn't lost in 41 games. Then No. 16 Duke showed up in Phoenix.",
-        "fb_time": "09:30",
+        "fb_hook": "The College Football Playoff starts tonight, and the defending champion has to win in Provo.",
         "caption": (
-            "Forty-one straight, done. No. 16 Duke beat defending champion UCLA 65-56 in Phoenix on Wednesday night, "
-            "ending the 11th-longest winning streak in NCAA women's history.\n\n"
-            "Aaliyah Crump hit 5 of 9 threes for a career-high 19, Duke led 40-21 at the half and turned 21 UCLA "
-            "turnovers into 24 points. Next up Saturday in Las Vegas: Duke vs. No. 3 Texas, UCLA vs. No. 1 South "
-            "Carolina. Big Saturday.\n\n"
+            "The title defense starts tonight. No. 9 Indiana, the reigning national champion, plays at No. 8 BYU at "
+            "8 p.m. ET on ESPN to open the 12-team College Football Playoff. BYU went 7-0 at home, and the winner "
+            "gets No. 1 Georgia in the Peach Bowl on Jan. 1.\n\n"
+            "Before that: the Boca Raton Bowl at 11 a.m. ET and Alabama against Cincinnati in the Gasparilla Bowl at "
+            "2:30 p.m. ET. After it: MLS Cup, Whitecaps vs. Revolution at 9 p.m. ET. Neither club has won it, so "
+            "somebody gets a first star.\n\n"
             "Full story from Sports Unc: link in bio.\n\n"
-            "#wbb #dukewbb #uclawbb #collegebasketball #sportsunc"
+            "#cfp #collegefootball #byu #indianafootball #mlscup #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-trump-vetoes-epstein-files-transparency-act-ii",
-        "kicker": "Politics",
-        "headline": "Trump Vetoes Second Epstein Files Bill; House Plans Override Vote",
+        "story": "s-harvey-goldsmith-live-aid-promoter-dies-80",
+        "kicker": "Entertainment",
+        "headline": "Harvey Goldsmith, Promoter Behind Live Aid at Wembley, Dies at 80",
         "stats": [
-            ("419-4", "House vote on Dec. 1"),
-            ("3rd", "Veto since January 2025"),
-            ("2/3", "Needed in both chambers"),
+            ("1985", "Live Aid at Wembley"),
+            ("1992", "Freddie Mercury Tribute"),
+            ("80", "His age"),
         ],
-        "fb_hook": "The Epstein files bill passed the House 419-4. Trump vetoed it, and the House votes on an override today.",
-        "fb_time": "10:00",
+        "fb_hook": "The promoter who put Queen, Bowie and U2 on the Live Aid stage at Wembley has died at 80.",
         "caption": (
-            "President Trump vetoed the second Epstein Files Transparency Act late Wednesday, minutes before it would "
-            "have become law without his signature, CBS News and Axios reported. The House had passed it 419-4 and the "
-            "Senate without objection.\n\n"
-            "The bill would let survivors, members of Congress and state attorneys general sue the Justice Department "
-            "over withheld records. Trump called it \"patently unconstitutional.\" Rep. Thomas Massie said the House "
-            "would debate an override Thursday morning; it needs two-thirds in both chambers.\n\n"
+            "Harvey Goldsmith, the British promoter who staged the London half of Live Aid in 1985, has died at 80 "
+            "after a brief illness, his publicist said Dec. 17. He organized Live Aid with Bob Geldof and Midge Ure, "
+            "with Queen, David Bowie, U2 and Paul McCartney playing Wembley for famine relief.\n\n"
+            "He went on to stage the 1992 Freddie Mercury Tribute Concert and shows for the Rolling Stones, the Who, "
+            "Led Zeppelin, Pink Floyd and more. He was working on a concert for Ukraine, set for Feb. 3 in "
+            "Manchester, when he died.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#news #epsteinfiles #congress #veto #newsunc"
+            "#liveaid #harveygoldsmith #music #rip #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-squadron-42-release-date-june-30-2027-pc",
-        "kicker": "Release date",
-        "headline": "Squadron 42 Lands June 30, 2027, 14 Years After Its Reveal",
+        "story": "s-ace-combat-8-wings-of-theve-free-demo-progress-carries-over",
+        "kicker": "Video games",
+        "headline": "Ace Combat 8 Has a Free Demo Now, and Your Progress Carries Over",
         "stats": [
-            ("June 30", "2027 release on PC"),
-            ("2012", "Year it was announced"),
-            ("VR", "Full support at launch"),
+            ("Free", "Demo price"),
+            ("3", "Platforms: PS5, Xbox, PC"),
+            ("30%", "Off the game on Steam"),
         ],
-        "fb_hook": "Announced in 2012, Squadron 42 finally has a release date, with Mark Hamill and Gary Oldman.",
-        "fb_time": "10:30",
+        "fb_hook": "Ace Combat 8 now has a free demo, and whatever you finish carries over to the full game.",
         "caption": (
-            "It has a date. Squadron 42, the single-player story game set in the Star Citizen universe, launches June "
-            "30, 2027 on PC via Steam and RSI, Cloud Imperium Games announced Dec. 16. It was first revealed in October "
-            "2012.\n\n"
-            "You play a rookie in the UEE Navy: dogfights, on-foot combat and capital ships, with Mark Hamill, Gary "
-            "Oldman, Gillian Anderson and Henry Cavill in the cast. Full VR support at launch; no price yet. Wishlist "
-            "it, or wait and see?\n\n"
+            "Take it up for a test flight. Bandai Namco released a free Ace Combat 8: Wings of Theve demo on Dec. 17 "
+            "for PS5, Xbox Series X|S and PC. It covers the early campaign, and your progress carries over to the "
+            "full game. Online mode isn't included.\n\n"
+            "If it clicks, the standard edition was $48.99 on Steam when we checked Dec. 18, 30% off. You know in "
+            "a mission or two whether dogfighting is your thing.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#squadron42 #starcitizen #pcgaming #steam #gameunc"
+            "#acecombat #acecombat8 #ps5 #xbox #pcgaming #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-google-ftc-1-billion-childrens-privacy-gemini-schools",
-        "kicker": "Consumer alert",
-        "headline": "Google to Pay $1 Billion in FTC Children's Privacy Settlement",
+        "story": "s-boj-raises-rate-1-5-percent-december-2026",
+        "kicker": "Global markets",
+        "headline": "Bank of Japan Raises Its Key Rate to 1.5% in a 7-2 Vote",
         "stats": [
-            ("$1B", "Largest COPPA settlement"),
-            ("$170M", "YouTube's 2019 settlement"),
-            ("13", "Age under which consent is required"),
+            ("1.5%", "New policy rate"),
+            ("31 yrs", "Highest since"),
+            ("2.6%", "Core inflation, November"),
         ],
-        "fb_hook": "Google will pay $1 billion over letting kids under 13 use Gemini. Here's what parents can check now.",
-        "fb_time": "12:00",
+        "fb_hook": "Japan just raised rates to a 31-year high, and it can touch your international funds.",
         "caption": (
-            "A record for kids' privacy. Google will pay $1 billion to settle FTC allegations that it opened Gemini to "
-            "children under 13 without parental permission, an FTC official told Reuters on Dec. 16. Fortune called it "
-            "the largest settlement ever under the children's privacy law; YouTube's 2019 case was $170 million.\n\n"
-            "What parents can do now: open Family Link, review which Google apps and AI features your child's account "
-            "can use, and turn off anything you haven't approved. Schools get an AI-free Search option in the coming "
-            "months. This is news, not investment or legal advice.\n\n"
+            "The Bank of Japan raised its key rate a quarter point to about 1.5% on Dec. 18 in a 7-2 vote, a 31-year "
+            "high, effective Dec. 21. Core inflation hit 2.6% in November, the highest in a year. Markets took it "
+            "calmly: the yen firmed slightly and the Nikkei rose about 1%.\n\n"
+            "Why it matters here: Japan is one of the biggest pieces of most international stock funds, and the yen "
+            "moves what those holdings are worth in dollars. One rate decision isn't a reason to change a "
+            "diversified plan. News and education, not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#google #privacy #parenting #consumeralert #financeunc"
+            "#bankofjapan #interestrates #yen #investing #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-street-souk-nike-air-force-1-slime-greens-dec-21",
+        "story": "s-jjjjound-new-balance-990v3-beige-suede-dec-22",
         "kicker": "Sneakers",
-        "headline": "Street Souk x Nike AF1 \"Slime Greens\" Hits SNKRS Dec. 21 for $130",
+        "headline": "JJJJound x New Balance 990v3 \"Beige Suede\" Hits NewBalance.com Dec. 22",
         "stats": [
-            ("$130", "Retail on SNKRS"),
-            ("Dec. 21", "U.S. drop date"),
-            ("Lagos", "Where it drops first, Dec. 19"),
+            ("$220", "Retail"),
+            ("Dec. 22", "NewBalance.com"),
+            ("0", "Mesh on the upper"),
         ],
-        "fb_hook": "Nike's first sneaker with Lagos' Street Souk drops at home first. The U.S. gets it Monday for $130.",
-        "fb_time": "11:00",
+        "fb_hook": "JJJJound's all-suede New Balance 990v3 gets a wide release Tuesday, and there's no mesh this time.",
         "caption": (
-            "Lagos first, the world second. The Street Souk x Nike Air Force 1 Low \"Slime Greens\" debuts at the "
-            "Street Souk convention in Lagos on Dec. 19, then hits SNKRS on Monday, Dec. 21 for $130, per Nike's "
-            "SNKRS page.\n\n"
-            "White croc-embossed leather, slime-green patent croc and a lizard mascot biting the Swoosh on the heel, "
-            "co-designed by Street Souk's founders, siblings Ireti and Teezee Zaccheaus. Set the reminder, keep it "
-            "retail, no cap.\n\n"
+            "Second shot. The JJJJound x New Balance 990v3 \"Beige Suede\" (U9904D8), first sold on JJJJound's own "
+            "site in October, hits NewBalance.com on Tuesday, Dec. 22 for $220, per Hypebeast.\n\n"
+            "The switch-up is the build: no mesh this time, just tan suede over the whole upper with black N logos, "
+            "trim and outsole. Quiet suede on a dad-shoe chassis, lowkey the cleanest cop of Christmas week.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#nike #airforce1 #streetsouk #sneakers #dripunc"
+            "#newbalance #jjjjound #990v3 #sneakers #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-armani-sells-15-percent-loreal-essilorluxottica-armani-family",
-        "kicker": "News",
-        "headline": "Armani Sells 15% of the House to L'Oréal, EssilorLuxottica and the Family",
+        "story": "s-canadianwinter-tiktok-no-1-canada-coat-temperature-ratings-53-to-449",
+        "kicker": "Trends",
+        "headline": "#canadianwinter Tops TikTok in Canada: Check the Coat's Rating First",
         "stats": [
-            ("15%", "Stake sold"),
-            ("10%", "To L'Oréal, plus a board seat"),
-            ("~€5.3B", "Reported company value"),
+            ("1.5M", "Views in 7 days"),
+            ("23°F", "Lowest Mackage rating we saw"),
+            ("$53-$449", "Three coats we checked"),
         ],
-        "fb_hook": "For the first time, Giorgio Armani's company is selling a piece of itself. Here's who's buying.",
-        "fb_time": "13:00",
+        "fb_hook": "Buying a winter coat? Some brands print a temperature rating, and it's the number to check first.",
         "caption": (
-            "A first for the house. The Giorgio Armani foundation said Dec. 16 it is selling 15% of Giorgio Armani "
-            "S.p.A.: 10% to L'Oréal with a board seat, 3% to the Armani heirs and 2% to EssilorLuxottica. Reuters put "
-            "the deal at just under €800 million, valuing the company at about €5.3 billion; neither side confirmed "
-            "that.\n\n"
-            "Aunt's take: nothing changes in the stores this season. Your foundation, sunglasses and suit come from "
-            "the same makers as last week. The deal is expected to close early in 2027.\n\n"
+            "#canadianwinter is No. 1 on TikTok's Canada fashion chart this week, with 1.5 million views. If you're "
+            "buying a coat for real cold, look for the temperature rating: Mackage rates its down pieces, from 41°F "
+            "for the Hoshi vest to 23°F for the Felicia and Raja jackets, on its U.S. site Dec. 18.\n\n"
+            "Three prices we checked Dec. 18: Edikted's faux-suede shearling bomber, $53.40; Naadam's Cashmino toggle "
+            "jacket, $299; Veronica Beard's Pearson puffer, $449. The warmth is in the layers under the coat. Buy on "
+            "sale; a hashtag isn't a reason to buy.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#armani #giorgioarmani #loreal #fashionnews #fashionaunt"
+            "#canadianwinter #wintercoat #pufferjacket #winterstyle #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "plum-paint-2027-brinjal-222-amazon-soil-2115-30-how-to-use-smoky-plum",
-        "kicker": "Paint",
-        "headline": "Plum Is the Paint Color Designers Are Embracing for 2027",
+        "story": "vuly-play-swing-seat-recall-max-2-1-quest-2-1-playground-sets-detach",
+        "kicker": "Safety recall",
+        "headline": "Vuly Play Recalls About 9,236 Swing Seats: The Seat Can Detach",
         "stats": [
-            ("2", "Smoky plums to know"),
-            ("13.3", "LRV of Amazon Soil"),
-            ("2 ft", "Sample square to test"),
+            ("9,236", "Swing seats, U.S."),
+            ("230", "U.S. reports of detaching"),
+            ("Free", "Replacement seat"),
         ],
-        "fb_hook": "Designers say plum is the paint color for 2027. Here's how to try it without painting a whole room.",
-        "fb_time": "15:00",
+        "fb_hook": "Got a Vuly Play swing set in the yard? Its swing seat can come loose, and the fix is free.",
         "caption": (
-            "Plum is having a moment. Designers told Homes & Gardens on Dec. 17 that a rich, smoky plum is more "
-            "versatile than you'd think, and two paints lead: Farrow & Ball's Brinjal (No. 222) and Benjamin Moore's "
-            "Amazon Soil (2115-30).\n\n"
-            "Try it small first: paint built-ins, a door or an alcove, pair it with chartreuse, burnt orange or navy, "
-            "and test a two-foot square in morning and evening light. With an LRV of 13.3, Amazon Soil reads deep and "
-            "cozy.\n\n"
+            "Check the backyard swing. Vuly Play is recalling about 9,236 swing seats sold with its Max 2.1 swing sets "
+            "and Quest 2.1 monkey bar playsets, and on their own, because the seat can detach and cause a fall, the "
+            "CPSC said Dec. 17. There were 230 U.S. reports and one U.S. injury.\n\n"
+            "They were sold on Vulyplay.com from October 2025 through September 2026. Keep kids off the seat and ask "
+            "Vuly Play for a free replacement, with shipping included.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#paintcolors #plum #interiordesign #homedecor #casaaunt"
+            "#recall #productrecall #backyard #kidsafety #casaaunt"
         ),
     },
 ]
