@@ -961,139 +961,417 @@ def full_caption(post, story):
 
 
 # ------------------------------------------------------------------ publish
-# Posts the day's images to Instagram through Meta's official Graph API.
-# Needs, in the environment (never in this file):
-#   IG_ACCESS_TOKEN   a token with instagram_business_content_publish (Instagram
-#                     login, starts "IG...") or instagram_content_publish (Facebook login)
-#   IG_USER_ID        optional; looked up from the token if missing
-# Images are fetched by Instagram from www.uncsgroup.com/ig/, so commit and push first.
+# Posts the morning run through Meta's Graph API (owner's call, Dec. 18, 2026), in this order:
+#   1. @uncs_group: ONE carousel (the cover, then each paper's card), fetched by Instagram from www.uncsgroup.com/ig/,
+#      so commit and push first;
+#   2. each paper's .og Instagram: its Reel (out/reels/<DATE>-<paper>-reel.mp4, uploaded straight to Meta);
+#   3. each paper's own Facebook Page: the same Reel, "link in bio" replaced by the story URL;
+#   4. the Uncs Group Facebook Page: nine photo posts (the -fb.jpg card and the hook), published now, then each
+#      one's "Read more: <story URL>" first comment.
+# The .og Stories with the "Read the story" link sticker stay in Business Suite (Chrome): the API can't add the sticker.
+#
+# No token lives in this file or the repo. In the cloud environment a network secret signs every request to
+# graph.facebook.com as the owner; the script asks Meta for each Page's own token (me/accounts), keeps it in memory
+# only, and needs it for Page posts and for the video uploads to rupload.facebook.com. GRAPH_TOKEN (a user token)
+# may stand in where no network secret is set. Tokens are never printed: errors pass through redact().
+#
+# Everything that goes up is written to captions/published.json at once, so a run that stops halfway picks up where
+# it left off, and the backup task (runbooks/facebook-comments.md) runs `--publish --comments --go`.
+# Before posting each item the script also looks at the account's newest posts and records a match instead of
+# posting again (No duplicates).
 import os
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import uuid
 
 SITE_IG = "https://www.uncsgroup.com/ig/"
 PUBLISHED = HERE / "captions" / "published.json"  # what has gone out, so nothing posts twice
+REELS = HERE / "out" / "reels"
+GRAPH_VERSION = os.environ.get("GRAPH_VERSION", "v23.0")
+UNCS_PAGE = "1582530668268112"  # Uncs Group Facebook Page; its Instagram is @uncs_group
+FB_PAGES = {  # each paper's own Facebook Page; its linked Instagram is the paper's .og account
+    "outdoor": "1537455382780486", "fun": "1474560679078307", "sports": "1501775046355230",
+    "news": "1505773432619242", "game": "1489923114205895", "finance": "1520607797802345",
+    "drip": "1501853666341005", "fashion": "1400196829854688", "casa": "1498420503353005",
+}
+UA = "uncsgroup-make-posts"
+_SECRETS = []
 
 
-def graph(method, path, token, **params):
-    host = "graph.instagram.com" if token.startswith("IG") else "graph.facebook.com"
-    version = os.environ.get("IG_GRAPH_VERSION", "v23.0")
-    params["access_token"] = token
-    data = urllib.parse.urlencode(params).encode()
-    url = f"https://{host}/{version}/{path}"
+class GraphError(Exception):
+    pass
+
+
+def redact(text):
+    text = str(text)
+    for s in _SECRETS:
+        text = text.replace(s, "<token>")
+    return re.sub(r"(access_token=|OAuth\s+|Bearer\s+)[A-Za-z0-9._-]{20,}", r"\1<token>", text)
+
+
+def _send(req, what, timeout=120):
+    req.add_header("User-Agent", UA)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.loads(r.read() or b"{}")
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", "replace")
+            if e.code >= 500 and attempt < 2 and req.get_method() == "GET":
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise GraphError(redact(f"{what}: HTTP {e.code} {body[:600]}")) from None
+        except (urllib.error.URLError, TimeoutError) as e:
+            if attempt < 2 and req.get_method() == "GET":
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise GraphError(redact(f"{what}: {e}")) from None
+
+
+def graph(method, path, token=None, files=None, **params):
+    """One Graph API call. token=None lets the environment's network secret sign it (the owner's user token)."""
+    token = token or os.environ.get("GRAPH_TOKEN", "").strip() or None
+    if token:
+        params["access_token"] = token
+    url = f"https://graph.facebook.com/{GRAPH_VERSION}/{path}"
     if method == "GET":
-        req = urllib.request.Request(f"{url}?{data.decode()}")
+        req = urllib.request.Request(f"{url}?{urllib.parse.urlencode(params)}")
+    elif files:  # multipart: fields + one file
+        boundary = uuid.uuid4().hex
+        parts = []
+        for k, v in params.items():
+            parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+        for k, f in files.items():
+            parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"; filename="{Path(f).name}"\r\n'
+                         f'Content-Type: image/jpeg\r\n\r\n'.encode() + Path(f).read_bytes() + b"\r\n")
+        parts.append(f"--{boundary}--\r\n".encode())
+        req = urllib.request.Request(url, data=b"".join(parts), method="POST",
+                                     headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
     else:
-        req = urllib.request.Request(url, data=data, method="POST")
-    req.add_header("User-Agent", "uncsgroup-make-posts")
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", "replace")
-        sys.exit(f"Instagram API error on {path}: {e.code} {body.replace(token, '<token>')}")
+        req = urllib.request.Request(url, data=urllib.parse.urlencode(params).encode(), method=method)
+    return _send(req, f"{method} {path}")
 
 
-def ig_user_id(token):
-    if os.environ.get("IG_USER_ID"):
-        return os.environ["IG_USER_ID"]
-    if token.startswith("IG"):
-        me = graph("GET", "me", token, fields="user_id,username")
-        print(f"  Instagram account: @{me.get('username')}")
-        return me["user_id"]
-    pages = graph("GET", "me/accounts", token, fields="name,instagram_business_account{id,username}")
-    for pg in pages.get("data", []):
-        acct = pg.get("instagram_business_account")
-        if acct:
-            print(f"  Instagram account: @{acct.get('username')} (via Page {pg.get('name')})")
-            return acct["id"]
-    sys.exit("No Instagram professional account is linked to this token's Facebook Pages.")
+def rupload(url, token, path):
+    """Upload a video file to Meta's upload host (Instagram Reels and Facebook Reels both use it)."""
+    data = Path(path).read_bytes()
+    req = urllib.request.Request(url, data=data, method="POST", headers={
+        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data)),
+        "Content-Type": "application/octet-stream"})
+    return _send(req, f"upload {Path(path).name}", timeout=600)
 
 
-def wait_ready(container, token):
-    for _ in range(30):
+def page_accounts():
+    """{page id: {name, token, ig, handle}} for every Page the owner manages. Tokens stay in memory only."""
+    out, after = {}, None
+    while True:
+        params = {"fields": "id,name,access_token,instagram_business_account{id,username}", "limit": 100}
+        if after:
+            params["after"] = after
+        res = graph("GET", "me/accounts", **params)
+        for pg in res.get("data", []):
+            if pg.get("access_token"):
+                _SECRETS.append(pg["access_token"])
+            ig = pg.get("instagram_business_account") or {}
+            out[pg["id"]] = {"name": pg.get("name"), "token": pg.get("access_token"),
+                             "ig": ig.get("id"), "handle": ig.get("username")}
+        after = (res.get("paging") or {}).get("cursors", {}).get("after") if (res.get("paging") or {}).get("next") else None
+        if not after:
+            return out
+
+
+def wait_ig(container, token, minutes=10):
+    deadline = time.time() + minutes * 60
+    while True:
         st = graph("GET", container, token, fields="status_code,status")
         if st.get("status_code") == "FINISHED":
             return
         if st.get("status_code") in ("ERROR", "EXPIRED"):
-            sys.exit(f"Instagram could not process {container}: {st}")
-        time.sleep(5)
-    sys.exit(f"Instagram still processing {container} after 150s; try again later.")
+            raise GraphError(f"Instagram could not process {container}: {st.get('status')}")
+        if time.time() > deadline:
+            raise GraphError(f"Instagram still processing {container} after {minutes} min")
+        time.sleep(6)
 
 
-def publish(go, carousel):
-    items = []
-    for post in POSTS:
-        story = load_story(post)
-        name = f"{DATE}-{post_key(post)}.jpg"
-        local = OUT / name
-        url = SITE_IG + name
+def wait_fb_video(video_id, token, minutes=10):
+    deadline = time.time() + minutes * 60
+    while True:
+        st = (graph("GET", video_id, token, fields="status") or {}).get("status") or {}
+        if st.get("video_status") == "error" or (st.get("processing_phase") or {}).get("status") == "error":
+            raise GraphError(f"Facebook could not process video {video_id}: {json.dumps(st)[:300]}")
+        if st.get("video_status") in ("ready", "upload_complete") or \
+                (st.get("processing_phase") or {}).get("status") == "complete":
+            return st
+        if time.time() > deadline:
+            raise GraphError(f"Facebook still processing video {video_id} after {minutes} min")
+        time.sleep(6)
+
+
+def _same(a, b):
+    norm = lambda s: re.sub(r"\s+", " ", (s or "")).strip()[:90]
+    return norm(a) and norm(a) == norm(b)
+
+
+def _recent(path, token, text_field, since_hours=20):
+    """Newest items on an account, for the no-duplicates check: [(id, text)] from the last ~day."""
+    fields = f"id,{text_field},{'timestamp' if text_field == 'caption' else 'created_time'}"
+    items = graph("GET", path, token, fields=fields, limit=25).get("data", [])
+    cutoff = time.time() - since_hours * 3600
+    out = []
+    for it in items:
+        ts = it.get("timestamp") or it.get("created_time") or ""
         try:
-            # Cloudflare turns away Python's default user agent
-            req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "Mozilla/5.0 (compatible; uncsgroup-make-posts)"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                live = int(r.headers.get("Content-Length") or -1)
-        except urllib.error.URLError as e:
-            sys.exit(f"{url} is not live ({e}); commit and push first.")
-        if live not in (-1, local.stat().st_size):
-            sys.exit(f"{url} on the site differs from public/ig/{name}; push the latest images first.")
-        items.append((post, story, url))
+            from datetime import datetime
+            t = datetime.strptime(ts, "%Y-%m-%dT%H:%M:%S%z").timestamp()
+        except ValueError:
+            t = time.time()
+        if t >= cutoff:
+            out.append((it["id"], it.get(text_field) or ""))
+    return out
 
+
+def la_now():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%H:%M")
+
+
+def page_reel_caption(post, story):
+    return re.sub(r"link in bio", story["_url"], full_caption(post, story), flags=re.I)
+
+
+def publish(go=False, only=None, comments_only=False, rehearse=False):
+    """Post (or, without go, show) the morning run. rehearse: upload everything for real but publish nothing
+    (Instagram containers are left to expire; the Facebook drafts and unpublished photos are deleted)."""
+    posts = [p for p in POSTS if not only or p["paper"] in only]
+    items = [(p, load_story(p)) for p in posts]
     done = json.loads(PUBLISHED.read_text(encoding="utf-8")) if PUBLISHED.exists() else {}
-    already = done.get(DATE, {})
-    todo = [(p, s, u) for p, s, u in items if post_key(p) not in already and not (carousel and already)]
-    if not todo:
-        print(f"  Nothing to post: {DATE} is already on Instagram ({', '.join(already)}).")
-        return
+    day = {} if rehearse else done.setdefault(DATE, {})  # a rehearsal tries every step and records nothing
+    for p, _ in items:  # entries written by a Chrome run (or a "skipped" note) count as done: never post twice
+        r = day.get(post_key(p))
+        if isinstance(r, str):
+            day[post_key(p)] = r = {"posted": r, "ig_reel": "chrome", "page_reel": "chrome", "fb_post": "chrome",
+                                    "fb_comment": "n/a"}
+        elif isinstance(r, dict) and r.get("posted") and r.get("via") != "api":
+            r.setdefault("ig_reel", "chrome" if "reel" in r["posted"] else None)
+            r.setdefault("page_reel", "chrome" if "Facebook Page" in r["posted"] else None)
+            r.setdefault("fb_post", "chrome" if r.get("fb_time") else None)
 
-    print(f"  {'One carousel of' if carousel else 'Separate posts for'} {len(todo)} image(s), in this order:")
-    for p, s, u in todo:
-        print(f"   - {PAPERS[p['paper']]['name']}: {u}")
-    if carousel:
-        print("  Carousel caption: the first post's caption, then a line for each of the others.")
-    if not go:
-        print("  Dry run: nothing posted. Add --go to post for real.")
-        return
+    def rec(p):
+        r = day.setdefault(post_key(p), {})
+        r["via"] = "api"
+        return r
 
-    token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
-    if not token:
-        sys.exit("Set IG_ACCESS_TOKEN first (see README: Posting to Instagram).")
-    uid = ig_user_id(token)
-    limit = graph("GET", f"{uid}/content_publishing_limit", token, fields="quota_usage,config")
-    print(f"  Publishing limit: {json.dumps(limit.get('data', limit))}")
+    def save():
+        if rehearse:
+            return
+        for p, s in items:
+            r = day.get(post_key(p))
+            if isinstance(r, dict) and r.get("via") == "api":
+                parts = []
+                if r.get("ig_reel"):
+                    parts.append(f"reel via Graph API to @{r.get('handle', HANDLE.get(p['paper'], '').lstrip('@'))}")
+                if r.get("story"):
+                    parts.append(f"story {r['story']}")
+                if r.get("page_reel"):
+                    parts.append(f"reel to the {PAPERS[p['paper']]['name']} Facebook Page via Graph API")
+                if r.get("fb_post"):
+                    parts.append(f"Facebook published {r.get('fb_time')} via Graph API")
+                r["posted"] = "; ".join(parts)
+                r.setdefault("fb_url", s["_url"])
+        PUBLISHED.write_text(json.dumps(done, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
-    def record(paper, media_id):
-        done.setdefault(DATE, {})[paper] = media_id
-        PUBLISHED.write_text(json.dumps(done, indent=1) + "\n", encoding="utf-8")
+    # what's left to do, in order
+    carousel_todo = not only and not comments_only and "uncs_group" not in day
+    todo = {"ig_reel": [], "page_reel": [], "fb_post": [], "fb_comment": []}
+    for p, s in items:
+        r = day.get(post_key(p)) or {}
+        for k in todo:
+            if comments_only and k != "fb_comment":
+                continue
+            if not r.get(k):
+                todo[k].append((p, s))
+        if not comments_only:
+            reel = REELS / f"{DATE}-{post_key(p)}-reel.mp4"
+            fb = OUT / f"{DATE}-{post_key(p)}-fb.jpg"
+            for f, k in ((reel, "ig_reel"), (fb, "fb_post")):
+                if not r.get(k) and not f.exists():
+                    sys.exit(f"Missing {f.relative_to(HERE)}: run make_posts.py and tools/make_reels.py first.")
 
-    if carousel:
-        children = []
-        for p, s, u in todo:
-            c = graph("POST", f"{uid}/media", token, image_url=u, is_carousel_item="true")["id"]
-            wait_ready(c, token)
-            children.append(c)
-        first_post, first_story, _ = todo[0]
-        others = "\n".join(f"{i + 2}. {PAPERS[p['paper']]['name']}: {p.get('headline') or s['headline']}"
-                           for i, (p, s, _) in enumerate(todo[1:]))
-        credits = "\n".join(f"{PAPERS[p['paper']]['name']}: {s['image']['credit']}" for p, s, _ in todo)
-        caption = f"{first_post['caption']}\n\nAlso today:\n{others}\n\n{credits}"
-        c = graph("POST", f"{uid}/media", token, media_type="CAROUSEL", children=",".join(children), caption=caption)["id"]
-        wait_ready(c, token)
-        media = graph("POST", f"{uid}/media_publish", token, creation_id=c)["id"]
-        for p, _, _ in todo:
-            record(post_key(p), media)
-        print(f"  Posted carousel: media id {media}")
-        return
+    print(f"  {DATE}: {'REHEARSAL (nothing will be published)' if rehearse else 'posting' if go else 'dry run'}")
+    if carousel_todo:
+        print(f"   - @uncs_group carousel: cover + {len(items)} cards")
+    for k, label in (("ig_reel", ".og Instagram Reel"), ("page_reel", "paper Facebook Page Reel"),
+                     ("fb_post", "Uncs Group Facebook post"), ("fb_comment", "first comment")):
+        if todo[k]:
+            print(f"   - {label}: {', '.join(post_key(p) for p, _ in todo[k])}")
+    if not carousel_todo and not any(todo.values()):
+        print("  Nothing to post: everything for this date is already in captions/published.json.")
+        return 0
+    if not (go or rehearse):
+        print("  Dry run: nothing posted. Add --go to post for real (or --rehearse to test without publishing).")
+        return 0
 
-    for p, s, u in todo:
-        c = graph("POST", f"{uid}/media", token, image_url=u, caption=full_caption(p, s))["id"]
-        wait_ready(c, token)
-        media = graph("POST", f"{uid}/media_publish", token, creation_id=c)["id"]
-        record(post_key(p), media)
-        print(f"  Posted {PAPERS[p['paper']]['name']}: media id {media}")
-        time.sleep(3)
+    accts = page_accounts()
+    for pid in [UNCS_PAGE] + [FB_PAGES[p["paper"]] for p, _ in items]:
+        if pid not in accts or not accts[pid]["token"] or not accts[pid]["ig"]:
+            sys.exit(f"Page {pid} is missing from me/accounts or has no linked Instagram; check the owner's access.")
+    uncs = accts[UNCS_PAGE]
+    failures = []
+
+    def attempt(label, fn):
+        try:
+            fn()
+        except GraphError as e:
+            failures.append(label)
+            print(f"  FAILED {label}: {redact(e)}")
+
+    # 1. @uncs_group carousel
+    if carousel_todo:
+        def carousel():
+            names = [f"{DATE}-cover.jpg"] + [f"{DATE}-{post_key(p)}.jpg" for p, _ in items]
+            for n in names:  # Instagram fetches the images from the site: they must be live and current
+                req = urllib.request.Request(SITE_IG + n, method="HEAD", headers={"User-Agent": "Mozilla/5.0 (compatible; uncsgroup-make-posts)"})
+                try:
+                    with urllib.request.urlopen(req, timeout=30) as r:
+                        live = int(r.headers.get("Content-Length") or -1)
+                except urllib.error.URLError as e:
+                    raise GraphError(f"{SITE_IG + n} is not live ({e}); commit and push first.")
+                if live not in (-1, (OUT / n).stat().st_size):
+                    raise GraphError(f"{SITE_IG + n} differs from public/ig/{n}; push the latest images first.")
+            caption = carousel_caption(items)
+            if not rehearse:
+                for mid, cap in _recent(f"{uncs['ig']}/media", uncs["token"], "caption"):
+                    if _same(cap, caption):
+                        day["uncs_group"] = f"carousel via Graph API, {len(names)} slides, media {mid} (found already up)"
+                        save()
+                        return
+            kids = []
+            for n in names:
+                c = graph("POST", f"{uncs['ig']}/media", uncs["token"], image_url=SITE_IG + n, is_carousel_item="true")["id"]
+                kids.append(c)
+            for c in kids:
+                wait_ig(c, uncs["token"], 3)
+            c = graph("POST", f"{uncs['ig']}/media", uncs["token"], media_type="CAROUSEL", children=",".join(kids),
+                      caption=caption)["id"]
+            wait_ig(c, uncs["token"], 3)
+            if rehearse:
+                print(f"  rehearsal: @uncs_group carousel container {c} ready ({len(names)} slides); not published")
+                return
+            media = graph("POST", f"{uncs['ig']}/media_publish", uncs["token"], creation_id=c)["id"]
+            day["uncs_group"] = f"carousel via Graph API, {len(names)} slides, media {media}, published {la_now()}"
+            save()
+            print(f"  @uncs_group carousel: media {media}")
+        attempt("@uncs_group carousel", carousel)
+
+    # 2. each .og account's Reel
+    for p, s in todo["ig_reel"]:
+        def ig_reel(p=p, s=s):
+            a = accts[FB_PAGES[p["paper"]]]
+            caption = full_caption(p, s)
+            if not rehearse:
+                for mid, cap in _recent(f"{a['ig']}/media", a["token"], "caption"):
+                    if _same(cap, caption):
+                        rec(p).update(ig_reel=mid, handle=a["handle"])
+                        save()
+                        print(f"  {post_key(p)}: Reel already on @{a['handle']} (media {mid}); recorded")
+                        return
+            c = graph("POST", f"{a['ig']}/media", a["token"], media_type="REELS", upload_type="resumable",
+                      caption=caption, share_to_feed="true")["id"]
+            rupload(f"https://rupload.facebook.com/ig-api-upload/{GRAPH_VERSION}/{c}", a["token"],
+                    REELS / f"{DATE}-{post_key(p)}-reel.mp4")
+            wait_ig(c, a["token"])
+            if rehearse:
+                print(f"  rehearsal: {post_key(p)} Reel container {c} for @{a['handle']} processed; not published")
+                return
+            media = graph("POST", f"{a['ig']}/media_publish", a["token"], creation_id=c)["id"]
+            rec(p).update(ig_reel=media, handle=a["handle"])
+            save()
+            print(f"  {post_key(p)}: Reel on @{a['handle']} (media {media})")
+        attempt(f"{post_key(p)} Instagram Reel", ig_reel)
+
+    # 3. each paper's Facebook Page Reel (after every Instagram post)
+    for p, s in todo["page_reel"]:
+        def page_reel(p=p, s=s):
+            pid = FB_PAGES[p["paper"]]
+            a = accts[pid]
+            desc = page_reel_caption(p, s)
+            if not rehearse:
+                for vid, d in _recent(f"{pid}/video_reels", a["token"], "description"):
+                    if _same(d, desc):
+                        rec(p)["page_reel"] = vid
+                        save()
+                        print(f"  {post_key(p)}: Reel already on the {a['name']} Page (video {vid}); recorded")
+                        return
+            start = graph("POST", f"{pid}/video_reels", a["token"], upload_phase="start")
+            vid = start["video_id"]
+            rupload(start.get("upload_url") or f"https://rupload.facebook.com/video-upload/{GRAPH_VERSION}/{vid}",
+                    a["token"], REELS / f"{DATE}-{post_key(p)}-reel.mp4")
+            graph("POST", f"{pid}/video_reels", a["token"], upload_phase="finish", video_id=vid,
+                  video_state="DRAFT" if rehearse else "PUBLISHED", description=desc)
+            if rehearse:
+                wait_fb_video(vid, a["token"])
+                graph("DELETE", vid, a["token"])
+                print(f"  rehearsal: {post_key(p)} Page Reel uploaded to {a['name']} as a draft, processed, deleted")
+                return
+            rec(p)["page_reel"] = vid
+            save()
+            print(f"  {post_key(p)}: Reel on the {a['name']} Page (video {vid})")
+        attempt(f"{post_key(p)} Facebook Page Reel", page_reel)
+
+    # 4. the Uncs Group Facebook Page: all nine now, then the first comments
+    for p, s in todo["fb_post"]:
+        def fb_post(p=p, s=s):
+            hook = fb_caption(p, s)
+            if not rehearse:
+                for pid_, msg in _recent(f"{UNCS_PAGE}/posts", uncs["token"], "message"):
+                    if _same(msg, hook):
+                        rec(p).update(fb_post=pid_, fb_time=la_now(), fb_url=s["_url"])
+                        save()
+                        print(f"  {post_key(p)}: Uncs Group post already up ({pid_}); recorded")
+                        return
+            res = graph("POST", f"{UNCS_PAGE}/photos", uncs["token"], files={"source": OUT / f"{DATE}-{post_key(p)}-fb.jpg"},
+                        message=hook, published="false" if rehearse else "true")
+            if rehearse:
+                try:
+                    cm = graph("POST", f"{res['id']}/comments", uncs["token"], message=fb_comment(s))
+                    graph("DELETE", cm["id"], uncs["token"])
+                    note = "comment added and deleted"
+                except GraphError as e:
+                    note = f"comment test refused on an unpublished photo ({str(e)[:120]})"
+                graph("DELETE", res["id"], uncs["token"])
+                print(f"  rehearsal: {post_key(p)} Uncs Group photo uploaded unpublished, {note}, photo deleted")
+                return
+            rec(p).update(fb_post=res.get("post_id") or res["id"], fb_time=la_now(), fb_url=s["_url"])
+            save()
+            print(f"  {post_key(p)}: Uncs Group post {rec(p)['fb_post']}")
+        attempt(f"{post_key(p)} Uncs Group Facebook post", fb_post)
+
+    if not rehearse:
+        for p, s in items:  # first comments, once the posts are up
+            r = day.get(post_key(p)) or {}
+            if r.get("fb_comment") or not r.get("fb_post") or r["fb_post"] == "chrome":
+                continue
+            def comment(p=p, s=s, r=r):
+                text = fb_comment(s)
+                got = graph("GET", f"{r['fb_post']}/comments", uncs["token"], fields="message,from{id}", limit=50, filter="stream")
+                if any((c.get("from") or {}).get("id") == UNCS_PAGE and (c.get("message") or "").startswith("Read more:")
+                       for c in got.get("data", [])):
+                    r["fb_comment"] = f"done {la_now()} (found already up)"
+                else:
+                    graph("POST", f"{r['fb_post']}/comments", uncs["token"], message=text)
+                    r["fb_comment"] = f"done {la_now()}"
+                save()
+                print(f"  {post_key(p)}: first comment {r['fb_comment']}")
+            attempt(f"{post_key(p)} first comment", comment)
+
+    if not rehearse:
+        day.setdefault("computer", "cloud session (Graph API)")
+        save()
+    print(f"  {'Rehearsal' if rehearse else 'Run'} finished: {len(failures)} failed" + (f" ({'; '.join(failures)})" if failures else ""))
+    return 1 if failures else 0
 
 
 # ------------------------------------------------------------ extra posts (from Dec. 11, 2026)
@@ -1144,14 +1422,17 @@ if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--publish", action="store_true",
-                    help="post today's images to Instagram instead of rendering (a dry run unless --go)")
+                    help="post the morning run through Meta's Graph API (a dry run unless --go or --rehearse)")
     ap.add_argument("--go", action="store_true", help="with --publish: really post")
-    ap.add_argument("--carousel", action="store_true", help="with --publish: one carousel post instead of six")
+    ap.add_argument("--rehearse", action="store_true",
+                    help="with --publish: upload everything to Meta but publish nothing (a test)")
+    ap.add_argument("--comments", action="store_true", help="with --publish: only the missing first comments")
+    ap.add_argument("--only", nargs="+", metavar="PAPER", help="with --publish: just these papers (no carousel)")
     ap.add_argument("--extras", metavar="FILE", help="add a slot's extra posts (captions/extras/<date>-<slot>.json)")
     args = ap.parse_args()
     if args.extras:
         main_extras(args.extras)
     elif args.publish:
-        publish(args.go, args.carousel)
+        sys.exit(publish(args.go, args.only, args.comments, args.rehearse))
     else:
         main()
