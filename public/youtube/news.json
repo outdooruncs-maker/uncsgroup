@@ -2,6 +2,36 @@
  "paper": "news",
  "videos": [
   {
+   "id": "JfUCW_uTh7s",
+   "url": "https://www.youtube.com/watch?v=JfUCW_uTh7s",
+   "title": "Come on BMW... We can do better than this!",
+   "channel": "carwow",
+   "channelId": "UCUhFaUpnq31m6TNX2VKVSVA",
+   "channelThumb": "https://yt3.ggpht.com/-PtulUvAuaVV3-Wqix3BuogI8ql9c5braOWPScH1KKf0V0-DeSv-h2rZpi7K9K_kYpw33zH9=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-19T19:04:12Z",
+   "thumb": "https://i.ytimg.com/vi/JfUCW_uTh7s/maxresdefault.jpg",
+   "description": "",
+   "source": "@carwow",
+   "seconds": 22,
+   "short": true,
+   "views": 14776
+  },
+  {
+   "id": "1IhVEkCTrlg",
+   "url": "https://www.youtube.com/watch?v=1IhVEkCTrlg",
+   "title": "Here's My Take on The Bull Market Report",
+   "channel": "Doug DeMuro",
+   "channelId": "UCsqjHFMB_JYTaEnf_vmTNqg",
+   "channelThumb": "https://yt3.ggpht.com/W6w6akkZXHRqm2u2RDjhENaOC2ToYUaxZCVS8zy_zJ3Teq0RlTdRRmw9EE_L8hDudLQ6dOz9=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-19T19:00:04Z",
+   "thumb": "https://i.ytimg.com/vi/1IhVEkCTrlg/maxresdefault.jpg",
+   "description": "",
+   "source": "@DougDeMuro",
+   "seconds": 90,
+   "short": false,
+   "views": 8489
+  },
+  {
    "id": "FpxPxCV_Hmw",
    "url": "https://www.youtube.com/watch?v=FpxPxCV_Hmw",
    "title": "NEW FSD v15.1.2: Honest First Drive Review",
@@ -1170,36 +1200,6 @@
    "seconds": 698,
    "short": false,
    "views": 80715
-  },
-  {
-   "id": "FLVs0cAS8eo",
-   "url": "https://www.youtube.com/watch?v=FLVs0cAS8eo",
-   "title": "2027 Infiniti QX65 Review and Test Drive | IS IT WORTH IT?",
-   "channel": "UsedCarsTV",
-   "channelId": "UCjXhevg8Suyzl7GQrZAvzuA",
-   "channelThumb": null,
-   "published": "2026-12-11T00:22:19Z",
-   "thumb": "https://i.ytimg.com/vi/FLVs0cAS8eo/maxresdefault.jpg",
-   "description": "Infiniti says it's back, and the all-new 2027 QX65 is the first real proof. It's a sleek, two-row, coupe-like version of the QX60 that ...",
-   "source": "search: new car first drive review",
-   "seconds": 549,
-   "short": false,
-   "views": 472
-  },
-  {
-   "id": "aAw1MSh1C3o",
-   "url": "https://www.youtube.com/watch?v=aAw1MSh1C3o",
-   "title": "NEW Haval H7 PHEV | First Drive &amp; Initial Impressions! By the Mechanic DOG!",
-   "channel": "Wheels By The Ocean",
-   "channelId": "UC20OrqWQ54xCcAL_KzKs4Yg",
-   "channelThumb": null,
-   "published": "2026-12-10T22:00:24Z",
-   "thumb": "https://i.ytimg.com/vi/aAw1MSh1C3o/maxresdefault.jpg",
-   "description": "Today we're jumping behind the wheel of the NEW GWM Haval H7 PHEV for a quick one-take first drive review! After stepping ...",
-   "source": "search: new car first drive review",
-   "seconds": 482,
-   "short": false,
-   "views": 541
   }
  ]
 }
