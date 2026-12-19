@@ -2,6 +2,21 @@
  "paper": "outdoor",
  "videos": [
   {
+   "id": "ZXwXcvX6jvA",
+   "url": "https://www.youtube.com/watch?v=ZXwXcvX6jvA",
+   "title": "my new favorite way to double-smoke a ham #bbqshorts",
+   "channel": "HowToBBQRight",
+   "channelId": "UC--MxpGXJ3LVD8KvlNzRlcA",
+   "channelThumb": "https://yt3.ggpht.com/ytc/AIdro_lFKj2q_5pgODlZQzZwKn2iMzF79ro3VDB-Mzs92ZkcEv4=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-19T03:51:31Z",
+   "thumb": "https://i.ytimg.com/vi/ZXwXcvX6jvA/maxresdefault.jpg",
+   "description": "#ham #easyrecipe #howtobbqright",
+   "source": "@HowToBBQRight",
+   "seconds": 181,
+   "short": false,
+   "views": 6480
+  },
+  {
    "id": "Ys5PCwoJvIU",
    "url": "https://www.youtube.com/watch?v=Ys5PCwoJvIU",
    "title": "I Failed... We Could NOT Rescue Them!",
@@ -1185,21 +1200,6 @@
    "seconds": 2340,
    "short": false,
    "views": 318053
-  },
-  {
-   "id": "KOv86kZPEEU",
-   "url": "https://www.youtube.com/watch?v=KOv86kZPEEU",
-   "title": "Cool New Civivi Knives (Dec 2026)",
-   "channel": "Melissa Backwoods",
-   "channelId": "UCzXfwhqZhOrGkjbniCklgKg",
-   "channelThumb": null,
-   "published": "2026-12-12T23:45:26Z",
-   "thumb": "https://i.ytimg.com/vi/KOv86kZPEEU/maxresdefault.jpg",
-   "description": "",
-   "source": "search: new hunting rifle review",
-   "seconds": 112,
-   "short": false,
-   "views": 13314
   }
  ]
 }
