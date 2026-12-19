@@ -2,6 +2,36 @@
  "paper": "finance",
  "videos": [
   {
+   "id": "tg_7bOGK__0",
+   "url": "https://www.youtube.com/watch?v=tg_7bOGK__0",
+   "title": "David Fajgenbaum on the goal of Every Cure",
+   "channel": "CNBC Television",
+   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-19T14:30:30Z",
+   "thumb": "https://i.ytimg.com/vi/tg_7bOGK__0/maxresdefault.jpg",
+   "description": "David Fajgenbaum was faced a rare and life-threatening diagnosis: Castleman disease. The search for a treatment sent the physician-scientist into the lab to study his own blood samples and led him to treatment in a drug that was already sitting on pharmacy shelves.\n\nFajgenbaum tells CNBC’s Becky Quick how this discovery led him to co-found Every Cure, which uses AI to identify potential new uses f",
+   "source": "@CNBCtelevision",
+   "seconds": 33,
+   "short": true,
+   "views": 466
+  },
+  {
+   "id": "P-SBwJLBRLE",
+   "url": "https://www.youtube.com/watch?v=P-SBwJLBRLE",
+   "title": "WNBA's A'ja Wilson on what's 'truly special' about the league",
+   "channel": "CNBC Television",
+   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-19T14:00:05Z",
+   "thumb": "https://i.ytimg.com/vi/P-SBwJLBRLE/maxresdefault.jpg",
+   "description": "WNBA star A’ja Wilson tells CNBC’s Alex Sherman she’s encouraged by the league’s growth and the opportunities for players to build their brands beyond basketball.\n\nWatch the full interview on the CNBC Sport podcast in related video.",
+   "source": "@CNBCtelevision",
+   "seconds": 20,
+   "short": true,
+   "views": 641
+  },
+  {
    "id": "jxIt6NzrE_g",
    "url": "https://www.youtube.com/watch?v=jxIt6NzrE_g",
    "title": "DOJ reacts to Luigi Mangione being sentenced to more than 35 years in prison",
@@ -1170,36 +1200,6 @@
    "seconds": 111,
    "short": false,
    "views": 1938
-  },
-  {
-   "id": "E2QBhfkOXMM",
-   "url": "https://www.youtube.com/watch?v=E2QBhfkOXMM",
-   "title": "'It's like Y2K every single day,' says Cloudflare CEO on AI cyber threats",
-   "channel": "CNBC Television",
-   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-15T01:07:21Z",
-   "thumb": "https://i.ytimg.com/vi/E2QBhfkOXMM/maxresdefault.jpg",
-   "description": "Cloudflare Co-Founder and CEO Matthew Prince joins 'Mad Money' host Jim Cramer to talk the state of the cybersecurity landscape as AI creates new types of threats and cyber attacks.",
-   "source": "@CNBCtelevision",
-   "seconds": 137,
-   "short": false,
-   "views": 5158
-  },
-  {
-   "id": "8Cl28ZBOtWg",
-   "url": "https://www.youtube.com/watch?v=8Cl28ZBOtWg",
-   "title": "Mad Money: Cramer's exclusive with Cloudflare & his take on SpaceX vs. Tesla - Audio Only 12/14/26",
-   "channel": "CNBC Television",
-   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-15T01:01:33Z",
-   "thumb": "https://i.ytimg.com/vi/8Cl28ZBOtWg/maxresdefault.jpg",
-   "description": "Jim Cramer sits down with the CEO of Cloudflare to discuss how AI could threaten the encryption that keeps the internet secure. Then, Cramer compares SpaceX and Tesla after their merger talks ended. Plus, Cramer answers questions left over from Thursday's Investing Club meeting.\n\nFor access to live and exclusive video from CNBC subscribe to CNBC PRO: https://cnb.cx/42d859g\n\n» Subscribe to CNBC TV:",
-   "source": "@CNBCtelevision",
-   "seconds": 2659,
-   "short": false,
-   "views": 10343
   }
  ]
 }
