@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-18"
+DATE = "2026-12-19"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,200 +89,196 @@ DATE = "2026-12-18"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-oregon-north-coast-surf-30-feet-friday-dec-18",
-        "kicker": "Surfing",
-        "headline": "Surf Builds to 30 Feet From Mendocino to Washington Friday",
+        "story": "s-glacier-2027-no-vehicle-reservations-logan-pass-shuttle-tickets",
+        "kicker": "National parks",
+        "headline": "Glacier Drops Vehicle Reservations for 2027; Logan Pass Shuttle Stays Ticketed",
         "stats": [
-            ("27-30 ft", "Breakers, southern Oregon"),
-            ("20 sec", "Swell period"),
-            ("25 min", "Between some sets"),
+            ("0", "Vehicle reservations in 2027"),
+            ("3 hrs", "Parking limit at Logan Pass"),
+            ("$1", "Shuttle ticket fee"),
         ],
-        "fb_hook": "Waves up to 30 feet hit the Northwest coast Friday, and the calm between sets is the dangerous part.",
+        "fb_hook": "Glacier won't need a vehicle reservation anywhere next summer, but Logan Pass still has a catch.",
         "caption": (
-            "Stay back from the water this weekend. The National Weather Service has a High Surf Warning on the "
-            "southern Oregon coast for 27- to 30-foot breakers from 1 p.m. Friday to 4 p.m. Saturday, and advisories "
-            "for 25 to 30 feet from Mendocino up to the south Washington coast. NWS Portland calls the sneaker-wave "
-            "threat extreme.\n\n"
-            "The long swell is what fools people: up to 25 minutes between sets, so the beach looks calm, then a set "
-            "runs far up the sand. Watch from a high spot well back, keep kids and dogs on the landward side, stay off "
-            "rocks, jetties and logs, and never turn your back on the water.\n\n"
+            "Going-to-the-Sun just got easier to plan. Glacier National Park said Dec. 18 it won't require a vehicle "
+            "reservation anywhere in the park in 2027: not on the Going-to-the-Sun Road corridor, Many Glacier, Two "
+            "Medicine or the North Fork.\n\n"
+            "The catch is Logan Pass. From July 7 to Sept. 12, cars get a three-hour parking limit there, so for long "
+            "hikes like the Highline, the park points you to the Logan Pass Shuttle. It stays ticket-only, kids 2 and "
+            "up included. Tickets open on Recreation.gov June 7 at 8 a.m. MDT on a rolling 30-day window, with "
+            "next-day tickets at 7 p.m. MDT from July 6, plus a $1 fee.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#highsurf #oregoncoast #sneakerwaves #pnw #outdoorunc"
+            "#glaciernationalpark #gtsr #loganpass #nationalparks #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "b-celebrity-cruises-nirvana-class-two-ships-2031-2033-179000-tons",
-        "edition": "2026-12-17.json",
-        "kicker": "Cruises",
-        "headline": "Celebrity Orders Its Biggest Ships Yet, Due in 2031 and 2033",
+        "story": "s-universal-orlando-mardi-gras-2027-float-ride-dine-reservations-open-from-99-99",
+        "edition": "2026-12-18.json",
+        "kicker": "Theme parks",
+        "headline": "Ride a Mardi Gras Float at Universal Orlando: 2027 Bookings Are Open",
         "stats": [
-            ("179,000", "Gross tons each"),
-            ("2,100", "Staterooms each"),
-            ("27%", "Bigger than Celebrity Beyond"),
+            ("$99.99", "Per person, plus tax"),
+            ("3", "Courses before the parade"),
+            ("Feb. 6", "Mardi Gras 2027 starts"),
         ],
-        "fb_hook": "Celebrity Cruises just ordered ships 27% bigger than anything it sails today.",
+        "fb_hook": "At Universal Orlando's Mardi Gras, you can ride a parade float and toss the beads yourself.",
         "caption": (
-            "Celebrity is going big. Its parent, Royal Caribbean Group, ordered two Nirvana-class ships from "
-            "Chantiers de l'Atlantique in France for 2031 and 2033, with options for four more, Cruise Hive reported "
-            "Dec. 16. At about 179,000 gross tons and roughly 2,100 staterooms each, they'd be Celebrity's largest "
-            "ships, about 27% bigger than Xcel, Ascent and Beyond.\n\n"
-            "Nothing to book yet, and the order still depends on financing, but it shows where Celebrity is headed. "
-            "(Pictured: Celebrity Apex, sailing now.)\n\n"
+            "Toss the beads instead of catching them. Reservations are open for Universal Orlando's Mardi Gras Float "
+            "Ride and Dine, offered every event night at Universal Studios Florida, Feb. 6 to March 27, 2027.\n\n"
+            "You get a three-course meal at one of six restaurants, then a reserved spot on a parade float. It starts "
+            "at $99.99 plus tax per person, and you book at least 24 hours ahead at UniversalOrlando.com/MardiGras or "
+            "407-224-7554. Pass Members get 15% off, subject to availability.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#celebritycruises #cruise #cruiseship #cruisenews #fununc"
+            "#universalorlando #mardigras #universalstudiosflorida #orlando #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-tonight-indiana-at-byu-cfp-opens-gasparilla-boca-mls-cup",
+        "story": "s-today-iowa-at-tennessee-boise-state-at-texas-texas-tech-at-miami-cfp",
         "kicker": "College football",
-        "headline": "Tonight: Champion Indiana Opens the Playoff at BYU",
+        "headline": "Today: Iowa at Tennessee Starts a Three-Game Playoff Saturday",
+        "hook": "Three Playoff games today. One QB sued to play.",
+        "question": "Which underdog wins today: Iowa, Boise State or Tech?",
         "stats": [
-            ("8 p.m. ET", "Indiana at BYU, ESPN"),
-            ("7-0", "BYU at home this season"),
-            ("9 p.m. ET", "MLS Cup in Vancouver"),
+            ("Noon ET", "Iowa at Tennessee, ABC"),
+            ("3:30 ET", "Boise State at Texas, TNT"),
+            ("7:30 ET", "Texas Tech at Miami, TNT"),
         ],
-        "fb_hook": "The College Football Playoff starts tonight, and the defending champion has to win in Provo.",
+        "fb_hook": "Three College Football Playoff games today, and Texas Tech's quarterback had to go to court to play in one.",
         "caption": (
-            "The title defense starts tonight. No. 9 Indiana, the reigning national champion, plays at No. 8 BYU at "
-            "8 p.m. ET on ESPN to open the 12-team College Football Playoff. BYU went 7-0 at home, and the winner "
-            "gets No. 1 Georgia in the Peach Bowl on Jan. 1.\n\n"
-            "Before that: the Boca Raton Bowl at 11 a.m. ET and Alabama against Cincinnati in the Gasparilla Bowl at "
-            "2:30 p.m. ET. After it: MLS Cup, Whitecaps vs. Revolution at 9 p.m. ET. Neither club has won it, so "
-            "somebody gets a first star.\n\n"
-            "Full story from Sports Unc: link in bio.\n\n"
-            "#cfp #collegefootball #byu #indianafootball #mlscup #sportsunc"
+            "Win today, play on New Year's Day. Lose, season over. Three Playoff games, starting at noon ET.\n\n"
+            "No. 11 Iowa at No. 6 Tennessee, noon ET, ABC/ESPN. No. 12 Boise State at No. 5 Texas, 3:30 ET, TNT. "
+            "No. 10 Texas Tech at No. 7 Miami, 7:30 ET, TNT, with QB Thomas Castellanos cleared by a court order.\n\n"
+            "Which underdog wins today: Iowa, Boise State or Tech?\n\n"
+            "Full story: link in bio.\n\n"
+            "#cfp #collegefootball #tennesseefootball #texastech #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-harvey-goldsmith-live-aid-promoter-dies-80",
-        "kicker": "Entertainment",
-        "headline": "Harvey Goldsmith, Promoter Behind Live Aid at Wembley, Dies at 80",
+        "story": "s-congress-passes-farm-bill-snap-cost-shift-2029",
+        "kicker": "Politics",
+        "headline": "Congress Passes First Farm Bill Since 2018, Delays SNAP Cost Shift",
         "stats": [
-            ("1985", "Live Aid at Wembley"),
-            ("1992", "Freddie Mercury Tribute"),
-            ("80", "His age"),
+            ("88-9", "Senate vote"),
+            ("376-43", "House vote"),
+            ("2029", "New start for state SNAP costs"),
         ],
-        "fb_hook": "The promoter who put Queen, Bowie and U2 on the Live Aid stage at Wembley has died at 80.",
+        "fb_hook": "Congress just passed its first farm bill since 2018, and it pushes back a big SNAP change.",
         "caption": (
-            "Harvey Goldsmith, the British promoter who staged the London half of Live Aid in 1985, has died at 80 "
-            "after a brief illness, his publicist said Dec. 17. He organized Live Aid with Bob Geldof and Midge Ure, "
-            "with Queen, David Bowie, U2 and Paul McCartney playing Wembley for famine relief.\n\n"
-            "He went on to stage the 1992 Freddie Mercury Tribute Concert and shows for the Rolling Stones, the Who, "
-            "Led Zeppelin, Pink Floyd and more. He was working on a concert for Ukraine, set for Feb. 3 in "
-            "Manchester, when he died.\n\n"
+            "A farm bill, finally. The Senate passed the five-year farm bill 88-9 on Dec. 18, a week after the House "
+            "voted 376-43. It's the first one Congress has passed since 2018, and President Trump said he intends to "
+            "sign it.\n\n"
+            "It moves the start of states paying 5% to 15% of SNAP benefit costs from October 2027 to October 2029. "
+            "Expanded work requirements still take effect as scheduled. It also makes year-round E15 gasoline sales "
+            "permanent.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#liveaid #harveygoldsmith #music #rip #newsunc"
+            "#farmbill #snap #congress #e15 #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-ace-combat-8-wings-of-theve-free-demo-progress-carries-over",
+        "story": "s-xbox-skydance-halo-movie-warcraft-tv-series",
         "kicker": "Video games",
-        "headline": "Ace Combat 8 Has a Free Demo Now, and Your Progress Carries Over",
+        "headline": "Halo Is Getting a Movie and Warcraft a TV Series, Xbox Says",
         "stats": [
-            ("Free", "Demo price"),
-            ("3", "Platforms: PS5, Xbox, PC"),
-            ("30%", "Off the game on Steam"),
+            ("1st", "Halo feature film"),
+            ("July 23, 2027", "A Minecraft Movie Squared"),
+            ("June 30, 2028", "Call of Duty film"),
         ],
-        "fb_hook": "Ace Combat 8 now has a free demo, and whatever you finish carries over to the full game.",
+        "fb_hook": "Master Chief is headed to the big screen, and Warcraft is getting a TV series.",
         "caption": (
-            "Take it up for a test flight. Bandai Namco released a free Ace Combat 8: Wings of Theve demo on Dec. 17 "
-            "for PS5, Xbox Series X|S and PC. It covers the early campaign, and your progress carries over to the "
-            "full game. Online mode isn't included.\n\n"
-            "If it clicks, the standard edition was $48.99 on Steam when we checked Dec. 18, 30% off. You know in "
-            "a mission or two whether dogfighting is your thing.\n\n"
+            "Master Chief is going to the movies. Xbox said Dec. 18 it's expanding its deal with Skydance to make the "
+            "first Halo feature film and a Warcraft TV series, executive produced by Jonathan Nolan, Lisa Joy and "
+            "Athena Wickham.\n\n"
+            "No director, cast or release window yet for either. Already dated: A Minecraft Movie Squared on July 23, "
+            "2027, and Paramount's Call of Duty: Modern Warfare film on June 30, 2028.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#acecombat #acecombat8 #ps5 #xbox #pcgaming #gameunc"
+            "#halo #warcraft #xbox #masterchief #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-boj-raises-rate-1-5-percent-december-2026",
-        "kicker": "Global markets",
-        "headline": "Bank of Japan Raises Its Key Rate to 1.5% in a 7-2 Vote",
+        "story": "s-labor-department-401k-alternatives-rule-private-equity",
+        "kicker": "Retirement",
+        "headline": "New Labor Department Rule Eases the Path for Private Equity in 401(k)s",
         "stats": [
-            ("1.5%", "New policy rate"),
-            ("31 yrs", "Highest since"),
-            ("2.6%", "Core inflation, November"),
+            ("6", "Factors the rule lists"),
+            ("$11T", "Held in 401(k)s"),
+            ("Feb. 13", "Takes effect, our count"),
         ],
-        "fb_hook": "Japan just raised rates to a 31-year high, and it can touch your international funds.",
+        "fb_hook": "Private equity and crypto could show up in your 401(k) menu. Here's what to check if they do.",
         "caption": (
-            "The Bank of Japan raised its key rate a quarter point to about 1.5% on Dec. 18 in a 7-2 vote, a 31-year "
-            "high, effective Dec. 21. Core inflation hit 2.6% in November, the highest in a year. Markets took it "
-            "calmly: the yen firmed slightly and the Nikkei rose about 1%.\n\n"
-            "Why it matters here: Japan is one of the biggest pieces of most international stock funds, and the yen "
-            "moves what those holdings are worth in dollars. One rate decision isn't a reason to change a "
-            "diversified plan. News and education, not financial advice.\n\n"
+            "Private equity could come to your 401(k). A Labor Department rule issued Dec. 8 gives employers a legal "
+            "safe harbor for adding private equity, private credit, real estate or crypto to their plan menus. No "
+            "plan has to, and by our count it takes effect Feb. 13, 2027.\n\n"
+            "If an option shows up, check the fee disclosure for three things: the expense ratio, how often the fund "
+            "is valued, and any limits on moving money out. On a $10,000 balance, each extra percentage point of fees "
+            "is about $100 a year. News and education, not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#bankofjapan #interestrates #yen #investing #financeunc"
+            "#401k #retirement #privateequity #personalfinance #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-jjjjound-new-balance-990v3-beige-suede-dec-22",
-        "kicker": "Sneakers",
-        "headline": "JJJJound x New Balance 990v3 \"Beige Suede\" Hits NewBalance.com Dec. 22",
+        "story": "s-kith-lord-of-the-rings-elijah-wood-dec-21",
+        "kicker": "Style",
+        "headline": "Kith for The Lord of the Rings Drops Monday, With Elijah Wood in the Campaign",
         "stats": [
-            ("$219.99", "Retail"),
-            ("10 a.m. ET", "Tue, Dec. 22"),
-            ("Members", "Only, NewBalance.com"),
+            ("Dec. 21", "Drop day"),
+            ("11 a.m.", "Local time, NY, London, Paris, Tokyo"),
+            ("18k", "Gold ring by Greg Yüna"),
         ],
-        "fb_hook": "JJJJound's all-suede New Balance 990v3 gets a wider release Tuesday, but only for New Balance members.",
+        "fb_hook": "Frodo himself fronts Kith's Lord of the Rings drop Monday, and there's an 18k gold ring.",
         "caption": (
-            "Second shot. The JJJJound x New Balance 990v3 \"Beige Suede\" (U9904D8), first sold on JJJJound's own "
-            "site in October, hits NewBalance.com and select U.S. New Balance stores Tuesday, Dec. 22 at 10 a.m. ET "
-            "for $219.99, for New Balance members only.\n\n"
-            "The switch-up is the build: no mesh this time, just tan suede over the whole upper with black N logos, "
-            "trim and outsole. New Balance says it can't be returned, so lock in your size first. Lowkey the cleanest "
-            "cop of Christmas week.\n\n"
+            "One ring to rule the group chat. Kith's Monday Program for Dec. 21 is a Lord of the Rings collection for "
+            "the films' 25th anniversary, with Elijah Wood in the campaign. It drops at 11 a.m. local time in New York, "
+            "London, Paris and Tokyo, in stores, online and on the Kith App.\n\n"
+            "The flex: a made-to-order 18k gold ring by Greg Yüna with elvish script. Also: a Helm of Sauron incense "
+            "holder, Minas Tirith bookends and vintage-washed film tees. Prices TBA.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#newbalance #jjjjound #990v3 #sneakers #dripunc"
+            "#kith #lordoftherings #elijahwood #kithmondayprogram #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-canadianwinter-tiktok-no-1-canada-coat-temperature-ratings-53-to-449",
-        "kicker": "Trends",
-        "headline": "#canadianwinter Tops TikTok in Canada: Check the Coat's Rating First",
+        "story": "s-nike-hiring-freeze-travel-cuts-q2-sales-down-11-percent",
+        "kicker": "News",
+        "headline": "Nike Freezes Hiring After Sales Fell 11% to $11 Billion",
         "stats": [
-            ("1.5M", "Views in 7 days"),
-            ("23°F", "Lowest Mackage rating we saw"),
-            ("$53-$449", "Three coats we checked"),
+            ("-11%", "Quarterly sales"),
+            ("$11.0B", "Revenue"),
+            ("May", "Freeze runs through"),
         ],
-        "fb_hook": "Buying a winter coat? Some brands print a temperature rating, and it's the number to check first.",
+        "fb_hook": "Nike just froze hiring after an 11% sales drop. Here's what it means if you shop there.",
         "caption": (
-            "#canadianwinter is No. 1 on TikTok's Canada fashion chart this week, with 1.5 million views. If you're "
-            "buying a coat for real cold, look for the temperature rating: Mackage rates its down pieces, from 41°F "
-            "for the Hoshi vest to 23°F for the Felicia and Raja jackets, on its U.S. site Dec. 18.\n\n"
-            "Three prices we checked Dec. 18: Edikted's faux-suede shearling bomber, $53.40; Naadam's Cashmino toggle "
-            "jacket, $299; Veronica Beard's Pearson puffer, $449. The warmth is in the layers under the coat. Buy on "
-            "sale; a hashtag isn't a reason to buy.\n\n"
+            "Nike is tightening up. It's freezing hiring and cutting travel through the end of its fiscal year in May, "
+            "Bloomberg reported Dec. 18, after quarterly sales fell 11% to $11.0 billion.\n\n"
+            "For shoppers: nothing yet. No new markdowns or store closures announced, and its sale section is still "
+            "running. Aunt's take: buy from the sale section, and only what you'd still wear in March.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#canadianwinter #wintercoat #pufferjacket #winterstyle #fashionaunt"
+            "#nike #fashionnews #retail #sneakers #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "vuly-play-swing-seat-recall-max-2-1-quest-2-1-playground-sets-detach",
-        "kicker": "Safety recall",
-        "headline": "Vuly Play Recalls About 9,236 Swing Seats: The Seat Can Detach",
+        "story": "christmas-tree-trends-2026-dried-orange-garland-one-big-bow-burgundy-how-to",
+        "kicker": "Holiday",
+        "headline": "Christmas Tree Trends 2026: Dried Oranges, One Big Bow and Deep Burgundy",
         "stats": [
-            ("9,236", "Swing seats, U.S."),
-            ("230", "U.S. reports of detaching"),
-            ("Free", "Replacement seat"),
+            ("7", "Tree looks for 2026"),
+            ("1", "Big idea per tree"),
+            ("~1 hr", "To copy a look"),
         ],
-        "fb_hook": "Got a Vuly Play swing set in the yard? Its swing seat can come loose, and the fix is free.",
+        "fb_hook": "This year's Christmas tree trend is fewer ornaments and one big move. Here's how to copy it tonight.",
         "caption": (
-            "Check the backyard swing. Vuly Play is recalling about 9,236 swing seats sold with its Max 2.1 swing sets "
-            "and Quest 2.1 monkey bar playsets, and on their own, because the seat can detach and cause a fall, the "
-            "CPSC said Dec. 17. There were 230 U.S. reports and one U.S. injury.\n\n"
-            "They were sold on Vulyplay.com from October 2025 through September 2026. Keep kids off the seat and ask "
-            "Vuly Play for a free replacement, with shipping included.\n\n"
+            "Still decorating? Do less. Livingetc's 2026 tree trends include dried-orange garlands, one sculptural bow "
+            "instead of many ornaments, draped fabric and tulle, paper chains, and deep burgundy in place of bright "
+            "red. Homes & Gardens adds food-themed trees: sugared berries, apples and pears.\n\n"
+            "Our plan takes about an hour on a lit tree: pick one idea, keep to two reds, add three textures, and put "
+            "the big move on first, then fill gaps with what you already own.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#recall #productrecall #backyard #kidsafety #casaaunt"
+            "#christmastree #christmasdecor #holidaydecor #christmas2026 #casaaunt"
         ),
     },
 ]
