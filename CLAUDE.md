@@ -282,5 +282,5 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - Never create ads. Logins and accepting terms are the owner's job.
 
 ## Status
-2026-12-18 morning: posted through Business Suite in Chrome from the desktop FalconNW-Arc (Chrome steps from 436b7c6^:CLAUDE.md):
-carousel (10 slides), 9 Reels + Stories, 9 Page Reels, 9 Uncs Group Facebook posts with link comments; nothing skipped.
+2026-12-19 morning: Graph API refused (no access token reached Meta); posted by hand-run through Business Suite in Chrome from the desktop FalconNW-Arc:
+carousel (10 slides), 8 .og Reels + Stories, 8 Page Reels, 9 Uncs Group Facebook posts; Sports .og/Page held for midday; link comments pending (facebook.com showed "Comment as David Teng").

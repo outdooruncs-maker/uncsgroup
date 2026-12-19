@@ -705,5 +705,80 @@
    "fb_time": "06:13",
    "fb_comment": "done 06:14"
   }
+ },
+ "2026-12-19": {
+  "uncs_group": "carousel via Business Suite (Chrome), 10 slides, published 06:39",
+  "computer": "desktop FalconNW-Arc (Graph API failed: no access token reached Meta)",
+  "outdoor": {
+   "ig_reel": "done 06:41 via Business Suite (Chrome)",
+   "story": "done 06:42 via Business Suite (Chrome)",
+   "page_reel": "done 07:06 via Business Suite (Chrome)",
+   "fb_time": "07:16",
+   "fb_url": "https://www.outdoorunc.com/trail-reports/glacier-drops-vehicle-reservations-for-2027-logan-pass-shuttle-stays/",
+   "fb_comment": "pending: facebook.com comment box showed David Teng, not Uncs Group"
+  },
+  "fun": {
+   "ig_reel": "done 06:43 via Business Suite (Chrome)",
+   "story": "done 06:45 via Business Suite (Chrome)",
+   "page_reel": "done 07:07 via Business Suite (Chrome)",
+   "fb_time": "07:17",
+   "fb_url": "https://www.fununc.com/theme-parks/ride-a-mardi-gras-float-at-universal-orlando-2027-float-ride-and-dine/",
+   "fb_comment": "pending: facebook.com comment box showed David Teng, not Uncs Group"
+  },
+  "news": {
+   "ig_reel": "done 06:46 via Business Suite (Chrome)",
+   "story": "done 06:48 via Business Suite (Chrome)",
+   "page_reel": "done 07:08 via Business Suite (Chrome)",
+   "fb_time": "07:19",
+   "fb_url": "https://www.newsunc.com/politics-government/congress-passes-first-farm-bill-since-2018-delays-snap-cost-shift/",
+   "fb_comment": "pending: facebook.com comment box showed David Teng, not Uncs Group"
+  },
+  "story_computer": "desktop FalconNW-Arc",
+  "game": {
+   "ig_reel": "done 06:49 via Business Suite (Chrome)",
+   "story": "done 06:51 via Business Suite (Chrome)",
+   "page_reel": "done 07:09 via Business Suite (Chrome)",
+   "fb_time": "07:20",
+   "fb_url": "https://www.gameunc.com/video-games/halo-is-getting-a-movie-and-warcraft-a-tv-series-xbox-says/",
+   "fb_comment": "pending: facebook.com comment box showed David Teng, not Uncs Group"
+  },
+  "finance": {
+   "ig_reel": "done 06:52 via Business Suite (Chrome)",
+   "story": "done 06:54 via Business Suite (Chrome)",
+   "page_reel": "done 07:11 via Business Suite (Chrome)",
+   "fb_time": "07:20",
+   "fb_url": "https://www.financeunc.com/retirement/new-labor-department-rule-eases-the-path-for-private-equity-in-401-k-s/",
+   "fb_comment": "pending: facebook.com comment box showed David Teng, not Uncs Group"
+  },
+  "drip": {
+   "ig_reel": "done 06:55 via Business Suite (Chrome)",
+   "story": "done 06:56 via Business Suite (Chrome)",
+   "page_reel": "done 07:12 via Business Suite (Chrome)",
+   "fb_time": "07:21",
+   "fb_url": "https://www.dripunc.com/style/kith-for-the-lord-of-the-rings-drops-mon-dec-21-with-elijah-wood-in-the-campaign/",
+   "fb_comment": "pending: facebook.com comment box showed David Teng, not Uncs Group"
+  },
+  "fashion": {
+   "ig_reel": "done 06:59 via Business Suite (Chrome)",
+   "story": "done 07:01 via Business Suite (Chrome)",
+   "page_reel": "done 07:14 via Business Suite (Chrome)",
+   "fb_time": "07:22",
+   "fb_url": "https://www.fashionaunt.com/news/nike-hiring-freeze-travel-cuts-q2-sales-down-11-percent/",
+   "fb_comment": "pending: facebook.com comment box showed David Teng, not Uncs Group"
+  },
+  "casa": {
+   "ig_reel": "done 07:02 via Business Suite (Chrome)",
+   "story": "done 07:04 via Business Suite (Chrome)",
+   "page_reel": "done 07:15 via Business Suite (Chrome)",
+   "fb_time": "07:23",
+   "fb_url": "https://www.casaaunt.com/holiday/christmas-tree-trends-2026-dried-orange-garland-one-big-bow-burgundy-how-to/",
+   "fb_comment": "pending: facebook.com comment box showed David Teng, not Uncs Group"
+  },
+  "sports": {
+   "fb_time": "07:18",
+   "fb_url": "https://www.sportsunc.com/football/today-iowa-at-tennessee-starts-a-three-game-playoff-saturday/",
+   "held": "Sports .og Reel, Story and Page Reel held for the 11:41 midday run",
+   "fb_comment": "pending: facebook.com comment box showed David Teng, not Uncs Group"
+  }
  }
 }
