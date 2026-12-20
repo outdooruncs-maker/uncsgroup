@@ -2,6 +2,21 @@
  "paper": "finance",
  "videos": [
   {
+   "id": "SNuaiU8ToTw",
+   "url": "https://www.youtube.com/watch?v=SNuaiU8ToTw",
+   "title": "Creating the silver lining after a rare diagnosis",
+   "channel": "CNBC Television",
+   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-20T14:00:34Z",
+   "thumb": "https://i.ytimg.com/vi/SNuaiU8ToTw/maxresdefault.jpg",
+   "description": "“We’re trying to create these silver linings, even when it’s hard to find them,” David Fajgenbaum tells CNBC’s Becky Quick.\n\nWatch the full episode of “The Path with Becky Quick” in related video.",
+   "source": "@CNBCtelevision",
+   "seconds": 49,
+   "short": true,
+   "views": 1166
+  },
+  {
    "id": "tpUb4WSC968",
    "url": "https://www.youtube.com/watch?v=tpUb4WSC968",
    "title": "I Gave $1,000 to AI Agents and Let Them Invest It: Here’s How It Went",
@@ -1185,21 +1200,6 @@
    "seconds": 268,
    "short": false,
    "views": 997
-  },
-  {
-   "id": "whU8ryQAWo8",
-   "url": "https://www.youtube.com/watch?v=whU8ryQAWo8",
-   "title": "BP CEO Meg O’Neill: We are making portfolio decisions to increase earnings capacity",
-   "channel": "CNBC Television",
-   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-15T13:21:58Z",
-   "thumb": "https://i.ytimg.com/vi/whU8ryQAWo8/maxresdefault.jpg",
-   "description": "BP CEO Meg O’Neill joins CNBC’s “Squawk Box” team to discuss its strategy update and to outline the next chapter for BP.",
-   "source": "@CNBCtelevision",
-   "seconds": 202,
-   "short": false,
-   "views": 665
   }
  ]
 }
