@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-19"
+DATE = "2026-12-20"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,201 +89,192 @@ DATE = "2026-12-19"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-glacier-2027-no-vehicle-reservations-logan-pass-shuttle-tickets",
-        "kicker": "National parks",
-        "headline": "Glacier Drops Vehicle Reservations for 2027; Logan Pass Shuttle Stays Ticketed",
+        "story": "s-blm-final-grazing-rule-effective-jan-20-2027-land-health",
+        "kicker": "Public land",
+        "headline": "BLM's Grazing Rule Rewrite Publishes Monday, Takes Effect Jan. 20",
         "stats": [
-            ("0", "Vehicle reservations in 2027"),
-            ("3 hrs", "Parking limit at Logan Pass"),
-            ("$1", "Shuttle ticket fee"),
+            ("1995", "Last major grazing update"),
+            ("155M", "Acres covered"),
+            ("Jan. 20", "Rule takes effect"),
         ],
-        "fb_hook": "Glacier won't need a vehicle reservation anywhere next summer, but Logan Pass still has a catch.",
+        "fb_hook": "If you hunt or camp on BLM land, you share it with cattle, and those rules just got their first big rewrite since 1995.",
         "caption": (
-            "Going-to-the-Sun just got easier to plan. Glacier National Park said Dec. 18 it won't require a vehicle "
-            "reservation anywhere in the park in 2027: not on the Going-to-the-Sun Road corridor, Many Glacier, Two "
-            "Medicine or the North Fork.\n\n"
-            "The catch is Logan Pass. From July 7 to Sept. 12, cars get a three-hour parking limit there, so for long "
-            "hikes like the Highline, the park points you to the Logan Pass Shuttle. It stays ticket-only, kids 2 and "
-            "up included. Tickets open on Recreation.gov June 7 at 8 a.m. MDT on a rolling 30-day window, with "
-            "next-day tickets at 7 p.m. MDT from July 6, plus a $1 fee.\n\n"
+            "Hunt, camp or ride BLM ground in the West? You share it with cattle, and those rules are changing. "
+            "BLM's final grazing rule publishes in the Federal Register Monday, Dec. 21, and takes effect Jan. 20, 2027. "
+            "Interior calls it the first major update since 1995, covering nearly 18,000 permits on about 155 million acres.\n\n"
+            "Ranchers can change herd numbers, move pastures or shift timing without separate approval, and BLM's "
+            "land health standards now reach every program, recreation included. Earthjustice says it's aimed at "
+            "bison on public land.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#glaciernationalpark #gtsr #loganpass #nationalparks #outdoorunc"
+            "#publiclands #blm #hunting #ranching #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-universal-orlando-mardi-gras-2027-float-ride-dine-reservations-open-from-99-99",
-        "edition": "2026-12-18.json",
+        "story": "s-disneyland-autopia-gets-extension-gas-cars-state-deal-tomorrowland-redesign",
+        "edition": "2026-12-19.json",
         "kicker": "Theme parks",
-        "headline": "Ride a Mardi Gras Float at Universal Orlando: 2027 Bookings Are Open",
+        "headline": "Disneyland's Autopia Isn't Closing in 2027 After All",
         "stats": [
-            ("$99.99", "Per person, plus tax"),
-            ("3", "Courses before the parade"),
-            ("Feb. 6", "Mardi Gras 2027 starts"),
+            ("2027", "Deadline that just moved"),
+            ("Gas", "Engines get more time"),
+            ("TBD", "Tomorrowland redesign"),
         ],
-        "fb_hook": "At Universal Orlando's Mardi Gras, you can ride a parade float and toss the beads yourself.",
+        "fb_hook": "Disneyland's Autopia got a reprieve from California, but don't call it a happy ending yet.",
         "caption": (
-            "Toss the beads instead of catching them. Reservations are open for Universal Orlando's Mardi Gras Float "
-            "Ride and Dine, offered every event night at Universal Studios Florida, Feb. 6 to March 27, 2027.\n\n"
-            "You get a three-course meal at one of six restaurants, then a reserved spot on a parade float. It starts "
-            "at $99.99 plus tax per person, and you book at least 24 hours ahead at UniversalOrlando.com/MardiGras or "
-            "407-224-7554. Pass Members get 15% off, subject to availability.\n\n"
+            "Start your (gas) engines a little longer. Disneyland's Autopia isn't closing in 2027 after all: "
+            "California's Air Resources Board amended its deal with the resort, giving it \"greater flexibility\" to "
+            "sunset the ride's gas engines.\n\n"
+            "The catch: Tomorrowland is getting a redesign, announced at D23, and Imagineers are still working out "
+            "what stays. No new closing date was reported, so check Disneyland's site before a visit.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#universalorlando #mardigras #universalstudiosflorida #orlando #fununc"
+            "#disneyland #autopia #tomorrowland #disneyparks #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-today-iowa-at-tennessee-boise-state-at-texas-texas-tech-at-miami-cfp",
-        "kicker": "College football",
-        "headline": "Today: Iowa at Tennessee Starts a Three-Game Playoff Saturday",
-        "hook": "Three Playoff games today. One QB sued to play.",
-        "question": "Which underdog wins today: Iowa, Boise State or Tech?",
+        "story": "s-today-pitt-louisville-volleyball-final-arsenal-united-vikings-lions",
+        "kicker": "Volleyball",
+        "headline": "Today: Pitt and Louisville Play for a First Volleyball Title",
+        "hook": "Two programs. Zero titles. One leaves a champion.",
+        "question": "Who's your pick for best team in college sports right now?",
         "stats": [
-            ("Noon ET", "Iowa at Tennessee, ABC"),
-            ("3:30 ET", "Boise State at Texas, TNT"),
-            ("7:30 ET", "Texas Tech at Miami, TNT"),
+            ("34-1", "Pitt's record"),
+            ("33-4", "Louisville's record"),
+            ("3:30 ET", "Final on ABC"),
         ],
-        "fb_hook": "Three College Football Playoff games today, and Texas Tech's quarterback had to go to court to play in one.",
+        "fb_hook": "Pitt or Louisville: someone wins a first volleyball national title today.",
         "caption": (
-            "Win today, play on New Year's Day. Lose, season over. Three Playoff games, starting at noon ET.\n\n"
-            "No. 11 Iowa at No. 6 Tennessee, noon ET, ABC/ESPN. No. 12 Boise State at No. 5 Texas, 3:30 ET, TNT. "
-            "No. 10 Texas Tech at No. 7 Miami, 7:30 ET, TNT, with QB Thomas Castellanos cleared by a court order.\n\n"
-            "Which underdog wins today: Iowa, Boise State or Tech?\n\n"
+            "Someone wins a first national title today. Pitt (34-1) vs. Louisville (33-4), 3:30 ET, ABC, San Antonio.\n\n"
+            "Olivia Babcock hit Wisconsin for 29 kills in Pitt's semi. Louisville swept Penn State to get here.\n\n"
+            "Who's your pick for best team in college sports right now?\n\n"
             "Full story: link in bio.\n\n"
-            "#cfp #collegefootball #tennesseefootball #texastech #sportsunc"
+            "#ncaavolleyball #pittvolleyball #louisvillevolleyball #volleyball #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-congress-passes-farm-bill-snap-cost-shift-2029",
-        "kicker": "Politics",
-        "headline": "Congress Passes First Farm Bill Since 2018, Delays SNAP Cost Shift",
+        "story": "s-chalamet-snl-goodnights-ai-guardrails-charli-xcx",
+        "kicker": "Entertainment",
+        "headline": "Timothée Chalamet Uses 'SNL' Goodnights to Ask for AI Guardrails",
         "stats": [
-            ("88-9", "Senate vote"),
-            ("376-43", "House vote"),
-            ("2029", "New start for state SNAP costs"),
+            ("Dec. 19", "Last 'SNL' of 2026"),
+            ("$40M", "'Dune: Part Three' Friday"),
+            ("$85M", "Projected weekend"),
         ],
-        "fb_hook": "Congress just passed its first farm bill since 2018, and it pushes back a big SNAP change.",
+        "fb_hook": "Timothée Chalamet ended his 'SNL' night with a message for the people in charge of AI.",
         "caption": (
-            "A farm bill, finally. The Senate passed the five-year farm bill 88-9 on Dec. 18, a week after the House "
-            "voted 376-43. It's the first one Congress has passed since 2018, and President Trump said he intends to "
-            "sign it.\n\n"
-            "It moves the start of states paying 5% to 15% of SNAP benefit costs from October 2027 to October 2029. "
-            "Expanded work requirements still take effect as scheduled. It also makes year-round E15 gasoline sales "
-            "permanent.\n\n"
+            "Timothée Chalamet closed his \"Saturday Night Live\" hosting night on Dec. 19 by asking officials to "
+            "regulate artificial intelligence. \"Those that are actually in power with this thing, please put some "
+            "guardrails on,\" he said during the goodnights, beside Charli xcx and his \"Dune: Part Three\" co-stars.\n\n"
+            "It was the show's last episode of 2026. \"Dune: Part Three\" took about $40 million on Friday, pointing "
+            "to an $85 million weekend, with estimates due Sunday.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#farmbill #snap #congress #e15 #newsunc"
+            "#snl #timotheechalamet #ai #dune #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-xbox-skydance-halo-movie-warcraft-tv-series",
-        "kicker": "Video games",
-        "headline": "Halo Is Getting a Movie and Warcraft a TV Series, Xbox Says",
+        "story": "s-jump-festa-2027-day-2-one-piece-film-god-valley-august-6-chainsaw-man-dandadan",
+        "kicker": "Anime",
+        "headline": "One Piece's God Valley Movie Hits Japan Aug. 6, Leading Jump Festa's Day 2",
         "stats": [
-            ("1st", "Halo feature film"),
-            ("July 23, 2027", "A Minecraft Movie Squared"),
-            ("June 30, 2028", "Call of Duty film"),
+            ("Aug. 6", "God Valley in Japan"),
+            ("July", "Dandadan Season 3"),
+            ("Oct.", "SPY x FAMILY Season 4"),
         ],
-        "fb_hook": "Master Chief is headed to the big screen, and Warcraft is getting a TV series.",
+        "fb_hook": "Roger, Garp and Rocks on the big screen: One Piece's God Valley movie finally has a date. 🏴‍☠️",
         "caption": (
-            "Master Chief is going to the movies. Xbox said Dec. 18 it's expanding its deal with Skydance to make the "
-            "first Halo feature film and a Warcraft TV series, executive produced by Jonathan Nolan, Lisa Joy and "
-            "Athena Wickham.\n\n"
-            "No director, cast or release window yet for either. Already dated: A Minecraft Movie Squared on July 23, "
-            "2027, and Paramount's Call of Duty: Modern Warfare film on June 30, 2028.\n\n"
+            "God Valley is coming. 🏴‍☠️ ONE PIECE FILM GOD VALLEY opens in Japan Aug. 6, 2027, with a first teaser "
+            "starring Gol D. Roger, Garp and Rocks. It's the first One Piece movie since FILM RED, and no U.S. date yet.\n\n"
+            "Jump Festa's Day 2 didn't stop there: Chainsaw Man: Assassins Arc as a TV series in summer 2027, "
+            "Dandadan Season 3 in July, SPY x FAMILY Season 4 in October, and a new HAIKYU!! movie June 4 in Japan. "
+            "Which one are you most hyped for?\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#halo #warcraft #xbox #masterchief #gameunc"
+            "#onepiece #jumpfesta #chainsawman #dandadan #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-labor-department-401k-alternatives-rule-private-equity",
-        "kicker": "Retirement",
-        "headline": "New Labor Department Rule Eases the Path for Private Equity in 401(k)s",
+        "story": "s-bitcoin-worst-december-since-2013-what-it-means",
+        "kicker": "Crypto",
+        "headline": "Bitcoin Is On Track for Its Worst December Since 2013",
         "stats": [
-            ("6", "Factors the rule lists"),
-            ("$11T", "Held in 401(k)s"),
-            ("Feb. 13", "Takes effect, our count"),
+            ("-25%", "Bitcoin this month"),
+            ("-64%", "From its record high"),
+            ("4%+", "Safe yields to compare"),
         ],
-        "fb_hook": "Private equity and crypto could show up in your 401(k) menu. Here's what to check if they do.",
+        "fb_hook": "Bitcoin is on pace for its worst December since 2013. Here's what that means for your money.",
         "caption": (
-            "Private equity could come to your 401(k). A Labor Department rule issued Dec. 8 gives employers a legal "
-            "safe harbor for adding private equity, private credit, real estate or crypto to their plan menus. No "
-            "plan has to, and by our count it takes effect Feb. 13, 2027.\n\n"
-            "If an option shows up, check the fee disclosure for three things: the expense ratio, how often the fund "
-            "is valued, and any limits on moving money out. On a $10,000 balance, each extra percentage point of fees "
-            "is about $100 a year. News and education, not financial advice.\n\n"
+            "Bitcoin has lost about 25% this month, on track for its worst December since 2013, per CryptoRank. "
+            "It's down more than half this year and roughly 64% below its October 2025 record.\n\n"
+            "Why rates matter: bitcoin pays no interest, so when an insured savings account or a short-term Treasury "
+            "pays 4% or more, it has to work harder. Careful investors keep crypto a small slice of a diversified "
+            "plan, sized so losing half wouldn't change their life. News and education, not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#401k #retirement #privateequity #personalfinance #financeunc"
+            "#bitcoin #crypto #investing #personalfinance #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-kith-lord-of-the-rings-elijah-wood-dec-21",
-        "kicker": "Style",
-        "headline": "Kith for The Lord of the Rings Drops Monday, With Elijah Wood in the Campaign",
+        "story": "s-nike-caitlin-1-sea-of-red-ih7423-601-dec-21",
+        "kicker": "Sneakers",
+        "headline": "Nike Caitlin 1 \"Sea of Red\" Drops Monday for $140",
         "stats": [
-            ("Dec. 21", "Drop day"),
-            ("11 a.m.", "Local time, NY, London, Paris, Tokyo"),
-            ("18k", "Gold ring by Greg Yüna"),
+            ("Dec. 21", "SNKRS drop"),
+            ("10 a.m. ET", "Release time"),
+            ("$140", "Unisex sizing"),
         ],
-        "fb_hook": "Frodo himself fronts Kith's Lord of the Rings drop Monday, and there's an 18k gold ring.",
+        "fb_hook": "Caitlin Clark's first signature Nike just went full Chiefs, and it drops tomorrow.",
         "caption": (
-            "One ring to rule the group chat. Kith's Monday Program for Dec. 21 is a Lord of the Rings collection for "
-            "the films' 25th anniversary, with Elijah Wood in the campaign. It drops at 11 a.m. local time in New York, "
-            "London, Paris and Tokyo, in stores, online and on the Kith App.\n\n"
-            "The flex: a made-to-order 18k gold ring by Greg Yüna with elvish script. Also: a Helm of Sauron incense "
-            "holder, Minas Tirith bookends and vintage-washed film tees. Prices TBA.\n\n"
+            "CC went Chiefs. 🔴🟡 The Nike Caitlin 1 \"Sea of Red\" (IH7423-601) hits SNKRS Monday, Dec. 21 at "
+            "10 a.m. ET for $140 in unisex sizing: University Red upper, gold midsole and outsole, chrome Swoosh.\n\n"
+            "No NFL logos, just the colors. Unc's call: if you rock with CC or the Chiefs, this is the cleanest one yet.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#kith #lordoftherings #elijahwood #kithmondayprogram #dripunc"
+            "#nike #caitlinclark #sneakers #snkrs #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-nike-hiring-freeze-travel-cuts-q2-sales-down-11-percent",
-        "kicker": "News",
-        "headline": "Nike Freezes Hiring After Sales Fell 11% to $11 Billion",
+        "story": "s-glowup-tiktok-australia-no-1-canada-no-3-three-prices-1875-to-170",
+        "kicker": "Trends",
+        "headline": "#glowup Tops TikTok Beauty in Australia. The Look Starts at $18.75",
         "stats": [
-            ("-11%", "Quarterly sales"),
-            ("$11.0B", "Revenue"),
-            ("May", "Freeze runs through"),
+            ("No. 1", "TikTok beauty, Australia"),
+            ("31.4M", "Views in Canada"),
+            ("$18.75", "The cheap version"),
         ],
-        "fb_hook": "Nike just froze hiring after an 11% sales drop. Here's what it means if you shop there.",
+        "fb_hook": "The TikTok glow-up is everywhere this week. The part you can actually buy starts at $18.75.",
         "caption": (
-            "Nike is tightening up. It's freezing hiring and cutting travel through the end of its fiscal year in May, "
-            "Bloomberg reported Dec. 18, after quarterly sales fell 11% to $11.0 billion.\n\n"
-            "For shoppers: nothing yet. No new markdowns or store closures announced, and its sale section is still "
-            "running. Aunt's take: buy from the sale section, and only what you'd still wear in March.\n\n"
+            "Darling, the glow-up is a format, not a product. #glowup is No. 1 on TikTok's beauty list in Australia "
+            "and No. 3 in Canada, with 31.4 million views there in a week: old photos first, then now.\n\n"
+            "The look at three prices: TIRTIR's Mask Fit AI Filter Cushion at $18.75, Glow Recipe's Watermelon Glow kit "
+            "at $48, and Shark's FlexStyle at $169.99 for the hair half. The rest is sleep and a good haircut.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#nike #fashionnews #retail #sneakers #fashionaunt"
+            "#glowup #tiktokbeauty #makeup #beautydeals #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "christmas-tree-trends-2026-dried-orange-garland-one-big-bow-burgundy-how-to",
-        "kicker": "Holiday",
-        "headline": "Christmas Tree Trends 2026: Dried Oranges, One Big Bow and Deep Burgundy",
+        "story": "layered-patterned-fabrics-aged-wood-florals-nostalgic-living-room-how-to",
+        "kicker": "Styles",
+        "headline": "How to Layer Florals, Patterns and Aged Wood Into a Nostalgic Living Room",
         "stats": [
-            ("7", "Tree looks for 2026"),
-            ("1", "Big idea per tree"),
-            ("~1 hr", "To copy a look"),
+            ("3", "Patterns, one quiet base"),
+            ("1", "Piece of aged wood"),
+            ("~45 min", "To layer it"),
         ],
-        "fb_hook": "This year's Christmas tree trend is fewer ornaments and one big move. Here's how to copy it tonight.",
+        "fb_hook": "Amy Grant and Vince Gill's farmhouse living room breaks the matching-set rule, beautifully.",
         "caption": (
-            "Still decorating? Do less. Livingetc's 2026 tree trends include dried-orange garlands, one sculptural bow "
-            "instead of many ornaments, draped fabric and tulle, paper chains, and deep burgundy in place of bright "
-            "red. Homes & Gardens adds food-themed trees: sugared berries, apples and pears.\n\n"
-            "Our plan takes about an hour on a lit tree: pick one idea, keep to two reds, add three textures, and put "
-            "the big move on first, then fill gaps with what you already own.\n\n"
+            "Florals at the window, patterned armchairs, wood-wall panels and a ladder-back chair: Amy Grant and Vince "
+            "Gill's Nashville farmhouse living room skips the matching set, Homes & Gardens reported Dec. 20.\n\n"
+            "Our 45-minute plan: one big lead pattern, a second at half or double its scale, a quiet cream or oatmeal "
+            "base, and one piece of aged wood. Thrifted and inherited pieces are the point.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#christmastree #christmasdecor #holidaydecor #christmas2026 #casaaunt"
+            "#interiordesign #farmhousestyle #patternmixing #livingroomdecor #casaaunt"
         ),
     },
 ]
-
-
 # ------------------------------------------------------------------- helpers
 def slugify(text, maxlen=72):
     """Same as the papers' build.py, so the links match the story pages."""
