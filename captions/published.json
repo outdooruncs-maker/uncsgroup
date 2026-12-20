@@ -781,5 +781,9 @@
    "fb_comment": "pending: facebook.com comment box showed David Teng, not Uncs Group",
    "fb_post": "chrome"
   }
+ },
+ "2026-12-20": {
+  "hand_run": "IN PROGRESS: the owner's hand run is posting everything for today through Business Suite (Chrome) from the desktop. A scheduled run must not post anything for 2026-12-20; stop.",
+  "computer": "desktop FalconNW-Arc (by hand in Chrome; Graph API token not reaching Meta)"
  }
 }
