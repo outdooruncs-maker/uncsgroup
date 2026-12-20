@@ -2,6 +2,36 @@
  "paper": "finance",
  "videos": [
   {
+   "id": "tpUb4WSC968",
+   "url": "https://www.youtube.com/watch?v=tpUb4WSC968",
+   "title": "I Gave $1,000 to AI Agents and Let Them Invest It: Here’s How It Went",
+   "channel": "The Wall Street Journal",
+   "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
+   "channelThumb": "https://yt3.ggpht.com/zbPzRWTIiIg_sNPoAgBf4COWvAoac3vgbiTEu1dfpqH3YPDNvnxMjDtAGftuw5EPx8wfSjMzr2I=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-20T00:00:09Z",
+   "thumb": "https://i.ytimg.com/vi/tpUb4WSC968/maxresdefault.jpg",
+   "description": "WSJ’s Gunjan Banerji describes her experience allowing a roster of AI agents with varying risk profiles to try to beat the market.\n\n#WSJ #AI #Trade",
+   "source": "@WSJ",
+   "seconds": 169,
+   "short": false,
+   "views": 8886
+  },
+  {
+   "id": "bxlEEFmz6Ps",
+   "url": "https://www.youtube.com/watch?v=bxlEEFmz6Ps",
+   "title": "What JD Vance’s Rocky Reception at AmericaFest Reveals About the GOP",
+   "channel": "The Wall Street Journal",
+   "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
+   "channelThumb": "https://yt3.ggpht.com/zbPzRWTIiIg_sNPoAgBf4COWvAoac3vgbiTEu1dfpqH3YPDNvnxMjDtAGftuw5EPx8wfSjMzr2I=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-19T23:41:05Z",
+   "thumb": "https://i.ytimg.com/vi/bxlEEFmz6Ps/maxresdefault.jpg",
+   "description": "Vice President JD Vance fired back at demonstrators who repeatedly interrupted his speech at Turning Point USA’s AmericaFest. WSJ’s Aaron Zitner reports from the scene. \n\n#WSJ #JDVance #TPUSA #GOP",
+   "source": "@WSJ",
+   "seconds": 115,
+   "short": false,
+   "views": 17838
+  },
+  {
    "id": "tg_7bOGK__0",
    "url": "https://www.youtube.com/watch?v=tg_7bOGK__0",
    "title": "David Fajgenbaum on the goal of Every Cure",
@@ -1170,36 +1200,6 @@
    "seconds": 202,
    "short": false,
    "views": 665
-  },
-  {
-   "id": "wd0IAZDaPEY",
-   "url": "https://www.youtube.com/watch?v=wd0IAZDaPEY",
-   "title": "Expect tension between AI investment, restrictive Fed in 2027: Vanguard's Davis",
-   "channel": "CNBC Television",
-   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-15T12:53:54Z",
-   "thumb": "https://i.ytimg.com/vi/wd0IAZDaPEY/maxresdefault.jpg",
-   "description": "CNBC’s “Squawk Box” team discusses the state of the U.S. economy and the outlook for markets and the economy in 2027 with Joe Davis, global chief economist and global head of the investment strategy group at Vanguard.",
-   "source": "@CNBCtelevision",
-   "seconds": 255,
-   "short": false,
-   "views": 3286
-  },
-  {
-   "id": "nKNDQMoRk3g",
-   "url": "https://www.youtube.com/watch?v=nKNDQMoRk3g",
-   "title": "Buffett Wisdom",
-   "channel": "CNBC Television",
-   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-15T08:00:11Z",
-   "thumb": "https://i.ytimg.com/vi/nKNDQMoRk3g/maxresdefault.jpg",
-   "description": "December 15, 2026; Your 60-second money minute. Today’s topic: Buffett Wisdom\n\nFor access to live and exclusive video from CNBC subscribe to CNBC PRO: https://cnb.cx/42d859g\n\n» Subscribe to CNBC TV: https://cnb.cx/SubscribeCNBCtelevision\n» Subscribe to CNBC: https://cnb.cx/SubscribeCNBC\n» Watch CNBC on the go with CNBC+: https://www.cnbc.com/WatchCNBCPlus\n\n\nTurn to CNBC TV for the latest stock mar",
-   "source": "@CNBCtelevision",
-   "seconds": 111,
-   "short": false,
-   "views": 1938
   }
  ]
 }
