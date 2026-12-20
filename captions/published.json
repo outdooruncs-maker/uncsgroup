@@ -783,49 +783,78 @@
   }
  },
  "2026-12-20": {
-  "hand_run": "IN PROGRESS: the owner's hand run is posting everything for today through Business Suite (Chrome) from the desktop. A scheduled run must not post anything for 2026-12-20; stop.",
-  "computer": "desktop FalconNW-Arc (by hand in Chrome; Graph API token not reaching Meta)",
+  "computer": "desktop FalconNW-Arc (hand run in Business Suite, Chrome; Graph API token not reaching Meta)",
   "uncs_group": "carousel via Business Suite (Chrome), 10 slides, published 04:50",
   "outdoor": {
    "ig_reel": "done 04:51 via Business Suite (Chrome)",
    "story": "done 04:52 via Business Suite (Chrome)",
-   "page_reel": "done 05:13 via Business Suite (Chrome)"
+   "page_reel": "done 05:13 via Business Suite (Chrome)",
+   "fb_time": "05:22",
+   "fb_url": "https://www.outdoorunc.com/public-land/blm-s-grazing-rule-rewrite-publishes-monday-takes-effect-jan-20/",
+   "fb_comment": "pending: facebook.com comment box shows David Teng, not Uncs Group"
   },
   "fun": {
    "ig_reel": "done 04:53 via Business Suite (Chrome)",
    "story": "done 04:55 via Business Suite (Chrome)",
-   "page_reel": "done 05:14 via Business Suite (Chrome)"
+   "page_reel": "done 05:14 via Business Suite (Chrome)",
+   "fb_time": "05:23",
+   "fb_url": "https://www.fununc.com/theme-parks/disneyland-s-autopia-isn-t-closing-in-2027-after-all-california-gives/",
+   "fb_comment": "pending: facebook.com comment box shows David Teng, not Uncs Group"
   },
   "news": {
    "ig_reel": "done 04:56 via Business Suite (Chrome)",
    "story": "done 04:57 via Business Suite (Chrome)",
-   "page_reel": "done 05:15 via Business Suite (Chrome)"
+   "page_reel": "done 05:15 via Business Suite (Chrome)",
+   "fb_time": "05:25",
+   "fb_url": "https://www.newsunc.com/entertainment/timothee-chalamet-uses-snl-goodnights-to-ask-for-ai-guardrails/",
+   "fb_comment": "pending: facebook.com comment box shows David Teng, not Uncs Group"
   },
   "story_computer": "desktop FalconNW-Arc",
   "game": {
    "ig_reel": "done 04:59 via Business Suite (Chrome)",
    "story": "done 05:00 via Business Suite (Chrome)",
-   "page_reel": "done 05:16 via Business Suite (Chrome)"
+   "page_reel": "done 05:16 via Business Suite (Chrome)",
+   "fb_time": "05:26",
+   "fb_url": "https://www.gameunc.com/anime-comics/one-piece-s-god-valley-movie-hits-japan-aug-6-leading-jump-festa-s-day-2/",
+   "fb_comment": "pending: facebook.com comment box shows David Teng, not Uncs Group"
   },
   "finance": {
    "ig_reel": "done 05:01 via Business Suite (Chrome)",
    "story": "done 05:03 via Business Suite (Chrome)",
-   "page_reel": "done 05:17 via Business Suite (Chrome)"
+   "page_reel": "done 05:17 via Business Suite (Chrome)",
+   "fb_time": "05:27",
+   "fb_url": "https://www.financeunc.com/crypto/bitcoin-is-on-track-for-its-worst-december-since-2013/",
+   "fb_comment": "pending: facebook.com comment box shows David Teng, not Uncs Group"
   },
   "drip": {
    "ig_reel": "done 05:04 via Business Suite (Chrome)",
    "story": "done 05:05 via Business Suite (Chrome)",
-   "page_reel": "done 05:19 via Business Suite (Chrome)"
+   "page_reel": "done 05:19 via Business Suite (Chrome)",
+   "fb_time": "05:28",
+   "fb_url": "https://www.dripunc.com/sneakers/nike-caitlin-1-sea-of-red-ih7423-601-hits-snkrs-mon-dec-21-for-140-caitlin-clark/",
+   "fb_comment": "pending: facebook.com comment box shows David Teng, not Uncs Group"
   },
   "fashion": {
    "ig_reel": "done 05:07 via Business Suite (Chrome)",
    "story": "done 05:09 via Business Suite (Chrome)",
-   "page_reel": "done 05:20 via Business Suite (Chrome)"
+   "page_reel": "done 05:20 via Business Suite (Chrome)",
+   "fb_time": "05:29",
+   "fb_url": "https://www.fashionaunt.com/trends/glowup-tiktok-australia-no-1-canada-no-3-three-prices-1875-to-170/",
+   "fb_comment": "pending: facebook.com comment box shows David Teng, not Uncs Group"
   },
   "casa": {
    "ig_reel": "done 05:10 via Business Suite (Chrome)",
    "story": "done 05:11 via Business Suite (Chrome)",
-   "page_reel": "done 05:21 via Business Suite (Chrome)"
+   "page_reel": "done 05:21 via Business Suite (Chrome)",
+   "fb_time": "05:30",
+   "fb_url": "https://www.casaaunt.com/styles/layered-patterned-fabrics-aged-wood-florals-nostalgic-living-room-how-to/",
+   "fb_comment": "pending: facebook.com comment box shows David Teng, not Uncs Group"
+  },
+  "sports": {
+   "fb_time": "05:25",
+   "fb_url": "https://www.sportsunc.com/volleyball/today-pitt-and-louisville-play-for-a-first-volleyball-title/",
+   "fb_comment": "pending: facebook.com comment box shows David Teng, not Uncs Group",
+   "held": "Sports .og Reel, Story and Page Reel held for the 11:41 midday run"
   }
  }
 }
