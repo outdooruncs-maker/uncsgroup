@@ -192,6 +192,9 @@ General:
 - Never Boost, never turn on "Make this an ad post", always "Maybe later" on ad prompts.
 - Never type a password, accept terms, or post to David's personal profile.
 - Stop if a login, verification or unknown dialog appears.
+- First comments in Chrome (when the API can't): Business Suite has no comment box, so comment on facebook.com.
+  Switch the profile first (account menu > "Switch to Uncs Group"), check the box reads "Comment as Uncs Group",
+  and never comment as David Teng.
 
 Helpers (run with the javascript tool):
 - File-input patch (after every page load, before Add photo/video):
@@ -283,4 +286,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 
 ## Status
 2026-12-20 morning: Graph API still gets no token; hand run posted through Business Suite in Chrome from the desktop FalconNW-Arc:
-carousel (10 slides), 8 .og Reels + Stories, 8 Page Reels, 9 Uncs Group Facebook posts; Sports .og/Page held for midday; link comments pending (facebook.com shows "Comment as David Teng"; Dec. 19's are also still pending).
+carousel (10 slides), 8 .og Reels + Stories, 8 Page Reels, 9 Uncs Group Facebook posts; Sports .og/Page held for midday; link comments for Dec. 19 and 20 added on facebook.com as Uncs Group at 9:15.
