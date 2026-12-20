@@ -21,22 +21,24 @@ outdoor, fun, sports, news, game, finance, drip, fashion, casa.
 4. **Uncs Group Facebook Page:** nine posts, one per paper, **ALL PUBLISHED TOGETHER IN THE MORNING** right after
    steps 1-3 (no scheduling, no spreading across the day). Then a "Read more: <story URL>" first comment goes on each.
 
-How: `make_posts.py --publish --go` posts 1, the .og Reels in 2, 3 and 4 (with the first comments) through Meta's
-Graph API, Instagram first (1, 2), then Facebook (3, 4). Only the .og Stories go up in Business Suite (Chrome),
-because the API can't add the link sticker.
+How: **Chrome is the default** (owner's call, Dec. 20, 2026, while the Graph API token isn't reaching Meta).
+Everything goes up in Meta Business Suite in Chrome, Instagram first (1, 2), then Facebook (3, 4), and the first
+comments go on facebook.com, all posted by helper agents (Posting, below). The Graph API path is paused: don't run
+`make_posts.py --publish` until the owner says the token is fixed and switches back.
 
 ## Who runs it
 - The scheduled task "Uncs Group: daily Instagram and Facebook posts" runs at 5:04 a.m. Pacific. It needs no "go"
   from the owner.
 - A run the owner starts by hand (e.g. "Kick off?") is different: show him the nine picks and wait for his **go**.
 - "Uncs Group: Facebook first comments" runs at 7:05 and 9:05 a.m. as a backup. It only adds any link comment
-  the morning run missed (`make_posts.py --publish --comments --go`).
+  the morning run missed, on facebook.com in Chrome (runbooks/facebook-comments.md).
 - "Sports Unc: midday Instagram post" runs at 11:41 a.m. and executes runbooks/sports-midday.md.
 - "Uncs Group: paper accounts' extra Reels" runs at about 11:20 a.m. and 5:20 p.m. (see "Extra Reels" below).
-- When the Claude desktop app is offline, scheduled tasks can't start. A chat session can still run everything:
-  the Graph API part from any cloud session, the Stories through whichever Chrome is connected.
+- When the Claude desktop app is offline, scheduled tasks can't start. A chat session can still run everything
+  through whichever Chrome is connected (desktop first, as below).
 
-## Graph API access
+## Graph API access (paused)
+Not used while Chrome is the default; kept for when the owner switches back.
 - The Default cloud environment holds a network secret for graph.facebook.com that signs every request as the
   owner (David Teng). The script asks Meta for each Page's own token (`me/accounts`) and keeps it in memory only.
   It needs graph.facebook.com, rupload.facebook.com (video uploads) and www.uncsgroup.com (the carousel check) on
@@ -46,7 +48,7 @@ because the API can't add the link sticker.
 - If a call fails for access (HTTP 190 expired token, 10/200 permission), stop and tell the owner: the token or
   its permissions need renewing in Meta. Never try to log in.
 
-## Which browser posts (the .og Stories, and the extra Reels)
+## Which browser posts (everything, while Chrome is the default)
 1. `list_connected_browsers`. First choice is the DESKTOP, "FalconNW-Arc" (Chrome deviceId
    1d20dc55-d4c1-4f16-82b6-c92336762425). `select_browser` it and check:
    - Business Suite loads, signed in as David Teng;
@@ -126,29 +128,36 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
    
    The magenta box marks where Reel text may sit (x 175-905, at least 260 px above the bottom). Open a single
    file full size only when a sheet leaves a real doubt.
-8. Commit, push, and confirm https://www.uncsgroup.com/ig/ shows today's cards (the shell can reach
-   www.uncsgroup.com; `--publish` also checks every carousel image is live and current). The shell can't reach
-   the paper sites (proxy 403), so check story links in Chrome with
-   `performance.getEntriesByType('navigation')[0].responseStatus`.
+8. Commit and push. The shell can't reach the paper sites (proxy 403), so check every story link in Chrome with
+   `performance.getEntriesByType('navigation')[0].responseStatus` (one site per browser_batch).
 9. Hand run only: show the picks and wait for **go**.
-10. Post (below): first `python -X utf8 make_posts.py --publish --hold sports` (a dry run that lists what will go
-    up), then `python -X utf8 make_posts.py --publish --hold sports --go`, then the .og Stories in Chrome for every
-    paper except Sports (its Story goes up at midday). Record, commit and push, and
-    report to the owner.
+10. Write the caption files to out/cap/ (below), then post in Chrome (Posting 1-5): the carousel, the .og Reels and
+    Stories and the Page Reels for every paper except Sports (held for midday), the nine Uncs Group Facebook posts,
+    then their first comments. Record, commit and push, and report to the owner.
+
+Caption files (out/ is not in git): for each post, `out/cap/<paper>-ig.txt` = `make_posts.full_caption(post,
+make_posts.load_story(post))`, `<paper>-fb.txt` = the same with "link in bio" replaced by its story URL (from
+public/ig/posts.json, today's entries), `<paper>-fbhook.txt` = `make_posts.fb_caption(post, story)`; plus
+`out/cap/carousel.txt` = `make_posts.carousel_caption(pairs)` and `out/cap/urls.json` (paper -> story URL). Turn a
+file into a JS string for the paste helper with `python3 -c "import json;print(json.dumps(open(PATH).read()))"`.
 
 ## Keeping the posting run small
 Every screenshot, zoom and page read stays in the session, and all of it is resent on every later step, so one
 session posting 45 times costs far more per post at the end than at the start. So:
-- The Graph API part is one command in the main session (Posting 1); it prints one line per post.
-- **Post the Stories through fresh helper agents, one batch at a time, never in parallel** (one Chrome). Start
-  each batch with the Agent tool (general-purpose, `run_in_background: false`) and wait for it before starting the
-  next: the .og Stories (Posting 2), three papers per agent, in POSTS order.
-- Give each agent everything it needs in its prompt, so it reads nothing else: the date, its papers with each
-  one's ids from the table, file paths, caption text (or the make_posts call that prints it), the story URL, which
-  browser to `select_browser`, and the instruction to read only "Posting" > General, Helpers and its own section
+- The main session posts the carousel (Posting 1) itself; everything else goes through **fresh helper agents, one
+  batch at a time, never in parallel** (one Chrome). Start each batch with the Agent tool (general-purpose,
+  `run_in_background: false`) and wait for it before starting the next, in POSTS order:
+  - .og Reel + Story (Posting 2): three papers per agent;
+  - Page Reels (Posting 3): four papers per agent;
+  - the nine Uncs Group Facebook posts (Posting 4): one agent;
+  - the first comments (Posting 5): one agent.
+- Give each agent a short brief file (out/cap/AGENT_<step>.md) so it reads nothing else: the date, which browser
+  to `select_browser`, its papers with each one's ids from the table, the media paths, which out/cap caption file
+  to paste, the story URLs, the rules (Post to check, no Boost/ads, no passwords/terms, never David's personal
+  profile, stop on dialogs, never post twice), and to read only "Posting" > General, Helpers and its own section
   of this file. Tell it to reply with one line per paper (done, the time, or what failed) and nothing else.
 - After each agent, the main session writes the result into captions/published.json (Recording) before starting
-  the next batch. If an agent says a Story failed, don't repeat it blind: check Business Suite first (No
+  the next batch. If an agent says a post failed, don't repeat it blind: check Business Suite first (No
   duplicates).
 - If the Agent tool isn't available, or an agent can't reach Chrome, post in the main session, following the same
   rules.
@@ -162,39 +171,18 @@ session posting 45 times costs far more per post at the end than at the start. S
   - Don't print whole page HTML in javascript results; return only the short string you need.
 
 ## Posting
-### 1. Graph API: carousel, .og Reels, Page Reels, Uncs Group Facebook posts and first comments
-Run `python -X utf8 make_posts.py --publish` (dry run), then `python -X utf8 make_posts.py --publish --go`. In order:
-1. **@uncs_group carousel:** the cover, then every card in POSTS order, caption `carousel_caption`. Instagram
-   fetches the images from www.uncsgroup.com/ig/, so they must be pushed and live first (the script checks).
-2. **Each .og Reel:** `out/reels/<DATE>-<paper>-reel.mp4` with `full_caption`, to the Instagram account linked to
-   the paper's Facebook Page (shared to the feed).
-3. **Each paper's Facebook Page Reel:** the same mp4, the full caption with "link in bio" replaced by the story URL.
-4. **Uncs Group Facebook Page:** the nine `-fb.jpg` cards with `fb_caption` (the hook), all published now in POSTS
-   order, never scheduled. Then the "Read more: <story URL>" first comment on each, as the Page.
-
-- It records each post in captions/published.json the moment it goes up, so running it again only does what's
-  missing. Before each post it also looks at the account's posts from the last ~20 hours and records a match
-  instead of posting twice.
-- A failed item prints `FAILED <item>: <Meta's error>` and the rest go on; the exit code is 1. Fix the cause and
-  run `--go` again once. If it fails again, leave it and tell the owner; don't post it in Chrome.
-- `--only <papers...>` limits it to those papers (no carousel). `--rehearse` uploads everything to Meta but
-  publishes nothing (Instagram containers expire unused; the Facebook draft Reels and unpublished photos are
-  deleted): use it to test after changing the publishing code.
-- Video processing takes up to a few minutes per Reel; let the command run (timeout 30 minutes).
-
-### Business Suite in Chrome (the .og Stories, and the extra Reels)
+### Business Suite in Chrome (the default)
 General:
 - Work in a new tab.
 - `file_upload` only accepts files under /home/claude.
 - Refs from `find` are only valid in that page load: always `find` again after a load.
-- Positions below are for a 1176x1019 window. If the window differs, use `find` refs and screenshots.
+- Positions below are for a 1176x1019 window. The desktop's window is often about 1400x845 instead: then use
+  `find` refs and small zoomed screenshots.
+- Each browser_batch may act on one site only: a navigate to another site starts a new batch.
 - Check "Post to" before every Publish/Share: read its text with the javascript tool, or zoom in on just that box.
 - Never Boost, never turn on "Make this an ad post", always "Maybe later" on ad prompts.
 - Never type a password, accept terms, or post to David's personal profile.
 - Stop if a login, verification or unknown dialog appears.
-- First comments in Chrome (when the API can't): Business Suite has no comment box, so comment on facebook.com.
-  Switch the profile first (account menu > "Switch to Uncs Group"), check the box reads "Comment as Uncs Group",
-  and never comment as David Teng.
 
 Helpers (run with the javascript tool):
 - File-input patch (after every page load, before Add photo/video):
@@ -204,14 +192,23 @@ Helpers (run with the javascript tool):
   `const dt=new DataTransfer();dt.setData('text/plain',TEXT);document.activeElement.dispatchEvent(new ClipboardEvent('paste',{clipboardData:dt,bubbles:true,cancelable:true}))`
 - Before navigating away from a composer: `window.addEventListener('beforeunload',e=>e.stopImmediatePropagation(),true)`
 
-### 2. Each .og account's Story (morning), and its Reel (extra Reels only)
-**Reel (extra Reels only; the morning Reels go through the API):**
+### 1. @uncs_group carousel (main session)
+1. Open `latest/composer/?asset_id=1582530668268112&business_id=3120713961605285`, wait ~6 s, apply the patch.
+2. Post to: untick row 1 (the Uncs Group Page), press Escape; it must read "uncs_group" only.
+3. Click Add photo/video, `find` the input, and `file_upload` the cover then each card in POSTS order, in one call
+   (10 files, under 3.8 MB).
+4. Click the text box and paste out/cap/carousel.txt.
+5. Check: 10 rows read "1080 x 1350", the preview starts with the cover, "Set date and time" is off. Publish, then
+   "Maybe later" on the ad prompt.
+
+### 2. Each .og account: Reel, then Story
+**Reel:**
 1. Open `latest/reels_composer/?asset_id=<Facebook Page id>&business_id=3120713961605285`. Use the Page id; an
    Instagram id fails.
 2. Wait 7 s, then apply the patch.
 3. Post to (390,164): untick the Page row (114,232). Press Escape once, then zoom: it should read the handle only.
 4. Click Add Video (142,284), `find` the input (ref_164), and `file_upload` the mp4.
-5. Click the caption box (ref_46) and paste `make_posts.full_caption(post, make_posts.load_story(post))`.
+5. Click the caption box (ref_46) and paste out/cap/<paper>-ig.txt (`make_posts.full_caption`).
 6. Click Next, then Share (both at (1082,971)), then Done (788,416) on "Reel processing".
 7. If the Reel won't post: post `out/reels/<DATE>-<paper>-card.jpg` from
    `latest/composer/?asset_id=<Instagram id>&business_id=3120713961605285` (Page unticked) with the same caption.
@@ -231,32 +228,46 @@ Helpers (run with the javascript tool):
 Resize JS:
 `const h=document.querySelector('[aria-label="resize"]');const r=h.getBoundingClientRect();let x=r.x+r.width/2,y=r.y+r.height/2;const o=(x,y,u)=>({bubbles:true,cancelable:true,clientX:x,clientY:y,pointerId:1,pointerType:'mouse',isPrimary:true,button:0,buttons:u?0:1,view:window});h.dispatchEvent(new PointerEvent('pointerdown',o(x,y)));h.dispatchEvent(new MouseEvent('mousedown',o(x,y)));for(let i=1;i<=12;i++){for(const t of [h,document,window]){t.dispatchEvent(new PointerEvent('pointermove',o(x-i*3,y+i)));t.dispatchEvent(new MouseEvent('mousemove',o(x-i*3,y+i)));}await new Promise(r=>setTimeout(r,30));}for(const t of [h,document,window]){t.dispatchEvent(new PointerEvent('pointerup',o(x-36,y+12,1)));t.dispatchEvent(new MouseEvent('mouseup',o(x-36,y+12,1)));}`
 
-### 3. Each paper's Facebook Page: Reel (extra Reels only)
+### 3. Each paper's Facebook Page: Reel
 Start only after every Instagram post is done.
 1. Open the same reels composer with the Page id.
 2. In Post to, keep the Page ticked and untick the .og row (114,266), so it reads the Page name only.
 3. Click Add Video (142,284) and `file_upload` the same mp4 (ref_184).
-4. In Description (ref_55), paste the full caption with "link in bio" replaced by the story URL.
+4. In Description (ref_55), paste out/cap/<paper>-fb.txt (the full caption with the story URL for "link in bio").
 5. Click Next (1082,971), then the Edit step's Next (1088,852), then Share (1082,971), then Done (788,416). Leave
    the "Share to Facebook story" toggle off.
 6. If the Reel fails, post the fallback card from `latest/composer/?asset_id=<Page id>&...` with only the Page
    ticked.
 
+### 4. Uncs Group Facebook Page: nine posts
+Right after 1-3, all nine now, in POSTS order (Sports included), never scheduled.
+1. Open `latest/composer/?asset_id=1582530668268112&business_id=3120713961605285`, wait ~6 s, apply the patch.
+2. Post to: untick the uncs_group Instagram row so it reads "Uncs Group" only.
+3. Add photo/video, `file_upload` public/ig/<DATE>-<paper>-fb.jpg, paste out/cap/<paper>-fbhook.txt.
+4. "Set date and time" off, Publish, "Maybe later". Run the beforeunload stopper, reload, next paper.
+
+### 5. First comments: "Read more: <story URL>" on each Uncs Group post
+Business Suite has no comment box, so comment on facebook.com.
+1. Switch the profile first: account menu (top right) > "Switch to Uncs Group". The Uncs Group Page is
+   https://www.facebook.com/profile.php?id=61597373069948.
+2. Find each of today's nine posts by its hook text, open its comment box and check it reads "Comment as Uncs
+   Group". If it shows any other name (e.g. David Teng), stop.
+3. Type `Read more: <story URL>` and press Enter. Skip a post that already has a "Read more:" comment.
+4. Leave the profile on Uncs Group and tell the owner, so he can switch back.
+
 ## Recording (captions/published.json)
-Write with `json.dumps(d, ensure_ascii=False, indent=1)+"\n"` (indent **1**). `--publish --go` writes its own part as
-each post goes up; the main session adds each Story (`"story": "done <HH:MM> via Business Suite (Chrome)"`, or
-`"skipped: <why>"`) and the `"story_computer"`.
+Write with `json.dumps(d, ensure_ascii=False, indent=1)+"\n"` (indent **1**). The main session writes each agent's
+results as they come in (a post that failed or was skipped gets `"skipped: <why>"` instead of "done"):
 ```
 "<DATE>": {
- "uncs_group": "carousel via Graph API, 10 slides, media <id>, published <HH:MM>",
- "<paper>": {"via": "api", "handle": "<handle>", "ig_reel": "<media id>", "page_reel": "<video id>",
-             "fb_post": "<post id>", "fb_time": "<HH:MM published>", "fb_url": "<story URL>",
-             "fb_comment": "done <HH:MM>", "story": "done <HH:MM> via Business Suite (Chrome)",
-             "posted": "<summary the script writes>"},
- "computer": "cloud session (Graph API)", "story_computer": "desktop FalconNW-Arc"
+ "uncs_group": "carousel via Business Suite (Chrome), 10 slides, published <HH:MM>",
+ "<paper>": {"ig_reel": "done <HH:MM> via Business Suite (Chrome)", "story": "done <HH:MM> via Business Suite (Chrome)",
+             "page_reel": "done <HH:MM> via Business Suite (Chrome)", "fb_time": "<HH:MM>", "fb_url": "<story URL>",
+             "fb_comment": "done <HH:MM> via facebook.com (Chrome) as Uncs Group"},
+ "computer": "desktop FalconNW-Arc"
 }
 ```
-Entries without `"via": "api"` were posted in Chrome: the script treats them as done.
+Entries without `"via": "api"` were posted in Chrome: the (paused) API script treats them as done.
 Then commit, push, and add a one-line note under Status below. Replace the old note; keep only the latest.
 
 ## Extra Reels (about 11:20 a.m. "am" and 5:20 p.m. "pm")

@@ -48,14 +48,11 @@ own first comment.
    question on the end card), e.g. with `--stills`, then `python3 tools/peek.py`.
 3. If the morning's hook, caption or question can be made better with news since dawn (a result, an injury
    update), edit only those fields of the Sports entry in make_posts.py, re-render, and commit. Keep the same story.
-4. `python -X utf8 make_posts.py --publish --only sports` (dry run: it should list the Sports .og Reel and Page
-   Reel only), then `python -X utf8 make_posts.py --publish --only sports --go`. It posts the question comment.
-5. The Sports .og Story in Chrome (CLAUDE.md Posting 2, Story), with `out/reels/<DATE>-sports-story.jpg`.
-
-**If the Graph API gets no token** (error code 2500 "An active access token must be used", or 190), post in
-Business Suite in Chrome on the desktop FalconNW-Arc (CLAUDE.md "Which browser posts"; owner's call, Dec. 20,
-2026): the .og Reel (Posting 2, Reel part, caption `make_posts.full_caption`), then the Sports Unc Page Reel
-(Posting 3), then the Story. Record them as Chrome posts and tell the owner the Graph API token isn't reaching Meta.
+4. Post in Business Suite in Chrome (Chrome is the default; CLAUDE.md "Which browser posts"): the @sportsunc.og
+   Reel (CLAUDE.md Posting 2, Reel, caption `make_posts.full_caption`), then its Story with
+   `out/reels/<DATE>-sports-story.jpg` (Posting 2, Story), then the Sports Unc Page Reel (Posting 3, caption with
+   the story URL for "link in bio"). The question is already on the Reel's end card and in the caption; there's
+   no separate question comment while posting in Chrome. Record them as Chrome posts.
 
 ## 4. Carousel or image day
 1. Use `plans/carousels/<DATE>-*.json` if it exists; otherwise write it (format in tools/sports_cards.py):
@@ -66,13 +63,12 @@ Business Suite in Chrome on the desktop FalconNW-Arc (CLAUDE.md "Which browser p
    - caption and question by the rules above; "link in bio" only when the post points to a story or tool.
 2. `python3 tools/sports_cards.py render <spec>`, check all slides on one peek sheet, commit and push, wait until
    https://www.uncsgroup.com/ig/sports/cal-<DATE>-1.jpg is live.
-3. `python3 tools/sports_cards.py publish <spec>` (dry run), then add `--go`. If the Graph API gets no token
-   (step 3), post in Business Suite in Chrome on the desktop instead: `latest/composer/?asset_id=<Sports Page
+3. Post in Business Suite in Chrome (the default): `latest/composer/?asset_id=<Sports Page
    id>&business_id=3120713961605285` with the .og account and the Sports Unc Page ticked, all slides in order and
    the spec's caption ("sportsunc.com" for "link in bio" on Facebook); record them under `sports-cal`.
 4. Don't post the held morning Reel today. In captions/published.json set the `sports` entry's `ig_reel` and
    `page_reel` to `"held: calendar <type> day"` so no later run posts it.
-5. Still post the Sports .og Story for the morning's story (render it with step 3.1, then post it as in step 3.5),
+5. Still post the Sports .og Story for the morning's story (render it with step 3.1, then post it as in step 3.4),
    so the link sticker sends readers to the site.
 
 ## 5. Second reel days (`second_reel: true`)
