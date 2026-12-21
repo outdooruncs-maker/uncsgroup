@@ -37,6 +37,23 @@ comments go on facebook.com, all posted by helper agents (Posting, below). The G
 - When the Claude desktop app is offline, scheduled tasks can't start. A chat session can still run everything
   through whichever Chrome is connected (desktop first, as below).
 
+## Run trail, resume and stop reports (every run, scheduled or by hand)
+- **Trail:** keep `captions/runlog/<DATE>.md`. At each stage append one line `HH:MM <stage>` and commit and push
+  it right away (it's small): `started`, `cards ready` (built or reused), `reels ready`, `links checked`,
+  `chrome ok (<computer>)`, `carousel`, `og reels+stories`, `page reels`, `uncs fb posts`, `comments`, `done`.
+  A second run the same day appends below the first, starting with `started (run 2)`. If a run is cut off
+  (usage limit, time), its last line shows where.
+- **Stop report:** whenever a run stops before `done`, for any reason, append `HH:MM STOPPED: <exact reason>`
+  (the error text, or which check failed), commit, push, and send the owner a push notification with that
+  reason in one line.
+- **Resume, don't redo:** at the start, read today's runlog, `captions/published.json` and the files on disk:
+  - If today's cards and captions are already committed (`public/ig/<DATE>-cover.jpg`, `captions/<DATE>.md`
+    and `DATE` in make_posts.py is today), skip Steps 2-5 and reuse them; still run Steps 1 and 6 (fetch the
+    papers, make the Reels; out/ is not in git) and the Step 7 sheets.
+  - Post only what published.json doesn't show as done, checking Business Suite first for anything a stopped
+    run may have half-posted (No duplicates).
+  - If published.json shows today complete, stop with one line.
+
 ## Graph API access (paused)
 Not used while Chrome is the default; kept for when the owner switches back.
 - The Default cloud environment holds a network secret for graph.facebook.com that signs every request as the
@@ -77,7 +94,7 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
 | casa | 17841438427326248 | 1498420503353005 |
 
 ## Steps
-1. Clone or pull only uncsgroup in full, then fetch the nine papers with `python3 tools/fetch_papers.py <date>`.
+1. Clone or pull only uncsgroup in full, write `started` to today's runlog (Run trail, above), then fetch the nine papers with `python3 tools/fetch_papers.py <date>`.
    It takes about 20 seconds and pulls only their story files, logos, Trend Pulse and the photos of the last
    2 days, instead of several GB. Run it again to refresh. Never clone the papers in full for this job. In
    uncsgroup run `git config user.name OGUnc` and `git config user.email ogunc@uncsgroup.com`. Install
@@ -87,7 +104,7 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
    `fc-cache -f`.
    - Never commit with an anthropic.com address or any Co-Authored-By/Claude-Session trailer.
    - Check with `git log -1 --format='%an <%ae>'`.
-2. List candidates with `python tools/ig_candidates.py <workspace> <date>`. Read bodies with
+2. (Skip 2-5 when today's cards are already committed: Run trail, Resume.) List candidates with `python tools/ig_candidates.py <workspace> <date>`. Read bodies with
    `python tools/ig_bodies.py <workspace> <date> <ids...>`.
 3. Pick one story per paper:
    - Only from the last 2 days.
