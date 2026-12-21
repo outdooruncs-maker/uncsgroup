@@ -64,7 +64,7 @@ def ease(t):
 # never breaks a line ("*6~agree*"). The asterisks are only markup and never show.
 PHOTO_TOP = 690  # the photo panel runs from here to the bottom edge
 BG = (10, 10, 12)
-PILL_W, PILL_H, PILL_Y, XH = 440, 92, 78, 34  # same wordmark pill on every paper; lowercase letters XH px tall
+PILL_PAD, PILL_H, PILL_Y, XH = 26, 92, 78, 34  # lowercase letters XH px tall on every paper; pill fits the wordmark
 BEAT2, BEAT3, XFADE = 3.6, 6.8, 0.25
 
 
@@ -147,13 +147,12 @@ def build(post, story):
     d = ImageDraw.Draw(top)
     xtop, xh = p.get("xband", (0.0, 0.58))
     logo = m.render_logo(paper, round(XH / xh))
-    if logo.width > PILL_W - 24:
-        logo = logo.resize((PILL_W - 24, round(logo.height * (PILL_W - 24) / logo.width)), Image.LANCZOS)
-    d.rounded_rectangle([SAFE_X0, PILL_Y, SAFE_X0 + PILL_W, PILL_Y + PILL_H], radius=22, fill=card + (255,))
-    top.paste(logo, (SAFE_X0 + (PILL_W - logo.width) // 2, PILL_Y + (PILL_H - XH) // 2 - round(xtop * logo.height)), logo)
+    pill_w = logo.width + 2 * PILL_PAD
+    d.rounded_rectangle([SAFE_X0, PILL_Y, SAFE_X0 + pill_w, PILL_Y + PILL_H], radius=22, fill=card + (255,))
+    top.paste(logo, (SAFE_X0 + PILL_PAD, PILL_Y + (PILL_H - XH) // 2 - round(xtop * logo.height)), logo)
     handle = m.HANDLE.get(paper, "")
     hf = m.barlow(30, "Bold")
-    while hf.getlength(handle) > SAFE_W - PILL_W - 20 and hf.size > 20:
+    while hf.getlength(handle) > SAFE_W - pill_w - 20 and hf.size > 20:
         hf = m.barlow(hf.size - 1, "Bold")
     d.text((SAFE_X1, PILL_Y + PILL_H / 2), handle, font=hf, fill=(200, 200, 200, 255), anchor="rm")
     d.rectangle([0, PHOTO_TOP - 8, RW, PHOTO_TOP], fill=accent + (255,))
