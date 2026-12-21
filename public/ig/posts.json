@@ -1,6 +1,21 @@
 [
  {
   "date": "2026-12-21",
+  "order": 100,
+  "paper": "news",
+  "paper_name": "News Unc",
+  "accent": "#7a1f3d",
+  "story": "s-kaiser-los-angeles-medical-center-nurses-strike-ai",
+  "headline": "Kaiser Nurses Strike in L.A. Over AI, Part of a 22-Facility Walkout",
+  "url": "https://www.newsunc.com/jobs-work/kaiser-nurses-strike-at-los-angeles-medical-center-over-ai-part-of/",
+  "image": "2026-12-21-news-kaiser.jpg",
+  "key": "news-kaiser",
+  "extra": true,
+  "alt": "News Unc: Kaiser Nurses Strike in L.A. Over AI, Part of a 22-Facility Walkout. Photo: Nurses in red holding strike signs line the sidewalk on both sides of the main entrance of Kaiser Permanente's Los Angeles Medical Center on Sunset Boulevard",
+  "credit": "Photo: OG Unc"
+ },
+ {
+  "date": "2026-12-21",
   "order": 8,
   "paper": "casa",
   "paper_name": "Casa Aunt",
