@@ -859,6 +859,42 @@
  },
  "2026-12-21": {
   "uncs_group": "carousel via Business Suite (Chrome), 10 slides, published 06:22",
-  "computer": "desktop FalconNW-Arc"
+  "computer": "desktop FalconNW-Arc",
+  "outdoor": {
+   "ig_reel": "done 06:24 via Business Suite (Chrome)",
+   "story": "done 06:26 via Business Suite (Chrome)"
+  },
+  "fun": {
+   "ig_reel": "done 06:27 via Business Suite (Chrome)",
+   "story": "done 06:28 via Business Suite (Chrome)"
+  },
+  "sports": {
+   "ig_reel": "done 06:29 via Business Suite (Chrome)",
+   "story": "done 06:30 via Business Suite (Chrome)"
+  },
+  "news": {
+   "ig_reel": "done 06:32 via Business Suite (Chrome)",
+   "story": "done 06:34 via Business Suite (Chrome)"
+  },
+  "game": {
+   "ig_reel": "done 06:34 via Business Suite (Chrome)",
+   "story": "done 06:36 via Business Suite (Chrome)"
+  },
+  "finance": {
+   "ig_reel": "done 06:37 via Business Suite (Chrome)",
+   "story": "done 06:38 via Business Suite (Chrome)"
+  },
+  "drip": {
+   "ig_reel": "done 06:39 via Business Suite (Chrome)",
+   "story": "done 06:41 via Business Suite (Chrome)"
+  },
+  "fashion": {
+   "ig_reel": "done 06:42 via Business Suite (Chrome)",
+   "story": "done 06:43 via Business Suite (Chrome)"
+  },
+  "casa": {
+   "ig_reel": "done 06:44 via Business Suite (Chrome)",
+   "story": "done 06:44 via Business Suite (Chrome)"
+  }
  }
 }
