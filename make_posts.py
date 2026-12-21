@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-20"
+DATE = "2026-12-21"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,189 +89,189 @@ DATE = "2026-12-20"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-blm-final-grazing-rule-effective-jan-20-2027-land-health",
-        "kicker": "Public land",
-        "headline": "BLM's Grazing Rule Rewrite Publishes Monday, Takes Effect Jan. 20",
+        "story": "s-california-storm-warnings-sierra-tahoe-grapevine-mojave-dec-21",
+        "kicker": "Snow",
+        "headline": "Snow and Wind Warnings Cover California's Mountains Monday",
         "stats": [
-            ("1995", "Last major grazing update"),
-            ("155M", "Acres covered"),
-            ("Jan. 20", "Rule takes effect"),
+            ("~1 ft", "High Sierra snow"),
+            ("2 in.", "On I-5, Grapevine"),
+            ("65 mph", "Mojave slope gusts"),
         ],
-        "fb_hook": "If you hunt or camp on BLM land, you share it with cattle, and those rules just got their first big rewrite since 1995.",
+        "fb_hook": "Driving over a California mountain pass to family today? There's a good reason to wait until 4 p.m.",
         "caption": (
-            "Hunt, camp or ride BLM ground in the West? You share it with cattle, and those rules are changing. "
-            "BLM's final grazing rule publishes in the Federal Register Monday, Dec. 21, and takes effect Jan. 20, 2027. "
-            "Interior calls it the first major update since 1995, covering nearly 18,000 permits on about 155 million acres.\n\n"
-            "Ranchers can change herd numbers, move pastures or shift timing without separate approval, and BLM's "
-            "land health standards now reach every program, recreation included. Earthjustice says it's aimed at "
-            "bison on public land.\n\n"
+            "Crossing a California pass today? Be patient. The National Weather Service has winter storm warnings "
+            "across the Sierra until 4 p.m. Monday: 4 to 8 inches above 6,000 feet and about a foot higher up, "
+            "with gusts to 65 mph on the crest.\n\n"
+            "The Grapevine has an advisory until 10 p.m. with up to 2 inches on I-5, and the Mojave Desert slopes "
+            "face gusts to 65 mph through Tuesday morning. Up north, Siskiyou, Humboldt and Del Norte warnings run "
+            "into early Tuesday. Carry chains and check Caltrans QuickMap before you climb.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#publiclands #blm #hunting #ranching #outdoorunc"
+            "#californiastorm #sierranevada #grapevine #snow #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-disneyland-autopia-gets-extension-gas-cars-state-deal-tomorrowland-redesign",
-        "edition": "2026-12-19.json",
+        "story": "s-disney-world-lightning-lane-sellouts-christmas-week-new-year-2026",
         "kicker": "Theme parks",
-        "headline": "Disneyland's Autopia Isn't Closing in 2027 After All",
+        "headline": "Disney World's Holiday Lightning Lanes Are Selling Out",
         "stats": [
-            ("2027", "Deadline that just moved"),
-            ("Gas", "Engines get more time"),
-            ("TBD", "Tomorrowland redesign"),
+            ("Dec. 23-31", "MK Premier Pass gone"),
+            ("$479", "MK on Jan. 1"),
+            ("$18-25", "Single Passes left"),
         ],
-        "fb_hook": "Disneyland's Autopia got a reprieve from California, but don't call it a happy ending yet.",
+        "fb_hook": "Magic Kingdom's skip-the-line pass is gone for the rest of December. Here's what you can still book.",
         "caption": (
-            "Start your (gas) engines a little longer. Disneyland's Autopia isn't closing in 2027 after all: "
-            "California's Air Resources Board amended its deal with the resort, giving it \"greater flexibility\" to "
-            "sunset the ride's gas engines.\n\n"
-            "The catch: Tomorrowland is getting a redesign, announced at D23, and Imagineers are still working out "
-            "what stays. No new closing date was reported, so check Disneyland's site before a visit.\n\n"
+            "Disney World's holiday skip-the-line shelves are getting bare. Magic Kingdom's Premier Pass is sold out "
+            "for every day from Dec. 23 to 31, per BlogMickey's Sunday check; New Year's Day is still listed at $479.\n\n"
+            "EPCOT has more room, and Single Passes for Mine Train, TRON, Cosmic Rewind, Rise of the Resistance and "
+            "Flight of Passage were still open for Christmas Eve and Dec. 26 at about $18 to $25. Sold-out inventory "
+            "can come back, so check the app more than once.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#disneyland #autopia #tomorrowland #disneyparks #fununc"
+            "#disneyworld #lightninglane #magickingdom #wdwtips #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-today-pitt-louisville-volleyball-final-arsenal-united-vikings-lions",
-        "kicker": "Volleyball",
-        "headline": "Today: Pitt and Louisville Play for a First Volleyball Title",
-        "hook": "Two programs. Zero titles. One leaves a champion.",
-        "question": "Who's your pick for best team in college sports right now?",
+        "story": "s-today-patriots-at-chiefs-monday-night-texas-tech-duke-chelsea-villa",
+        "kicker": "Football",
+        "headline": "Today: Patriots at Chiefs on Monday Night, With Mahomes Questionable",
+        "hook": "5-0 at home. Mahomes questionable. Patriots in town.",
+        "question": "Who wins at Arrowhead tonight, and by how much?",
         "stats": [
-            ("34-1", "Pitt's record"),
-            ("33-4", "Louisville's record"),
-            ("3:30 ET", "Final on ABC"),
+            ("5-0", "Chiefs at home"),
+            ("7-6", "Patriots' record"),
+            ("8:15 ET", "ESPN and ABC"),
         ],
-        "fb_hook": "Pitt or Louisville: someone wins a first volleyball national title today.",
+        "fb_hook": "The Chiefs are 5-0 at Arrowhead, but Mahomes is questionable for tonight's game against New England.",
         "caption": (
-            "Someone wins a first national title today. Pitt (34-1) vs. Louisville (33-4), 3:30 ET, ABC, San Antonio.\n\n"
-            "Olivia Babcock hit Wisconsin for 29 kills in Pitt's semi. Louisville swept Penn State to get here.\n\n"
-            "Who's your pick for best team in college sports right now?\n\n"
+            "Chiefs are 5-0 at home, and Mahomes is questionable. Patriots (7-6) at Chiefs (9-4), 8:15 ET, ESPN/ABC.\n\n"
+            "Both are coming off losses. New England is without Drake Maye, so Tommy DeVito is expected to start.\n\n"
+            "Who wins at Arrowhead tonight, and by how much?\n\n"
             "Full story: link in bio.\n\n"
-            "#ncaavolleyball #pittvolleyball #louisvillevolleyball #volleyball #sportsunc"
+            "#nfl #mondaynightfootball #chiefs #patriots #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-chalamet-snl-goodnights-ai-guardrails-charli-xcx",
+        "story": "s-frankie-valli-four-seasons-dies-at-92",
         "kicker": "Entertainment",
-        "headline": "Timothée Chalamet Uses 'SNL' Goodnights to Ask for AI Guardrails",
+        "headline": "Frankie Valli, Lead Singer of the Four Seasons, Dies at 92",
         "stats": [
-            ("Dec. 19", "Last 'SNL' of 2026"),
-            ("$40M", "'Dune: Part Three' Friday"),
-            ("$85M", "Projected weekend"),
+            ("1962", "\"Sherry\" hits"),
+            ("1990", "Rock Hall induction"),
+            ("92", "Age at his death"),
         ],
-        "fb_hook": "Timothée Chalamet ended his 'SNL' night with a message for the people in charge of AI.",
+        "fb_hook": "From \"Sherry\" to \"Grease\" to \"Jersey Boys,\" Frankie Valli kept touring into his 90s.",
         "caption": (
-            "Timothée Chalamet closed his \"Saturday Night Live\" hosting night on Dec. 19 by asking officials to "
-            "regulate artificial intelligence. \"Those that are actually in power with this thing, please put some "
-            "guardrails on,\" he said during the goodnights, beside Charli xcx and his \"Dune: Part Three\" co-stars.\n\n"
-            "It was the show's last episode of 2026. \"Dune: Part Three\" took about $40 million on Friday, pointing "
-            "to an $85 million weekend, with estimates due Sunday.\n\n"
+            "Frankie Valli, the falsetto of the Four Seasons, died Sunday, Dec. 20, at 92, his family said.\n\n"
+            "Born Francesco Castelluccio in Newark, he sang \"Sherry,\" \"Big Girls Don't Cry\" and \"Rag Doll,\" then "
+            "went solo with \"Can't Take My Eyes Off You\" and the title song of \"Grease.\" \"Jersey Boys\" brought "
+            "his story to Broadway in 2005, and he kept touring until May.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#snl #timotheechalamet #ai #dune #newsunc"
+            "#frankievalli #fourseasons #jerseyboys #music #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-jump-festa-2027-day-2-one-piece-film-god-valley-august-6-chainsaw-man-dandadan",
-        "kicker": "Anime",
-        "headline": "One Piece's God Valley Movie Hits Japan Aug. 6, Leading Jump Festa's Day 2",
+        "story": "s-gungrave-gore-blood-heat-march-25-2027",
+        "kicker": "Video games",
+        "headline": "Gungrave G.O.R.E: Blood Heat Locks In a March 25 Launch",
         "stats": [
-            ("Aug. 6", "God Valley in Japan"),
-            ("July", "Dandadan Season 3"),
-            ("Oct.", "SPY x FAMILY Season 4"),
+            ("Mar. 25", "Launch, 2027"),
+            ("UE5", "Rebuilt engine"),
+            ("360°", "New aiming"),
         ],
-        "fb_hook": "Roger, Garp and Rocks on the big screen: One Piece's God Valley movie finally has a date. 🏴‍☠️",
+        "fb_hook": "Gungrave is back in March, rebuilt in Unreal Engine 5 with a new character from Trigun's creator.",
         "caption": (
-            "God Valley is coming. 🏴‍☠️ ONE PIECE FILM GOD VALLEY opens in Japan Aug. 6, 2027, with a first teaser "
-            "starring Gol D. Roger, Garp and Rocks. It's the first One Piece movie since FILM RED, and no U.S. date yet.\n\n"
-            "Jump Festa's Day 2 didn't stop there: Chainsaw Man: Assassins Arc as a TV series in summer 2027, "
-            "Dandadan Season 3 in July, SPY x FAMILY Season 4 in October, and a new HAIKYU!! movie June 4 in Japan. "
-            "Which one are you most hyped for?\n\n"
+            "Beyond the Grave has a date. Gungrave G.O.R.E: Blood Heat launches March 25, 2027 on PS5, Xbox Series "
+            "and PC, Studio IGGYMOB announced.\n\n"
+            "It's an Unreal Engine 5 rebuild with a new combat system, 360-degree aiming, smarter enemies and a "
+            "redesigned Beyond the Grave drawn by Trigun creator Yasuhiro Nightow. No price yet, so it's on the "
+            "watch list, not the buy list.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#onepiece #jumpfesta #chainsawman #dandadan #gameunc"
+            "#gungrave #ps5 #xbox #pcgaming #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-bitcoin-worst-december-since-2013-what-it-means",
-        "kicker": "Crypto",
-        "headline": "Bitcoin Is On Track for Its Worst December Since 2013",
+        "story": "s-congress-passes-tas-act-tax-administration-secure-fixes",
+        "kicker": "Taxes",
+        "headline": "Congress Sends IRS Service Overhaul and Retirement Fixes to the President",
         "stats": [
-            ("-25%", "Bitcoin this month"),
-            ("-64%", "From its record high"),
-            ("4%+", "Safe yields to compare"),
+            ("355-9", "House vote"),
+            ("~60", "IRS provisions"),
+            ("0", "Changes to 2026 rates"),
         ],
-        "fb_hook": "Bitcoin is on pace for its worst December since 2013. Here's what that means for your money.",
+        "fb_hook": "Congress just passed an IRS overhaul. It won't change your 2026 taxes, but it changes how penalties work.",
         "caption": (
-            "Bitcoin has lost about 25% this month, on track for its worst December since 2013, per CryptoRank. "
-            "It's down more than half this year and roughly 64% below its October 2025 record.\n\n"
-            "Why rates matter: bitcoin pays no interest, so when an insured savings account or a short-term Treasury "
-            "pays 4% or more, it has to work harder. Careful investors keep crypto a small slice of a diversified "
-            "plan, sized so losing half wouldn't change their life. News and education, not financial advice.\n\n"
+            "Congress has sent the president a year-end tax bill, but it won't change your 2026 brackets, standard "
+            "deduction or credits. The House passed H.R. 11373 355-9, and the Senate cleared it Dec. 16.\n\n"
+            "It pairs about 60 IRS service provisions, like supervisor sign-off before certain penalties and a new "
+            "penalty for preparers who take a client's refund, with fixes to the SECURE 2.0 retirement law. Nothing "
+            "in it needs action before filing season. News and education, not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#bitcoin #crypto #investing #personalfinance #financeunc"
+            "#taxes #irs #secure20 #retirement #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-nike-caitlin-1-sea-of-red-ih7423-601-dec-21",
-        "kicker": "Sneakers",
-        "headline": "Nike Caitlin 1 \"Sea of Red\" Drops Monday for $140",
+        "story": "s-needles-wildside-yohji-yamamoto-purple-rose-mohair-dec-25",
+        "kicker": "Style",
+        "headline": "NEEDLES x WILDSIDE Yohji Yamamoto Drop Purple-Rose Mohair Dec. 25",
         "stats": [
-            ("Dec. 21", "SNKRS drop"),
-            ("10 a.m. ET", "Release time"),
-            ("$140", "Unisex sizing"),
+            ("3", "Pieces"),
+            ("¥48,400", "Mohair cardigan"),
+            ("7 p.m. PT", "Thu, Dec. 24"),
         ],
-        "fb_hook": "Caitlin Clark's first signature Nike just went full Chiefs, and it drops tomorrow.",
+        "fb_hook": "Butterflies on one side, purple roses on the other: NEEDLES and Yohji's Christmas cardigan drops Dec. 25.",
         "caption": (
-            "CC went Chiefs. 🔴🟡 The Nike Caitlin 1 \"Sea of Red\" (IH7423-601) hits SNKRS Monday, Dec. 21 at "
-            "10 a.m. ET for $140 in unisex sizing: University Red upper, gold midsole and outsole, chrome Swoosh.\n\n"
-            "No NFL logos, just the colors. Unc's call: if you rock with CC or the Chiefs, this is the cleanest one yet.\n\n"
+            "NEEDLES and WILDSIDE Yohji Yamamoto split one mohair cardigan down the middle: pale butterflies on one "
+            "side of the placket, NEEDLES-purple roses on the other.\n\n"
+            "The three-piece drop adds a distressed crewneck and a deep H.D. sweat pant, ¥48,400 to ¥57,200 with "
+            "Japanese tax. It lands online Friday, Dec. 25 at noon JST, which is 7 p.m. PT Thursday, per Hypebeast.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#nike #caitlinclark #sneakers #snkrs #dripunc"
+            "#needles #yohjiyamamoto #wildside #mohair #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-glowup-tiktok-australia-no-1-canada-no-3-three-prices-1875-to-170",
-        "kicker": "Trends",
-        "headline": "#glowup Tops TikTok Beauty in Australia. The Look Starts at $18.75",
+        "story": "s-nike-air-max-95-valentines-day-hearts-jan-14-190-pink-pair-16997",
+        "kicker": "Shoes & Bags",
+        "headline": "Nike's Heart-Covered Air Max 95s Arrive Jan. 14 at $190",
         "stats": [
-            ("No. 1", "TikTok beauty, Australia"),
-            ("31.4M", "Views in Canada"),
-            ("$18.75", "The cheap version"),
+            ("$190", "New pairs, Jan. 14"),
+            ("$169.97", "Pink pair now"),
+            ("12.4M", "#valentinesdaygift views"),
         ],
-        "fb_hook": "The TikTok glow-up is everywhere this week. The part you can actually buy starts at $18.75.",
+        "fb_hook": "Nike's Valentine's Air Max 95s land Jan. 14 at $190, but there's a pink pair you can get now for less.",
         "caption": (
-            "Darling, the glow-up is a format, not a product. #glowup is No. 1 on TikTok's beauty list in Australia "
-            "and No. 3 in Canada, with 31.4 million views there in a week: old photos first, then now.\n\n"
-            "The look at three prices: TIRTIR's Mask Fit AI Filter Cushion at $18.75, Glow Recipe's Watermelon Glow kit "
-            "at $48, and Shark's FlexStyle at $169.99 for the hair half. The rest is sleep and a good haircut.\n\n"
+            "Valentine's sneaker season starts early. Nike's Air Max 95 Big Bubble in heart-embossed patent, black "
+            "or white, drops Thursday, Jan. 14 at $190, per Sole Retriever.\n\n"
+            "Don't want to wait? Nike's pink women's Valentine's Big Bubble was $169.97 on Nike.com on Dec. 21, down "
+            "from $200. And #valentinesdaygift is already No. 3 on TikTok's U.S. apparel list, with 12.4M views in a "
+            "week. Aunt's take: buy the one on sale.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#glowup #tiktokbeauty #makeup #beautydeals #fashionaunt"
+            "#nike #airmax95 #valentinesday #sneakers #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "layered-patterned-fabrics-aged-wood-florals-nostalgic-living-room-how-to",
-        "kicker": "Styles",
-        "headline": "How to Layer Florals, Patterns and Aged Wood Into a Nostalgic Living Room",
+        "story": "2027-home-trends-compared-what-eight-forecasts-agree-on-handmade-materials-warm-color",
+        "kicker": "Trends",
+        "headline": "2027 Home Trends Compared: What 8 Forecasts Agree On",
         "stats": [
-            ("3", "Patterns, one quiet base"),
-            ("1", "Piece of aged wood"),
-            ("~45 min", "To layer it"),
+            ("6 of 8", "Name handmade materials"),
+            ("5 of 8", "Warm, earthy color"),
+            ("3 hrs", "Weekend version"),
         ],
-        "fb_hook": "Amy Grant and Vince Gill's farmhouse living room breaks the matching-set rule, beautifully.",
+        "fb_hook": "We lined up eight 2027 home trend forecasts. Six of them agree on one thing.",
         "caption": (
-            "Florals at the window, patterned armchairs, wood-wall panels and a ladder-back chair: Amy Grant and Vince "
-            "Gill's Nashville farmhouse living room skips the matching set, Homes & Gardens reported Dec. 20.\n\n"
-            "Our 45-minute plan: one big lead pattern, a second at half or double its scale, a quiet cream or oatmeal "
-            "base, and one piece of aged wood. Thrifted and inherited pieces are the point.\n\n"
+            "If you take one 2027 trend home, make it something with a hand or a grain you can feel. Casa Aunt lined "
+            "up eight forecasts, from Zillow to Pinterest, and handmade and natural materials show up in six.\n\n"
+            "Warm, earthy color, layered pattern and screen-free calm each appear in five. Our three-hour weekend "
+            "version: three real materials, two paint samples, one new pattern and a no-phone chair.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#interiordesign #farmhousestyle #patternmixing #livingroomdecor #casaaunt"
+            "#hometrends2027 #interiordesign #homedecor #earthytones #casaaunt"
         ),
     },
 ]
