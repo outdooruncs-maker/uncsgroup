@@ -296,5 +296,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - Never create ads. Logins and accepting terms are the owner's job.
 
 ## Status
-2026-12-20 morning: Graph API still gets no token; hand run posted through Business Suite in Chrome from the desktop FalconNW-Arc:
-carousel (10 slides), 8 .og Reels + Stories, 8 Page Reels, 9 Uncs Group Facebook posts; Sports .og/Page held for midday; link comments for Dec. 19 and 20 added on facebook.com as Uncs Group at 9:15.
+2026-12-21 morning: hand run (Graph API still paused) posted through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 6:22, 9 .og Reels + Stories, 9 Page Reels (Sports posted with the rest at the owner's request, not held for midday), 9 Uncs Group Facebook posts 6:58-7:05, link comments 7:07-7:09 as Uncs Group.
