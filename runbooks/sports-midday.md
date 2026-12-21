@@ -31,6 +31,8 @@ use the playbook's top-ranked hook frames, best first:
 4. "Best team in football? It's not who you think."
 5. "You missed this. Nobody else posted it." (for the under-covered sports)
 Don't open a reel with "Circle ___": previews hooked that way flopped as reels (fine inside carousels).
+Also give the post a `payoff` (the key fact that answers the hook) and mark the hook's and payoff's key words with
+`*asterisks*`, as in CLAUDE.md Steps 4.
 
 **Caption (`caption`):** the opening is under 20 words and puts the stakes first, in the style of the playbook's
 top-ranked caption: "Win tonight, get Georgia. Lose, season over. No. 9 Indiana at No. 8 BYU, 8 ET, ESPN."
@@ -39,19 +41,19 @@ question, "Full story: link in bio.", 3-5 hashtags. The photo credit is added af
 (full_caption). No long paragraphs.
 
 **Question (`question`):** open-ended, answerable in a few seconds, never yes/no (e.g. "Does Tech win without
-him?" is fine as a pick; "Did you watch?" is not). It shows on the Reel's end card and is posted as the account's
+him?" is fine as a pick; "Did you watch?" is not). It shows on the Reel's last beat and is posted as the account's
 own first comment.
 
 ## 3. Reel day
 1. `python3 tools/make_reels.py out/reels sports` (out/ is not in git, so re-render from POSTS).
-2. Check two frames: one at ~0.3 s (the hook, big, with the logo and photo credit readable) and one at ~9 s (the
-   question on the end card), e.g. with `--stills`, then `python3 tools/peek.py`.
+2. Check two frames: one at ~0.3 s (the hook, big, with the logo and photo credit readable) and one at ~8.5 s (the
+   question on the last beat), e.g. with `--stills`, then `python3 tools/peek.py`.
 3. If the morning's hook, caption or question can be made better with news since dawn (a result, an injury
    update), edit only those fields of the Sports entry in make_posts.py, re-render, and commit. Keep the same story.
 4. Post in Business Suite in Chrome (Chrome is the default; CLAUDE.md "Which browser posts"): the @sportsunc.og
    Reel (CLAUDE.md Posting 2, Reel, caption `make_posts.full_caption`), then its Story with
    `out/reels/<DATE>-sports-story.jpg` (Posting 2, Story), then the Sports Unc Page Reel (Posting 3, caption with
-   the story URL for "link in bio"). The question is already on the Reel's end card and in the caption; there's
+   the story URL for "link in bio"). The question is already on the Reel's last beat and in the caption; there's
    no separate question comment while posting in Chrome. Record them as Chrome posts.
 
 ## 4. Carousel or image day

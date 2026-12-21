@@ -1,15 +1,15 @@
-"""Render a 10-second Reel (1080x1350, 4:5, 30 fps, no audio) for each post in make_posts.POSTS.
+"""Render a 9-second Reel (1080x1350, 4:5, 30 fps, no audio) for each post in make_posts.POSTS.
 
-Preview built Dec. 10, 2026 at the owner's request ("create preview reel what it would look like for each site").
-With a "hook" (Sports Unc calendar, Dec. 18, 2026) the hook shows big from frame 0 to 1.8 s and the rest shifts
-later; a "question" goes on the end card.
-Timeline: photo with a slow zoom the whole time; paper logo and credit from the start; kicker and headline rise in at
-0.6 s; the three stats appear one by one from 3.5 s; an end card (logo, "Full story: link in bio", handle) from 7.5 s.
+Hook-first layout (owner's call, Dec. 21, 2026; see the comment above build()): wordmark pill and @handle on a dark
+top panel, the photo below it never covered by text. The `hook` is on screen from the first frame, the `payoff` from
+3.6 s, then "Full story: link in bio" (with the `question`, if any) from 6.8 s. Without a hook the headline stands in;
+without a payoff, the headline (after a hook) or the first stat. *Asterisks* mark words for the accent marker box.
 Instagram adds music in the app, so the file has no audio.
 
     python3 tools/make_reels.py [OUTDIR] [--stills] [papers...]   (default OUTDIR: out/reels, gitignored; also writes <DATE>-<paper>-story.jpg,
     with an empty center band where the Story's "Read the story" link sticker goes)
 """
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -24,7 +24,7 @@ import make_posts as m  # noqa: E402
 # The Reel is 4:5 (1080x1350): Business Suite's Instagram composer only takes videos from 4:5 to 16:9
 # (a 9:16 upload shows "Wrong aspect ratio", tested Dec. 10, 2026). The Story image stays 1080x1920.
 REEL_H = 1350
-RW, RH, FPS, SECS = 1080, REEL_H, 30, 10
+RW, RH, FPS, SECS = 1080, REEL_H, 30, 9
 N = FPS * SECS
 PAD = 72
 # Instagram safe zone for the Reel (owner's call, Dec. 11, 2026: the 11:20 extras showed the headline cut off).
@@ -56,137 +56,154 @@ def ease(t):
     return 1 - (1 - t) ** 3
 
 
-def build(post, story):
-    p = m.PAPERS[post["paper"]]
-    accent, ink, card, meta = (m.hex_rgb(p[k]) for k in ("accent", "ink", "card", "meta"))
+# Reel layout (owner's call, Dec. 21, 2026: "hook-first", modelled on big news pages like @wealth): the top of the
+# frame is a dark panel with the paper's wordmark pill, its @handle and a big hook line; the photo fills the bottom
+# panel and is never covered by text. Three beats: the hook from the very first frame, the payoff line at BEAT2, then
+# the call to action (with the day's question, if any) at BEAT3; the photo pushes in slowly the whole time.
+# Words wrapped in *asterisks* in `hook`/`payoff` get a marker box in the paper's accent color; "~" is a space that
+# never breaks a line ("*6~agree*"). The asterisks are only markup and never show.
+PHOTO_TOP = 690  # the photo panel runs from here to the bottom edge
+BG = (10, 10, 12)
+PILL_W, PILL_H, PILL_Y, XH = 440, 92, 78, 34  # same wordmark pill on every paper; lowercase letters XH px tall
+BEAT2, BEAT3, XFADE = 3.6, 6.8, 0.25
 
-    # photo, scaled once to cover the frame with room to zoom
-    photo = ImageOps.exif_transpose(Image.open(story["_photo"])).convert("RGB")
-    photo = ImageOps.fit(photo, (RW, RH), Image.LANCZOS, centering=post.get("focus", (0.5, 0.5)))
-    photo_bgr = cv2.cvtColor(np.asarray(photo), cv2.COLOR_RGB2BGR)
 
-    # static: dark gradient at top and bottom so text reads
-    grad = rgba_layer()
-    g = np.zeros((RH, RW, 4), np.uint8)
-    for y in range(RH):
-        top = max(0.0, 1 - y / 520) * 150
-        bot = min(1.0, max(0.0, (y - RH * 0.30) / (RH * 0.30))) ** 1.2 * 225
-        g[y, :, 3] = int(min(255, top + bot))
-    grad = Image.fromarray(g, "RGBA")
+def _tokens(text):
+    out = []
+    for part in re.split(r"(\*[^*]+\*)", text):
+        hi = part.startswith("*") and part.endswith("*") and len(part) > 1
+        for w in part.strip("*").split(" "):
+            if w:
+                out.append((w.replace("~", " "), hi))
+    return out
 
-    # logo chip + credit (from the start)
-    top_l = rgba_layer()
-    d = ImageDraw.Draw(top_l)
-    xtop, xh = p.get("xband", (0.0, 0.58))
-    logo = m.render_logo(post["paper"], round(34 / xh))
-    if logo.width > SAFE_W - 44:
-        logo = logo.resize((SAFE_W - 44, round(logo.height * (SAFE_W - 44) / logo.width)), Image.LANCZOS)
-    chip = [SAFE_X0, 110, SAFE_X0 + logo.width + 44, 110 + logo.height + 36]
-    d.rounded_rectangle(chip, radius=22, fill=card + (240,))
-    top_l.paste(logo, (SAFE_X0 + 22, 128), logo)
-    credit = story["image"]["credit"]
-    cf = m.serif(24, 500)
-    while cf.getlength(credit) > SAFE_W and cf.size > 18:
-        cf = m.serif(cf.size - 1, 500)
-    for j, line in enumerate(m.wrap(credit, cf, SAFE_W)[:2]):
-        d.text((SAFE_X1, chip[3] + 30 + j * round(cf.size * 1.25)), line, font=cf, fill=(255, 255, 255, 230), anchor="ra")
-    top_l = shadowed(top_l, 6)
 
-    col_gap = 18
-    col_w = (SAFE_W - 2 * col_gap) / 3
-    lf = m.serif(25, 450)
-    nsize = 104
-    while any(m.barlow(nsize).getlength(v) > col_w - 24 for v, _ in post["stats"]):
-        nsize -= 2
-    nf = m.barlow(nsize)
-    nlab = max(len(m.wrap(lab, lf, col_w - 20)[:4]) for _, lab in post["stats"])
-    panel_h = nsize + 24 + 18 + nlab * round(lf.size * 1.3) + 30
-    stats_top = RH - SAFE_BOTTOM - panel_h
+def _lines(text, font, width):
+    lines, cur, cw = [], [], 0
+    sp = font.getlength(" ")
+    for w, hi in _tokens(text):
+        wl = font.getlength(w)
+        if cur and cw + sp + wl > width:
+            lines.append(cur)
+            cur, cw = [], 0
+        cw += (sp if cur else 0) + wl
+        cur.append((w, hi))
+    if cur:
+        lines.append(cur)
+    if len(lines) > 1 and len(lines[-1]) == 1 and len(lines[-2]) > 2:  # no one-word last line
+        lines[-1].insert(0, lines[-2].pop())
+    return lines
 
-    # kicker + headline (rise in)
-    head_l = rgba_layer()
-    d = ImageDraw.Draw(head_l)
-    head = post.get("headline") or story["headline"]
-    for size in range(84, 48, -2):
-        hf = m.barlow(size)
-        lines = m.wrap(head, hf, SAFE_W)
-        if len(lines) <= 4:
+
+def text_beat(text, accent, max_size, top, bottom, max_lines=5):
+    """White text with marker boxes, as big as fits between top and bottom, inside the safe zone."""
+    L = rgba_layer()
+    d = ImageDraw.Draw(L)
+    for size in range(max_size, 40, -2):
+        f = m.barlow(size)
+        lines = _lines(text, f, SAFE_W)
+        lh = round(size * 1.18)
+        if len(lines) <= max_lines and lh * len(lines) <= bottom - top and \
+                all(sum(f.getlength(w) for w, _ in ln) + f.getlength(" ") * (len(ln) - 1) <= SAFE_W for ln in lines):
             break
-    lh = round(hf.size * 1.04)
-    hy = stats_top - 50 - lh * len(lines)
-    kicker = (post.get("kicker") or story.get("eyebrow") or story.get("kicker") or "").upper()
-    kf = m.barlow(38, "Bold")
-    x = SAFE_X0
-    d.rectangle([SAFE_X0, hy - 92, SAFE_X0 + 70, hy - 84], fill=accent + (255,))
-    for ch in kicker:
-        d.text((x, hy - 30), ch, font=kf, fill=(255, 255, 255, 255), anchor="ls")
-        x += kf.getlength(ch) + 3
-    for j, line in enumerate(lines):
-        d.text((SAFE_X0, hy + j * lh), line, font=hf, fill=(255, 255, 255, 255), anchor="la")
-    head_l = shadowed(head_l)
-
-    # hook (optional, owner's call Dec. 18, 2026 for Sports Unc's calendar): the hook line, big, on screen from the
-    # very first frame, because viewers decide in about a second; it gives way to the headline at HOOK_END.
-    hook_l = None
-    if post.get("hook"):
-        hook_l = rgba_layer()
-        d = ImageDraw.Draw(hook_l)
-        d.rectangle([0, 0, RW, RH], fill=(0, 0, 0, 120))
-        for size in range(112, 56, -4):
-            hf2 = m.barlow(size)
-            hl = m.wrap(post["hook"], hf2, SAFE_W)
-            if len(hl) <= 4:
-                break
-        lh2 = round(hf2.size * 1.08)
-        y0 = round(RH * 0.42) - lh2 * len(hl) // 2
-        d.rectangle([SAFE_X0, y0 - 46, SAFE_X0 + 90, y0 - 36], fill=accent + (255,))
-        for j, line in enumerate(hl):
-            d.text((SAFE_X0, y0 + j * lh2), line, font=hf2, fill=(255, 255, 255, 255), anchor="la")
-        hook_l = shadowed(hook_l)
-
-    # stats, one layer each (appear one by one)
-    stat_ls = []
-    for i, (value, label) in enumerate(post["stats"]):
-        L = rgba_layer()
-        d = ImageDraw.Draw(L)
-        x0 = SAFE_X0 + i * (col_w + col_gap)
-        d.rounded_rectangle([x0, stats_top, x0 + col_w, stats_top + panel_h], radius=20, fill=card + (235,))
-        d.text((x0 + 14, stats_top + 24), value, font=nf, fill=accent + (255,), anchor="la")
-        for j, line in enumerate(m.wrap(label, lf, col_w - 20)[:4]):
-            d.text((x0 + 14, stats_top + 24 + nsize + 18 + j * round(lf.size * 1.3)), line, font=lf, fill=meta + (255,), anchor="la")
-        stat_ls.append(L)
-
-    # end card
-    end = Image.new("RGBA", (RW, RH), card + (255,))
-    d = ImageDraw.Draw(end)
-    big = m.render_logo(post["paper"], round(70 / xh))
-    if big.width > SAFE_W:
-        big = big.resize((SAFE_W, round(big.height * SAFE_W / big.width)), Image.LANCZOS)
-    by = round(RH * 0.40) - big.height // 2
-    end.paste(big, ((RW - big.width) // 2, by), big)
-    ff = m.barlow(64, "Bold")
-    cta = "Full story: link in bio"
-    cy = by + big.height + 150
-    if post.get("question"):  # the day's question, also pinned as the first comment
-        qf = m.barlow(58, "Bold")
-        ql = m.wrap(post["question"], qf, SAFE_W)[:3]
-        qy = by - 70 - round(qf.size * 1.15) * len(ql)
-        for j, line in enumerate(ql):
-            d.text((RW / 2, qy + j * round(qf.size * 1.15)), line, font=qf, fill=accent + (255,), anchor="ma")
-    d.text((RW / 2, cy), cta, font=ff, fill=ink + (255,), anchor="mm")
-    tw = ff.getlength(cta)
-    d.line([RW / 2 - tw / 2, cy + 46, RW / 2 + tw / 2, cy + 46], fill=accent + (255,), width=6)
-    handle = m.HANDLE.get(post["paper"], "")
-    d.text((RW / 2, cy + 140), f"Follow {handle}", font=m.barlow(44, "Bold"), fill=meta + (255,), anchor="mm")
-    d.rectangle([0, RH - 24, RW, RH], fill=accent + (255,))
-
-    return dict(photo=photo_bgr, grad=to_np(grad), top=to_np(top_l), head=to_np(head_l),
-                stats=[to_np(s) for s in stat_ls], end=to_np(end),
-                hook=to_np(hook_l) if hook_l else None)
+    sp = f.getlength(" ")
+    y = top + (bottom - top - lh * len(lines)) // 2
+    for ln in lines:
+        x, i = SAFE_X0, 0
+        while i < len(ln):  # one marker box per run of highlighted words on the line
+            if ln[i][1]:
+                x0, j = x, i
+                while j < len(ln) and ln[j][1]:
+                    x += (sp if j > i else 0) + f.getlength(ln[j][0])
+                    j += 1
+                d.rounded_rectangle([x0 - 10, y + size * 0.08, x + 10, y + size * 1.12], radius=10, fill=accent + (255,))
+                x += sp
+                i = j
+            else:
+                x += f.getlength(ln[i][0]) + sp
+                i += 1
+        x = SAFE_X0
+        for w, _ in ln:
+            d.text((x, y), w, font=f, fill=(255, 255, 255, 255), anchor="la")
+            x += f.getlength(w) + sp
+        y += lh
+    return L
 
 
-HOOK_END = 1.8  # with a hook: hook alone until here, then the usual timeline shifted by HOOK_SHIFT
-HOOK_SHIFT = 1.4
+def build(post, story):
+    paper = post["paper"]
+    p = m.PAPERS[paper]
+    accent, card = m.hex_rgb(p["accent"]), m.hex_rgb(p["card"])
+    accent = tuple(int(v + (255 - v) * 0.08) for v in accent)  # a touch lighter, so it reads on the dark panel
+
+    # photo panel: cropped around `focus`, a little room for the push-in
+    ph = RH - PHOTO_TOP
+    photo = ImageOps.exif_transpose(Image.open(story["_photo"])).convert("RGB")
+    photo = ImageOps.fit(photo, (RW, ph), Image.LANCZOS, centering=post.get("focus", (0.5, 0.45)))
+    photo_bgr = cv2.cvtColor(np.asarray(photo), cv2.COLOR_RGB2BGR).astype(np.float32)
+
+    # static: wordmark pill + handle, accent rule over the photo, photo credit on the photo
+    top = rgba_layer()
+    d = ImageDraw.Draw(top)
+    xtop, xh = p.get("xband", (0.0, 0.58))
+    logo = m.render_logo(paper, round(XH / xh))
+    if logo.width > PILL_W - 24:
+        logo = logo.resize((PILL_W - 24, round(logo.height * (PILL_W - 24) / logo.width)), Image.LANCZOS)
+    d.rounded_rectangle([SAFE_X0, PILL_Y, SAFE_X0 + PILL_W, PILL_Y + PILL_H], radius=22, fill=card + (255,))
+    top.paste(logo, (SAFE_X0 + (PILL_W - logo.width) // 2, PILL_Y + (PILL_H - XH) // 2 - round(xtop * logo.height)), logo)
+    handle = m.HANDLE.get(paper, "")
+    hf = m.barlow(30, "Bold")
+    while hf.getlength(handle) > SAFE_W - PILL_W - 20 and hf.size > 20:
+        hf = m.barlow(hf.size - 1, "Bold")
+    d.text((SAFE_X1, PILL_Y + PILL_H / 2), handle, font=hf, fill=(200, 200, 200, 255), anchor="rm")
+    d.rectangle([0, PHOTO_TOP - 8, RW, PHOTO_TOP], fill=accent + (255,))
+    credit = story["image"]["credit"]
+    cf = m.serif(22, 500)
+    while cf.getlength(credit) > SAFE_W - 20 and cf.size > 15:
+        cf = m.serif(cf.size - 1, 500)
+    tw = cf.getlength(credit)
+    d.rounded_rectangle([SAFE_X1 - tw - 16, PHOTO_TOP + 14, SAFE_X1 + 4, PHOTO_TOP + 28 + cf.size], radius=8, fill=(0, 0, 0, 150))
+    d.text((SAFE_X1 - 6, PHOTO_TOP + 21), credit, font=cf, fill=(255, 255, 255, 235), anchor="ra")
+
+    t_top, t_bot = PILL_Y + PILL_H + 24, PHOTO_TOP - 40
+    head = post.get("headline") or story["headline"]
+    hook = post.get("hook") or head
+    if post.get("payoff"):
+        payoff = post["payoff"]
+    elif post.get("hook"):
+        payoff = head
+    else:
+        value, label = post["stats"][0]
+        payoff = f"*{value.replace(' ', '~')}* {label}"
+    hook_l = text_beat(hook, accent, 100, t_top, t_bot)
+    pay_l = text_beat(payoff, accent, 88, t_top, t_bot)
+
+    # call to action (and the day's question, also pinned as the first comment)
+    cta = rgba_layer()
+    d = ImageDraw.Draw(cta)
+    y, q = t_top + 10, post.get("question")
+    if q:
+        qf = m.barlow(54)
+        for ln in m.wrap(q, qf, SAFE_W)[:3]:
+            d.text((SAFE_X0, y), ln, font=qf, fill=(255, 255, 255, 255), anchor="la")
+            y += round(qf.size * 1.15)
+        y += 22
+        size = 72
+    else:
+        y += 30
+        size = 96
+    ff = m.barlow(size)
+    d.text((SAFE_X0, y), "Full story:", font=ff, fill=(255, 255, 255, 255), anchor="la")
+    y += round(size * 1.17)
+    lw = ff.getlength("link in bio")
+    d.rounded_rectangle([SAFE_X0 - 10, y + size * 0.06, SAFE_X0 + lw + 10, y + size * 1.14], radius=12, fill=accent + (255,))
+    d.text((SAFE_X0, y), "link in bio", font=ff, fill=(255, 255, 255, 255), anchor="la")
+    y += round(size * 1.55)
+    d.text((SAFE_X0, y), f"Follow {handle} for more", font=m.barlow(44 if q else 48, "Bold"), fill=(205, 205, 205, 255), anchor="la")
+
+    return dict(photo=photo_bgr, top=to_np(top), hook=to_np(hook_l), payoff=to_np(pay_l), cta=to_np(cta))
+
+
 
 
 # Story image (1080x1920). Owner's calls, Dec. 11, 2026: (1) the "Read the story" link sticker lands in the CENTER of
@@ -309,24 +326,18 @@ def over(frame, layer, k=1.0, dy=0):
 
 def frame_at(L, i):
     t = i / FPS
-    z = 1.0 + 0.12 * (i / (N - 1))
-    M = cv2.getRotationMatrix2D((RW / 2, RH * 0.45), 0, z)
-    f = cv2.warpAffine(L["photo"], M, (RW, RH), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
-    f = over(f, L["grad"])
-    sh = 0.0
-    if L.get("hook") is not None:  # under the logo and credit, so the photo credit always reads
-        f = over(f, L["hook"], 1.0 - ease((t - HOOK_END) / 0.35))
-        sh = HOOK_SHIFT
-        f = over(f, L["top"])
-    else:
-        f = over(f, L["top"], ease(t / 0.5))
-    k = ease((t - 0.6 - sh) / 0.6)
-    f = over(f, L["head"], k, int(60 * (1 - k)))
-    for j, s in enumerate(L["stats"]):
-        k = ease((t - 3.5 - sh * 0.6 - 0.6 * j) / 0.45)
-        f = over(f, s, k, int(40 * (1 - k)))
-    f = over(f, L["end"], ease((t - 7.5) / 0.5))
+    f = np.empty((RH, RW, 3), np.float32)
+    f[:] = BG[::-1]
+    ph = RH - PHOTO_TOP
+    M = cv2.getRotationMatrix2D((RW / 2, ph * 0.40), 0, 1.0 + 0.10 * (i / (N - 1)))
+    f[PHOTO_TOP:] = cv2.warpAffine(L["photo"], M, (RW, ph), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    f = over(f, L["top"])
+    k2, k3 = ease((t - BEAT2) / XFADE), ease((t - BEAT3) / XFADE)
+    f = over(f, L["hook"], 1 - k2)
+    f = over(f, L["payoff"], k2 * (1 - k3), int(30 * (1 - k2)))
+    f = over(f, L["cta"], k3, int(30 * (1 - k3)))
     return np.clip(f, 0, 255).astype(np.uint8)
+
 
 
 def main():
@@ -361,7 +372,7 @@ def main():
         RH = REEL_H
         L = build(post, story_data)
         if stills:
-            for t in (1.5, 5.5, 9.0):
+            for t in (0.3, 4.5, 8.5):
                 cv2.imwrite(str(outdir / f"{name}-{t}.jpg"), frame_at(L, int(t * FPS)), [cv2.IMWRITE_JPEG_QUALITY, 85])
             continue
         tmp = outdir / f".{name}.part.mp4"

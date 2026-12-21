@@ -117,8 +117,8 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
    - **Drip Unc:** only stories with a local photo, not ones hot-linked from other sites.
    - **Sports Unc:** read today's entry in `plans/sports-calendar.json` and pick the story that fits its theme
      (else Sports' best story as usual). Give the Sports post `hook`, `question` and a short `caption` written by
-     the rules in runbooks/sports-midday.md ("Writing rules"); the Reel shows the hook from its first frame and
-     the question on its end card. On carousel and image days the morning still needs a Sports story for the
+     the rules in runbooks/sports-midday.md ("Writing rules"); the question goes on the Reel's
+     last beat. On carousel and image days the morning still needs a Sports story for the
      carousel and the Uncs Group Page.
    - Story storage:
      - Drip: `content/editions/<date>.json`.
@@ -126,8 +126,15 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
      - Casa: `_build/content.py` (its 15 newest; no credit means "Photo: Unsplash").
      - If a paper has no edition for today yet, set `"edition"` to yesterday's file.
 4. Edit `DATE` and `POSTS` in `make_posts.py`. Each post has:
-   - `paper`, `story`, `kicker`, `headline`, `caption`, `fb_hook`, and `stats` (three entries: value and label);
+   - `paper`, `story`, `kicker`, `headline`, `caption`, `fb_hook`, `hook`, `payoff`, and `stats` (three entries:
+     value and label);
    - optionally `edition`, `focus` (crop center), `photo` and `key`.
+
+   About `hook` and `payoff` (the Reel's text, tools/make_reels.py): `hook` is on screen from the first frame, a
+   true, curiosity-making line under ~10 words, in plain spoken words rather than a headline ("Congress just changed
+   *how IRS penalties work*"). `payoff` follows at 3.6 s with the key fact that answers it. Wrap the 2-4 words that
+   matter in `*asterisks*` for the accent marker box; `~` keeps two words on one line (`*6~agree*`). Prefer a
+   photo with a person's face when two stories are otherwise equal, and set `focus` on the face.
 
    About `fb_hook`: one true, curiosity-making sentence under ~110 characters, with no hashtags, no link and at
    most one emoji. (`fb_time`/FB_SLOTS are no longer used.)
@@ -296,7 +303,7 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
   not posted in the last 7 days (check posts.json, captions/, captions/extras/). Fashion may use its 2nd-hottest
   trend. If a paper has nothing fresh, skip it for the slot.
 - Write `captions/extras/<DATE>-<slot>.json` (format in make_posts.main_extras): key `<paper>-am`/`<paper>-pm`,
-  kicker, three stats, caption ending "Full story: link in bio."
+  kicker, `hook`, `payoff` (Steps 4), three stats, caption ending "Full story: link in bio."
 - Fetch the papers with `python3 tools/fetch_papers.py <date>` (Steps 1). Then run `python -X utf8 make_posts.py --extras <file>` and `python3 tools/make_reels.py --posts <file>`. Check a frame
   of each Reel on one peek sheet (Steps 7), then commit and push BEFORE posting.
 - Post each Reel to its .og account (2, Reel part), then, after all of them, to each paper's Facebook Page (3),

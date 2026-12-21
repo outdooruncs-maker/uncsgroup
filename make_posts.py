@@ -92,6 +92,8 @@ POSTS = [
         "story": "s-california-storm-warnings-sierra-tahoe-grapevine-mojave-dec-21",
         "kicker": "Snow",
         "headline": "Snow and Wind Warnings Cover California's Mountains Monday",
+        "hook": "Crossing a California pass today? *Wait until 4 p.m.*",
+        "payoff": "Up to a foot in the high Sierra and *65 mph gusts* on the crest.",
         "stats": [
             ("~1 ft", "High Sierra snow"),
             ("2 in.", "On I-5, Grapevine"),
@@ -114,6 +116,8 @@ POSTS = [
         "story": "s-disney-world-lightning-lane-sellouts-christmas-week-new-year-2026",
         "kicker": "Theme parks",
         "headline": "Disney World's Holiday Lightning Lanes Are Selling Out",
+        "hook": "Disney's skip-the-line pass is *sold out* through New Year's Eve",
+        "payoff": "Single Passes were still about *$18 to $25* for Dec. 24 and 26.",
         "stats": [
             ("Dec. 23-31", "MK Premier Pass gone"),
             ("$479", "MK on Jan. 1"),
@@ -135,7 +139,8 @@ POSTS = [
         "story": "s-today-patriots-at-chiefs-monday-night-texas-tech-duke-chelsea-villa",
         "kicker": "Football",
         "headline": "Today: Patriots at Chiefs on Monday Night, With Mahomes Questionable",
-        "hook": "5-0 at home. Mahomes questionable. Patriots in town.",
+        "hook": "5-0 at home. *Mahomes questionable.* Patriots in town.",
+        "payoff": "Patriots (7-6) at Chiefs (9-4), *8:15 ET on ESPN/ABC.*",
         "question": "Who wins at Arrowhead tonight, and by how much?",
         "stats": [
             ("5-0", "Chiefs at home"),
@@ -156,6 +161,8 @@ POSTS = [
         "story": "s-frankie-valli-four-seasons-dies-at-92",
         "kicker": "Entertainment",
         "headline": "Frankie Valli, Lead Singer of the Four Seasons, Dies at 92",
+        "hook": "The voice of \"Sherry\" and \"Grease\" *has died at 92*",
+        "payoff": "From the Four Seasons to Jersey Boys, he *kept touring until May.*",
         "stats": [
             ("1962", "\"Sherry\" hits"),
             ("1990", "Rock Hall induction"),
@@ -176,6 +183,8 @@ POSTS = [
         "story": "s-gungrave-gore-blood-heat-march-25-2027",
         "kicker": "Video games",
         "headline": "Gungrave G.O.R.E: Blood Heat Locks In a March 25 Launch",
+        "hook": "Gungrave is back, *redrawn by Trigun's creator*",
+        "payoff": "Out *March 25, 2027* on PS5, Xbox and PC.",
         "stats": [
             ("Mar. 25", "Launch, 2027"),
             ("UE5", "Rebuilt engine"),
@@ -197,6 +206,8 @@ POSTS = [
         "story": "s-congress-passes-tas-act-tax-administration-secure-fixes",
         "kicker": "Taxes",
         "headline": "Congress Sends IRS Service Overhaul and Retirement Fixes to the President",
+        "hook": "Congress just changed *how IRS penalties work*",
+        "payoff": "Your 2026 brackets *don't change.* Penalty rules do.",
         "stats": [
             ("355-9", "House vote"),
             ("~60", "IRS provisions"),
@@ -218,6 +229,8 @@ POSTS = [
         "story": "s-needles-wildside-yohji-yamamoto-purple-rose-mohair-dec-25",
         "kicker": "Style",
         "headline": "NEEDLES x WILDSIDE Yohji Yamamoto Drop Purple-Rose Mohair Dec. 25",
+        "hook": "Butterflies on one side, *purple roses on the other*",
+        "payoff": "NEEDLES x Yohji drops *7 p.m. PT, Dec. 24.*",
         "stats": [
             ("3", "Pieces"),
             ("¥48,400", "Mohair cardigan"),
@@ -238,6 +251,8 @@ POSTS = [
         "story": "s-nike-air-max-95-valentines-day-hearts-jan-14-190-pink-pair-16997",
         "kicker": "Shoes & Bags",
         "headline": "Nike's Heart-Covered Air Max 95s Arrive Jan. 14 at $190",
+        "hook": "Nike just covered the Air Max 95 *in hearts*",
+        "payoff": "$190 on Jan. 14. The pink pair was *$169.97* on Dec. 21.",
         "stats": [
             ("$190", "New pairs, Jan. 14"),
             ("$169.97", "Pink pair now"),
@@ -259,6 +274,8 @@ POSTS = [
         "story": "2027-home-trends-compared-what-eight-forecasts-agree-on-handmade-materials-warm-color",
         "kicker": "Trends",
         "headline": "2027 Home Trends Compared: What 8 Forecasts Agree On",
+        "hook": "8 forecasts. *6~agree* on one 2027 home trend.",
+        "payoff": "*Handmade, natural materials.* Warm, earthy color is next.",
         "stats": [
             ("6 of 8", "Name handmade materials"),
             ("5 of 8", "Warm, earthy color"),
