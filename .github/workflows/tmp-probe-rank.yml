@@ -1,0 +1,12 @@
+name: tmp-probe-rank
+on:
+  workflow_dispatch:
+  push:
+    paths: ['probe-rank/**', '.github/workflows/tmp-probe-rank.yml']
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash probe-rank/run.sh
