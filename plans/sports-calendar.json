@@ -46,11 +46,11 @@
   {
    "date": "2026-12-23",
    "type": "image",
-   "second_reel": false,
+   "second_reel": true,
    "confirm": true,
    "theme": "Christmas Day viewing guide",
    "hook": "Your Christmas Day remote schedule.",
-   "main": "Every NBA and NFL Christmas game with time (ET/PT) and channel on one card. Only games confirmed on the league schedules.",
+   "main": "Every NBA and NFL Christmas game with time (ET/PT) and channel on one card. Only games confirmed on the league schedules. 2nd reel (pm slot): Sports Unc story s-ppa-malibu-showcase-finals-mackinnon-emery-qualifiers-kunimoto-pham-truong (Dec. 22 edition), not the image card's theme. Hook: 'They saved *7 match points* just to get in.' Payoff: 'Then qualifiers MacKinnon and Emery *won the whole thing* in Malibu.' Stats: 7 match points saved; No. 20 seed; 11-8 deciding game. Reel question: 'Best underdog run of 2026?' Caption opens: 'Seven match points from going home. Six days later, PPA champions at Pepperdine.'",
    "question": "Which game are you watching first?"
   },
   {
