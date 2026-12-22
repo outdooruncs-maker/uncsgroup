@@ -969,6 +969,18 @@
   "finance": {
    "ig_reel": "done 06:56 via Business Suite (Chrome)",
    "story": "done 06:57 via Business Suite (Chrome)"
+  },
+  "drip": {
+   "ig_reel": "done 07:00 via Business Suite (Chrome)",
+   "story": "done 07:02 via Business Suite (Chrome)"
+  },
+  "fashion": {
+   "ig_reel": "done 07:03 via Business Suite (Chrome)",
+   "story": "done 07:04 via Business Suite (Chrome)"
+  },
+  "casa": {
+   "ig_reel": "done 07:06 via Business Suite (Chrome)",
+   "story": "done 07:07 via Business Suite (Chrome)"
   }
  }
 }
