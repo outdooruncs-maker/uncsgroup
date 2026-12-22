@@ -13,8 +13,11 @@ Follow CLAUDE.md for setup (Steps 1), git identity, browsers, tokens, Rules and 
 Angeles date.
 
 ## 1. Read the day
-- First: if captions/published.json already shows today's `sports` `ig_reel` (or `sports-cal` `ig_post`), stop
-  with one line (e.g. Dec. 18, posted at dawn before this change).
+- First, read today's entries in captions/published.json:
+  - `sports-cal` `ig_post` done: stop with one line.
+  - `sports` `ig_reel` done on a **reel** day: stop with one line.
+  - `sports` `ig_reel` done on a **carousel or image** day (Sports was posted at dawn): the calendar post is still
+    due. Post it (section 4), and skip the Story if it's already up.
 - `python3 -c "import json;d=json.load(open('plans/sports-calendar.json'));print([x for x in d['days'] if x['date']=='<DATE>'])"`
 - No entry after Jan. 17, 2027 (the calendar ended): post the held Reel as on a reel day, and tell the owner in the
   report that the calendar has run out and needs a new month.
