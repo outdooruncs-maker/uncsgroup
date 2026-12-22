@@ -21,6 +21,18 @@ Angeles date.
 - `confirm: true`: check the event and its date on the league's or Sports Unc's schedule before building. If it
   moved or isn't happening, keep the format and swap in the closest real event; say so in the report.
 
+- **Huge story (owner's rule):** a huge Sports story bumps the day's theme, on any format. Huge means news most
+  sports fans will be talking about today: a blockbuster trade or signing, a championship result or major upset, a
+  star's season-ending injury or retirement, a record falling, a major scandal or ruling. Ordinary results, routine
+  injuries and rumors don't count; in doubt, keep the calendar.
+  - It needs a story on Sports Unc (or a fresh one published first) with a usable photo, and it must not have been
+    posted to Sports' accounts already.
+  - Treat the day as a reel day (3) with the huge story. If it broke after the morning run, make its Reel and Story
+    now, and use `captions/extras/<DATE>-sports-breaking.json` so the morning's entry stays as it was.
+  - If the bumped calendar post is still useful, run it in the next free Sports slot; if it's tied to a date (a
+    viewing guide), run it the same day as well. Otherwise drop it. Don't shift the rest of the calendar.
+  - The report says what bumped what, and why.
+
 ## 2. Writing rules (hooks, caption, question)
 **On-screen hook (`hook`, under 10 words):** start from the calendar's hook, fill every [blank] with a real fact
 from the story, and never claim more than the story's facts support. When the day's hook doesn't fit the news,

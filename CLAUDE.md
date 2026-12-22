@@ -131,8 +131,9 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
      used in 7 days, else the lead story). After posting, run it again with `--record`.
    - **Drip Unc:** only stories with a local photo, not ones hot-linked from other sites.
    - **Sports Unc:** read today's entry in `plans/sports-calendar.json` and pick the most exciting, most debated
-     story that fits its theme (else Sports' strongest story by the rule above). Give the Sports post `hook`, `question` and a short `caption` written by
-     the rules in runbooks/sports-midday.md ("Writing rules"); the question goes on the Reel's
+     story that fits its theme (else Sports' strongest story by the rule above). **A huge Sports story bumps the day's theme**: see
+     "Huge story" in runbooks/sports-midday.md. Give the Sports post `hook`, `question` and a short `caption` written
+     by the rules in runbooks/sports-midday.md ("Writing rules"); the question goes on the Reel's
      last beat. On carousel and image days the morning still needs a Sports story for the
      carousel and the Uncs Group Page.
    - Story storage:
@@ -323,7 +324,8 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - Each .og account gets 2 more of its paper's stories a day as Reels.
 - **Sports Unc:** no "am" extra (its midday calendar post takes that place). Its "pm" Reel follows the calendar:
   on `second_reel: true` days it is the second reel the day's entry describes, with `hook` and `question` per
-  runbooks/sports-midday.md; on other days its best fresh story, also with a hook and a question.
+  runbooks/sports-midday.md; on other days its strongest fresh story, also with a hook and a question. A huge story
+  (same runbook) bumps the theme here too.
 - Pick per paper: its next strongest story by the rule in Steps 3 (excitement, views, debate), from today or
   yesterday, with a usable photo and credit. Not the story already posted that morning, and
   not posted in the last 7 days (check posts.json, captions/, captions/extras/). Fashion may use its 2nd-hottest
