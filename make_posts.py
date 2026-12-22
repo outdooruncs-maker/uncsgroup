@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-21"
+DATE = "2026-12-22"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,206 +89,207 @@ DATE = "2026-12-21"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-california-storm-warnings-sierra-tahoe-grapevine-mojave-dec-21",
-        "kicker": "Snow",
-        "headline": "Snow and Wind Warnings Cover California's Mountains Monday",
-        "hook": "Crossing a California pass today? *Wait until 4 p.m.*",
-        "payoff": "Up to a foot in the high Sierra and *65 mph gusts* on the crest.",
+        "story": "s-interior-orders-reorganize-blm-park-service-fish-wildlife-dec-21",
+        "kicker": "Public land",
+        "headline": "Interior Orders an Overhaul of BLM, Park Service and Fish and Wildlife",
+        "hook": "Interior just *rearranged your public land agencies*",
+        "payoff": "BLM district offices close. *Fish and Wildlife: 8 regions to 6.*",
         "stats": [
-            ("~1 ft", "High Sierra snow"),
-            ("2 in.", "On I-5, Grapevine"),
-            ("65 mph", "Mojave slope gusts"),
+            ("2", "Secretarial orders"),
+            ("245M", "BLM acres"),
+            ("8 to 6", "FWS regions"),
         ],
-        "fb_hook": "Driving over a California mountain pass to family today? There's a good reason to wait until 4 p.m.",
+        "fb_hook": "Two orders signed Monday close every BLM district office and cut Fish and Wildlife's regions. Here's what changes.",
         "caption": (
-            "Crossing a California pass today? Be patient. The National Weather Service has winter storm warnings "
-            "across the Sierra until 4 p.m. Monday: 4 to 8 inches above 6,000 feet and about a foot higher up, "
-            "with gusts to 65 mph on the crest.\n\n"
-            "The Grapevine has an advisory until 10 p.m. with up to 2 inches on I-5, and the Mojave Desert slopes "
-            "face gusts to 65 mph through Tuesday morning. Up north, Siskiyou, Humboldt and Del Norte warnings run "
-            "into early Tuesday. Carry chains and check Caltrans QuickMap before you climb.\n\n"
+            "The agencies that run most of the ground we hunt, fish and camp on just got rearranged. Interior "
+            "Secretary Doug Burgum signed two orders Monday, Dec. 21, effective immediately, per Outdoor Life.\n\n"
+            "The BLM loses its district offices, some national parks will report to bigger \"hub\" parks, and Fish "
+            "and Wildlife goes from eight regions to six. Critics call it illegal; Interior calls it modernization. "
+            "No changes to fees, hours or permits announced yet.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#californiastorm #sierranevada #grapevine #snow #outdoorunc"
+            "#publiclands #blm #nationalparks #fishandwildlife #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-disney-world-lightning-lane-sellouts-christmas-week-new-year-2026",
+        "story": "s-epcot-festival-of-the-arts-2027-jan-15-march-1-lorcana-disney-on-broadway",
         "kicker": "Theme parks",
-        "headline": "Disney World's Holiday Lightning Lanes Are Selling Out",
-        "hook": "Disney's skip-the-line pass is *sold out* through New Year's Eve",
-        "payoff": "Single Passes were still about *$18 to $25* for Dec. 24 and 26.",
+        "headline": "EPCOT's Festival of the Arts Returns Jan. 15 to March 1",
+        "hook": "EPCOT's art festival is back, *with free Lorcana cards*",
+        "payoff": "Jan. 15 to March 1, with *Disney on Broadway concerts.*",
         "stats": [
-            ("Dec. 23-31", "MK Premier Pass gone"),
-            ("$479", "MK on Jan. 1"),
-            ("$18-25", "Single Passes left"),
+            ("Jan. 15", "Festival opens"),
+            ("Mar. 1", "Last day"),
+            ("6", "Festival-only cards"),
         ],
-        "fb_hook": "Magic Kingdom's skip-the-line pass is gone for the rest of December. Here's what you can still book.",
+        "fb_hook": "EPCOT's Festival of the Arts is back Jan. 15, and Lorcana fans can earn free cards around the park.",
         "caption": (
-            "Disney World's holiday skip-the-line shelves are getting bare. Magic Kingdom's Premier Pass is sold out "
-            "for every day from Dec. 23 to 31, per BlogMickey's Sunday check; New Year's Day is still listed at $479.\n\n"
-            "EPCOT has more room, and Single Passes for Mine Train, TRON, Cosmic Rewind, Rise of the Resistance and "
-            "Flight of Passage were still open for Christmas Eve and Dec. 26 at about $18 to $25. Sold-out inventory "
-            "can come back, so check the app more than once.\n\n"
+            "Florida trip this winter? EPCOT's 2027 International Festival of the Arts runs Jan. 15 to March 1, "
+            "per the Disney Parks Blog: paint-by-number murals, festival food and the Disney on Broadway Concert "
+            "Series.\n\n"
+            "Lorcana fans get a free Quest Booklet, a scavenger hunt that ends with a Belle card, and a "
+            "festival-only six-card Curator's Collection. Purchase details are still to come.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#disneyworld #lightninglane #magickingdom #wdwtips #fununc"
+            "#epcot #festivalofthearts #disneylorcana #disneyworld #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-today-patriots-at-chiefs-monday-night-texas-tech-duke-chelsea-villa",
-        "kicker": "Football",
-        "headline": "Today: Patriots at Chiefs on Monday Night, With Mahomes Questionable",
-        "hook": "5-0 at home. *Mahomes questionable.* Patriots in town.",
-        "payoff": "Patriots (7-6) at Chiefs (9-4), *8:15 ET on ESPN/ABC.*",
-        "question": "Who wins at Arrowhead tonight, and by how much?",
+        "story": "s-senate-passes-protect-college-sports-act-71-27-wvu-court-stay",
+        "kicker": "College sports",
+        "headline": "Senate Sends the Protect College Sports Act to Trump, 71-27",
+        "hook": "71-27. *College sports' new rules* head to Trump.",
+        "payoff": "One transfer, *five years to play*, about $50M a year in pay.",
+        "question": "Which rule in this bill changes college sports the most?",
         "stats": [
-            ("5-0", "Chiefs at home"),
-            ("7-6", "Patriots' record"),
-            ("8:15 ET", "ESPN and ABC"),
+            ("71-27", "Senate vote"),
+            ("1", "Transfer allowed"),
+            ("~$50M", "Yearly pay per school"),
         ],
-        "fb_hook": "The Chiefs are 5-0 at Arrowhead, but Mahomes is questionable for tonight's game against New England.",
+        "fb_hook": "One transfer, five years to play and a 20% cap on international players: the college sports bill is headed to Trump.",
         "caption": (
-            "Chiefs are 5-0 at home, and Mahomes is questionable. Patriots (7-6) at Chiefs (9-4), 8:15 ET, ESPN/ABC.\n\n"
-            "Both are coming off losses. New England is without Drake Maye, so Tommy DeVito is expected to start.\n\n"
-            "Who wins at Arrowhead tonight, and by how much?\n\n"
+            "One transfer. Five years. A 20% cap on international players. The Senate passed it 71-27.\n\n"
+            "The Protect College Sports Act heads to Trump, who plans to sign it, per ESPN. Schools could pay athletes "
+            "about $50 million a year, and coaches' buyouts get limited.\n\n"
+            "Which rule in this bill changes college sports the most?\n\n"
             "Full story: link in bio.\n\n"
-            "#nfl #mondaynightfootball #chiefs #patriots #sportsunc"
+            "#collegesports #ncaa #collegefootball #nil #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-frankie-valli-four-seasons-dies-at-92",
-        "kicker": "Entertainment",
-        "headline": "Frankie Valli, Lead Singer of the Four Seasons, Dies at 92",
-        "hook": "The voice of \"Sherry\" and \"Grease\" *has died at 92*",
-        "payoff": "From the Four Seasons to Jersey Boys, he *kept touring until May.*",
+        "story": "s-spacex-shares-trump-accounts-how-to-claim",
+        "edition": "2026-12-21-news.json",
+        "kicker": "U.S.",
+        "headline": "Free SpaceX Shares Reach Kids' Trump Accounts: How to Claim Them",
+        "hook": "9.2 million kids just got *free SpaceX stock*",
+        "payoff": "Two shares, about *$304*, but only in claimed accounts.",
         "stats": [
-            ("1962", "\"Sherry\" hits"),
-            ("1990", "Rock Hall induction"),
-            ("92", "Age at his death"),
+            ("2", "SpaceX shares"),
+            ("~$304", "Value Monday"),
+            ("~61M", "Accounts unclaimed"),
         ],
-        "fb_hook": "From \"Sherry\" to \"Grease\" to \"Jersey Boys,\" Frankie Valli kept touring into his 90s.",
+        "fb_hook": "SpaceX put about $304 of stock in 9.2 million kids' Trump Accounts. Most kids haven't gotten theirs yet.",
         "caption": (
-            "Frankie Valli, the falsetto of the Four Seasons, died Sunday, Dec. 20, at 92, his family said.\n\n"
-            "Born Francesco Castelluccio in Newark, he sang \"Sherry,\" \"Big Girls Don't Cry\" and \"Rag Doll,\" then "
-            "went solo with \"Can't Take My Eyes Off You\" and the title song of \"Grease.\" \"Jersey Boys\" brought "
-            "his story to Broadway in 2005, and he kept touring until May.\n\n"
+            "SpaceX said Monday it put one share in every Trump Account claimed by Dec. 17, and Elon Musk matched it "
+            "with a second: about $304 for each of 9.2 million kids.\n\n"
+            "Most of the 70 million-plus accounts were opened automatically and aren't claimed yet, so they got "
+            "nothing. Families have until December 2028 to claim through the official app or TrumpAccounts.gov. "
+            "The shares are locked in for years. News, not financial advice.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#frankievalli #fourseasons #jerseyboys #music #newsunc"
+            "#trumpaccounts #spacex #kids #money #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-gungrave-gore-blood-heat-march-25-2027",
+        "story": "s-kim-swift-portal-designer-founds-larkspur-interactive",
+        "focus": (0.8, 0.6),
         "kicker": "Video games",
-        "headline": "Gungrave G.O.R.E: Blood Heat Locks In a March 25 Launch",
-        "hook": "Gungrave is back, *redrawn by Trigun's creator*",
-        "payoff": "Out *March 25, 2027* on PS5, Xbox and PC.",
+        "headline": "Portal Designer Kim Swift Starts Her Own Studio, Larkspur Interactive",
+        "hook": "Portal's designer, *laid off by Xbox*, just went indie",
+        "payoff": "Kim Swift's new studio: *Larkspur Interactive.*",
         "stats": [
-            ("Mar. 25", "Launch, 2027"),
-            ("UE5", "Rebuilt engine"),
-            ("360°", "New aiming"),
+            ("March", "Larkspur founded"),
+            ("2024", "Laid off by Xbox"),
+            ("3", "Xbox vets at Larkspur"),
         ],
-        "fb_hook": "Gungrave is back in March, rebuilt in Unreal Engine 5 with a new character from Trigun's creator.",
+        "fb_hook": "The designer behind Portal was laid off by Xbox. Now she's started her own studio with two other Xbox veterans.",
         "caption": (
-            "Beyond the Grave has a date. Gungrave G.O.R.E: Blood Heat launches March 25, 2027 on PS5, Xbox Series "
-            "and PC, Studio IGGYMOB announced.\n\n"
-            "It's an Unreal Engine 5 rebuild with a new combat system, 360-degree aiming, smarter enemies and a "
-            "redesigned Beyond the Grave drawn by Trigun creator Yasuhiro Nightow. No price yet, so it's on the "
-            "watch list, not the buy list.\n\n"
+            "The designer who put portals in our hands is going indie. Kim Swift says on LinkedIn she founded "
+            "Larkspur Interactive after Xbox laid her off at the end of 2024, per PC Gamer.\n\n"
+            "Her cofounders are two more Xbox veterans, Omar Rodriguez and Patrick Shettlesworth. Swift also worked "
+            "on Left 4 Dead and directed Quantum Conundrum. No game shown yet, so nothing to wishlist today.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#gungrave #ps5 #xbox #pcgaming #gameunc"
+            "#portal #indiegames #gamedev #valve #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-congress-passes-tas-act-tax-administration-secure-fixes",
-        "kicker": "Taxes",
-        "headline": "Congress Sends IRS Service Overhaul and Retirement Fixes to the President",
-        "hook": "Congress just changed *how IRS penalties work*",
-        "payoff": "Your 2026 brackets *don't change.* Penalty rules do.",
+        "story": "b-treasury-yields-5-02-dec-21",
+        "edition": "2026-12-21-finance.json",
+        "kicker": "Rates",
+        "headline": "10-Year Treasury Yield Climbs Back Above 5 Percent",
+        "hook": "The yield behind mortgage rates *just topped 5% again*",
+        "payoff": "10-year Treasury: *5.02%.* 30-year mortgages average 7.15%.",
         "stats": [
-            ("355-9", "House vote"),
-            ("~60", "IRS provisions"),
-            ("0", "Changes to 2026 rates"),
+            ("5.02%", "10-year yield"),
+            ("4.45%", "3-month bill"),
+            ("7.15%", "30-yr mortgage avg."),
         ],
-        "fb_hook": "Congress just passed an IRS overhaul. It won't change your 2026 taxes, but it changes how penalties work.",
+        "fb_hook": "The 10-year Treasury yield, which helps set mortgage rates, closed back above 5% on Monday.",
         "caption": (
-            "Congress has sent the president a year-end tax bill, but it won't change your 2026 brackets, standard "
-            "deduction or credits. The House passed H.R. 11373 355-9, and the Senate cleared it Dec. 16.\n\n"
-            "It pairs about 60 IRS service provisions, like supervisor sign-off before certain penalties and a new "
-            "penalty for preparers who take a client's refund, with fixes to the SECURE 2.0 retirement law. Nothing "
-            "in it needs action before filing season. News and education, not financial advice.\n\n"
+            "The 10-year Treasury yield closed Monday, Dec. 21, at 5.02%, up 0.04 point, the Treasury said. The "
+            "30-year bond hit 5.41% and the three-month bill 4.45%.\n\n"
+            "The 10-year helps set mortgage rates, which averaged 7.15% for a 30-year loan in Freddie Mac's Dec. 17 "
+            "survey. Next up: Wednesday's PCE inflation reading. News and education, not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#taxes #irs #secure20 #retirement #financeunc"
+            "#treasuryyields #mortgagerates #bonds #interestrates #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-needles-wildside-yohji-yamamoto-purple-rose-mohair-dec-25",
-        "kicker": "Style",
-        "headline": "NEEDLES x WILDSIDE Yohji Yamamoto Drop Purple-Rose Mohair Dec. 25",
-        "hook": "Butterflies on one side, *purple roses on the other*",
-        "payoff": "NEEDLES x Yohji drops *7 p.m. PT, Dec. 24.*",
+        "story": "s-a-few-good-kids-nike-air-force-1-01-jj9852-300-dec-26",
+        "kicker": "Sneakers",
+        "headline": "A Few Good Kids x Nike Air Force 1 '01 Drops Sat, Dec. 26",
+        "hook": "Green leather, *gold Swoosh*, maple leaves",
+        "payoff": "A Few Good Kids x AF1 '01 drops *Dec. 26, 10 a.m. ET.*",
         "stats": [
-            ("3", "Pieces"),
-            ("¥48,400", "Mohair cardigan"),
-            ("7 p.m. PT", "Thu, Dec. 24"),
+            ("Dec. 26", "SNKRS drop"),
+            ("10 a.m. ET", "Release time"),
+            ("$140-150", "Reported price"),
         ],
-        "fb_hook": "Butterflies on one side, purple roses on the other: NEEDLES and Yohji's Christmas cardigan drops Dec. 25.",
+        "fb_hook": "A Chinese streetwear label's first Nike collab is a green-and-gold Air Force 1, and it drops Boxing Day.",
         "caption": (
-            "NEEDLES and WILDSIDE Yohji Yamamoto split one mohair cardigan down the middle: pale butterflies on one "
-            "side of the placket, NEEDLES-purple roses on the other.\n\n"
-            "The three-piece drop adds a distressed crewneck and a deep H.D. sweat pant, ¥48,400 to ¥57,200 with "
-            "Japanese tax. It lands online Friday, Dec. 25 at noon JST, which is 7 p.m. PT Thursday, per Hypebeast.\n\n"
+            "A Few Good Kids' first Nike collab is an Air Force 1 '01 in green leather with tonal maple leaves, a "
+            "golden Swoosh and a pink lining (JJ9852-300).\n\n"
+            "It drops Saturday, Dec. 26 at 10 a.m. ET on SNKRS, per Nike. Nike hasn't listed a price: Sole Retriever "
+            "says $140, Sneaker News $150. The label was founded by Higher Brothers' Masiwei and Zhang Chi.\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#needles #yohjiyamamoto #wildside #mohair #dripunc"
+            "#nike #airforce1 #afewgoodkids #snkrs #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-nike-air-max-95-valentines-day-hearts-jan-14-190-pink-pair-16997",
-        "kicker": "Shoes & Bags",
-        "headline": "Nike's Heart-Covered Air Max 95s Arrive Jan. 14 at $190",
-        "hook": "Nike just covered the Air Max 95 *in hearts*",
-        "payoff": "$190 on Jan. 14. The pink pair was *$169.97* on Dec. 21.",
+        "story": "s-cabellolargo-tiktok-mexico-beauty-top-three-long-hair-348-to-170",
+        "kicker": "Beauty",
+        "headline": "Long Hair Takes TikTok Mexico's Top Three Beauty Spots",
+        "hook": "Long hair just took *all three top spots*",
+        "payoff": "#cabellolargo: *25.9M views* in a week on TikTok Mexico.",
         "stats": [
-            ("$190", "New pairs, Jan. 14"),
-            ("$169.97", "Pink pair now"),
-            ("12.4M", "#valentinesdaygift views"),
+            ("25.9M", "#cabellolargo views"),
+            ("~41M", "Top 3 tags combined"),
+            ("$3.48", "Satin bonnet"),
         ],
-        "fb_hook": "Nike's Valentine's Air Max 95s land Jan. 14 at $190, but there's a pink pair you can get now for less.",
+        "fb_hook": "Long hair holds TikTok Mexico's top three beauty spots. Keeping it long starts at $3.48.",
         "caption": (
-            "Valentine's sneaker season starts early. Nike's Air Max 95 Big Bubble in heart-embossed patent, black "
-            "or white, drops Thursday, Jan. 14 at $190, per Sole Retriever.\n\n"
-            "Don't want to wait? Nike's pink women's Valentine's Big Bubble was $169.97 on Nike.com on Dec. 21, down "
-            "from $200. And #valentinesdaygift is already No. 3 on TikTok's U.S. apparel list, with 12.4M views in a "
-            "week. Aunt's take: buy the one on sale.\n\n"
+            "Long hair has the whole podium. #cabellolargo is No. 1 on TikTok's Mexico beauty list with 25.9M views "
+            "in a week, and #pelolargo and #megapelazo sit right behind it.\n\n"
+            "Keeping it long at three prices: KISS's satin bonnet at $3.48, a $3.30 hair oil, and Shark's FlexStyle "
+            "at $169.99, all checked Dec. 22. Aunt's take: sleep in the bonnet, keep the heat down.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#nike #airmax95 #valentinesday #sneakers #fashionaunt"
+            "#longhair #cabellolargo #haircare #beautytrends #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "2027-home-trends-compared-what-eight-forecasts-agree-on-handmade-materials-warm-color",
-        "kicker": "Trends",
-        "headline": "2027 Home Trends Compared: What 8 Forecasts Agree On",
-        "hook": "8 forecasts. *6~agree* on one 2027 home trend.",
-        "payoff": "*Handmade, natural materials.* Warm, earthy color is next.",
+        "story": "how-much-weight-can-drywall-anchors-hold-tested-vs-rated-25-percent-rule-mirror-shelf",
+        "kicker": "DIY",
+        "headline": "How Much Weight Can Drywall Anchors Hold?",
+        "hook": "That drywall anchor's rating? *Use a quarter of it.*",
+        "payoff": "A 20-lb mirror needs an anchor *rated 80 lbs.*",
         "stats": [
-            ("6 of 8", "Name handmade materials"),
-            ("5 of 8", "Warm, earthy color"),
-            ("3 hrs", "Weekend version"),
+            ("25%", "Of the rating"),
+            ("180 lbs", "Best tested hold"),
+            ("x4", "Weight to rating"),
         ],
-        "fb_hook": "We lined up eight 2027 home trend forecasts. Six of them agree on one thing.",
+        "fb_hook": "That drywall anchor's rating isn't what it can safely hang. Here's the quick math for mirrors and shelves.",
         "caption": (
-            "If you take one 2027 trend home, make it something with a hand or a grain you can feel. Casa Aunt lined "
-            "up eight forecasts, from Zillow to Pinterest, and handmade and natural materials show up in six.\n\n"
-            "Warm, earthy color, layered pattern and screen-free calm each appear in five. Our three-hour weekend "
-            "version: three real materials, two paint samples, one new pattern and a no-phone chair.\n\n"
+            "Hang it on a stud if you can. If you can't, pick an anchor rated at four times the weight: Lowe's says "
+            "to use only 25% of an anchor's rated capacity.\n\n"
+            "In Family Handyman's tests, six of seven anchors held more than their rating, up to 180 lbs. So a "
+            "20-lb mirror needs an anchor rated 80. Our table matches seven anchors to what they can hang.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#hometrends2027 #interiordesign #homedecor #earthytones #casaaunt"
+            "#diy #homeimprovement #drywall #hangingart #casaaunt"
         ),
     },
 ]
