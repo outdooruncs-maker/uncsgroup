@@ -222,7 +222,7 @@ screenshot before the first click):
   Done (923,322). Page Reels have a second Next. Paste the caption before uploading the video.
 - **Story:** Share to (540,109), Page row (282,173), Add photo (543,347), Edit (662,236), More stickers (331,365),
   Link (573,229), URL (570,379), sticker text (550,451), Apply (673,492), resize JS once, dialog Apply (1159,632),
-  wait 9 s, Share (1205,563). Planner doesn't list Stories: confirm at `latest/home?asset_id=<Page id>` > Stories.
+  wait 9 s, Share (1205,563). To confirm, open Planner about a minute later: it lists the Story as "Active".
 - **Uncs Group composer:** Post to (300,180), Page row (96,245), Instagram row (96,277), Maybe later (897,523). Paste
   the text before adding the photo. "Post to" menus may list a Facebook Group: leave it unticked.
 
