@@ -32,6 +32,21 @@
  {
   "date": "2026-12-22",
   "order": 100,
+  "paper": "sports",
+  "paper_name": "Sports Unc",
+  "accent": "#b3261e",
+  "story": "s-ppa-malibu-showcase-finals-mackinnon-emery-qualifiers-kunimoto-pham-truong",
+  "headline": "Qualifiers Win PPA Malibu After Saving Seven Match Points",
+  "url": "https://www.sportsunc.com/pickleball/qualifiers-mackinnon-and-emery-win-ppa-malibu-after-saving-seven-match/",
+  "image": "2026-12-22-sports-malibu.jpg",
+  "key": "sports-malibu",
+  "extra": true,
+  "alt": "Sports Unc: Qualifiers Win PPA Malibu After Saving Seven Match Points. Photo: Alex Emery and Will MacKinnon on court during a men's doubles match in Malibu",
+  "credit": "Photo: PPA Tour"
+ },
+ {
+  "date": "2026-12-22",
+  "order": 100,
   "paper": "game",
   "paper_name": "Game Unc",
   "accent": "#5b3fd1",
