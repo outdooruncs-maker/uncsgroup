@@ -216,6 +216,16 @@ Helpers (run with the javascript tool):
   `const dt=new DataTransfer();dt.setData('text/plain',TEXT);document.activeElement.dispatchEvent(new ClipboardEvent('paste',{clipboardData:dt,bubbles:true,cancelable:true}))`
 - Before navigating away from a composer: `window.addEventListener('beforeunload',e=>e.stopImmediatePropagation(),true)`
 
+Positions for a 1465x812 screenshot frame (the desktop, Dec. 22, 2026; check the frame size first, and take one
+screenshot before the first click):
+- **Reel:** Post to (540,156), Page row (282,220), .og row (282,254), Add Video (310,269), Next and Share (1200,766),
+  Done (923,322). Page Reels have a second Next. Paste the caption before uploading the video.
+- **Story:** Share to (540,109), Page row (282,173), Add photo (543,347), Edit (662,236), More stickers (331,365),
+  Link (573,229), URL (570,379), sticker text (550,451), Apply (673,492), resize JS once, dialog Apply (1159,632),
+  wait 9 s, Share (1205,563). Planner doesn't list Stories: confirm at `latest/home?asset_id=<Page id>` > Stories.
+- **Uncs Group composer:** Post to (300,180), Page row (96,245), Instagram row (96,277), Maybe later (897,523). Paste
+  the text before adding the photo. "Post to" menus may list a Facebook Group: leave it unticked.
+
 ### 1. @uncs_group carousel (main session)
 1. Open `latest/composer/?asset_id=1582530668268112&business_id=3120713961605285`, wait ~6 s, apply the patch.
 2. Post to: untick row 1 (the Uncs Group Page), press Escape; it must read "uncs_group" only.
@@ -320,4 +330,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - Never create ads. Logins and accepting terms are the owner's job.
 
 ## Status
-2026-12-21 morning: hand run (Graph API still paused) posted through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 6:22, 9 .og Reels + Stories, 9 Page Reels (Sports posted with the rest at the owner's request, not held for midday), 9 Uncs Group Facebook posts 6:58-7:05, link comments 7:07-7:09 as Uncs Group.
+2026-12-22 morning: hand run (the 5:04 scheduled session had no Chrome tools) posted through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 6:39, 9 .og Reels + Stories 6:41-7:07, 9 Page Reels 7:09-7:21 (Sports posted with the rest at the owner's request, not held for midday), 9 Uncs Group Facebook posts 7:24-7:30, link comments 7:31-7:34 as Uncs Group.
