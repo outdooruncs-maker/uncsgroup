@@ -106,17 +106,32 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
    - Check with `git log -1 --format='%an <%ae>'`.
 2. (Skip 2-5 when today's cards are already committed: Run trail, Resume.) List candidates with `python tools/ig_candidates.py <workspace> <date>`. Read bodies with
    `python tools/ig_bodies.py <workspace> <date> <ids...>`.
-3. Pick one story per paper:
+3. Pick one story per paper: **the one with the highest potential for excitement, views and debate** (owner's
+   rule, for every social post and every paper). The site's lead is not the automatic pick.
+   - Read every candidate from the last 2 days, shortlist the top 3 per paper, and compare them on:
+     - **Excitement:** would a fan of this paper stop scrolling or send it to a friend? (big reveals and trailers,
+       famous names, records, upsets, hyped drops, firsts, surprising numbers)
+     - **Views:** how many people already care about it or are searching for it today, and what has done well on
+       that paper's accounts (Top-viewed posts in Business Suite's Planner).
+     - **Debate:** does it have two real sides people will argue in the comments?
+   - Routine items (agency notices, minor rule changes, schedules, how-tos) go up only when nothing stronger is
+     available. A tie goes to the fresher story, then to the better photo.
+   - Before picking, run a quick web search for the day's biggest story on each beat. If a paper hasn't covered
+     it, name it in the report to the owner; don't post it without a story on the site.
+   - Exciting must stay true: the hook promises only what the story says, both sides of a dispute are given fairly,
+     allegations are called allegations, and deaths and disasters are never played for excitement.
+   - In the picks shown to the owner, and in the run's report, give one short reason per pick.
    - Only from the last 2 days.
-   - No topic repeated from the last 7 days (check `captions/` and `public/ig/posts.json`).
+   - No topic repeated from the last 7 days (check `captions/` and `public/ig/posts.json`), unless a big story has a
+     real new development.
    - Every story link returns 200.
    - The photo matches the story and carries its credit. No old "File photo".
    - No fresh story with a usable photo: skip that paper today and say so.
    - **Fashion Aunt:** use `python tools/fashion_trend_pick.py <workspace> <date>` (hottest Trend Pulse trend not
      used in 7 days, else the lead story). After posting, run it again with `--record`.
    - **Drip Unc:** only stories with a local photo, not ones hot-linked from other sites.
-   - **Sports Unc:** read today's entry in `plans/sports-calendar.json` and pick the story that fits its theme
-     (else Sports' best story as usual). Give the Sports post `hook`, `question` and a short `caption` written by
+   - **Sports Unc:** read today's entry in `plans/sports-calendar.json` and pick the most exciting, most debated
+     story that fits its theme (else Sports' strongest story by the rule above). Give the Sports post `hook`, `question` and a short `caption` written by
      the rules in runbooks/sports-midday.md ("Writing rules"); the question goes on the Reel's
      last beat. On carousel and image days the morning still needs a Sports story for the
      carousel and the Uncs Group Page.
@@ -309,7 +324,8 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - **Sports Unc:** no "am" extra (its midday calendar post takes that place). Its "pm" Reel follows the calendar:
   on `second_reel: true` days it is the second reel the day's entry describes, with `hook` and `question` per
   runbooks/sports-midday.md; on other days its best fresh story, also with a hook and a question.
-- Pick per paper: its best story from today or yesterday with a usable photo and credit. Not that day's lead, and
+- Pick per paper: its next strongest story by the rule in Steps 3 (excitement, views, debate), from today or
+  yesterday, with a usable photo and credit. Not the story already posted that morning, and
   not posted in the last 7 days (check posts.json, captions/, captions/extras/). Fashion may use its 2nd-hottest
   trend. If a paper has nothing fresh, skip it for the slot.
 - Write `captions/extras/<DATE>-<slot>.json` (format in make_posts.main_extras): key `<paper>-am`/`<paper>-pm`,
