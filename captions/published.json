@@ -949,47 +949,65 @@
   "outdoor": {
    "ig_reel": "done 06:41 via Business Suite (Chrome)",
    "story": "done 06:43 via Business Suite (Chrome)",
-   "page_reel": "done 07:09 via Business Suite (Chrome)"
+   "page_reel": "done 07:09 via Business Suite (Chrome)",
+   "fb_time": "07:24",
+   "fb_url": "https://www.outdoorunc.com/public-land/interior-orders-overhaul-of-blm-park-service-and-fish-and-wildlife/"
   },
   "fun": {
    "ig_reel": "done 06:44 via Business Suite (Chrome)",
    "story": "done 06:46 via Business Suite (Chrome)",
-   "page_reel": "done 07:11 via Business Suite (Chrome)"
+   "page_reel": "done 07:11 via Business Suite (Chrome)",
+   "fb_time": "07:25",
+   "fb_url": "https://www.fununc.com/theme-parks/epcot-s-festival-of-the-arts-returns-jan-15-to-march-1-with-a-lorcana/"
   },
   "sports": {
    "ig_reel": "done 06:47 via Business Suite (Chrome)",
    "story": "done 06:48 via Business Suite (Chrome)",
-   "page_reel": "done 07:12 via Business Suite (Chrome)"
+   "page_reel": "done 07:12 via Business Suite (Chrome)",
+   "fb_time": "07:26",
+   "fb_url": "https://www.sportsunc.com/football/senate-sends-the-protect-college-sports-act-to-trump-71-27/"
   },
   "news": {
    "ig_reel": "done 06:51 via Business Suite (Chrome)",
    "story": "done 06:52 via Business Suite (Chrome)",
-   "page_reel": "done 07:13 via Business Suite (Chrome)"
+   "page_reel": "done 07:13 via Business Suite (Chrome)",
+   "fb_time": "07:27",
+   "fb_url": "https://www.newsunc.com/u-s/free-spacex-shares-reach-kids-trump-accounts-how-to-claim-them/"
   },
   "game": {
    "ig_reel": "done 06:54 via Business Suite (Chrome)",
    "story": "done 06:55 via Business Suite (Chrome)",
-   "page_reel": "done 07:16 via Business Suite (Chrome)"
+   "page_reel": "done 07:16 via Business Suite (Chrome)",
+   "fb_time": "07:27",
+   "fb_url": "https://www.gameunc.com/video-games/portal-designer-kim-swift-starts-her-own-studio-larkspur-interactive/"
   },
   "finance": {
    "ig_reel": "done 06:56 via Business Suite (Chrome)",
    "story": "done 06:57 via Business Suite (Chrome)",
-   "page_reel": "done 07:17 via Business Suite (Chrome)"
+   "page_reel": "done 07:17 via Business Suite (Chrome)",
+   "fb_time": "07:28",
+   "fb_url": "https://www.financeunc.com/rates/10-year-treasury-yield-climbs-back-above-5-percent-to-5-02/"
   },
   "drip": {
    "ig_reel": "done 07:00 via Business Suite (Chrome)",
    "story": "done 07:02 via Business Suite (Chrome)",
-   "page_reel": "done 07:18 via Business Suite (Chrome)"
+   "page_reel": "done 07:18 via Business Suite (Chrome)",
+   "fb_time": "07:29",
+   "fb_url": "https://www.dripunc.com/sneakers/a-few-good-kids-x-nike-air-force-1-01-drops-sat-dec-26-on-snkrs/"
   },
   "fashion": {
    "ig_reel": "done 07:03 via Business Suite (Chrome)",
    "story": "done 07:04 via Business Suite (Chrome)",
-   "page_reel": "done 07:20 via Business Suite (Chrome)"
+   "page_reel": "done 07:20 via Business Suite (Chrome)",
+   "fb_time": "07:30",
+   "fb_url": "https://www.fashionaunt.com/beauty/cabellolargo-tiktok-mexico-beauty-top-three-long-hair-348-to-170/"
   },
   "casa": {
    "ig_reel": "done 07:06 via Business Suite (Chrome)",
    "story": "done 07:07 via Business Suite (Chrome)",
-   "page_reel": "done 07:21 via Business Suite (Chrome)"
+   "page_reel": "done 07:21 via Business Suite (Chrome)",
+   "fb_time": "07:30",
+   "fb_url": "https://www.casaaunt.com/diy/how-much-weight-can-drywall-anchors-hold-tested-vs-rated-25-percent-rule-mirror-shelf/"
   }
  }
 }
