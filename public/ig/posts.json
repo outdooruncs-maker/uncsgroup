@@ -1,6 +1,21 @@
 [
  {
   "date": "2026-12-22",
+  "order": 100,
+  "paper": "news",
+  "paper_name": "News Unc",
+  "accent": "#7a1f3d",
+  "story": "s-kaiser-nurses-strike-day-two-los-angeles-medical-center",
+  "headline": "Kaiser Nurses Rally in L.A. on the Final Day of Their AI Strike",
+  "url": "https://www.newsunc.com/jobs-work/kaiser-nurses-rally-outside-los-angeles-medical-center-on-second-and/",
+  "image": "2026-12-22-news-kaiser2.jpg",
+  "key": "news-kaiser2",
+  "extra": true,
+  "alt": "News Unc: Kaiser Nurses Rally in L.A. on the Final Day of Their AI Strike. Photo: Dozens of nurses in red caps hold strike signs and a California Nurses Association banner in front of Kaiser Permanente's Los Angeles Medical Center as a speaker uses a megaphone",
+  "credit": "Photo: OG Unc"
+ },
+ {
+  "date": "2026-12-22",
   "order": 8,
   "paper": "casa",
   "paper_name": "Casa Aunt",
