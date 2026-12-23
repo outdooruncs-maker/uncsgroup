@@ -2,6 +2,21 @@
  "paper": "outdoor",
  "videos": [
   {
+   "id": "uA6iu64asJ8",
+   "url": "https://www.youtube.com/watch?v=uA6iu64asJ8",
+   "title": "Clear as day at 6am 😯",
+   "channel": "Surfline",
+   "channelId": "UC4i3-yfVazfuqwoz71T79Sw",
+   "channelThumb": "https://yt3.ggpht.com/n71ZB2qlD_eWQFM5P4pyTCoXT6I1w3DQmmhfbB8CBiTCOiptTw5TwyS7uPQ95KJ4ZdgvwpTQ5g=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-23T17:24:12Z",
+   "thumb": "https://i.ytimg.com/vi/uA6iu64asJ8/maxresdefault.jpg",
+   "description": "",
+   "source": "@Surfline",
+   "seconds": 13,
+   "short": true,
+   "views": 1896
+  },
+  {
    "id": "CZklZ-DCa50",
    "url": "https://www.youtube.com/watch?v=CZklZ-DCa50",
    "title": "The Game Warden Says Your Deer Is Illegal and Reaches for Your Rifle. Can He Take It?",
@@ -1185,21 +1200,6 @@
    "seconds": 144,
    "short": false,
    "views": 2076
-  },
-  {
-   "id": "KBh6ks8XwBo",
-   "url": "https://www.youtube.com/watch?v=KBh6ks8XwBo",
-   "title": "LIDL&#39;s &#39;Opinel&#39; 5€ Knife, Is It Terrible?",
-   "channel": "Straight Cut",
-   "channelId": "UChAlsKsmTJy1yJEXzZ1jf3g",
-   "channelThumb": null,
-   "published": "2026-12-18T06:31:34Z",
-   "thumb": "https://i.ytimg.com/vi/KBh6ks8XwBo/maxresdefault.jpg",
-   "description": "Hello everyone, today I want to show you a really big knife I found at LIDL for 5 euros. The price seemed a bit suspicious to me ...",
-   "source": "search: new hunting rifle review",
-   "seconds": 454,
-   "short": false,
-   "views": 272
   }
  ]
 }
