@@ -1048,6 +1048,18 @@
  },
  "2026-12-23": {
   "uncs_group": "carousel via Business Suite (Chrome), 10 slides, published 05:25",
-  "computer": "desktop FalconNW-Arc"
+  "computer": "desktop FalconNW-Arc",
+  "outdoor": {
+   "ig_reel": "done 05:27 via Business Suite (Chrome)",
+   "story": "done 05:28 via Business Suite (Chrome)"
+  },
+  "fun": {
+   "ig_reel": "done 05:30 via Business Suite (Chrome)",
+   "story": "done 05:31 via Business Suite (Chrome)"
+  },
+  "sports": {
+   "ig_reel": "done 05:32 via Business Suite (Chrome)",
+   "story": "done 05:33 via Business Suite (Chrome)"
+  }
  }
 }
