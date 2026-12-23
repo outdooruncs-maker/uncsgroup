@@ -46,6 +46,16 @@ def fit(text, maxsize, minsize, width, maxlines, face=m.barlow):
     return f, lines[:maxlines]
 
 
+def fit_lines(text, maxsize, minsize, width, maxlines, face):
+    """Like fit, but each "\\n"-separated part starts its own line."""
+    for size in range(maxsize, minsize - 1, -2):
+        f = face(size)
+        lines = [ln for part in text.split("\n") for ln in m.wrap(part, f, width)]
+        if len(lines) <= maxlines:
+            return f, lines
+    return f, lines[:maxlines]
+
+
 def slide(spec, i):
     s = spec["slides"][i]
     n = len(spec["slides"])
@@ -68,7 +78,9 @@ def slide(spec, i):
     big = s.get("role") in ("hook", "cta") or spec["type"] == "image"
     tf, tl = fit(s["title"], 120 if big else 104, 56, X1 - X0, 4 if big else 3)
     lh = round(tf.size * 1.06)
-    bf, bl = fit(s.get("body", ""), 52, 34, X1 - X0, 7, lambda z: m.serif(z, 500)) if s.get("body") else (None, [])
+    # "\n" in a body keeps one item per line (a schedule); image cards may run to 12 lines
+    bf, bl = fit_lines(s.get("body", ""), 52, 30, X1 - X0, 12 if spec["type"] == "image" else 7,
+                       lambda z: m.serif(z, 500)) if s.get("body") else (None, [])
     blh = round(bf.size * 1.35) if bf else 0
     block = lh * len(tl) + (60 + blh * len(bl) if bl else 0)
     y = max(260, (H - block) // 2 - 20)
