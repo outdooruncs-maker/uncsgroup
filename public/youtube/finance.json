@@ -2,6 +2,36 @@
  "paper": "finance",
  "videos": [
   {
+   "id": "iIwLZctPcvs",
+   "url": "https://www.youtube.com/watch?v=iIwLZctPcvs",
+   "title": "Jim Cramer shares his top stocks to gift this holiday season",
+   "channel": "CNBC Television",
+   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-23T01:18:20Z",
+   "thumb": "https://i.ytimg.com/vi/iIwLZctPcvs/maxresdefault.jpg",
+   "description": "'Mad Money' host Jim Cramer shares the best stocks to gift for the holidays.",
+   "source": "@CNBCtelevision",
+   "seconds": 673,
+   "short": false,
+   "views": 11849
+  },
+  {
+   "id": "CDilUMK7FO8",
+   "url": "https://www.youtube.com/watch?v=CDilUMK7FO8",
+   "title": "Mad Money: Stocks to Gift Young Investors & Cramer’s Exclusive with Paychex 12/22/26 - Audio Only",
+   "channel": "CNBC Television",
+   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-23T00:24:31Z",
+   "thumb": "https://i.ytimg.com/vi/CDilUMK7FO8/maxresdefault.jpg",
+   "description": "Jim Cramer shares his favorite stocks to gift your children this holiday season. Then, Paychex’s CEO joins the show to break down the company’s latest earnings and the state of the broader economy. Finally, Cramer takes a look at the best and worst-performing stocks of 2026.\n\nFor access to live and exclusive video from CNBC subscribe to CNBC PRO: https://cnb.cx/42d859g\n\n» Subscribe to CNBC TV: htt",
+   "source": "@CNBCtelevision",
+   "seconds": 2660,
+   "short": false,
+   "views": 6913
+  },
+  {
    "id": "rMNT4ydx9yc",
    "url": "https://www.youtube.com/watch?v=rMNT4ydx9yc",
    "title": "Media and biotech are top AI-adjacent plays, says ASA's Ralph Davidson",
@@ -19,7 +49,7 @@
   {
    "id": "c0gE0DNfrsI",
    "url": "https://www.youtube.com/watch?v=c0gE0DNfrsI",
-   "title": "How JetBlue’s $3.8B Bet on Spirit Airlines Backfired | WSJ What Went Wrong",
+   "title": "JetBlue Has $8B in Debt. Is the Airline Heading for Bankruptcy? | WSJ What Went Wrong",
    "channel": "The Wall Street Journal",
    "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
    "channelThumb": "https://yt3.ggpht.com/zbPzRWTIiIg_sNPoAgBf4COWvAoac3vgbiTEu1dfpqH3YPDNvnxMjDtAGftuw5EPx8wfSjMzr2I=s88-c-k-c0x00ffffff-no-rj",
@@ -1170,36 +1200,6 @@
    "seconds": 32,
    "short": true,
    "views": 538
-  },
-  {
-   "id": "Tcy9sQiIyOo",
-   "url": "https://www.youtube.com/watch?v=Tcy9sQiIyOo",
-   "title": "Lutnick says he expects Alice Huang to be indicted 'very soon'",
-   "channel": "CNBC Television",
-   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-17T16:45:29Z",
-   "thumb": "https://i.ytimg.com/vi/Tcy9sQiIyOo/maxresdefault.jpg",
-   "description": "Commerce Secretary Howard Lutnick on Thursday testified that he expects Alice Huang, the Megaspeed executive whose sexual affair with Jensen Huang is at the center of the Nvidia scandal, to be indicted “very soon.”\n\nKang Wei, Alice Huang’s associate who has been described as her spouse, is also expected to be indicted, Lutnick said.",
-   "source": "@CNBCtelevision",
-   "seconds": 21,
-   "short": true,
-   "views": 452
-  },
-  {
-   "id": "uoiTx9ny4Wg",
-   "url": "https://www.youtube.com/watch?v=uoiTx9ny4Wg",
-   "title": "Lutnick: 'I will not sit quietly while I am called soft on national security'",
-   "channel": "CNBC Television",
-   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-17T16:30:16Z",
-   "thumb": "https://i.ytimg.com/vi/uoiTx9ny4Wg/maxresdefault.jpg",
-   "description": "Commerce Secretary Howard Lutnick told the Senate Banking Committee that he won’t be “called soft on national security” as senators questioned him over the burgeoning Nvidia scandal.",
-   "source": "@CNBCtelevision",
-   "seconds": 44,
-   "short": true,
-   "views": 408
   }
  ]
 }
