@@ -242,6 +242,21 @@ screenshot before the first click):
 - **Uncs Group composer:** Post to (300,180), Page row (96,245), Instagram row (96,277), Maybe later (897,523). Paste
   the text before adding the photo. "Post to" menus may list a Facebook Group: leave it unticked.
 
+Positions for a 1568x618 screenshot frame (the desktop maximized on its wide monitor, Dec. 23, 2026):
+- **Reel:** Post to (650,109), Page row (600,154), .og row (600,178), Escape, caption (600,270; on a Page Reel 600,320),
+  Add Video (489,188), upload, wait 10-13 s, Next (1112,586), Share (1111,586), Done (918,227). Page Reels have a
+  second Next (1117,565).
+- **Story:** Share to (650,76), Page row (600,121), Escape, Add photo (652,242), Edit (735,165), More stickers (502,262),
+  Link (673,167), URL (672,273), sticker text (650,323), Apply (743,352), no resize needed when the sticker already
+  sits on the dark band, dialog Apply (1082,450), wait 9 s, Share (1115,394). Planner lists it about 40 s later.
+- **Uncs Group composer:** Post to (210,125), Page row (67,171), Instagram row (67,194), text (200,310), Add
+  photo/video (100,207), Publish (345,588), Maybe later (900,372). Paste the text before adding photos.
+
+"Unable to Publish to Instagram ... try again later" (seen Dec. 23): click Ok, confirm on instagram.com/<handle>/ that
+nothing went up, then retry once. It worked on the second try.
+Uploads are capped at 3.8 MB a call: re-encode a bigger Reel first (`ffmpeg -i IN -c:v libx264 -b:v 2500k -maxrate
+3000k -bufsize 5000k -pix_fmt yuv420p -c:a copy -movflags +faststart OUT`).
+
 ### 1. @uncs_group carousel (main session)
 1. Open `latest/composer/?asset_id=1582530668268112&business_id=3120713961605285`, wait ~6 s, apply the patch.
 2. Post to: untick row 1 (the Uncs Group Page), press Escape; it must read "uncs_group" only.
@@ -348,4 +363,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - Never create ads. Logins and accepting terms are the owner's job.
 
 ## Status
-2026-12-22 morning: hand run (the 5:04 scheduled session had no Chrome tools) posted through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 6:39, 9 .og Reels + Stories 6:41-7:07, 9 Page Reels 7:09-7:21 (Sports posted with the rest at the owner's request, not held for midday), 9 Uncs Group Facebook posts 7:24-7:30, link comments 7:31-7:34 as Uncs Group.
+2026-12-23 morning: hand run (the 5:04 scheduled session had no Chrome tools, second day in a row) posted through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 5:25 on the second try, 9 .og Reels + Stories 5:27-6:00, 9 Page Reels 6:03-6:23 (Sports posted with the rest at the owner's request, not held for midday), 9 Uncs Group Facebook posts 6:27-6:33, link comments 6:37-6:39 as Uncs Group.
