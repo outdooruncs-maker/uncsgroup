@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-22"
+DATE = "2026-12-23"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,207 +89,209 @@ DATE = "2026-12-22"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-interior-orders-reorganize-blm-park-service-fish-wildlife-dec-21",
+        "story": "s-yellowstone-bison-removal-1500-target-super-el-nino-winter",
+        "edition": "2026-12-22-outdoor.json",
         "kicker": "Public land",
-        "headline": "Interior Orders an Overhaul of BLM, Park Service and Fish and Wildlife",
-        "hook": "Interior just *rearranged your public land agencies*",
-        "payoff": "BLM district offices close. *Fish and Wildlife: 8 regions to 6.*",
+        "headline": "Yellowstone Aims to Remove 1,500 Bison; a Mild Winter Could Stall It",
+        "hook": "Yellowstone wants *1,500 bison gone* this winter",
+        "payoff": "Last mild winter: a goal of 700+, *only 141 removed.*",
         "stats": [
-            ("2", "Secretarial orders"),
-            ("245M", "BLM acres"),
-            ("8 to 6", "FWS regions"),
+            ("~5,860", "Bison in the herd"),
+            ("1,500", "Removal goal"),
+            ("141", "Removed last winter"),
         ],
-        "fb_hook": "Two orders signed Monday close every BLM district office and cut Fish and Wildlife's regions. Here's what changes.",
+        "fb_hook": "Yellowstone plans to remove 1,500 bison this winter. A warm Super El Niño could keep that from happening.",
         "caption": (
-            "The agencies that run most of the ground we hunt, fish and camp on just got rearranged. Interior "
-            "Secretary Doug Burgum signed two orders Monday, Dec. 21, effective immediately, per Outdoor Life.\n\n"
-            "The BLM loses its district offices, some national parks will report to bigger \"hub\" parks, and Fish "
-            "and Wildlife goes from eight regions to six. Critics call it illegal; Interior calls it modernization. "
-            "No changes to fees, hours or permits announced yet.\n\n"
+            "Yellowstone plans to remove 1,500 bison from a herd of about 5,860 this winter, Mountain Journal "
+            "reported Dec. 22. That would be the third-largest removal in more than 25 years.\n\n"
+            "It depends on the weather: bison only come down to the park's edges in hard winters. Last winter was "
+            "warm and dry, and only 141 were removed. Montana cites brucellosis risk to cattle; bison advocates and "
+            "the InterTribal Buffalo Council say the numbers are too high.\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#publiclands #blm #nationalparks #fishandwildlife #outdoorunc"
+            "#yellowstone #bison #publiclands #montana #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-epcot-festival-of-the-arts-2027-jan-15-march-1-lorcana-disney-on-broadway",
-        "kicker": "Theme parks",
-        "headline": "EPCOT's Festival of the Arts Returns Jan. 15 to March 1",
-        "hook": "EPCOT's art festival is back, *with free Lorcana cards*",
-        "payoff": "Jan. 15 to March 1, with *Disney on Broadway concerts.*",
+        "story": "s-msc-cruises-new-frontier-class-four-ships-meyer-werft-2030-2033-5400-guests",
+        "edition": "2026-12-22.json",
+        "kicker": "Cruises",
+        "headline": "MSC's New Frontier: Four 5,400-Guest Ships Built to Reach Smaller Ports",
+        "hook": "MSC's next ships are *built for smaller ports*",
+        "payoff": "Four ships, *5,400 guests each*, from 2030 to 2033.",
         "stats": [
-            ("Jan. 15", "Festival opens"),
-            ("Mar. 1", "Last day"),
-            ("6", "Festival-only cards"),
+            ("4", "Ships ordered"),
+            ("5,400", "Guests each"),
+            ("2030-33", "Deliveries"),
         ],
-        "fb_hook": "EPCOT's Festival of the Arts is back Jan. 15, and Lorcana fans can earn free cards around the park.",
+        "fb_hook": "MSC ordered four 5,400-guest ships designed to reach smaller ports. The first arrives in 2030.",
         "caption": (
-            "Florida trip this winter? EPCOT's 2027 International Festival of the Arts runs Jan. 15 to March 1, "
-            "per the Disney Parks Blog: paint-by-number murals, festival food and the Disney on Broadway Concert "
-            "Series.\n\n"
-            "Lorcana fans get a free Quest Booklet, a scavenger hunt that ends with a Belle card, and a "
-            "festival-only six-card Curator's Collection. Purchase details are still to come.\n\n"
+            "MSC Cruises is going smaller-port, not just bigger-ship. Its New Frontier class is four 5,400-guest, "
+            "LNG-powered ships from Meyer Werft, one a year from 2030 to 2033, per Cruise Industry News.\n\n"
+            "Promised so far: districts with their own feel, a family district, more free dining and the biggest "
+            "MSC Yacht Club yet. No itineraries or booking dates yet.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#epcot #festivalofthearts #disneylorcana #disneyworld #fununc"
+            "#msccruises #cruise #cruiseship #travel #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-senate-passes-protect-college-sports-act-71-27-wvu-court-stay",
-        "kicker": "College sports",
-        "headline": "Senate Sends the Protect College Sports Act to Trump, 71-27",
-        "hook": "71-27. *College sports' new rules* head to Trump.",
-        "payoff": "One transfer, *five years to play*, about $50M a year in pay.",
-        "question": "Which rule in this bill changes college sports the most?",
+        "story": "s-nfl-16-games-five-straight-days-christmas-texans-eagles-netflix",
+        "kicker": "Football",
+        "headline": "NFL Christmas Week: 16 Games in Five Straight Days, Starting Thursday",
+        "hook": "16 NFL games. *Five straight days.* Starts Thursday.",
+        "payoff": "Christmas Day: *Packers-Bears, Bills-Broncos, Rams-Seahawks.*",
+        "question": "Which Christmas game are you watching first?",
         "stats": [
-            ("71-27", "Senate vote"),
-            ("1", "Transfer allowed"),
-            ("~$50M", "Yearly pay per school"),
+            ("16", "Games"),
+            ("5", "Straight days"),
+            ("3", "On Christmas Day"),
         ],
-        "fb_hook": "One transfer, five years to play and a 20% cap on international players: the college sports bill is headed to Trump.",
+        "fb_hook": "The NFL plays every day from Christmas Eve through Monday: 16 games, three of them on Christmas.",
         "caption": (
-            "One transfer. Five years. A 20% cap on international players. The Senate passed it 71-27.\n\n"
-            "The Protect College Sports Act heads to Trump, who plans to sign it, per ESPN. Schools could pay athletes "
-            "about $50 million a year, and coaches' buyouts get limited.\n\n"
-            "Which rule in this bill changes college sports the most?\n\n"
+            "16 games, five straight days. Texans at Eagles opens it Christmas Eve, 8:15 ET, Prime Video.\n\n"
+            "Christmas Day: Packers at Bears (1 ET) and Bills at Broncos (4:30 ET) on Netflix, Rams at Seahawks "
+            "(8:15 ET) on FOX.\n\n"
+            "Which Christmas game are you watching first?\n\n"
             "Full story: link in bio.\n\n"
-            "#collegesports #ncaa #collegefootball #nil #sportsunc"
+            "#nfl #christmas #nflchristmas #football #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-spacex-shares-trump-accounts-how-to-claim",
-        "edition": "2026-12-21-news.json",
-        "kicker": "U.S.",
-        "headline": "Free SpaceX Shares Reach Kids' Trump Accounts: How to Claim Them",
-        "hook": "9.2 million kids just got *free SpaceX stock*",
-        "payoff": "Two shares, about *$304*, but only in claimed accounts.",
+        "story": "s-clint-eastwood-dies-at-96",
+        "kicker": "Entertainment",
+        "headline": "Clint Eastwood, Oscar-Winning Director and 'Dirty Harry' Star, Dies at 96",
+        "hook": "Clint Eastwood has *died at 96*",
+        "payoff": "Four Oscars, *40 films directed*, from Dirty Harry to Unforgiven.",
         "stats": [
-            ("2", "SpaceX shares"),
-            ("~$304", "Value Monday"),
-            ("~61M", "Accounts unclaimed"),
+            ("96", "Age"),
+            ("4", "Oscars won"),
+            ("40", "Films directed"),
         ],
-        "fb_hook": "SpaceX put about $304 of stock in 9.2 million kids' Trump Accounts. Most kids haven't gotten theirs yet.",
+        "fb_hook": "Clint Eastwood, the Man With No Name and \"Dirty Harry,\" died Tuesday at his ranch in Carmel. He was 96.",
         "caption": (
-            "SpaceX said Monday it put one share in every Trump Account claimed by Dec. 17, and Elon Musk matched it "
-            "with a second: about $304 for each of 9.2 million kids.\n\n"
-            "Most of the 70 million-plus accounts were opened automatically and aren't claimed yet, so they got "
-            "nothing. Families have until December 2028 to claim through the official app or TrumpAccounts.gov. "
-            "The shares are locked in for years. News, not financial advice.\n\n"
+            "Clint Eastwood died of natural causes Tuesday, Dec. 22, at his ranch in Carmel, California, his family "
+            "said. He was 96.\n\n"
+            "He went from \"Rawhide\" to Sergio Leone's Westerns to \"Dirty Harry,\" then won four Oscars directing "
+            "and producing \"Unforgiven\" and \"Million Dollar Baby.\" He directed 40 films, the last \"Juror #2\" "
+            "in 2024, and was once mayor of Carmel-by-the-Sea.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#trumpaccounts #spacex #kids #money #newsunc"
+            "#clinteastwood #rip #movies #hollywood #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-kim-swift-portal-designer-founds-larkspur-interactive",
-        "focus": (0.8, 0.6),
+        "story": "s-hollow-knight-silksong-steelslayer-free-expansion-2027",
         "kicker": "Video games",
-        "headline": "Portal Designer Kim Swift Starts Her Own Studio, Larkspur Interactive",
-        "hook": "Portal's designer, *laid off by Xbox*, just went indie",
-        "payoff": "Kim Swift's new studio: *Larkspur Interactive.*",
+        "headline": "Silksong's Next Free Expansion Is Steelslayer, Coming in 2027",
+        "hook": "Silksong's *next expansion is free*",
+        "payoff": "Steelslayer: *new bosses, new tools*, coming 2027.",
         "stats": [
-            ("March", "Larkspur founded"),
-            ("2024", "Laid off by Xbox"),
-            ("3", "Xbox vets at Larkspur"),
+            ("2nd", "Free expansion"),
+            ("2027", "Release year"),
+            ("15", "Tracks in Sea of Sorrow OST"),
         ],
-        "fb_hook": "The designer behind Portal was laid off by Xbox. Now she's started her own studio with two other Xbox veterans.",
+        "fb_hook": "Team Cherry just revealed Silksong's second expansion, and like the first, it's free for everyone.",
         "caption": (
-            "The designer who put portals in our hands is going indie. Kim Swift says on LinkedIn she founded "
-            "Larkspur Interactive after Xbox laid her off at the end of 2024, per PC Gamer.\n\n"
-            "Her cofounders are two more Xbox veterans, Omar Rodriguez and Patrick Shettlesworth. Swift also worked "
-            "on Left 4 Dead and directed Quantum Conundrum. No game shown yet, so nothing to wishlist today.\n\n"
+            "Hornet's next fight is free. Team Cherry revealed Steelslayer, the second Hollow Knight: Silksong "
+            "expansion, in a holiday post and teaser on Tuesday, Dec. 22.\n\n"
+            "It's coming in 2027, \"free for all players,\" with new boss fights, new tools and new music from "
+            "Christopher Larkin, led by Kickstarter backer character Steel Assassin Sharpe. No date yet.\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#portal #indiegames #gamedev #valve #gameunc"
+            "#silksong #hollowknight #teamcherry #indiegames #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "b-treasury-yields-5-02-dec-21",
-        "edition": "2026-12-21-finance.json",
-        "kicker": "Rates",
-        "headline": "10-Year Treasury Yield Climbs Back Above 5 Percent",
-        "hook": "The yield behind mortgage rates *just topped 5% again*",
-        "payoff": "10-year Treasury: *5.02%.* 30-year mortgages average 7.15%.",
+        "story": "s-irs-final-rules-refundable-credits-prwora-eligibility",
+        "kicker": "Taxes",
+        "headline": "Final IRS Rules Tie Refundable Credit Payouts to Citizenship or Qualified Status",
+        "hook": "Four tax credits just got *a citizenship test*",
+        "payoff": "Refunded part of the CTC, EITC and two more: *citizens and qualified aliens only.*",
         "stats": [
-            ("5.02%", "10-year yield"),
-            ("4.45%", "3-month bill"),
-            ("7.15%", "30-yr mortgage avg."),
+            ("4", "Credits affected"),
+            ("2026", "Tax year it starts"),
+            ("1", "Spouse must qualify"),
         ],
-        "fb_hook": "The 10-year Treasury yield, which helps set mortgage rates, closed back above 5% on Monday.",
+        "fb_hook": "Final IRS rules say the refund part of four tax credits now goes only to citizens and qualified aliens.",
         "caption": (
-            "The 10-year Treasury yield closed Monday, Dec. 21, at 5.02%, up 0.04 point, the Treasury said. The "
-            "30-year bond hit 5.41% and the three-month bill 4.45%.\n\n"
-            "The 10-year helps set mortgage rates, which averaged 7.15% for a 30-year loan in Freddie Mac's Dec. 17 "
-            "survey. Next up: Wednesday's PCE inflation reading. News and education, not financial advice.\n\n"
+            "Final IRS rules issued Dec. 21 treat the refunded part of the child tax credit, EITC, American "
+            "opportunity credit and adoption credit as a federal public benefit, starting with 2026 returns.\n\n"
+            "Only citizens, nationals and qualified aliens, such as green card holders, refugees and asylees, can "
+            "get that part, and filers must declare it under penalty of perjury. On a joint return, one spouse "
+            "qualifying is enough. Treasury says it enforces the 1996 law; the IRS didn't estimate how many filers "
+            "it affects. News, not tax advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#treasuryyields #mortgagerates #bonds #interestrates #financeunc"
+            "#taxes #irs #childtaxcredit #eitc #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-a-few-good-kids-nike-air-force-1-01-jj9852-300-dec-26",
-        "kicker": "Sneakers",
-        "headline": "A Few Good Kids x Nike Air Force 1 '01 Drops Sat, Dec. 26",
-        "hook": "Green leather, *gold Swoosh*, maple leaves",
-        "payoff": "A Few Good Kids x AF1 '01 drops *Dec. 26, 10 a.m. ET.*",
+        "story": "s-louis-vuitton-keith-haring-collection-jan-1",
+        "kicker": "Style",
+        "headline": "Louis Vuitton x Keith Haring Lands Fri, Jan. 1",
+        "hook": "Keith Haring's dancing figures, *on LV Monogram*",
+        "payoff": "In stores *Jan. 1*: the Pochette is *$1,830.*",
         "stats": [
-            ("Dec. 26", "SNKRS drop"),
-            ("10 a.m. ET", "Release time"),
-            ("$140-150", "Reported price"),
+            ("Jan. 1", "In stores"),
+            ("$1,830", "Pochette"),
+            ("$1,550", "Motion Mule"),
         ],
-        "fb_hook": "A Chinese streetwear label's first Nike collab is a green-and-gold Air Force 1, and it drops Boxing Day.",
+        "fb_hook": "Louis Vuitton's Keith Haring collection hits stores Jan. 1, and the mule's heel is a dancing figure.",
         "caption": (
-            "A Few Good Kids' first Nike collab is an Air Force 1 '01 in green leather with tonal maple leaves, a "
-            "golden Swoosh and a pink lining (JJ9852-300).\n\n"
-            "It drops Saturday, Dec. 26 at 10 a.m. ET on SNKRS, per Nike. Nike hasn't listed a price: Sole Retriever "
-            "says $140, Sneaker News $150. The label was founded by Higher Brothers' Masiwei and Zhang Chi.\n\n"
+            "Louis Vuitton x Keith Haring lands in LV stores worldwide Friday, Jan. 1, per Hypebeast. The Monogram "
+            "Pochette Accessoires Vintage is $1,830 and the Motion Mule, whose heel is a Haring figure holding up "
+            "the back, is $1,550.\n\n"
+            "Five themes, a trunk, luggage, ready-to-wear and 13 limited Artycapucines bags. Haring painted a piece "
+            "of Vuitton luggage himself in 1984. Subway art at grail prices: worth it?\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#nike #airforce1 #afewgoodkids #snkrs #dripunc"
+            "#louisvuitton #keithharing #lv #luxury #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-cabellolargo-tiktok-mexico-beauty-top-three-long-hair-348-to-170",
-        "kicker": "Beauty",
-        "headline": "Long Hair Takes TikTok Mexico's Top Three Beauty Spots",
-        "hook": "Long hair just took *all three top spots*",
-        "payoff": "#cabellolargo: *25.9M views* in a week on TikTok Mexico.",
+        "story": "s-peach-coral-outfits-pinterest-no-5-300-percent-three-prices-6-to-597",
+        "kicker": "Trends",
+        "headline": "Peach and Coral Outfits Hit No. 5 on Pinterest, Saves Up 300%",
+        "hook": "Peach in December? *Pinterest says yes.*",
+        "payoff": "Saves up *300%*. Try it from *$6.*",
         "stats": [
-            ("25.9M", "#cabellolargo views"),
-            ("~41M", "Top 3 tags combined"),
-            ("$3.48", "Satin bonnet"),
+            ("No. 5", "Pinterest Trends"),
+            ("+300%", "Saves, month over month"),
+            ("$6", "Cheapest pick"),
         ],
-        "fb_hook": "Long hair holds TikTok Mexico's top three beauty spots. Keeping it long starts at $3.48.",
+        "fb_hook": "Peach and coral outfits just hit No. 5 on Pinterest's U.S. trends. The cheapest way to try it is $6.",
         "caption": (
-            "Long hair has the whole podium. #cabellolargo is No. 1 on TikTok's Mexico beauty list with 25.9M views "
-            "in a week, and #pelolargo and #megapelazo sit right behind it.\n\n"
-            "Keeping it long at three prices: KISS's satin bonnet at $3.48, a $3.30 hair oil, and Shark's FlexStyle "
-            "at $169.99, all checked Dec. 22. Aunt's take: sleep in the bonnet, keep the heat down.\n\n"
+            "Warm color, coldest week. \"Peach and Coral Outfits\" hit No. 5 on Pinterest's U.S. Trends in the "
+            "spotlight on Dec. 23, saves up 300% month over month.\n\n"
+            "Three ways in, checked Dec. 23: ColourPop's Papaya blush at $6, Show Me Your Mumu's cantaloupe satin "
+            "maxi at $98, and Rachel Comey's peach Estcott jacket at $596.60. Aunt's take: test it with the blush "
+            "first.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#longhair #cabellolargo #haircare #beautytrends #fashionaunt"
+            "#peach #coral #fashiontrends #pinterest #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "how-much-weight-can-drywall-anchors-hold-tested-vs-rated-25-percent-rule-mirror-shelf",
-        "kicker": "DIY",
-        "headline": "How Much Weight Can Drywall Anchors Hold?",
-        "hook": "That drywall anchor's rating? *Use a quarter of it.*",
-        "payoff": "A 20-lb mirror needs an anchor *rated 80 lbs.*",
+        "story": "11-small-space-storage-finds-apartment-therapy-2026-organization-awards-where-each-one-goes",
+        "kicker": "Small spaces",
+        "headline": "11 Small-Space Storage Finds, and Where Each One Goes",
+        "hook": "Small place? *11 storage finds* sorted by room",
+        "payoff": "From Apartment Therapy's *2026 Organization Awards.*",
         "stats": [
-            ("25%", "Of the rating"),
-            ("180 lbs", "Best tested hold"),
-            ("x4", "Weight to rating"),
+            ("11", "Storage finds"),
+            ("5", "Spots in the home"),
+            ("2026", "Organization Awards"),
         ],
-        "fb_hook": "That drywall anchor's rating isn't what it can safely hang. Here's the quick math for mirrors and shelves.",
+        "fb_hook": "Apartment Therapy's 11 small-space storage picks, sorted by the spot in your home where each one goes.",
         "caption": (
-            "Hang it on a stud if you can. If you can't, pick an anchor rated at four times the weight: Lowe's says "
-            "to use only 25% of an anchor's rated capacity.\n\n"
-            "In Family Handyman's tests, six of seven anchors held more than their rating, up to 180 lbs. So a "
-            "20-lb mirror needs an anchor rated 80. Our table matches seven anchors to what they can hang.\n\n"
+            "Back of the door, under the bed, beside the sink: that's where small-space storage hides. We sorted "
+            "Apartment Therapy's 11 picks from its 2026 Organization Awards by the spot each belongs in.\n\n"
+            "Entry, bath, bedroom and closet, kitchen and living room, from an over-the-door organizer to a rattan "
+            "underbed basket. Measure first, and check prices at each store.\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#diy #homeimprovement #drywall #hangingart #casaaunt"
+            "#smallspaces #organization #apartmentliving #storage #casaaunt"
         ),
     },
 ]
