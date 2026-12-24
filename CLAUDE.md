@@ -252,6 +252,10 @@ Positions for a 1568x618 screenshot frame (the desktop maximized on its wide mon
 - **Uncs Group composer:** Post to (210,125), Page row (67,171), Instagram row (67,194), text (200,310), Add
   photo/video (100,207), Publish (345,588), Maybe later (900,372). Paste the text before adding photos.
 
+If that window is 2843x1065 (a 1568x587 frame; Dec. 24, 2026): Reel Next and Share are at y 555; in the Story dialog More
+stickers y 252, Link 157, URL 262, sticker text 312, Apply 340, dialog Apply 438. Read the sticker's URL field back
+before Apply. If pasted text is missing from the preview, type and delete a space.
+
 "Unable to Publish to Instagram ... try again later" (seen Dec. 23): click Ok, confirm on instagram.com/<handle>/ that
 nothing went up, then retry once. It worked on the second try.
 Uploads are capped at 3.8 MB a call: re-encode a bigger Reel first (`ffmpeg -i IN -c:v libx264 -b:v 2500k -maxrate
@@ -363,4 +367,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - Never create ads. Logins and accepting terms are the owner's job.
 
 ## Status
-2026-12-23 morning: hand run (the 5:04 scheduled session had no Chrome tools, second day in a row) posted through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 5:25 on the second try, 9 .og Reels + Stories 5:27-6:00, 9 Page Reels 6:03-6:23 (Sports posted with the rest at the owner's request, not held for midday), 9 Uncs Group Facebook posts 6:27-6:33, link comments 6:37-6:39 as Uncs Group.
+2026-12-24 morning: hand run (the 5:04 scheduled session had no Chrome tools, third day in a row) posted through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 6:41, 9 .og Reels + Stories 6:43-7:11, 9 Page Reels 7:14-7:26 (Sports posted with the rest at the owner's OK, not held for midday), 9 Uncs Group Facebook posts 7:29-7:35, link comments 7:37-7:39 as Uncs Group.
