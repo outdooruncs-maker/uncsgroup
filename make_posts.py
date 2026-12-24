@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-23"
+DATE = "2026-12-24"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,209 +89,212 @@ DATE = "2026-12-23"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-yellowstone-bison-removal-1500-target-super-el-nino-winter",
-        "edition": "2026-12-22-outdoor.json",
-        "kicker": "Public land",
-        "headline": "Yellowstone Aims to Remove 1,500 Bison; a Mild Winter Could Stall It",
-        "hook": "Yellowstone wants *1,500 bison gone* this winter",
-        "payoff": "Last mild winter: a goal of 700+, *only 141 removed.*",
+        "story": "s-oregon-dunes-judge-orders-sunset-curfew-518-acres-closed-dec-2026",
+        "kicker": "Off-road",
+        "headline": "Judge Orders Sunset Curfew on All Three Oregon Dunes Riding Areas",
+        "hook": "Night riding on the Oregon Dunes is *about to end*",
+        "payoff": "A judge ordered a *sunset curfew* and *518 acres closed.*",
         "stats": [
-            ("~5,860", "Bison in the herd"),
-            ("1,500", "Removal goal"),
-            ("141", "Removed last winter"),
+            ("3", "Riding areas under curfew"),
+            ("518", "Acres to close"),
+            ("60", "Days to close them"),
         ],
-        "fb_hook": "Yellowstone plans to remove 1,500 bison this winter. A warm Super El Niño could keep that from happening.",
+        "fb_hook": "A federal judge just ordered a sunset curfew on every Oregon Dunes riding area, and 518 acres will close.",
         "caption": (
-            "Yellowstone plans to remove 1,500 bison from a herd of about 5,860 this winter, Mountain Journal "
-            "reported Dec. 22. That would be the third-largest removal in more than 25 years.\n\n"
-            "It depends on the weather: bison only come down to the park's edges in hard winters. Last winter was "
-            "warm and dry, and only 141 were removed. Montana cites brucellosis risk to cattle; bison advocates and "
-            "the InterTribal Buffalo Council say the numbers are too high.\n\n"
+            "Daylight riding only on the Oregon Dunes. A Dec. 22 federal court order bars OHVs from sunset to "
+            "sunrise in the North, Middle and South riding areas within seven days, and gives the Forest Service "
+            "60 days to close the 518 acres and 2.3 miles of trails its 2015 Routes Project opened.\n\n"
+            "The case is about the threatened coastal marten. The Center for Biological Diversity calls it "
+            "commonsense protection; Douglas and Coos counties and riders' groups have appealed and say the "
+            "restrictions reach too far. Fair call or overreach?\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#yellowstone #bison #publiclands #montana #outdoorunc"
+            "#oregondunes #ohv #offroad #oregon #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-msc-cruises-new-frontier-class-four-ships-meyer-werft-2030-2033-5400-guests",
-        "edition": "2026-12-22.json",
+        "story": "s-royal-caribbean-cancels-christmas-day-perfect-day-cococay-icon-utopia-of-the-seas-wind-dec-25",
         "kicker": "Cruises",
-        "headline": "MSC's New Frontier: Four 5,400-Guest Ships Built to Reach Smaller Ports",
-        "hook": "MSC's next ships are *built for smaller ports*",
-        "payoff": "Four ships, *5,400 guests each*, from 2030 to 2033.",
+        "headline": "Royal Caribbean Cancels Christmas Day at CocoCay for Two Big Ships",
+        "hook": "Royal Caribbean just *canceled Christmas at CocoCay*",
+        "payoff": "Icon and Utopia of the Seas get *a sea day instead.*",
         "stats": [
-            ("4", "Ships ordered"),
-            ("5,400", "Guests each"),
-            ("2030-33", "Deliveries"),
+            ("2", "Ships rerouted"),
+            ("20-25", "Knots of wind forecast"),
+            ("Dec. 25", "Now a sea day"),
         ],
-        "fb_hook": "MSC ordered four 5,400-guest ships designed to reach smaller ports. The first arrives in 2030.",
+        "fb_hook": "Two of the world's biggest cruise ships won't reach Royal Caribbean's private island on Christmas Day.",
         "caption": (
-            "MSC Cruises is going smaller-port, not just bigger-ship. Its New Frontier class is four 5,400-guest, "
-            "LNG-powered ships from Meyer Werft, one a year from 2030 to 2033, per Cruise Industry News.\n\n"
-            "Promised so far: districts with their own feel, a family district, more free dining and the biggest "
-            "MSC Yacht Club yet. No itineraries or booking dates yet.\n\n"
+            "No beach day on Christmas. Royal Caribbean canceled the Dec. 25 stops at Perfect Day CocoCay for Icon "
+            "of the Seas and Utopia of the Seas, citing high winds in the forecast, Cruise Hive reported. Both "
+            "ships get a sea day instead.\n\n"
+            "Utopia guests get a longer day in St. Thomas on Dec. 27. If you're booked on a later CocoCay stop, "
+            "check your itinerary and the forecast closer to sailing.\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#msccruises #cruise #cruiseship #travel #fununc"
+            "#royalcaribbean #cococay #iconoftheseas #cruise #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-nfl-16-games-five-straight-days-christmas-texans-eagles-netflix",
-        "kicker": "Football",
-        "headline": "NFL Christmas Week: 16 Games in Five Straight Days, Starting Thursday",
-        "hook": "16 NFL games. *Five straight days.* Starts Thursday.",
-        "payoff": "Christmas Day: *Packers-Bears, Bills-Broncos, Rams-Seahawks.*",
-        "question": "Which Christmas game are you watching first?",
+        "story": "s-murray-39-nuggets-beat-lakers-132-110-doncic-right-quad-contusion",
+        "kicker": "Basketball",
+        "headline": "Murray Drops 39 as Denver Routs the Lakers; Dončić Hurt",
+        "hook": "All the Lakers want for Christmas: *a healthy Luka*",
+        "payoff": "Quad contusion, *no timeline*. Sixers on Christmas Day.",
+        "question": "Does Luka play on Christmas?",
+        "focus": (0.5, 0.3),
         "stats": [
-            ("16", "Games"),
-            ("5", "Straight days"),
-            ("3", "On Christmas Day"),
+            ("39", "Points for Murray"),
+            ("132-110", "Denver wins"),
+            ("24", "Points for Dončić"),
         ],
-        "fb_hook": "The NFL plays every day from Christmas Eve through Monday: 16 games, three of them on Christmas.",
+        "fb_hook": "Jamal Murray dropped 39 on the Lakers, and Luka Dončić left hurt a day and a half before Christmas.",
         "caption": (
-            "16 games, five straight days. Texans at Eagles opens it Christmas Eve, 8:15 ET, Prime Video.\n\n"
-            "Christmas Day: Packers at Bears (1 ET) and Bills at Broncos (4:30 ET) on Netflix, Rams at Seahawks "
-            "(8:15 ET) on FOX.\n\n"
-            "Which Christmas game are you watching first?\n\n"
+            "Jamal Murray dropped 39 as Denver beat the Lakers 132-110 in L.A. Luka Dončić had 24 before a right "
+            "quad contusion ended his night. No timeline yet.\n\n"
+            "The Lakers host LeBron James' Sixers on Christmas Day, 5 p.m. ET on ABC and ESPN.\n\n"
+            "Does Luka play on Christmas?\n\n"
             "Full story: link in bio.\n\n"
-            "#nfl #christmas #nflchristmas #football #sportsunc"
+            "#lakers #nuggets #lukadoncic #nba #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-clint-eastwood-dies-at-96",
+        "story": "s-avengers-doomsday-passes-1-billion-worldwide-six-days",
         "kicker": "Entertainment",
-        "headline": "Clint Eastwood, Oscar-Winning Director and 'Dirty Harry' Star, Dies at 96",
-        "hook": "Clint Eastwood has *died at 96*",
-        "payoff": "Four Oscars, *40 films directed*, from Dirty Harry to Unforgiven.",
+        "headline": "'Avengers: Doomsday' Passes $1 Billion Worldwide in Six Days",
+        "hook": "Avengers: Doomsday just made *$1 billion in six days*",
+        "payoff": "Critics gave it *41%*. Audiences: *83%.*",
         "stats": [
-            ("96", "Age"),
-            ("4", "Oscars won"),
-            ("40", "Films directed"),
+            ("$1.08B", "Worldwide, six days"),
+            ("$365.3M", "Record opening"),
+            ("41% / 83%", "Critics / audience"),
         ],
-        "fb_hook": "Clint Eastwood, the Man With No Name and \"Dirty Harry,\" died Tuesday at his ranch in Carmel. He was 96.",
+        "fb_hook": "'Avengers: Doomsday' passed $1 billion in six days, even with a 41% critics' score.",
         "caption": (
-            "Clint Eastwood died of natural causes Tuesday, Dec. 22, at his ranch in Carmel, California, his family "
-            "said. He was 96.\n\n"
-            "He went from \"Rawhide\" to Sergio Leone's Westerns to \"Dirty Harry,\" then won four Oscars directing "
-            "and producing \"Unforgiven\" and \"Million Dollar Baby.\" He directed 40 films, the last \"Juror #2\" "
-            "in 2024, and was once mayor of Carmel-by-the-Sea.\n\n"
+            "\"Avengers: Doomsday\" reached $1.08 billion worldwide in six days, after a record $365.3 million "
+            "North American opening and record Monday and Tuesday grosses, per Deadline figures reported by "
+            "FilmBunch.\n\n"
+            "Critics and fans split: a 41% critics' score and an 83% audience score on Rotten Tomatoes, with a B "
+            "CinemaScore. Deadline projects $110 million to $140 million or more for Christmas weekend. Who's "
+            "right, critics or fans?\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#clinteastwood #rip #movies #hollywood #newsunc"
+            "#avengersdoomsday #marvel #boxoffice #movies #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-hollow-knight-silksong-steelslayer-free-expansion-2027",
+        "story": "s-lego-the-incredibles-delisted-steam-switch-eshop",
         "kicker": "Video games",
-        "headline": "Silksong's Next Free Expansion Is Steelslayer, Coming in 2027",
-        "hook": "Silksong's *next expansion is free*",
-        "payoff": "Steelslayer: *new bosses, new tools*, coming 2027.",
+        "headline": "LEGO The Incredibles Vanishes From Digital Stores Without Warning",
+        "hook": "LEGO The Incredibles just *vanished from digital stores*",
+        "payoff": "Pulled from Steam *mid-sale*, with *no warning.*",
         "stats": [
-            ("2nd", "Free expansion"),
-            ("2027", "Release year"),
-            ("15", "Tracks in Sea of Sorrow OST"),
+            ("2018", "Release year"),
+            ("95%", "Steam sale it was pulled from"),
+            ("0", "Days of notice"),
         ],
-        "fb_hook": "Team Cherry just revealed Silksong's second expansion, and like the first, it's free for everyone.",
+        "fb_hook": "LEGO The Incredibles disappeared from Steam and the Switch eShop overnight, with no warning.",
         "caption": (
-            "Hornet's next fight is free. Team Cherry revealed Steelslayer, the second Hollow Knight: Silksong "
-            "expansion, in a holiday post and teaser on Tuesday, Dec. 22.\n\n"
-            "It's coming in 2027, \"free for all players,\" with new boss fights, new tools and new music from "
-            "Christopher Larkin, led by Kickstarter backer character Steel Assassin Sharpe. No date yet.\n\n"
+            "LEGO The Incredibles is gone from the Switch eShop, Steam and other digital stores, with no notice, "
+            "Nintendo Life and PC Gamer report. Steam pulled it in the middle of a 95%-off sale. No one has said "
+            "why.\n\n"
+            "If you already bought it, you can still re-download it on the eShop. If not, physical copies are the "
+            "way in now. Do you really own your digital games?\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#silksong #hollowknight #teamcherry #indiegames #gameunc"
+            "#lego #incredibles #pixar #nintendoswitch #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-irs-final-rules-refundable-credits-prwora-eligibility",
-        "kicker": "Taxes",
-        "headline": "Final IRS Rules Tie Refundable Credit Payouts to Citizenship or Qualified Status",
-        "hook": "Four tax credits just got *a citizenship test*",
-        "payoff": "Refunded part of the CTC, EITC and two more: *citizens and qualified aliens only.*",
+        "story": "s-us-china-trade-truce-extended-july-10-2027",
+        "kicker": "Trade & tariffs",
+        "headline": "U.S. and China Extend Their Trade Truce Six Months, to July 10",
+        "hook": "The U.S.-China trade truce *just got six more months*",
+        "payoff": "The Jan. 10 deadline moves to *July 10, 2027.*",
         "stats": [
-            ("4", "Credits affected"),
-            ("2026", "Tax year it starts"),
-            ("1", "Spouse must qualify"),
+            ("6", "Months added"),
+            ("30%", "U.S. tariff on Chinese goods, down from 145%"),
+            ("July 10", "New deadline"),
         ],
-        "fb_hook": "Final IRS rules say the refund part of four tax credits now goes only to citizens and qualified aliens.",
+        "fb_hook": "The U.S. and China just pushed their trade-truce deadline from Jan. 10 to July 10, 2027.",
         "caption": (
-            "Final IRS rules issued Dec. 21 treat the refunded part of the child tax credit, EITC, American "
-            "opportunity credit and adoption credit as a federal public benefit, starting with 2026 returns.\n\n"
-            "Only citizens, nationals and qualified aliens, such as green card holders, refugees and asylees, can "
-            "get that part, and filers must declare it under penalty of perjury. On a joint return, one spouse "
-            "qualifying is enough. Treasury says it enforces the 1996 law; the IRS didn't estimate how many filers "
-            "it affects. News, not tax advice.\n\n"
+            "The U.S. and China extended their trade truce six months, from Jan. 10 to July 10, 2027, Treasury "
+            "Secretary Scott Bessent and USTR Jamieson Greer said Dec. 23. China's Commerce Ministry confirmed it "
+            "Dec. 24.\n\n"
+            "Under the deal it grew out of, U.S. tariffs on Chinese goods fell from 145% to 30% and China's on U.S. "
+            "goods from 125% to 10%. Prices won't fall from this; a January jump is just off the table. The AI chip "
+            "dispute is still open. News, not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#taxes #irs #childtaxcredit #eitc #financeunc"
+            "#tariffs #china #trade #economy #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-louis-vuitton-keith-haring-collection-jan-1",
+        "story": "s-supreme-kodak-super-8-camera-dec-24",
         "kicker": "Style",
-        "headline": "Louis Vuitton x Keith Haring Lands Fri, Jan. 1",
-        "hook": "Keith Haring's dancing figures, *on LV Monogram*",
-        "payoff": "In stores *Jan. 1*: the Pochette is *$1,830.*",
+        "headline": "Supreme's White Kodak Super 8 Drops Today at a Reported $6,998",
+        "hook": "Supreme made a *Kodak Super 8* film camera",
+        "payoff": "Drops today at a reported *$6,998.*",
         "stats": [
-            ("Jan. 1", "In stores"),
-            ("$1,830", "Pochette"),
-            ("$1,550", "Motion Mule"),
+            ("$6,998", "Reported price"),
+            ("~3 min", "Per film cartridge"),
+            ("Dec. 24", "Drop day"),
         ],
-        "fb_hook": "Louis Vuitton's Keith Haring collection hits stores Jan. 1, and the mule's heel is a dancing figure.",
+        "fb_hook": "Supreme's white Kodak Super 8 film camera drops today, and the reported price is $6,998.",
         "caption": (
-            "Louis Vuitton x Keith Haring lands in LV stores worldwide Friday, Jan. 1, per Hypebeast. The Monogram "
-            "Pochette Accessoires Vintage is $1,830 and the Motion Mule, whose heel is a Haring figure holding up "
-            "the back, is $1,550.\n\n"
-            "Five themes, a trunk, luggage, ready-to-wear and 13 limited Artycapucines bags. Haring painted a piece "
-            "of Vuitton luggage himself in 1984. Subway art at grail prices: worth it?\n\n"
+            "Supreme's white Kodak Super 8 is in today's Christmas Eve drop, and Supreme Drop List puts it at "
+            "$6,998, per Hypebeast. Supreme hasn't posted the price yet.\n\n"
+            "Real Super 8 film, a 6mm f/1.2 lens, a Pelican case and a cartridge of Kodak Tri-X. One 50-foot "
+            "cartridge shoots about three minutes. Grail or way too much?\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#louisvuitton #keithharing #lv #luxury #dripunc"
+            "#supreme #kodak #super8 #filmcamera #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-peach-coral-outfits-pinterest-no-5-300-percent-three-prices-6-to-597",
-        "kicker": "Trends",
-        "headline": "Peach and Coral Outfits Hit No. 5 on Pinterest, Saves Up 300%",
-        "hook": "Peach in December? *Pinterest says yes.*",
-        "payoff": "Saves up *300%*. Try it from *$6.*",
+        "story": "s-shoulder-length-hair-pinterest-7000-percent",
+        "edition": "2026-12-11.json",
+        "kicker": "Beauty",
+        "headline": "Shoulder-Length Hair Is Still Pinterest's No. 1 Beauty Trend",
+        "hook": "The haircut everyone's *saving on Pinterest*",
+        "payoff": "Shoulder-length styles: *+4,500% saves*, still *No. 1.*",
         "stats": [
-            ("No. 5", "Pinterest Trends"),
-            ("+300%", "Saves, month over month"),
-            ("$6", "Cheapest pick"),
+            ("No. 1", "Pinterest beauty trend"),
+            ("+4,500%", "Saves, month over month"),
+            ("$16", "Rollers to style it"),
         ],
-        "fb_hook": "Peach and coral outfits just hit No. 5 on Pinterest's U.S. trends. The cheapest way to try it is $6.",
+        "fb_hook": "Shoulder-length hair is still Pinterest's No. 1 rising beauty trend. Here's how to ask for the cut.",
         "caption": (
-            "Warm color, coldest week. \"Peach and Coral Outfits\" hit No. 5 on Pinterest's U.S. Trends in the "
-            "spotlight on Dec. 23, saves up 300% month over month.\n\n"
-            "Three ways in, checked Dec. 23: ColourPop's Papaya blush at $6, Show Me Your Mumu's cantaloupe satin "
-            "maxi at $98, and Rachel Comey's peach Estcott jacket at $596.60. Aunt's take: test it with the blush "
-            "first.\n\n"
+            "The cut is between the shoulders and the collarbone. \"Easy Shoulder-Length Styles\" was still No. 1 "
+            "in Pinterest's Trends in the spotlight for Beauty on Dec. 22, saves up 4,500% month over month.\n\n"
+            "Ask your stylist for a collarbone lob. To style it at home, Kitsch's XL thermal rollers were $16 when "
+            "we checked. Aunt's take: bring a saved photo.\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#peach #coral #fashiontrends #pinterest #fashionaunt"
+            "#shoulderlengthhair #lob #haircut #pinterest #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "11-small-space-storage-finds-apartment-therapy-2026-organization-awards-where-each-one-goes",
-        "kicker": "Small spaces",
-        "headline": "11 Small-Space Storage Finds, and Where Each One Goes",
-        "hook": "Small place? *11 storage finds* sorted by room",
-        "payoff": "From Apartment Therapy's *2026 Organization Awards.*",
+        "story": "realtor-com-2027-housing-outlook-mortgage-lock-in-77-5-percent-below-6-percent-sales-below-4-million-what-it-means-for-staying-put",
+        "kicker": "Housing outlook",
+        "headline": "Realtor.com's 2027 Outlook: Sales Below 4 Million, Buyers Gain Leverage",
+        "hook": "2027 could be *the best year for buyers since 2014*",
+        "payoff": "But *77.5% of mortgages* are still below 6%.",
         "stats": [
-            ("11", "Storage finds"),
-            ("5", "Spots in the home"),
-            ("2026", "Organization Awards"),
+            ("77.5%", "Mortgages below 6%"),
+            ("<4M", "Home sales forecast"),
+            ("2014", "Last time buyers had it this good"),
         ],
-        "fb_hook": "Apartment Therapy's 11 small-space storage picks, sorted by the spot in your home where each one goes.",
+        "fb_hook": "Realtor.com expects 2027 to be the most buyer-friendly housing market since 2014. Here's the catch.",
         "caption": (
-            "Back of the door, under the bed, beside the sink: that's where small-space storage hides. We sorted "
-            "Apartment Therapy's 11 picks from its 2026 Organization Awards by the spot each belongs in.\n\n"
-            "Entry, bath, bedroom and closet, kitchen and living room, from an over-the-door organizer to a rattan "
-            "underbed basket. Measure first, and check prices at each store.\n\n"
+            "Realtor.com's economists expect existing-home sales to dip below 4 million in 2027, with buyers "
+            "getting the most leverage since 2014 and inventory up another 5%, per its Dec. 21 release.\n\n"
+            "The catch: 77.5% of outstanding mortgages were still below 6% as of mid-2026, so most owners stay "
+            "put, and most sellers will be moving out of need. Prices may rise in the Northeast and Midwest and "
+            "fall in the South and West. Buying or staying?\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#smallspaces #organization #apartmentliving #storage #casaaunt"
+            "#realestate #housingmarket #mortgage #homebuying #casaaunt"
         ),
     },
 ]
