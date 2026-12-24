@@ -1148,6 +1148,18 @@
   "finance": {
    "ig_reel": "done 07:00 via Business Suite (Chrome)",
    "story": "done 07:01 via Business Suite (Chrome)"
+  },
+  "drip": {
+   "ig_reel": "done 07:03 via Business Suite (Chrome)",
+   "story": "done 07:05 via Business Suite (Chrome)"
+  },
+  "fashion": {
+   "ig_reel": "done 07:07 via Business Suite (Chrome)",
+   "story": "done 07:08 via Business Suite (Chrome)"
+  },
+  "casa": {
+   "ig_reel": "done 07:10 via Business Suite (Chrome)",
+   "story": "done 07:11 via Business Suite (Chrome)"
   }
  }
 }
