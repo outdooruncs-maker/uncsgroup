@@ -1128,47 +1128,65 @@
   "outdoor": {
    "ig_reel": "done 06:43 via Business Suite (Chrome)",
    "story": "done 06:44 via Business Suite (Chrome)",
-   "page_reel": "done 07:14 via Business Suite (Chrome)"
+   "page_reel": "done 07:14 via Business Suite (Chrome)",
+   "fb_time": "07:29",
+   "fb_url": "https://www.outdoorunc.com/off-road/judge-orders-sunset-curfew-on-all-three-oregon-dunes-riding-areas/"
   },
   "fun": {
    "ig_reel": "done 06:46 via Business Suite (Chrome)",
    "story": "done 06:48 via Business Suite (Chrome)",
-   "page_reel": "done 07:16 via Business Suite (Chrome)"
+   "page_reel": "done 07:16 via Business Suite (Chrome)",
+   "fb_time": "07:29",
+   "fb_url": "https://www.fununc.com/trips/royal-caribbean-cancels-christmas-day-at-cococay-for-two-big-ships/"
   },
   "sports": {
    "ig_reel": "done 06:50 via Business Suite (Chrome)",
    "story": "done 06:51 via Business Suite (Chrome)",
-   "page_reel": "done 07:17 via Business Suite (Chrome)"
+   "page_reel": "done 07:17 via Business Suite (Chrome)",
+   "fb_time": "07:30",
+   "fb_url": "https://www.sportsunc.com/basketball/murray-drops-39-as-denver-routs-the-lakers-doncic-hurt/"
   },
   "news": {
    "ig_reel": "done 06:53 via Business Suite (Chrome)",
    "story": "done 06:54 via Business Suite (Chrome)",
-   "page_reel": "done 07:18 via Business Suite (Chrome)"
+   "page_reel": "done 07:18 via Business Suite (Chrome)",
+   "fb_time": "07:31",
+   "fb_url": "https://www.newsunc.com/entertainment/avengers-doomsday-passes-1-billion-worldwide-in-six-days/"
   },
   "game": {
    "ig_reel": "done 06:56 via Business Suite (Chrome)",
    "story": "done 06:58 via Business Suite (Chrome)",
-   "page_reel": "done 07:21 via Business Suite (Chrome)"
+   "page_reel": "done 07:21 via Business Suite (Chrome)",
+   "fb_time": "07:32",
+   "fb_url": "https://www.gameunc.com/video-games/lego-the-incredibles-vanishes-from-digital-stores-without-warning/"
   },
   "finance": {
    "ig_reel": "done 07:00 via Business Suite (Chrome)",
    "story": "done 07:01 via Business Suite (Chrome)",
-   "page_reel": "done 07:22 via Business Suite (Chrome)"
+   "page_reel": "done 07:22 via Business Suite (Chrome)",
+   "fb_time": "07:33",
+   "fb_url": "https://www.financeunc.com/trade-tariffs/u-s-and-china-extend-their-trade-truce-six-months-to-july-10/"
   },
   "drip": {
    "ig_reel": "done 07:03 via Business Suite (Chrome)",
    "story": "done 07:05 via Business Suite (Chrome)",
-   "page_reel": "done 07:24 via Business Suite (Chrome)"
+   "page_reel": "done 07:24 via Business Suite (Chrome)",
+   "fb_time": "07:34",
+   "fb_url": "https://www.dripunc.com/style/supreme-s-white-kodak-super-8-drops-thu-dec-24-at-a-reported-6-998/"
   },
   "fashion": {
    "ig_reel": "done 07:07 via Business Suite (Chrome)",
    "story": "done 07:08 via Business Suite (Chrome)",
-   "page_reel": "done 07:25 via Business Suite (Chrome)"
+   "page_reel": "done 07:25 via Business Suite (Chrome)",
+   "fb_time": "07:34",
+   "fb_url": "https://www.fashionaunt.com/beauty/shoulder-length-hair-pinterest-7000-percent/"
   },
   "casa": {
    "ig_reel": "done 07:10 via Business Suite (Chrome)",
    "story": "done 07:11 via Business Suite (Chrome)",
-   "page_reel": "done 07:26 via Business Suite (Chrome)"
+   "page_reel": "done 07:26 via Business Suite (Chrome)",
+   "fb_time": "07:35",
+   "fb_url": "https://www.casaaunt.com/rooms/realtor-com-2027-housing-outlook-mortgage-lock-in-77-5-percent-below-6-percent-sales-below-4-million-what-it-means-for-staying-put/"
   }
  }
 }
