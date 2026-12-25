@@ -1,0 +1,11 @@
+#!/bin/sh
+# Keeps anthropic.com addresses and Claude credit lines out of every commit.
+# Turned on by the "Git identity" step in CLAUDE.md (git config core.hooksPath).
+if git var GIT_AUTHOR_IDENT | grep -qi 'anthropic\.com' || git var GIT_COMMITTER_IDENT | grep -qi 'anthropic\.com'; then
+  echo "commit-msg: set the Git identity to OGUnc ogunc@uncsgroup.com first" >&2
+  exit 1
+fi
+tmp=$(mktemp)
+grep -viE '^[A-Za-z-]+:.*@anthropic\.com|^Co-Authored-By: *Claude|^Claude-Session:|Generated with .*Claude' "$1" > "$tmp" || true
+cat "$tmp" > "$1"
+rm -f "$tmp"

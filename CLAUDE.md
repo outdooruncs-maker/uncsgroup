@@ -97,7 +97,8 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
 1. Clone or pull only uncsgroup in full, write `started` to today's runlog (Run trail, above), then fetch the nine papers with `python3 tools/fetch_papers.py <date>`.
    It takes about 20 seconds and pulls only their story files, logos, Trend Pulse and the photos of the last
    2 days, instead of several GB. Run it again to refresh. Never clone the papers in full for this job. In
-   uncsgroup run `git config user.name OGUnc` and `git config user.email ogunc@uncsgroup.com`. Install
+   uncsgroup run `git config user.name OGUnc`, `git config user.email ogunc@uncsgroup.com` and
+   `git config core.hooksPath tools/hooks` (its commit-msg hook strips Claude credit lines; never use --no-verify). Install
    Pillow and resvg-py (make_reels also needs opencv-python, numpy and ffmpeg). If resvg_py won't install,
    put a `resvg_py.py` shim on PYTHONPATH whose `svg_to_bytes(svg_string, height=None, font_dirs=None, **kw)`
    pipes through `rsvg-convert -f png -h <height>`, after copying tools/fonts/* to ~/.fonts and running
