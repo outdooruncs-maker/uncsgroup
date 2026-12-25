@@ -2,6 +2,21 @@
  "paper": "news",
  "videos": [
   {
+   "id": "3maHCW6_5xA",
+   "url": "https://www.youtube.com/watch?v=3maHCW6_5xA",
+   "title": "I Still Love My Sequoia, Recall and All",
+   "channel": "Doug DeMuro",
+   "channelId": "UCsqjHFMB_JYTaEnf_vmTNqg",
+   "channelThumb": "https://yt3.ggpht.com/W6w6akkZXHRqm2u2RDjhENaOC2ToYUaxZCVS8zy_zJ3Teq0RlTdRRmw9EE_L8hDudLQ6dOz9=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-24T23:00:04Z",
+   "thumb": "https://i.ytimg.com/vi/3maHCW6_5xA/maxresdefault.jpg",
+   "description": "",
+   "source": "@DougDeMuro",
+   "seconds": 74,
+   "short": false,
+   "views": 54573
+  },
+  {
    "id": "KF0uGnS-mVE",
    "url": "https://www.youtube.com/watch?v=KF0uGnS-mVE",
    "title": "Porsche 911 Turbo S vs Lamborghini Huracan Performante! 🔥😱",
@@ -1185,21 +1200,6 @@
    "seconds": 327,
    "short": false,
    "views": 2594
-  },
-  {
-   "id": "czH_WKItVoo",
-   "url": "https://www.youtube.com/watch?v=czH_WKItVoo",
-   "title": "❄️Snow plowing machinery",
-   "channel": "Supercar Blondie",
-   "channelId": "UCKSVUHI9rbbkXhvAXK-2uxA",
-   "channelThumb": "https://yt3.ggpht.com/XV3uIpAqfGYgMFGPGpHD61J8RavWOIIrSu-vsMPvEKAfRDl6FiuNaeFBxGP7nkv2INz7KXyo=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-17T14:07:47Z",
-   "thumb": "https://i.ytimg.com/vi/czH_WKItVoo/maxresdefault.jpg",
-   "description": "🎥: @kingkongtracting",
-   "source": "@SupercarBlondie",
-   "seconds": 33,
-   "short": true,
-   "views": 13418
   }
  ]
 }

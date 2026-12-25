@@ -2,6 +2,21 @@
  "paper": "finance",
  "videos": [
   {
+   "id": "HLq-oaFJxj8",
+   "url": "https://www.youtube.com/watch?v=HLq-oaFJxj8",
+   "title": "Why These Former NASA Astronauts Have a New Mission on Earth | WSJ",
+   "channel": "The Wall Street Journal",
+   "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
+   "channelThumb": "https://yt3.ggpht.com/zbPzRWTIiIg_sNPoAgBf4COWvAoac3vgbiTEu1dfpqH3YPDNvnxMjDtAGftuw5EPx8wfSjMzr2I=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-25T02:00:27Z",
+   "thumb": "https://i.ytimg.com/vi/HLq-oaFJxj8/maxresdefault.jpg",
+   "description": "After a career pushing the boundaries of space exploration, a group of retired NASA astronauts launched a mission on Earth: a grassroots movement to preserve the American values they found most precious from space. WSJ delves into four of their life stories:\n\n1.) John “Danny” Olivas: a kid from the U.S.-Mexico border whose love for engineering took him to space\n \n2.) Charles F. Bolden, Jr.: a driv",
+   "source": "@WSJ",
+   "seconds": 1225,
+   "short": false,
+   "views": 10723
+  },
+  {
    "id": "gzBn5HX9-4I",
    "url": "https://www.youtube.com/watch?v=gzBn5HX9-4I",
    "title": "Market Close: Stocks Higher, S&P 500 Posts First Back-to-Back Winning Weeks Since September",
@@ -1185,21 +1200,6 @@
    "seconds": 616,
    "short": false,
    "views": 22121
-  },
-  {
-   "id": "Xq59DCmyBVI",
-   "url": "https://www.youtube.com/watch?v=Xq59DCmyBVI",
-   "title": "Consumer spending on entertainment remains strong, says G Squared Private Wealth's Victoria Greene",
-   "channel": "CNBC Television",
-   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-18T19:22:15Z",
-   "thumb": "https://i.ytimg.com/vi/Xq59DCmyBVI/maxresdefault.jpg",
-   "description": "Victoria Greene, G Squared Private Wealth CIO, joins 'The Exchange' to discuss why it's a huge fourth quarter for movie theaters.",
-   "source": "@CNBCtelevision",
-   "seconds": 260,
-   "short": false,
-   "views": 875
   }
  ]
 }
