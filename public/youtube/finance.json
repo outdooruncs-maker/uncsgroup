@@ -2,9 +2,39 @@
  "paper": "finance",
  "videos": [
   {
+   "id": "SKKzw1odr5c",
+   "url": "https://www.youtube.com/watch?v=SKKzw1odr5c",
+   "title": "How Boring Millionaires Have Transformed the U.S. Economy",
+   "channel": "The Wall Street Journal",
+   "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
+   "channelThumb": "https://yt3.ggpht.com/zbPzRWTIiIg_sNPoAgBf4COWvAoac3vgbiTEu1dfpqH3YPDNvnxMjDtAGftuw5EPx8wfSjMzr2I=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-25T17:00:06Z",
+   "thumb": "https://i.ytimg.com/vi/SKKzw1odr5c/maxresdefault.jpg",
+   "description": "From car dealerships to grocery chains, Princeton economist Owen Zidar explains how people earning millions from mundane, private businesses are transforming the U.S. economy. \n\n#Money #Economics #WSJ",
+   "source": "@WSJ",
+   "seconds": 139,
+   "short": false,
+   "views": 2309
+  },
+  {
+   "id": "Zwg7ylUnxuw",
+   "url": "https://www.youtube.com/watch?v=Zwg7ylUnxuw",
+   "title": "Crying Home Builders",
+   "channel": "CNBC Television",
+   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-25T08:00:29Z",
+   "thumb": "https://i.ytimg.com/vi/Zwg7ylUnxuw/maxresdefault.jpg",
+   "description": "December 25, 2026: Your 60-second money minute. Today’s topic: Crying Home Builders\n\nFor access to live and exclusive video from CNBC subscribe to CNBC PRO: https://cnb.cx/42d859g\n\n» Subscribe to CNBC TV: https://cnb.cx/SubscribeCNBCtelevision\n» Subscribe to CNBC: https://cnb.cx/SubscribeCNBC\n» Watch CNBC on the go with CNBC+: https://www.cnbc.com/WatchCNBCPlus\n\n\nTurn to CNBC TV for the latest sto",
+   "source": "@CNBCtelevision",
+   "seconds": 82,
+   "short": false,
+   "views": 4194
+  },
+  {
    "id": "HLq-oaFJxj8",
    "url": "https://www.youtube.com/watch?v=HLq-oaFJxj8",
-   "title": "Why These Former NASA Astronauts Have a New Mission on Earth | WSJ",
+   "title": "Why 100+ Ex-Astronauts Are Speaking Out About the U.S.’s Future | WSJ",
    "channel": "The Wall Street Journal",
    "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
    "channelThumb": "https://yt3.ggpht.com/zbPzRWTIiIg_sNPoAgBf4COWvAoac3vgbiTEu1dfpqH3YPDNvnxMjDtAGftuw5EPx8wfSjMzr2I=s88-c-k-c0x00ffffff-no-rj",
@@ -1170,36 +1200,6 @@
    "seconds": 212,
    "short": false,
    "views": 1644
-  },
-  {
-   "id": "WMn2F10uPSg",
-   "url": "https://www.youtube.com/watch?v=WMn2F10uPSg",
-   "title": "David Fajgenbaum on honoring his mother's memory and legacy",
-   "channel": "CNBC Television",
-   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-18T19:30:27Z",
-   "thumb": "https://i.ytimg.com/vi/WMn2F10uPSg/maxresdefault.jpg",
-   "description": "David Fajgenbaum promised his mother, before she died of a rare brain cancer, that he’d spend his life chasing cures for patients like her.\n\nWatch the full episode of “The Path with Becky Quick” in related video.",
-   "source": "@CNBCtelevision",
-   "seconds": 31,
-   "short": true,
-   "views": 196
-  },
-  {
-   "id": "LRTcvG24iaM",
-   "url": "https://www.youtube.com/watch?v=LRTcvG24iaM",
-   "title": "How durable is the rebound rally? The Investment Committee weighs in",
-   "channel": "CNBC Television",
-   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-18T19:24:57Z",
-   "thumb": "https://i.ytimg.com/vi/LRTcvG24iaM/maxresdefault.jpg",
-   "description": "The Investment Committee debate how to play the bounce as stocks rebound after a rough week.",
-   "source": "@CNBCtelevision",
-   "seconds": 616,
-   "short": false,
-   "views": 22121
   }
  ]
 }
