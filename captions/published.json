@@ -1280,47 +1280,65 @@
   "outdoor": {
    "ig_reel": "done 05:18 via Business Suite (Chrome)",
    "story": "done 05:19 via Business Suite (Chrome)",
-   "page_reel": "done 05:50 via Business Suite (Chrome)"
+   "page_reel": "done 05:50 via Business Suite (Chrome)",
+   "fb_time": "06:04",
+   "fb_url": "https://www.outdoorunc.com/snow/tahoe-storm-warning-saturday-brings-up-to-2-feet-and-110-mph-gusts/"
   },
   "fun": {
    "ig_reel": "done 05:21 via Business Suite (Chrome)",
    "story": "done 05:23 via Business Suite (Chrome)",
-   "page_reel": "done 05:51 via Business Suite (Chrome)"
+   "page_reel": "done 05:51 via Business Suite (Chrome)",
+   "fb_time": "06:06",
+   "fb_url": "https://www.fununc.com/trips/grandeur-of-the-seas-turns-30-royal-caribbean-s-vision-class-veteran-is/"
   },
   "sports": {
    "ig_reel": "done 05:25 via Business Suite (Chrome)",
    "story": "done 05:26 via Business Suite (Chrome)",
-   "page_reel": "done 05:53 via Business Suite (Chrome)"
+   "page_reel": "done 05:53 via Business Suite (Chrome)",
+   "fb_time": "06:07",
+   "fb_url": "https://www.sportsunc.com/basketball/christmas-five-spurs-knicks-rematch-at-noon-doncic-out-vs-sixers/"
   },
   "news": {
    "ig_reel": "done 05:29 via Business Suite (Chrome)",
    "story": "done 05:30 via Business Suite (Chrome)",
-   "page_reel": "done 05:54 via Business Suite (Chrome)"
+   "page_reel": "done 05:54 via Business Suite (Chrome)",
+   "fb_time": "06:08",
+   "fb_url": "https://www.newsunc.com/entertainment/harry-potter-series-debuts-on-hbo-as-first-reviews-praise-young-cast/"
   },
   "game": {
    "ig_reel": "done 05:32 via Business Suite (Chrome)",
    "story": "done 05:34 via Business Suite (Chrome)",
-   "page_reel": "done 05:56 via Business Suite (Chrome)"
+   "page_reel": "done 05:56 via Business Suite (Chrome)",
+   "fb_time": "06:08",
+   "fb_url": "https://www.gameunc.com/video-games/for-honor-turns-10-with-a-throwback-festival-and-a-live-show-in-montreal/"
   },
   "finance": {
    "ig_reel": "done 05:36 via Business Suite (Chrome)",
    "story": "done 05:37 via Business Suite (Chrome)",
-   "page_reel": "done 05:58 via Business Suite (Chrome)"
+   "page_reel": "done 05:58 via Business Suite (Chrome)",
+   "fb_time": "06:09",
+   "fb_url": "https://www.financeunc.com/crypto/bitcoin-tops-50-000-in-thin-christmas-trading/"
   },
   "drip": {
    "ig_reel": "done 05:39 via Business Suite (Chrome)",
    "story": "done 05:41 via Business Suite (Chrome)",
-   "page_reel": "done 05:59 via Business Suite (Chrome)"
+   "page_reel": "done 05:59 via Business Suite (Chrome)",
+   "fb_time": "06:10",
+   "fb_url": "https://www.dripunc.com/style/kith-x-columbia-s-bugaboo-40th-pack-drops-mon-dec-28/"
   },
   "fashion": {
    "ig_reel": "done 05:43 via Business Suite (Chrome)",
    "story": "done 05:44 via Business Suite (Chrome)",
-   "page_reel": "done 06:01 via Business Suite (Chrome)"
+   "page_reel": "done 06:01 via Business Suite (Chrome)",
+   "fb_time": "06:11",
+   "fb_url": "https://www.fashionaunt.com/trends/granny-square-crochet-tops-pinterest-no-3-900-percent-three-prices-2450-to-390/"
   },
   "casa": {
    "ig_reel": "done 05:46 via Business Suite (Chrome)",
    "story": "done 05:47 via Business Suite (Chrome)",
-   "page_reel": "done 06:02 via Business Suite (Chrome)"
+   "page_reel": "done 06:02 via Business Suite (Chrome)",
+   "fb_time": "06:12",
+   "fb_url": "https://www.casaaunt.com/rooms/new-home-sales-november-2026-census-562000-lowest-since-2022-10-1-months-supply-median-price-411800/"
   }
  }
 }
