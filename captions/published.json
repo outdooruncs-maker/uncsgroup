@@ -1300,6 +1300,18 @@
   "finance": {
    "ig_reel": "done 05:36 via Business Suite (Chrome)",
    "story": "done 05:37 via Business Suite (Chrome)"
+  },
+  "drip": {
+   "ig_reel": "done 05:39 via Business Suite (Chrome)",
+   "story": "done 05:41 via Business Suite (Chrome)"
+  },
+  "fashion": {
+   "ig_reel": "done 05:43 via Business Suite (Chrome)",
+   "story": "done 05:44 via Business Suite (Chrome)"
+  },
+  "casa": {
+   "ig_reel": "done 05:46 via Business Suite (Chrome)",
+   "story": "done 05:47 via Business Suite (Chrome)"
   }
  }
 }
