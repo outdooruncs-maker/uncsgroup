@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-24"
+DATE = "2026-12-25"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,212 +89,209 @@ DATE = "2026-12-24"
 POSTS = [
     {
         "paper": "outdoor",
-        "story": "s-oregon-dunes-judge-orders-sunset-curfew-518-acres-closed-dec-2026",
-        "kicker": "Off-road",
-        "headline": "Judge Orders Sunset Curfew on All Three Oregon Dunes Riding Areas",
-        "hook": "Night riding on the Oregon Dunes is *about to end*",
-        "payoff": "A judge ordered a *sunset curfew* and *518 acres closed.*",
+        "story": "s-tahoe-saturday-winter-storm-warning-110-mph-gusts-new-years-storms-2026",
+        "kicker": "Snow",
+        "headline": "Tahoe Storm Warning Saturday: Up to 2 Feet and 110-mph Gusts",
+        "hook": "Driving to Tahoe? *Not on Saturday.*",
+        "payoff": "Up to *2 feet* on the crest and *110-mph* ridge gusts.",
         "stats": [
-            ("3", "Riding areas under curfew"),
-            ("518", "Acres to close"),
-            ("60", "Days to close them"),
+            ("2 ft", "Possible on the Sierra crest"),
+            ("110 mph", "Ridge-top gusts"),
+            ("2-3 in.", "Snow per hour at peak"),
         ],
-        "fb_hook": "A federal judge just ordered a sunset curfew on every Oregon Dunes riding area, and 518 acres will close.",
+        "fb_hook": "Tahoe is under a Winter Storm Warning Saturday, and the Weather Service says to go today or Sunday instead.",
         "caption": (
-            "Daylight riding only on the Oregon Dunes. A Dec. 22 federal court order bars OHVs from sunset to "
-            "sunrise in the North, Middle and South riding areas within seven days, and gives the Forest Service "
-            "60 days to close the 518 acres and 2.3 miles of trails its 2015 Routes Project opened.\n\n"
-            "The case is about the threatened coastal marten. The Center for Biological Diversity calls it "
-            "commonsense protection; Douglas and Coos counties and riders' groups have appealed and say the "
-            "restrictions reach too far. Fair call or overreach?\n\n"
+            "Heading to Tahoe? Today or Sunday is the move. The Weather Service in Reno has a Winter Storm Warning "
+            "up from 4 a.m. to 10 p.m. Saturday, Dec. 26: 10 to 20 inches above 7,000 feet, locally 2 feet on the "
+            "crest, and ridge gusts to 110 mph.\n\n"
+            "Snow could fall at 2 to 3 inches an hour from 10 a.m. to 4 p.m., with long delays and possible pass "
+            "closures. A stronger round lines up for New Year's week. Check Caltrans QuickMap before you roll. "
+            "Going up or waiting it out?\n\n"
             "Full story from Outdoor Unc: link in bio.\n\n"
-            "#oregondunes #ohv #offroad #oregon #outdoorunc"
+            "#tahoe #sierra #snow #skiing #outdoorunc"
         ),
     },
     {
         "paper": "fun",
-        "story": "s-royal-caribbean-cancels-christmas-day-perfect-day-cococay-icon-utopia-of-the-seas-wind-dec-25",
+        "story": "s-grandeur-of-the-seas-turns-30-royal-caribbean-vision-class-miami-1996-southern-caribbean-dec-25",
         "kicker": "Cruises",
-        "headline": "Royal Caribbean Cancels Christmas Day at CocoCay for Two Big Ships",
-        "hook": "Royal Caribbean just *canceled Christmas at CocoCay*",
-        "payoff": "Icon and Utopia of the Seas get *a sea day instead.*",
+        "headline": "Royal Caribbean's Grandeur of the Seas Turns 30 and Is Still Sailing",
+        "hook": "This cruise ship is *30 years old*. Would you sail it?",
+        "payoff": "Still running *weeklong Caribbean cruises* this winter.",
         "stats": [
-            ("2", "Ships rerouted"),
-            ("20-25", "Knots of wind forecast"),
-            ("Dec. 25", "Now a sea day"),
+            ("1996", "Year she was christened"),
+            ("1,950", "Passengers"),
+            ("7 nights", "Southern Caribbean sailings"),
         ],
-        "fb_hook": "Two of the world's biggest cruise ships won't reach Royal Caribbean's private island on Christmas Day.",
+        "fb_hook": "Royal Caribbean's Grandeur of the Seas just turned 30, and she's still sailing weeklong Caribbean cruises.",
         "caption": (
-            "No beach day on Christmas. Royal Caribbean canceled the Dec. 25 stops at Perfect Day CocoCay for Icon "
-            "of the Seas and Utopia of the Seas, citing high winds in the forecast, Cruise Hive reported. Both "
-            "ships get a sea day instead.\n\n"
-            "Utopia guests get a longer day in St. Thomas on Dec. 27. If you're booked on a later CocoCay stop, "
-            "check your itinerary and the forecast closer to sailing.\n\n"
+            "Thirty years old and still working weekends. Royal Caribbean's Grandeur of the Seas was delivered in "
+            "November 1996 and has completed three decades of service, Cruise Industry News reported.\n\n"
+            "She almost left the fleet: a planned 2021 move to Spain's Pullmantur was cancelled after that line's "
+            "bankruptcy. This winter she sails weeklong cruises from Cartagena and Colón to Curaçao, Aruba and "
+            "Bonaire. Classic small ship or newest mega-ship: which are you booking?\n\n"
             "Full story from Fun Unc: link in bio.\n\n"
-            "#royalcaribbean #cococay #iconoftheseas #cruise #fununc"
+            "#royalcaribbean #grandeuroftheseas #cruise #caribbean #fununc"
         ),
     },
     {
         "paper": "sports",
-        "story": "s-murray-39-nuggets-beat-lakers-132-110-doncic-right-quad-contusion",
+        "story": "s-christmas-day-nba-spurs-knicks-celtics-heat-sixers-lakers-doncic-out",
         "kicker": "Basketball",
-        "headline": "Murray Drops 39 as Denver Routs the Lakers; Dončić Hurt",
-        "hook": "All the Lakers want for Christmas: *a healthy Luka*",
-        "payoff": "Quad contusion, *no timeline*. Sixers on Christmas Day.",
-        "question": "Does Luka play on Christmas?",
-        "focus": (0.5, 0.3),
+        "headline": "Christmas Five: Spurs-Knicks Finals Rematch at Noon ET; Dončić Out",
+        "hook": "The champs are 15-15. *Wemby's Spurs are 26-6.*",
+        "payoff": "NBA Finals rematch, *noon ET at the Garden.*",
+        "question": "Who wins the Finals rematch?",
+        "focus": (0.52, 0.3),
         "stats": [
-            ("39", "Points for Murray"),
-            ("132-110", "Denver wins"),
-            ("24", "Points for Dončić"),
+            ("26-6", "Spurs' record"),
+            ("15-15", "Knicks' record"),
+            ("30.0", "Wembanyama's points, last 10"),
         ],
-        "fb_hook": "Jamal Murray dropped 39 on the Lakers, and Luka Dončić left hurt a day and a half before Christmas.",
+        "fb_hook": "The champion Knicks are 15-15, and Wembanyama's 26-6 Spurs are coming to the Garden for Christmas.",
         "caption": (
-            "Jamal Murray dropped 39 as Denver beat the Lakers 132-110 in L.A. Luka Dončić had 24 before a right "
-            "quad contusion ended his night. No timeline yet.\n\n"
-            "The Lakers host LeBron James' Sixers on Christmas Day, 5 p.m. ET on ABC and ESPN.\n\n"
-            "Does Luka play on Christmas?\n\n"
+            "The champs are .500. The Spurs are 26-6. Finals rematch, noon ET at the Garden, ABC and ESPN.\n\n"
+            "Then Heat-Celtics at 2:30, Sixers-Lakers at 5 with Luka Dončić out, Thunder-Wolves at 8 and "
+            "Nuggets-Warriors at 10:30.\n\n"
+            "Who wins the Finals rematch?\n\n"
             "Full story: link in bio.\n\n"
-            "#lakers #nuggets #lukadoncic #nba #sportsunc"
+            "#nba #spurs #knicks #wembanyama #sportsunc"
         ),
     },
     {
         "paper": "news",
-        "story": "s-avengers-doomsday-passes-1-billion-worldwide-six-days",
+        "story": "s-harry-potter-hbo-series-debuts-first-reviews",
         "kicker": "Entertainment",
-        "headline": "'Avengers: Doomsday' Passes $1 Billion Worldwide in Six Days",
-        "hook": "Avengers: Doomsday just made *$1 billion in six days*",
-        "payoff": "Critics gave it *41%*. Audiences: *83%.*",
+        "headline": "'Harry Potter' Series Debuts on HBO as First Reviews Praise Young Cast",
+        "hook": "HBO's Harry Potter is here. *Is it any good?*",
+        "payoff": "TVLine: *B+*. But the new Dumbledore plot *\"doesn't land.\"*",
         "stats": [
-            ("$1.08B", "Worldwide, six days"),
-            ("$365.3M", "Record opening"),
-            ("41% / 83%", "Critics / audience"),
+            ("B+", "TVLine's grade"),
+            ("2", "Episodes out now"),
+            ("Jan. 3", "Next episode"),
         ],
-        "fb_hook": "'Avengers: Doomsday' passed $1 billion in six days, even with a 41% critics' score.",
+        "fb_hook": "HBO's 'Harry Potter' series is out today, and an early review loves the kids but not the new Dumbledore plot.",
         "caption": (
-            "\"Avengers: Doomsday\" reached $1.08 billion worldwide in six days, after a record $365.3 million "
-            "North American opening and record Monday and Tuesday grosses, per Deadline figures reported by "
-            "FilmBunch.\n\n"
-            "Critics and fans split: a 41% critics' score and an 83% audience score on Rotten Tomatoes, with a B "
-            "CinemaScore. Deadline projects $110 million to $140 million or more for Christmas weekend. Who's "
-            "right, critics or fans?\n\n"
+            "HBO's \"Harry Potter\" series debuted Christmas Day with two episodes. TVLine gave them a B+ and "
+            "praised Dominic McLaughlin as Harry, while faulting a new Dumbledore storyline.\n\n"
+            "Early reactions were mostly positive, but GamesRadar's critic described \"a creeping sense it's a "
+            "redundant endeavour.\" The other six episodes air Sundays from Jan. 3. Worth remaking, or were the "
+            "movies enough?\n\n"
+            "Pictured: Janet McTeer, who plays Professor McGonagall.\n\n"
             "Full story from News Unc: link in bio.\n\n"
-            "#avengersdoomsday #marvel #boxoffice #movies #newsunc"
+            "#harrypotter #hbo #hbomax #tv #newsunc"
         ),
     },
     {
         "paper": "game",
-        "story": "s-lego-the-incredibles-delisted-steam-switch-eshop",
+        "story": "s-for-honor-10th-anniversary-throwback-festival-montreal-february-13",
         "kicker": "Video games",
-        "headline": "LEGO The Incredibles Vanishes From Digital Stores Without Warning",
-        "hook": "LEGO The Incredibles just *vanished from digital stores*",
-        "payoff": "Pulled from Steam *mid-sale*, with *no warning.*",
+        "headline": "For Honor Turns 10: 15 Old Events Return, Every Hero Free for a Week",
+        "hook": "Every For Honor hero goes *free for a week*",
+        "payoff": "*Feb. 11-18*, for the game's *10th anniversary.*",
         "stats": [
-            ("2018", "Release year"),
-            ("95%", "Steam sale it was pulled from"),
-            ("0", "Days of notice"),
+            ("10", "Years of For Honor"),
+            ("15", "Old events coming back"),
+            ("Feb. 11-18", "Every hero free"),
         ],
-        "fb_hook": "LEGO The Incredibles disappeared from Steam and the Switch eShop overnight, with no warning.",
+        "fb_hook": "For Honor turns 10 in February, and Ubisoft is making every hero free to play for a week.",
         "caption": (
-            "LEGO The Incredibles is gone from the Switch eShop, Steam and other digital stores, with no notice, "
-            "Nintendo Life and PC Gamer report. Steam pulled it in the middle of a 95%-off sale. No one has said "
-            "why.\n\n"
-            "If you already bought it, you can still re-download it on the eShop. If not, physical copies are the "
-            "way in now. Do you really own your digital games?\n\n"
+            "For Honor hits 10 years in February and Ubisoft is throwing a party. The Throwback Festival brings back "
+            "15 old events over four weeks from Jan. 21, with a free Event Pass.\n\n"
+            "Every hero is free to play Feb. 11-18, and the first Warrior's Den with a live audience films in "
+            "Montréal on Feb. 13. Lapsed? This is your window. Knights, Vikings or Samurai?\n\n"
             "Full story from Game Unc: link in bio.\n\n"
-            "#lego #incredibles #pixar #nintendoswitch #gameunc"
+            "#forhonor #ubisoft #gaming #pcgaming #gameunc"
         ),
     },
     {
         "paper": "finance",
-        "story": "s-us-china-trade-truce-extended-july-10-2027",
-        "kicker": "Trade & tariffs",
-        "headline": "U.S. and China Extend Their Trade Truce Six Months, to July 10",
-        "hook": "The U.S.-China trade truce *just got six more months*",
-        "payoff": "The Jan. 10 deadline moves to *July 10, 2027.*",
+        "story": "b-bitcoin-tops-50000-christmas-2026",
+        "kicker": "Crypto",
+        "headline": "Bitcoin Tops $50,000 in Thin Christmas Trading",
+        "hook": "Bitcoin just climbed *back above $50,000*",
+        "payoff": "Up almost *5% in 24 hours*, in *thin holiday trading.*",
         "stats": [
-            ("6", "Months added"),
-            ("30%", "U.S. tariff on Chinese goods, down from 145%"),
-            ("July 10", "New deadline"),
+            ("$50,600", "Two-week high"),
+            ("~5%", "Gain in 24 hours"),
+            ("$47,000", "Near this on Dec. 23"),
         ],
-        "fb_hook": "The U.S. and China just pushed their trade-truce deadline from Jan. 10 to July 10, 2027.",
+        "fb_hook": "Bitcoin climbed back above $50,000 on Christmas morning. Thin holiday trading can reverse fast.",
         "caption": (
-            "The U.S. and China extended their trade truce six months, from Jan. 10 to July 10, 2027, Treasury "
-            "Secretary Scott Bessent and USTR Jamieson Greer said Dec. 23. China's Commerce Ministry confirmed it "
-            "Dec. 24.\n\n"
-            "Under the deal it grew out of, U.S. tariffs on Chinese goods fell from 145% to 30% and China's on U.S. "
-            "goods from 125% to 10%. Prices won't fall from this; a January jump is just off the table. The AI chip "
-            "dispute is still open. News, not financial advice.\n\n"
+            "Bitcoin rose almost 5% in 24 hours to a two-week high above $50,600 Friday morning, CoinDesk reported. "
+            "It was near $47,000 on Dec. 23.\n\n"
+            "CoinDesk tied the move to lower oil prices and to President Trump saying he had no immediate plans to "
+            "resume attacks on Iran. A large batch of bitcoin options also expires today. Moves in thin holiday "
+            "trading can reverse quickly. Real rebound or holiday blip? News, not financial advice.\n\n"
             "Full story from Finance Unc: link in bio.\n\n"
-            "#tariffs #china #trade #economy #financeunc"
+            "#bitcoin #crypto #btc #markets #financeunc"
         ),
     },
     {
         "paper": "drip",
-        "story": "s-supreme-kodak-super-8-camera-dec-24",
+        "story": "s-kith-columbia-bugaboo-40th-anniversary-dec-28",
         "kicker": "Style",
-        "headline": "Supreme's White Kodak Super 8 Drops Today at a Reported $6,998",
-        "hook": "Supreme made a *Kodak Super 8* film camera",
-        "payoff": "Drops today at a reported *$6,998.*",
+        "headline": "Kith x Columbia's Bugaboo 40th Pack Drops Mon, Dec. 28",
+        "hook": "Kith just ran back the *'90s Bugaboo jacket*",
+        "payoff": "Four decade reissues drop *Mon, Dec. 28.*",
         "stats": [
-            ("$6,998", "Reported price"),
-            ("~3 min", "Per film cartridge"),
-            ("Dec. 24", "Drop day"),
+            ("40", "Years of the Bugaboo"),
+            ("4", "Decade reissues"),
+            ("11 a.m. ET", "Monday on Kith.com"),
         ],
-        "fb_hook": "Supreme's white Kodak Super 8 film camera drops today, and the reported price is $6,998.",
+        "fb_hook": "Kith and Columbia are bringing back the Bugaboo jacket four ways, one for each decade, on Monday.",
         "caption": (
-            "Supreme's white Kodak Super 8 is in today's Christmas Eve drop, and Supreme Drop List puts it at "
-            "$6,998, per Hypebeast. Supreme hasn't posted the price yet.\n\n"
-            "Real Super 8 film, a 6mm f/1.2 lens, a Pelican case and a cartridge of Kodak Tri-X. One 50-foot "
-            "cartridge shoots about three minutes. Grail or way too much?\n\n"
+            "The Bugaboo turns 40 and Kith ran it back four ways, one reissue per decade, plus a Kith-designed 2026 "
+            "version. Drops Mon, Dec. 28, 11 a.m. ET on Kith.com and at Kith stores.\n\n"
+            "Kith Manhattan opens a pop-up a day early, Sun, Dec. 27. Prices weren't listed as of Dec. 25. Which "
+            "decade are you copping: '80s, '90s, 2000s or 2010s?\n\n"
             "Full story from Drip Unc: link in bio.\n\n"
-            "#supreme #kodak #super8 #filmcamera #dripunc"
+            "#kith #columbia #bugaboo #streetwear #dripunc"
         ),
     },
     {
         "paper": "fashion",
-        "story": "s-shoulder-length-hair-pinterest-7000-percent",
-        "edition": "2026-12-11.json",
-        "kicker": "Beauty",
-        "headline": "Shoulder-Length Hair Is Still Pinterest's No. 1 Beauty Trend",
-        "hook": "The haircut everyone's *saving on Pinterest*",
-        "payoff": "Shoulder-length styles: *+4,500% saves*, still *No. 1.*",
+        "story": "s-granny-square-crochet-tops-pinterest-no-3-900-percent-three-prices-2450-to-390",
+        "kicker": "Trends",
+        "headline": "Granny-Square Crochet Tops Are No. 3 on Pinterest, Saves Up 900%",
+        "hook": "Crochet tops in December? *Pinterest says yes.*",
+        "payoff": "Saves up *900%*. This crochet top is *$24.50.*",
         "stats": [
-            ("No. 1", "Pinterest beauty trend"),
-            ("+4,500%", "Saves, month over month"),
-            ("$16", "Rollers to style it"),
+            ("No. 3", "In Pinterest's U.S. spotlight"),
+            ("+900%", "Saves, month over month"),
+            ("$24.50", "Princess Polly's, was $49"),
         ],
-        "fb_hook": "Shoulder-length hair is still Pinterest's No. 1 rising beauty trend. Here's how to ask for the cut.",
+        "fb_hook": "Granny-square crochet tops are No. 3 on Pinterest in December, with saves up 900%.",
         "caption": (
-            "The cut is between the shoulders and the collarbone. \"Easy Shoulder-Length Styles\" was still No. 1 "
-            "in Pinterest's Trends in the spotlight for Beauty on Dec. 22, saves up 4,500% month over month.\n\n"
-            "Ask your stylist for a collarbone lob. To style it at home, Kitsch's XL thermal rollers were $16 when "
-            "we checked. Aunt's take: bring a saved photo.\n\n"
+            "Granny-square crochet tops are No. 3 in Pinterest's U.S. Trends in the spotlight, saves up 900% month "
+            "over month. Many of those saves are patterns to make at home.\n\n"
+            "We didn't find a true granny-square top in stock at the stores we checked. The closest under $50: "
+            "Princess Polly's Cypressa, pictured, $24.50 (was $49) on Dec. 25. Aunt's take: try the cheap one "
+            "first. Make it or buy it?\n\n"
             "Full story from Fashion Aunt: link in bio.\n\n"
-            "#shoulderlengthhair #lob #haircut #pinterest #fashionaunt"
+            "#crochettop #grannysquare #pinterest #fashiontrends #fashionaunt"
         ),
     },
     {
         "paper": "casa",
-        "story": "realtor-com-2027-housing-outlook-mortgage-lock-in-77-5-percent-below-6-percent-sales-below-4-million-what-it-means-for-staying-put",
-        "kicker": "Housing outlook",
-        "headline": "Realtor.com's 2027 Outlook: Sales Below 4 Million, Buyers Gain Leverage",
-        "hook": "2027 could be *the best year for buyers since 2014*",
-        "payoff": "But *77.5% of mortgages* are still below 6%.",
+        "story": "new-home-sales-november-2026-census-562000-lowest-since-2022-10-1-months-supply-median-price-411800",
+        "kicker": "Housing",
+        "headline": "New-Home Sales Hit Their Lowest Rate Since September 2022",
+        "hook": "New homes haven't sold *this slowly since 2022*",
+        "payoff": "Builders have *471,000 houses* for sale.",
         "stats": [
-            ("77.5%", "Mortgages below 6%"),
-            ("<4M", "Home sales forecast"),
-            ("2014", "Last time buyers had it this good"),
+            ("562,000", "Annual sales rate, November"),
+            ("-25.8%", "From a year earlier"),
+            ("$411,800", "Median new-home price"),
         ],
-        "fb_hook": "Realtor.com expects 2027 to be the most buyer-friendly housing market since 2014. Here's the catch.",
+        "fb_hook": "New-home sales just hit their lowest rate since September 2022, and builders have 471,000 houses for sale.",
         "caption": (
-            "Realtor.com's economists expect existing-home sales to dip below 4 million in 2027, with buyers "
-            "getting the most leverage since 2014 and inventory up another 5%, per its Dec. 21 release.\n\n"
-            "The catch: 77.5% of outstanding mortgages were still below 6% as of mid-2026, so most owners stay "
-            "put, and most sellers will be moving out of need. Prices may rise in the Northeast and Midwest and "
-            "fall in the South and West. Buying or staying?\n\n"
+            "New single-family houses sold at an annual rate of 562,000 in November, the lowest since September "
+            "2022 and 25.8% below a year earlier, the Census Bureau and HUD reported Dec. 23.\n\n"
+            "Builders had 471,000 houses for sale, a 10.1-month supply, and the median price was $411,800, about "
+            "$2,400 above the median existing home. At nearly the same price, new or old?\n\n"
             "Full story from Casa Aunt: link in bio.\n\n"
-            "#realestate #housingmarket #mortgage #homebuying #casaaunt"
+            "#newhomes #housingmarket #homebuying #realestate #casaaunt"
         ),
     },
 ]
