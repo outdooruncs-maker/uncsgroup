@@ -1204,47 +1204,65 @@
   "outdoor": {
    "ig_reel": "done 23:17 via Business Suite (Chrome)",
    "story": "done 23:18 via Business Suite (Chrome)",
-   "page_reel": "done 23:46 via Business Suite (Chrome)"
+   "page_reel": "done 23:46 via Business Suite (Chrome)",
+   "fb_time": "23:59",
+   "fb_url": "https://www.outdoorunc.com/surfing/king-tides-and-25-foot-surf-bring-flood-warnings-to-the-west-coast/"
   },
   "fun": {
    "ig_reel": "done 23:20 via Business Suite (Chrome)",
    "story": "done 23:22 via Business Suite (Chrome)",
-   "page_reel": "done 23:47 via Business Suite (Chrome)"
+   "page_reel": "done 23:47 via Business Suite (Chrome)",
+   "fb_time": "00:00 (Dec 25)",
+   "fb_url": "https://www.fununc.com/trips/disney-cruise-line-s-2026-in-numbers-6-million-ice-cream-cones-3-5/"
   },
   "sports": {
    "ig_reel": "done 23:24 via Business Suite (Chrome)",
    "story": "done 23:25 via Business Suite (Chrome)",
-   "page_reel": "done 23:49 via Business Suite (Chrome)"
+   "page_reel": "done 23:49 via Business Suite (Chrome)",
+   "fb_time": "00:01 (Dec 25)",
+   "fb_url": "https://www.sportsunc.com/football/stroud-finds-harrison-with-46-seconds-left-texans-beat-eagles-in-rain/"
   },
   "news": {
    "ig_reel": "done 23:27 via Business Suite (Chrome)",
    "story": "done 23:28 via Business Suite (Chrome)",
-   "page_reel": "done 23:50 via Business Suite (Chrome)"
+   "page_reel": "done 23:50 via Business Suite (Chrome)",
+   "fb_time": "00:02 (Dec 25)",
+   "fb_url": "https://www.newsunc.com/science-tech/openai-resumes-eim-1-says-employee-deliberately-removed-safety/"
   },
   "game": {
    "ig_reel": "done 23:30 via Business Suite (Chrome)",
    "story": "done 23:31 via Business Suite (Chrome)",
-   "page_reel": "done 23:52 via Business Suite (Chrome)"
+   "page_reel": "done 23:52 via Business Suite (Chrome)",
+   "fb_time": "00:03 (Dec 25)",
+   "fb_url": "https://www.gameunc.com/video-games/industry-notebook-activision-answers-as-modern-warfare-4-ranks-fifth/"
   },
   "finance": {
    "ig_reel": "done 23:33 via Business Suite (Chrome)",
    "story": "done 23:34 via Business Suite (Chrome)",
-   "page_reel": "done 23:54 via Business Suite (Chrome)"
+   "page_reel": "done 23:54 via Business Suite (Chrome)",
+   "fb_time": "00:03 (Dec 25)",
+   "fb_url": "https://www.financeunc.com/investing/stocks-rise-in-shortened-christmas-eve-session-second-straight-weekly/"
   },
   "drip": {
    "ig_reel": "done 23:37 via Business Suite (Chrome)",
    "story": "done 23:38 via Business Suite (Chrome)",
-   "page_reel": "done 23:55 via Business Suite (Chrome)"
+   "page_reel": "done 23:55 via Business Suite (Chrome)",
+   "fb_time": "00:04 (Dec 25)",
+   "fb_url": "https://www.dripunc.com/sneakers/yeezy-s-knee-high-ab-01-boot-drops-christmas-day-for-100/"
   },
   "fashion": {
    "ig_reel": "done 23:40 via Business Suite (Chrome)",
    "story": "done 23:41 via Business Suite (Chrome)",
-   "page_reel": "done 23:56 via Business Suite (Chrome)"
+   "page_reel": "done 23:56 via Business Suite (Chrome)",
+   "fb_time": "00:05 (Dec 25)",
+   "fb_url": "https://www.fashionaunt.com/trends/blazer-outfits-pinterest-no-1-2500-percent-three-blazers-3999-to-479/"
   },
   "casa": {
    "ig_reel": "done 23:43 via Business Suite (Chrome)",
    "story": "done 23:44 via Business Suite (Chrome)",
-   "page_reel": "done 23:57 via Business Suite (Chrome)"
+   "page_reel": "done 23:57 via Business Suite (Chrome)",
+   "fb_time": "00:06 (Dec 25)",
+   "fb_url": "https://www.casaaunt.com/holiday/how-to-water-a-real-christmas-tree-nist-test-dry-douglas-fir-reached-7362-kw-in-31-seconds-watered-tree-never-ignited/"
   }
  }
 }
