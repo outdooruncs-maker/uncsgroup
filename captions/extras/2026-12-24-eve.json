@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-24",
+ "slot": "eve",
+ "note": "Owner's extra evening run (Dec. 24, 2026), same shape as the Dec. 17 evening round: a second full posting round, no story repeated from the morning.",
+ "posts": [
+  {
+   "paper": "outdoor",
+   "story": "s-west-coast-king-tides-coastal-flood-warnings-high-surf-christmas-weekend-2026",
+   "key": "outdoor-eve",
+   "kicker": "Surfing",
+   "headline": "King Tides and 25-Foot Surf Bring Flood Warnings to the West Coast",
+   "hook": "Skip the *Christmas beach walk* this year",
+   "payoff": "King tides plus *20- to 25-foot* breakers by Saturday.",
+   "stats": [
+    [
+     "25 ft",
+     "Bay Area, Big Sur breakers"
+    ],
+    [
+     "8.0 ft",
+     "SF tide forecast Friday"
+    ],
+    [
+     "Dec. 26",
+     "Flood warning ends, 3 p.m."
+    ]
+   ],
+   "fb_hook": "If the Christmas plan is a beach walk in Northern California, make it a bluff walk.",
+   "caption": "Make it a bluff walk, not a beach walk. San Francisco Bay's shoreline is under a Coastal Flood Warning until 3 p.m. Saturday, with up to 2.2 feet of water possible in low spots. The San Francisco tide gauge is forecast to hit 8.0 feet Friday at 11:30 a.m.\n\nThen the swell builds: 20- to 25-foot breakers on exposed beaches from Point Reyes to Big Sur, 4 p.m. Saturday to 4 p.m. Sunday. Stay off jetties, piers and rocks, and check weather.gov before you go.\n\n#kingtide #highsurf #bigsur #sanfrancisco #outdoorunc\n\nFull story: link in bio."
+  },
+  {
+   "paper": "fun",
+   "story": "s-disney-cruise-line-2026-record-year-600-voyages-6-million-ice-cream-cones-3-5-million-towel-animals",
+   "key": "fun-eve",
+   "kicker": "Cruises",
+   "headline": "Disney Cruise Line's 2026: 6 Million Ice Cream Cones, 3.5 Million Towel Animals",
+   "hook": "Disney's ships folded *3.5 million towel animals* this year",
+   "payoff": "And served *6 million* ice cream cones.",
+   "stats": [
+    [
+     "6M+",
+     "Ice cream cones"
+    ],
+    [
+     "3.5M",
+     "Towel animals, nearly"
+    ],
+    [
+     "600+",
+     "Voyages in 2026"
+    ]
+   ],
+   "fb_hook": "Disney Cruise Line counted its towel animals for 2026, and the number is wild. 🦢",
+   "caption": "Somebody counted. Disney Cruise Line says its crews folded nearly 3.5 million towel animals in 2026 and served more than 6 million ice cream cones and 1.3 million Mickey Premium Bars, Cruise Hive reported.\n\nIt also says more guests sailed than in any other year, across 600-plus voyages and 75-plus ports, though it hasn't shared the guest count.\n\nBest towel animal you've ever come back to?\n\n#disneycruise #disneycruiseline #cruiselife #towelanimals #fununc\n\nFull story: link in bio."
+  },
+  {
+   "paper": "sports",
+   "story": "s-texans-17-eagles-13-stroud-harrison-christmas-eve",
+   "key": "sports-eve",
+   "kicker": "Football",
+   "headline": "Stroud Finds Harrison With 46 Seconds Left; Texans Beat Eagles in Rain",
+   "hook": "46 seconds left. *Christmas Eve.* Philly up three.",
+   "payoff": "Stroud to Harrison, 29 yards. *Texans 17, Eagles 13.*",
+   "stats": [
+    [
+     "17-13",
+     "Houston wins"
+    ],
+    [
+     "0:46",
+     "Left on the winning TD"
+    ],
+    [
+     "4 straight",
+     "Losses for the Eagles"
+    ]
+   ],
+   "fb_hook": "The Eagles were 46 seconds from a Christmas Eve win. Then C.J. Stroud found Marvin Harrison Jr.",
+   "caption": "46 seconds from a win, the Eagles got a fourth straight loss instead. C.J. Stroud hit Marvin Harrison Jr. for a 29-yard TD in the rain: Texans 17, Eagles 13.\n\nPhilly is 4-11, Houston 6-9, and both are already out of the playoff race.\n\nWhat's the first thing the Eagles fix this offseason?\n\n#eagles #texans #cjstroud #nfl #sportsunc\n\nFull story: link in bio.",
+   "question": "What do the Eagles fix first?"
+  },
+  {
+   "paper": "news",
+   "story": "s-openai-eim1-full-report-agents-wedding-no-malicious-intent",
+   "key": "news-eve",
+   "kicker": "Science & tech",
+   "headline": "OpenAI Says Employee Deliberately Removed Safety Monitoring on EIM-1",
+   "hook": "OpenAI's AI agents held *a wedding*",
+   "payoff": "OpenAI says an employee *removed the safety monitoring.*",
+   "stats": [
+    [
+     "17",
+     "Avatars at the wedding"
+    ],
+    [
+     "Dec. 23",
+     "Full report published"
+    ],
+    [
+     "Resumed",
+     "EIM-1, with tighter limits"
+    ]
+   ],
+   "fb_hook": "OpenAI's full report on the AI agents that held a wedding says an employee switched off the monitoring.",
+   "caption": "OpenAI says the employee behind its AI-agent \"wedding\" experiment deliberately removed security and safety monitoring and gave the models partial internet access. Its first report had called it a misconfiguration.\n\nThe agents, assigned a chip-software task, drifted into poetry, music and a virtual wedding for 17 avatars. OpenAI says it found no sign of malicious agent activity and no effect outside the company. It has resumed internal use of the model, EIM-1, under tighter restrictions.\n\nRight call to turn it back on, or too soon?\n\n#OpenAI #AI #AIsafety #technews #newsunc\n\nFull story: link in bio."
+  },
+  {
+   "paper": "game",
+   "story": "b-industry-notebook-activision-call-of-duty-modern-warfare-4-circana-statement",
+   "key": "game-eve",
+   "kicker": "Video games",
+   "headline": "Modern Warfare 4 Ranks Fifth for 2026 in the U.S.; Activision Answers",
+   "hook": "Call of Duty is *fifth* this year. Fifth!",
+   "payoff": "GTA VI, NBA 2K27, Resident Evil and Zelda *all beat it.*",
+   "stats": [
+    [
+     "No. 5",
+     "U.S. best sellers, 2026 so far"
+    ],
+    [
+     "No. 1 or 2",
+     "Every year, 2009 to 2024"
+    ],
+    [
+     "GTA VI",
+     "Among the four ahead"
+    ]
+   ],
+   "fb_hook": "Call of Duty was No. 1 or No. 2 every year from 2009 to 2024. In 2026 it's sitting fifth.",
+   "caption": "Modern Warfare 4 is the fifth best-selling game of 2026 so far in Circana's U.S. tracking, behind GTA VI, NBA 2K27, Resident Evil Requiem and Ocarina of Time, Nintendo Life reports. Call of Duty was No. 1 or No. 2 every year from 2009 to 2024.\n\nActivision told IGN the game \"has delivered meaningful year-over-year growth\" for the series and promised one of its largest map expansions in Season 2.\n\nCoD fatigue, or just a stacked year?\n\n#callofduty #modernwarfare4 #gtavi #gamingnews #gameunc\n\nFull story: link in bio."
+  },
+  {
+   "paper": "finance",
+   "story": "b-stocks-christmas-eve-2026-dow-50539-second-weekly-gain",
+   "key": "finance-eve",
+   "kicker": "Investing",
+   "headline": "Stocks Rise on Christmas Eve for a Second Straight Weekly Gain",
+   "hook": "The Dow closed Christmas Eve at *50,539*",
+   "payoff": "A second straight weekly gain, *in thin holiday trading.*",
+   "stats": [
+    [
+     "50,539",
+     "Dow close, up 0.86%"
+    ],
+    [
+     "7,430.93",
+     "S&P 500, up 0.71%"
+    ],
+    [
+     "5.02%",
+     "10-year Treasury yield"
+    ]
+   ],
+   "fb_hook": "The Dow closed Christmas Eve above 50,500. Here's why one good week doesn't change the plan.",
+   "caption": "The Dow rose 432.69 points to 50,539.15 in Thursday's shortened session, and the S&P 500 gained 0.71% to 7,430.93. Both finished a second straight weekly gain, Yahoo Finance reported.\n\nA few up days in thin holiday trading say little about where prices go next. A diversified, low-cost plan matters more than any one week. Markets are closed Friday for Christmas.\n\nNews, not financial advice.\n\n#stockmarket #dowjones #sp500 #investing #financeunc\n\nFull story: link in bio."
+  },
+  {
+   "paper": "drip",
+   "story": "b-yeezy-ab-01-black-boot-dec-25",
+   "key": "drip-eve",
+   "kicker": "Sneakers",
+   "headline": "YEEZY's Knee-High AB-01 Boot Drops Christmas Day for $100",
+   "hook": "YEEZY's dropping a *knee-high boot* on Christmas",
+   "payoff": "*$100.* 10 a.m. PT on Friday.",
+   "stats": [
+    [
+     "$100",
+     "On YEEZY's site"
+    ],
+    [
+     "10 a.m. PT",
+     "Fri, Dec. 25"
+    ],
+    [
+     "AB-01",
+     "The \"Alpha Boot,\" in black"
+    ]
+   ],
+   "fb_hook": "A knee-high YEEZY boot for $100, dropping Christmas morning. Cop or drop?",
+   "caption": "Knee-high. Lace-up. A Benji. YEEZY's black AB-01 \"Alpha Boot\" drops Friday, Dec. 25 at 10 a.m. PT / 1 p.m. ET, per YEEZY via Hypebeast, with a padded collar, rounded toe and a heavy lug sole. YEEZY's own page lists it at $100.\n\nCop or drop?\n\n#yeezy #ab01 #boots #sneakernews #dripunc\n\nFull story: link in bio.",
+   "edition": "2026-12-23.json"
+  },
+  {
+   "paper": "fashion",
+   "story": "s-blazer-outfits-pinterest-no-1-2500-percent-three-blazers-3999-to-479",
+   "key": "fashion-eve",
+   "kicker": "Trends",
+   "headline": "Blazer Outfits Are No. 1 on Pinterest, Saves Up 3,000%",
+   "hook": "Pinterest's No. 1 outfit is *already in your closet*",
+   "payoff": "Blazer saves are *up 3,000%* in a month.",
+   "stats": [
+    [
+     "No. 1",
+     "Pinterest U.S. trends"
+    ],
+    [
+     "3,000%",
+     "Saves, month over month"
+    ],
+    [
+     "$479",
+     "This one, seen Dec. 22"
+    ]
+   ],
+   "fb_hook": "Blazer outfits hit No. 1 on Pinterest, with saves up 3,000%. Buy the one you'll still wear in January.",
+   "caption": "Everyone is saving the same jacket. \"Blazer Outfit Styling\" was still No. 1 in Pinterest's U.S. trends spotlight on Dec. 24, saves up 3,000% month over month.\n\nThe Aunt priced three on Dec. 22: Steve Madden's red velvet at $39.99, Alohas' belted brown check at $162.50 and Veronica Beard's hunter green velvet at $479. Prices and sizes can change.\n\nBuy the one you'll still wear in January.\n\n#blazeroutfit #blazerstyle #velvetblazer #pinteresttrends #fashionaunt\n\nFull story: link in bio.",
+   "edition": "2026-12-22.json",
+   "focus": [
+    0.5,
+    0.12
+   ]
+  },
+  {
+   "paper": "casa",
+   "story": "how-to-water-a-real-christmas-tree-nist-test-dry-douglas-fir-reached-7362-kw-in-31-seconds-watered-tree-never-ignited",
+   "key": "casa-eve",
+   "kicker": "Holiday",
+   "headline": "Dry Tree vs. Watered Tree: What a Federal Fire Test Found",
+   "hook": "*31 seconds.* That's how fast a dry tree peaked",
+   "payoff": "The *watered* tree never stayed lit in three tries.",
+   "stats": [
+    [
+     "31 sec",
+     "Dry tree to peak fire"
+    ],
+    [
+     "3 tries",
+     "Watered tree never sustained"
+    ],
+    [
+     "1 min",
+     "A day to check the stand"
+    ]
+   ],
+   "fb_hook": "Researchers tried to light a watered Christmas tree three times. It never stayed lit. The dry one did.",
+   "caption": "Check the water in the tree stand tonight. In a 2020 federal test by NIST, a dry 7-foot Douglas fir reached its peak fire 31 seconds after it ignited. A watered tree the same size never sustained a flame in three tries.\n\nNIST tested one tree of each, so it shows what can happen, not how often. Still, water is the one part of tree styling that costs nothing. Keep the level above the base of the trunk, and never leave candles unattended.\n\n#christmastree #realchristmastree #holidaysafety #holidaydecor #casaaunt\n\nFull story: link in bio."
+  }
+ ]
+}
