@@ -367,4 +367,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - Never create ads. Logins and accepting terms are the owner's job.
 
 ## Status
-2026-12-24 evening: owner's extra hand run (picks in captions/extras/2026-12-24-eve.json, recorded in published.json as 2026-12-24-eve) posted through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 23:15, 9 .og Reels + Stories 23:17-23:44, 9 Page Reels 23:46-23:57, 9 Uncs Group Facebook posts 23:59-00:06, link comments 00:07-00:09 (Dec. 25) as Uncs Group. The morning hand run that day was also complete; the 5:04 scheduled session had no Chrome tools, third day in a row.
+2026-12-25: the owner's hand run posted everything through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 05:16, 9 .og Reels + Stories 05:18-05:47, 9 Page Reels 05:50-06:02, 9 Uncs Group Facebook posts 06:04-06:12, link comments 06:13-06:15 as Uncs Group. Sports' own accounts were included at dawn on the owner's call (one-time), so the midday run has nothing held. The 5:04 scheduled session had no Chrome tools, fourth day in a row.
