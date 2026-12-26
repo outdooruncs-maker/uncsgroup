@@ -13,6 +13,8 @@ Who stops Buffalo in January?
 
 Full story: link in bio.
 
+Pictured: Allen in Green Bay on Dec. 13.
+
 #nfl #billsmafia #joshallen #broncos #sportsunc
 
 Photo: Buffalo Bills
