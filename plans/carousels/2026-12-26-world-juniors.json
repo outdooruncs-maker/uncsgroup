@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-26",
+ "type": "carousel",
+ "caption": "Five teenagers, five countries, five NHL teams waiting. World Juniors starts today, 1 ET on NHL Network.\n\nWho's the next superstar?\n\nFull story: link in bio.\n\nStats and times: NHL.com.\n\n#WorldJuniors #hockey #NHL #NHLprospects #sportsunc",
+ "question": "Who's the next superstar?",
+ "slides": [
+  {"role": "hook", "title": "Future NHL stars play tonight. Learn the names first.", "body": "5 teenagers, 5 countries, 5 NHL teams waiting."},
+  {"role": "value", "title": "Vojtech Cihar, Czechia", "body": "NHL team: Los Angeles Kings\nLast year's tournament MVP. 12 points in seven games, and he's back for the gold he missed."},
+  {"role": "value", "title": "Ethan Wyttenbach, USA", "body": "NHL team: Calgary Flames\n59 points in 40 games for Quinnipiac last season."},
+  {"role": "value", "title": "Brady Martin, Canada", "body": "NHL team: Nashville Predators\n8 points in six games at last year's World Juniors."},
+  {"role": "value", "title": "Eddie Genborg, Sweden", "body": "NHL team: Detroit Red Wings\nCaptain of the defending champs. 8 points in seven games last year."},
+  {"role": "value", "title": "Oliver Suvanto, Finland", "body": "NHL team: Washington Capitals\nThe No. 18 pick in June. 17 points in 30 games this season in Finland's top league."},
+  {"role": "value", "title": "Today's games, all on NHL Network", "body": "ET / PT\n1:00 / 10:00 · Czechia vs. Norway\n3:30 / 12:30 · Sweden vs. Finland\n6:00 / 3:00 · Canada vs. Switzerland\n8:30 / 5:30 · USA vs. Germany", "tag": "Save this for tonight"},
+  {"role": "cta", "title": "Who's the next superstar?", "body": "Drop your pick in the comments. Save this and check it on Jan. 5, when they play for gold."}
+ ]
+}
