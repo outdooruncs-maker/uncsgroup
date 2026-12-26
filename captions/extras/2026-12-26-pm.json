@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-26",
+ "slot": "pm",
+ "note": "Owner's hand run, Dec. 26, 2026, afternoon: covers the pm slot.",
+ "posts": [
+  {
+   "paper": "outdoor",
+   "story": "s-california-crab-traps-return-jan-2-2027-commercial-dungeness-jan-5-jan-15",
+   "edition": "2026-12-25-outdoor.json",
+   "kicker": "Fishing",
+   "headline": "Crab Traps Come Back Jan. 2 Along California's Whole Dungeness Coast",
+   "stats": [
+    [
+     "Jan. 2",
+     "Sport traps return, 8:01 a.m."
+    ],
+    [
+     "All 5",
+     "Fishing zones open to them"
+    ],
+    [
+     "40%",
+     "Commercial trap cut, Zones 3-5"
+    ]
+   ],
+   "hook": "California crab traps are *back Jan. 2.*",
+   "payoff": "Sport crabbers get *the whole Dungeness coast.* The fleet waits.",
+   "caption": "New Year's plan for the crab crowd: California lifts its recreational crab trap restriction at 8:01 a.m. Saturday, Jan. 2, from the Oregon border to Point Conception.\n\nThe commercial fleet comes back in stages from Jan. 5, with fewer traps. The state points to whale entanglement risk and domoic acid. Check the health advisories for your spot before you drop a trap.\n\nFair to crabbers, or not careful enough for the whales?\n\nFull story from Outdoor Unc: link in bio.\n\n#dungenesscrab #crabbing #california #fishing #outdoorunc",
+   "key": "outdoor-pm"
+  },
+  {
+   "paper": "fun",
+   "story": "s-phoenix-fiesta-bowl-parade-2027-danielle-fishel-grand-marshal-central-avenue",
+   "edition": "2026-12-26-west.json",
+   "kicker": "Phoenix",
+   "headline": "Topanga Leads the Fiesta Bowl Parade, and the Grandstand Seats Are Free",
+   "stats": [
+    [
+     "Jan. 2",
+     "10 a.m., Central Avenue"
+    ],
+    [
+     "Free",
+     "Grandstand seats, first come"
+    ],
+    [
+     "1.5 mi",
+     "Parade route"
+    ]
+   ],
+   "hook": "*Topanga* is leading a parade next Saturday.",
+   "payoff": "Danielle Fishel is grand marshal in *Phoenix, Jan. 2.* It's *free.*",
+   "caption": "Boy Meets World kids, this one's for you. Danielle Fishel, forever Topanga, is grand marshal of the Fiesta Bowl Parade in Phoenix on Saturday, Jan. 2, at 10 a.m. She was born right next door in Mesa.\n\nThe parade is free, and so are the grandstand seats, first come, first served. Our move: be on Central Avenue by 9 a.m.\n\nWhich '90s TV star should lead the next one?\n\nFull story from Fun Unc: link in bio.\n\n#boymeetsworld #topanga #phoenix #fiestabowl #fununc",
+   "key": "fun-pm"
+  },
+  {
+   "paper": "sports",
+   "story": "s-spurs-beat-knicks-93-91-wembanyama-41-christmas",
+   "edition": "2026-12-25-sports.json",
+   "kicker": "Basketball",
+   "headline": "Wemby Drops 41 as Spurs Edge Knicks 93-91 in Finals Rematch",
+   "photo": {
+    "file": "assets/photos/2026-12-26-sports-pm-wembanyama.jpg",
+    "credit": "Photo: Daiei Onoguchi, CC BY 4.0, via Wikimedia Commons"
+   },
+   "stats": [
+    [
+     "41",
+     "Wembanyama's points"
+    ],
+    [
+     "93-91",
+     "Spurs over Knicks"
+    ],
+    [
+     "27-6",
+     "San Antonio's record"
+    ]
+   ],
+   "hook": "The champs are *under .500.* Blame *41 points.*",
+   "payoff": "Wemby took over the Garden: *Spurs 93, Knicks 91.*",
+   "question": "Who's stopping Wemby this year?",
+   "caption": "Four straight losses. The champs are 15-16. Victor Wembanyama hung 41 on the Knicks at the Garden on Christmas, and the Spurs won 93-91.\n\nHe added 13 rebounds and hit the dagger three with just over a minute left.\n\nWho's stopping Wemby this year?\n\nFull story: link in bio.\n\nPictured: Wembanyama at the 2025 NBA Cup.\n\n#nba #wemby #spurs #knicks #sportsunc",
+   "key": "sports-pm"
+  },
+  {
+   "paper": "news",
+   "story": "s-king-charles-christmas-broadcast-ai-light-of-humanity",
+   "edition": "2026-12-25-news.json",
+   "kicker": "World",
+   "headline": "King Charles Warns AI Must Not Eclipse 'Light of Humanity'",
+   "stats": [
+    [
+     "Dec. 25",
+     "Christmas Day broadcast"
+    ],
+    [
+     "5th",
+     "Since he took the throne"
+    ],
+    [
+     "2",
+     "AI meetings he has convened"
+    ]
+   ],
+   "hook": "King Charles used Christmas to *warn about AI.*",
+   "payoff": "\"Tremendous good,\" he said, *\"and also for great harm.\"*",
+   "caption": "King Charles III used his Christmas Day broadcast to talk about artificial intelligence. He said new technologies have almost limitless potential, \"both for tremendous good and also for great harm,\" and that they must never eclipse human compassion, ITV News reported.\n\nThe King, who does not use a mobile phone, has convened two meetings with leaders from companies including Nvidia, Google DeepMind and OpenAI.\n\nIs he right to worry, or is the promise bigger than the risk?\n\nPictured: the King in July 2023.\n\nFull story from News Unc: link in bio.\n\n#kingcharles #ai #artificialintelligence #worldnews #newsunc",
+   "key": "news-pm"
+  },
+  {
+   "paper": "game",
+   "story": "b-esports-notebook-spirit-bench-zont1x-pgl-bucharest",
+   "edition": "2026-12-26.json",
+   "kicker": "Esports",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "headline": "Spirit Bench zont1x Again, Weeks Before PGL Bucharest",
+   "stats": [
+    [
+     "2nd",
+     "Time Spirit have benched him"
+    ],
+    [
+     "4",
+     "Players left on the roster"
+    ],
+    [
+     "Jan. 17",
+     "PGL Bucharest starts"
+    ]
+   ],
+   "hook": "Benched on *Christmas Day.* For the *second time.*",
+   "payoff": "Spirit drop *zont1x* and keep donk. They have *no fifth player* yet.",
+   "caption": "Cold one. Team Spirit benched Myroslav \"zont1x\" Plakhotia with a farewell post on Christmas Day, HLTV and Esports Insider report. It's the second time: he was benched in late 2025 and brought back for 2026.\n\ndonk, sh1ro, magixx and tN1R stay. HLTV expects academy player syph0 to get the fifth spot, but that isn't official, and PGL Bucharest starts Jan. 17.\n\nRight call, or did zont1x deserve better?\n\nPictured: donk, who stays.\n\nFull story from Game Unc: link in bio.\n\n#cs2 #counterstrike #teamspirit #donk #gameunc",
+   "key": "game-pm"
+  },
+  {
+   "paper": "finance",
+   "story": "s-home-run-inn-frozen-pizza-recall-orange-plastic",
+   "edition": "2026-12-26-finance.json",
+   "kicker": "Consumer alerts",
+   "headline": "Home Run Inn Recalls 55,103 Pounds of Frozen Pizza Over Plastic Pieces",
+   "stats": [
+    [
+     "55,103 lb",
+     "Of frozen pizza recalled"
+    ],
+    [
+     "1ABB",
+     "The lot code to look for"
+    ],
+    [
+     "5",
+     "States it was shipped to"
+    ]
+   ],
+   "hook": "*Check your freezer* for this pizza.",
+   "payoff": "It may have *orange plastic* in it. Look for *lot 1ABB.*",
+   "caption": "Home Run Inn is recalling about 55,103 pounds of frozen pizza that may contain pieces of orange plastic, the USDA's Food Safety and Inspection Service said Dec. 24.\n\nIt's one lot: 31-ounce Sausage & Uncured Pepperoni Classic, lot code 1ABB, best by May 5, 2027. It went to stores in Colorado, Illinois, Minnesota, North Carolina and South Carolina. There are no confirmed injuries.\n\nDon't eat it. Throw it away or return it to the store where you bought it.\n\nKnow someone who stocks up on these? Send this to them.\n\nFull story from Finance Unc: link in bio.\n\n#recall #foodrecall #frozenpizza #consumeralert #financeunc",
+   "key": "finance-pm"
+  },
+  {
+   "paper": "drip",
+   "story": "b-studio-ghibli-spirited-away-boh-tape-dispenser",
+   "edition": "2026-12-26.json",
+   "kicker": "Collectibles",
+   "headline": "Ghibli's Spirited Away Spinning-Wheel Tape Dispenser Is ¥12,100",
+   "stats": [
+    [
+     "¥12,100",
+     "Price in Japan, with tax"
+    ],
+    [
+     "Dec. 26",
+     "Launched in Japan"
+    ],
+    [
+     "Sold out",
+     "Online store, Dec. 26"
+    ]
+   ],
+   "hook": "This is a *tape dispenser.*",
+   "payoff": "Pull the tape and *Boh's wheel spins.* Already *sold out online.*",
+   "caption": "Desk drip for real Ghibli heads. Donguri Republic turned Zeniba's spinning wheel from Spirited Away into a tape dispenser. Pull the tape, the spokes turn and Boh the mouse rocks inside, per Hypebeast.\n\nIt hit Donguri Republic stores across Japan on Dec. 26 for ¥12,100, and the online store already shows it sold out.\n\nCop or too much for tape?\n\nFull story from Drip Unc: link in bio.\n\n#studioghibli #spiritedaway #collectibles #deskgoals #dripunc",
+   "key": "drip-pm"
+  },
+  {
+   "paper": "fashion",
+   "story": "s-mansur-gavriel-sale-bags-about-half-off-moon-sling-mini-filo-305",
+   "edition": "2026-12-26.json",
+   "kicker": "Shoes & Bags",
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "photo": {
+    "file": "assets/photos/2026-12-26-fashion-pm-mini-filo.jpg",
+    "credit": "Image: Mansur Gavriel"
+   },
+   "headline": "Mansur Gavriel's Mini Filo Is $305, Down From $595",
+   "stats": [
+    [
+     "$305",
+     "Was $595"
+    ],
+    [
+     "100+",
+     "Sale bags 30% off or more"
+    ],
+    [
+     "Final sale",
+     "No returns"
+    ]
+   ],
+   "hook": "This *$595 bag* is *$305* right now.",
+   "payoff": "Mansur Gavriel's Mini Filo. The catch: *final sale.*",
+   "caption": "Mansur Gavriel's sale bags are mostly about half off. The Mini Filo in Butter is $305, down from $595, and so is the Moon Sling in chocolate suede (prices read on its own site the morning of Dec. 26).\n\nFinal sale means no returns, darling, so read the measurements first. The Aunt's take: the Moon Sling is the buy. The Mini Filo holds a phone and cards, not a day's worth of anything.\n\nButter or chocolate?\n\nFull story from Fashion Aunt: link in bio.\n\n#mansurgavriel #bagsale #designerbags #butteryellow #fashionaunt",
+   "key": "fashion-pm"
+  },
+  {
+   "paper": "casa",
+   "story": "how-to-get-the-hotel-guest-room-look-pinterest-room-service-door-tassel-up-215-percent-luggage-bench-checklist",
+   "kicker": "Styles",
+   "headline": "How to Get the Hotel Guest Room Look at Home",
+   "stats": [
+    [
+     "+215%",
+     "\"Door tassel\" searches"
+    ],
+    [
+     "+75%",
+     "\"Monogram embroidery\""
+    ],
+    [
+     "+70%",
+     "\"Hotel-like bedroom\""
+    ]
+   ],
+   "hook": "Make your bedroom *feel like a hotel.*",
+   "payoff": "The secret: *one palette, three textures.*",
+   "caption": "Pinterest's 2027 \"Room Service\" trend is all about hotel touches at home: \"hotel-like bedroom\" searches are up 70% and \"door tassel\" is up 215%, Apartment Therapy reported.\n\nOur formula: one quiet palette, white bedding, two matching lamps and pillows in two sizes. Then a bench at the foot of the bed and a tray with a carafe and the Wi-Fi password. Renting? The tray, the tassel and a robe get you there.\n\nWhat's the one hotel touch you'd steal for home?\n\nFull story from Casa Aunt: link in bio.\n\n#hotelbedroom #guestroom #bedroomdecor #interiordesign #casaaunt",
+   "key": "casa-pm"
+  }
+ ]
+}
