@@ -1364,6 +1364,18 @@
   "news": {
    "ig_reel": "done 06:02 via Business Suite (Chrome)",
    "story": "done 06:03 via Business Suite (Chrome)"
+  },
+  "game": {
+   "ig_reel": "done 06:06 via Business Suite (Chrome)",
+   "story": "done 06:07 via Business Suite (Chrome)"
+  },
+  "finance": {
+   "ig_reel": "done 06:09 via Business Suite (Chrome)",
+   "story": "done 06:11 via Business Suite (Chrome)"
+  },
+  "drip": {
+   "ig_reel": "done 06:13 via Business Suite (Chrome)",
+   "story": "done 06:14 via Business Suite (Chrome)"
   }
  }
 }
