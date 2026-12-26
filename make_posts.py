@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-25"
+DATE = "2026-12-26"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -86,215 +86,195 @@ DATE = "2026-12-25"
 # "kicker" / "headline" to override the story's own, "focus" (x, y from
 # 0 to 1) to choose which part of the photo survives the crop, "edition" to pick a
 # file other than content/editions/<DATE>-<paper>.json or <DATE>.json.
-POSTS = [
-    {
-        "paper": "outdoor",
-        "story": "s-tahoe-saturday-winter-storm-warning-110-mph-gusts-new-years-storms-2026",
-        "kicker": "Snow",
-        "headline": "Tahoe Storm Warning Saturday: Up to 2 Feet and 110-mph Gusts",
-        "hook": "Driving to Tahoe? *Not on Saturday.*",
-        "payoff": "Up to *2 feet* on the crest and *110-mph* ridge gusts.",
-        "stats": [
-            ("2 ft", "Possible on the Sierra crest"),
-            ("110 mph", "Ridge-top gusts"),
-            ("2-3 in.", "Snow per hour at peak"),
-        ],
-        "fb_hook": "Tahoe is under a Winter Storm Warning Saturday, and the Weather Service says to go today or Sunday instead.",
-        "caption": (
-            "Heading to Tahoe? Today or Sunday is the move. The Weather Service in Reno has a Winter Storm Warning "
-            "up from 4 a.m. to 10 p.m. Saturday, Dec. 26: 10 to 20 inches above 7,000 feet, locally 2 feet on the "
-            "crest, and ridge gusts to 110 mph.\n\n"
-            "Snow could fall at 2 to 3 inches an hour from 10 a.m. to 4 p.m., with long delays and possible pass "
-            "closures. A stronger round lines up for New Year's week. Check Caltrans QuickMap before you roll. "
-            "Going up or waiting it out?\n\n"
-            "Full story from Outdoor Unc: link in bio.\n\n"
-            "#tahoe #sierra #snow #skiing #outdoorunc"
-        ),
-    },
-    {
-        "paper": "fun",
-        "story": "s-grandeur-of-the-seas-turns-30-royal-caribbean-vision-class-miami-1996-southern-caribbean-dec-25",
-        "kicker": "Cruises",
-        "headline": "Royal Caribbean's Grandeur of the Seas Turns 30 and Is Still Sailing",
-        "hook": "This cruise ship is *30 years old*. Would you sail it?",
-        "payoff": "Still running *weeklong Caribbean cruises* this winter.",
-        "stats": [
-            ("1996", "Year she was christened"),
-            ("1,950", "Passengers"),
-            ("7 nights", "Southern Caribbean sailings"),
-        ],
-        "fb_hook": "Royal Caribbean's Grandeur of the Seas just turned 30, and she's still sailing weeklong Caribbean cruises.",
-        "caption": (
-            "Thirty years old and still working weekends. Royal Caribbean's Grandeur of the Seas was delivered in "
-            "November 1996 and has completed three decades of service, Cruise Industry News reported.\n\n"
-            "She almost left the fleet: a planned 2021 move to Spain's Pullmantur was cancelled after that line's "
-            "bankruptcy. This winter she sails weeklong cruises from Cartagena and Colón to Curaçao, Aruba and "
-            "Bonaire. Classic small ship or newest mega-ship: which are you booking?\n\n"
-            "Full story from Fun Unc: link in bio.\n\n"
-            "#royalcaribbean #grandeuroftheseas #cruise #caribbean #fununc"
-        ),
-    },
-    {
-        "paper": "sports",
-        "story": "s-christmas-day-nba-spurs-knicks-celtics-heat-sixers-lakers-doncic-out",
-        "kicker": "Basketball",
-        "headline": "Christmas Five: Spurs-Knicks Finals Rematch at Noon ET; Dončić Out",
-        "hook": "The champs are 15-15. *Wemby's Spurs are 26-6.*",
-        "payoff": "NBA Finals rematch, *noon ET at the Garden.*",
-        "question": "Who wins the Finals rematch?",
-        "focus": (0.52, 0.3),
-        "stats": [
-            ("26-6", "Spurs' record"),
-            ("15-15", "Knicks' record"),
-            ("30.0", "Wembanyama's points, last 10"),
-        ],
-        "fb_hook": "The champion Knicks are 15-15, and Wembanyama's 26-6 Spurs are coming to the Garden for Christmas.",
-        "caption": (
-            "The champs are .500. The Spurs are 26-6. Finals rematch, noon ET at the Garden, ABC and ESPN.\n\n"
-            "Then Heat-Celtics at 2:30, Sixers-Lakers at 5 with Luka Dončić out, Thunder-Wolves at 8 and "
-            "Nuggets-Warriors at 10:30.\n\n"
-            "Who wins the Finals rematch?\n\n"
-            "Full story: link in bio.\n\n"
-            "#nba #spurs #knicks #wembanyama #sportsunc"
-        ),
-    },
-    {
-        "paper": "news",
-        "story": "s-harry-potter-hbo-series-debuts-first-reviews",
-        "kicker": "Entertainment",
-        "headline": "'Harry Potter' Series Debuts on HBO as First Reviews Praise Young Cast",
-        "hook": "HBO's Harry Potter is here. *Is it any good?*",
-        "payoff": "TVLine: *B+*. But the new Dumbledore plot *\"doesn't land.\"*",
-        "stats": [
-            ("B+", "TVLine's grade"),
-            ("2", "Episodes out now"),
-            ("Jan. 3", "Next episode"),
-        ],
-        "fb_hook": "HBO's 'Harry Potter' series is out today, and an early review loves the kids but not the new Dumbledore plot.",
-        "caption": (
-            "HBO's \"Harry Potter\" series debuted Christmas Day with two episodes. TVLine gave them a B+ and "
-            "praised Dominic McLaughlin as Harry, while faulting a new Dumbledore storyline.\n\n"
-            "Early reactions were mostly positive, but GamesRadar's critic described \"a creeping sense it's a "
-            "redundant endeavour.\" The other six episodes air Sundays from Jan. 3. Worth remaking, or were the "
-            "movies enough?\n\n"
-            "Pictured: Janet McTeer, who plays Professor McGonagall.\n\n"
-            "Full story from News Unc: link in bio.\n\n"
-            "#harrypotter #hbo #hbomax #tv #newsunc"
-        ),
-    },
-    {
-        "paper": "game",
-        "story": "s-for-honor-10th-anniversary-throwback-festival-montreal-february-13",
-        "kicker": "Video games",
-        "headline": "For Honor Turns 10: 15 Old Events Return, Every Hero Free for a Week",
-        "hook": "Every For Honor hero goes *free for a week*",
-        "payoff": "*Feb. 11-18*, for the game's *10th anniversary.*",
-        "stats": [
-            ("10", "Years of For Honor"),
-            ("15", "Old events coming back"),
-            ("Feb. 11-18", "Every hero free"),
-        ],
-        "fb_hook": "For Honor turns 10 in February, and Ubisoft is making every hero free to play for a week.",
-        "caption": (
-            "For Honor hits 10 years in February and Ubisoft is throwing a party. The Throwback Festival brings back "
-            "15 old events over four weeks from Jan. 21, with a free Event Pass.\n\n"
-            "Every hero is free to play Feb. 11-18, and the first Warrior's Den with a live audience films in "
-            "Montréal on Feb. 13. Lapsed? This is your window. Knights, Vikings or Samurai?\n\n"
-            "Full story from Game Unc: link in bio.\n\n"
-            "#forhonor #ubisoft #gaming #pcgaming #gameunc"
-        ),
-    },
-    {
-        "paper": "finance",
-        "story": "b-bitcoin-tops-50000-christmas-2026",
-        "kicker": "Crypto",
-        "headline": "Bitcoin Tops $50,000 in Thin Christmas Trading",
-        "hook": "Bitcoin just climbed *back above $50,000*",
-        "payoff": "Up almost *5% in 24 hours*, in *thin holiday trading.*",
-        "stats": [
-            ("$50,600", "Two-week high"),
-            ("~5%", "Gain in 24 hours"),
-            ("$47,000", "Near this on Dec. 23"),
-        ],
-        "fb_hook": "Bitcoin climbed back above $50,000 on Christmas morning. Thin holiday trading can reverse fast.",
-        "caption": (
-            "Bitcoin rose almost 5% in 24 hours to a two-week high above $50,600 Friday morning, CoinDesk reported. "
-            "It was near $47,000 on Dec. 23.\n\n"
-            "CoinDesk tied the move to lower oil prices and to President Trump saying he had no immediate plans to "
-            "resume attacks on Iran. A large batch of bitcoin options also expires today. Moves in thin holiday "
-            "trading can reverse quickly. Real rebound or holiday blip? News, not financial advice.\n\n"
-            "Full story from Finance Unc: link in bio.\n\n"
-            "#bitcoin #crypto #btc #markets #financeunc"
-        ),
-    },
-    {
-        "paper": "drip",
-        "story": "s-kith-columbia-bugaboo-40th-anniversary-dec-28",
-        "kicker": "Style",
-        "headline": "Kith x Columbia's Bugaboo 40th Pack Drops Mon, Dec. 28",
-        "hook": "Kith just ran back the *'90s Bugaboo jacket*",
-        "payoff": "Four decade reissues drop *Mon, Dec. 28.*",
-        "stats": [
-            ("40", "Years of the Bugaboo"),
-            ("4", "Decade reissues"),
-            ("11 a.m. ET", "Monday on Kith.com"),
-        ],
-        "fb_hook": "Kith and Columbia are bringing back the Bugaboo jacket four ways, one for each decade, on Monday.",
-        "caption": (
-            "The Bugaboo turns 40 and Kith ran it back four ways, one reissue per decade, plus a Kith-designed 2026 "
-            "version. Drops Mon, Dec. 28, 11 a.m. ET on Kith.com and at Kith stores.\n\n"
-            "Kith Manhattan opens a pop-up a day early, Sun, Dec. 27. Prices weren't listed as of Dec. 25. Which "
-            "decade are you copping: '80s, '90s, 2000s or 2010s?\n\n"
-            "Full story from Drip Unc: link in bio.\n\n"
-            "#kith #columbia #bugaboo #streetwear #dripunc"
-        ),
-    },
-    {
-        "paper": "fashion",
-        "story": "s-granny-square-crochet-tops-pinterest-no-3-900-percent-three-prices-2450-to-390",
-        "kicker": "Trends",
-        "headline": "Granny-Square Crochet Tops Are No. 3 on Pinterest, Saves Up 900%",
-        "hook": "Crochet tops in December? *Pinterest says yes.*",
-        "payoff": "Saves up *900%*. This crochet top is *$24.50.*",
-        "stats": [
-            ("No. 3", "In Pinterest's U.S. spotlight"),
-            ("+900%", "Saves, month over month"),
-            ("$24.50", "Princess Polly's, was $49"),
-        ],
-        "fb_hook": "Granny-square crochet tops are No. 3 on Pinterest in December, with saves up 900%.",
-        "caption": (
-            "Granny-square crochet tops are No. 3 in Pinterest's U.S. Trends in the spotlight, saves up 900% month "
-            "over month. Many of those saves are patterns to make at home.\n\n"
-            "We didn't find a true granny-square top in stock at the stores we checked. The closest under $50: "
-            "Princess Polly's Cypressa, pictured, $24.50 (was $49) on Dec. 25. Aunt's take: try the cheap one "
-            "first. Make it or buy it?\n\n"
-            "Full story from Fashion Aunt: link in bio.\n\n"
-            "#crochettop #grannysquare #pinterest #fashiontrends #fashionaunt"
-        ),
-    },
-    {
-        "paper": "casa",
-        "story": "new-home-sales-november-2026-census-562000-lowest-since-2022-10-1-months-supply-median-price-411800",
-        "kicker": "Housing",
-        "headline": "New-Home Sales Hit Their Lowest Rate Since September 2022",
-        "hook": "New homes haven't sold *this slowly since 2022*",
-        "payoff": "Builders have *471,000 houses* for sale.",
-        "stats": [
-            ("562,000", "Annual sales rate, November"),
-            ("-25.8%", "From a year earlier"),
-            ("$411,800", "Median new-home price"),
-        ],
-        "fb_hook": "New-home sales just hit their lowest rate since September 2022, and builders have 471,000 houses for sale.",
-        "caption": (
-            "New single-family houses sold at an annual rate of 562,000 in November, the lowest since September "
-            "2022 and 25.8% below a year earlier, the Census Bureau and HUD reported Dec. 23.\n\n"
-            "Builders had 471,000 houses for sale, a 10.1-month supply, and the median price was $411,800, about "
-            "$2,400 above the median existing home. At nearly the same price, new or old?\n\n"
-            "Full story from Casa Aunt: link in bio.\n\n"
-            "#newhomes #housingmarket #homebuying #realestate #casaaunt"
-        ),
-    },
-]
+POSTS = [{'paper': 'outdoor',
+  'story': 's-field-notes-christmas-tree-fish-habitat-kentucky-2026',
+  'edition': '2026-12-25-outdoor.json',
+  'kicker': 'Field Notes',
+  'headline': 'Done With the Christmas Tree? Some Lakes Want It for the Fish',
+  'hook': "Don't trash your Christmas tree. *Fish want it.*",
+  'payoff': 'Kentucky *sinks real trees* so young fish can hide, feed and spawn.',
+  'stats': [('40', 'Kentucky drop-off spots'),
+            ('Jan. 15', 'Last day to drop one off'),
+            ('60+ yrs', 'Average age of its major lakes')],
+  'fb_hook': 'Kentucky wants your old Christmas tree so it can sink it in a lake, and the fish love it.',
+  'caption': 'Your Christmas tree has one more job. Kentucky Fish and Wildlife takes real trees at 40 drop-offs from '
+             'Dec. 26 to Jan. 15, then anchors and sinks them in lakes, where young fish hide, feed and spawn.\n'
+             '\n'
+             'The agency publishes the GPS spots, so you can fish your own tree next spring. Strip every light and '
+             'ornament first. Not in Kentucky? Ask your state agency or lake manager, and never sink one on your '
+             'own.\n'
+             '\n'
+             'Curb, mulch or fish hotel: where does your tree go?\n'
+             '\n'
+             'Full story from Outdoor Unc: link in bio.\n'
+             '\n'
+             '#fishing #bassfishing #christmastree #kentucky #outdoorunc'},
+ {'paper': 'fun',
+  'story': 's-phoenix-las-noches-de-las-luminarias-2026-desert-botanical-garden-worth-it-prices-lego',
+  'edition': '2026-12-26-west.json',
+  'kicker': 'Phoenix',
+  'headline': 'Is Las Noches de las Luminarias Worth $44.95?',
+  'hook': '*200,000 lights* in a cactus garden. Worth $44.95?',
+  'payoff': "Unc says *yes, if it's your first time.* It ends Jan. 3.",
+  'stats': [('200,000+', 'Lights in the garden'), ('$39.95+', 'Adult ticket, by night'), ('Jan. 3', 'Last night')],
+  'fb_hook': 'More than 200,000 lights in a cactus garden, but adult tickets run up to $44.95. Worth it?',
+  'caption': "Saguaros, paper-bag lanterns and more than 200,000 lights. Phoenix's Desert Botanical Garden calls "
+             'this year\'s Las Noches de las Luminarias its "biggest and brightest" yet, and it runs through Sunday, '
+             'Jan. 3.\n'
+             '\n'
+             'New this week: a community LEGO desert you help build on select nights. Adults pay $39.95 to $44.95 '
+             "depending on the night, kids 2 to 17 pay $18.95. Our take: yes if you've never been, and go at 5 p.m. "
+             'for dusk.\n'
+             '\n'
+             'Worth it, or too much for a light show?\n'
+             '\n'
+             'Full story from Fun Unc: link in bio.\n'
+             '\n'
+             '#phoenix #desertbotanicalgarden #luminarias #arizona #fununc'},
+ {'paper': 'sports',
+  'story': 's-world-juniors-2027-open-boxing-day-usa-germany-canada-switzerland',
+  'edition': '2026-12-25-sports.json',
+  'kicker': 'Hockey',
+  'headline': 'World Juniors Start Today: USA Opens Against Germany',
+  'hook': 'Sweden has *the target on its back.* It starts today.',
+  'payoff': '*Ten teams, 11 days.* USA faces Germany at 8:30 p.m. ET.',
+  'question': 'Who takes gold on Jan. 5?',
+  'stats': [('10', 'Teams chasing gold'), ('8:30 ET', 'USA vs. Germany'), ('Jan. 5', 'Gold medal game')],
+  'fb_hook': 'Sweden is chasing its first repeat gold ever, and the World Juniors start today. Who stops them?',
+  'caption': 'Sweden has never repeated. Ten teams get 11 days to keep it that way, starting today in Alberta.\n'
+             '\n'
+             'Canada-Switzerland at 6 ET, USA-Germany at 8:30 ET, NHL Network, per NHL.com.\n'
+             '\n'
+             'Who takes gold on Jan. 5?\n'
+             '\n'
+             'Full story: link in bio.\n'
+             '\n'
+             '#worldjuniors #hockey #teamusa #teamcanada #sportsunc'},
+ {'paper': 'news',
+  'story': 's-dutch-court-bans-meta-smart-glasses-sales-netherlands',
+  'kicker': 'Science & tech',
+  'headline': 'Dutch Court Orders Meta to Stop Selling Smart Glasses in the Netherlands',
+  'hook': "A Dutch court *banned sales* of Meta's *smart glasses.*",
+  'payoff': 'The worry: *people being recorded unnoticed.* Meta will appeal.',
+  'stats': [('€100,000', 'Daily fine from Jan. 18'),
+            ('€10M', 'Most the fines can reach'),
+            ('7M+', 'Meta AI glasses sold last year')],
+  'fb_hook': 'A Dutch court ordered Meta to stop selling its camera glasses over privacy. Meta says it will appeal.',
+  'caption': 'An Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands immediately, the '
+             'Associated Press reported. It found it plausible that the glasses are used to record people unnoticed, '
+             'and set fines of 100,000 euros a day from Jan. 18, up to 10 million.\n'
+             '\n'
+             'Meta will appeal. It says the ruling rests on an "incorrect assessment" and that the glasses\' '
+             "safeguards go beyond any smartphone's.\n"
+             '\n'
+             'Fair privacy protection, or going too far when everyone carries a phone camera?\n'
+             '\n'
+             'Pictured: Ray-Ban Stories, an earlier model.\n'
+             '\n'
+             'Full story from News Unc: link in bio.\n'
+             '\n'
+             '#meta #smartglasses #privacy #tech #newsunc'},
+ {'paper': 'game',
+  'story': 's-verdict-hades-6-24-steam-winter-sale-buy',
+  'kicker': 'Deals',
+  'headline': 'Buy, Wait or Skip: Hades at $6.24 Is a Buy',
+  'hook': 'A *93-rated* game for *$6.24.* Buy, wait or skip?',
+  'payoff': '*Buy.* Hades is 75% off on Steam through Jan. 4.',
+  'stats': [('$6.24', 'On Steam, was $24.99'), ('93', 'Metacritic score, PC'), ('Jan. 4', 'Sale ends')],
+  'fb_hook': 'Hades is $6.24 on Steam right now, 75% off. Buy, wait or skip?',
+  'caption': 'Got Steam money for Christmas? Hades is $6.24, down from $24.99, through Jan. 4 in the Steam Winter '
+             'Sale (price checked Dec. 26).\n'
+             '\n'
+             'It has a 93 on Metacritic for PC and more than 289,000 Steam user reviews. Runs are short, you die a '
+             'lot and you come back stronger. Our call: buy.\n'
+             '\n'
+             "What's the best game you've ever bought for under $10?\n"
+             '\n'
+             'Full story from Game Unc: link in bio.\n'
+             '\n'
+             '#hades #steamwintersale #steamdeals #roguelike #gameunc'},
+ {'paper': 'finance',
+  'story': 's-mortgage-rates-7-21-dec-24-2026',
+  'edition': '2026-12-25-finance.json',
+  'kicker': 'Housing',
+  'headline': "Freddie Mac's 30-Year Mortgage Rate Climbs Back to 7.21 Percent",
+  'hook': 'Same house loan, *$205 more a month* than last year.',
+  'payoff': 'The 30-year rate is *7.21%,* up from *6.18%* a year ago.',
+  'stats': [('7.21%', '30-year average, Dec. 24'), ('6.18%', 'A year ago'), ('$205', 'More a month on $300,000')],
+  'fb_hook': 'The same $300,000 mortgage now costs about $205 a month more than it did a year ago.',
+  'caption': 'The average 30-year mortgage rate rose to 7.21 percent, Freddie Mac said Dec. 24, up from 7.15 percent '
+             'a week earlier and 6.18 percent a year ago.\n'
+             '\n'
+             'By our math, that is about $2,038 a month on a $300,000 loan, principal and interest only, or roughly '
+             '$205 more than last year. Quotes vary by lender, so many borrowers get several on the same day and '
+             'compare APRs.\n'
+             '\n'
+             'Buying now, or waiting for lower rates?\n'
+             '\n'
+             'Full story from Finance Unc: link in bio.\n'
+             '\n'
+             '#mortgagerates #housingmarket #homebuying #personalfinance #financeunc'},
+ {'paper': 'drip',
+  'story': 's-nike-air-foamposite-one-pink-realtree-camo-jf4136-600-mar-12',
+  'kicker': 'Sneakers',
+  'headline': "Nike's Pink Realtree Foamposite One Is Expected Fri, Mar. 12 at $250",
+  'hook': 'Pink camo Foams. *Cop or drop?*',
+  'payoff': 'First *Realtree* Foamposite One, expected *Mar. 12* at *$250.*',
+  'stats': [('$250', 'Reported price'), ('Mar. 12', 'Expected drop, 2027'), ('1st', 'Realtree print on a Foam One')],
+  'fb_hook': 'Nike put pink Realtree camo on the Foamposite One. Heat or way too loud?',
+  'caption': 'Nike took the Foams hunting. The Air Foamposite One "Realtree Camo" (JF4136-600) wraps the whole shell '
+             'in Pink Grapefruit camo, the first Realtree print on the molded One, per Hypebeast.\n'
+             '\n'
+             "Three outlets have it at $250 on Fri, Mar. 12, 2027. Nike hasn't posted a launch page we could find, "
+             'so pencil it in.\n'
+             '\n'
+             'Cop or drop?\n'
+             '\n'
+             'Full story from Drip Unc: link in bio.\n'
+             '\n'
+             '#foamposite #nike #realtree #sneakers #dripunc'},
+ {'paper': 'fashion',
+  'story': 's-arnault-family-tender-offer-christian-dior-se-426-euros',
+  'kicker': 'News',
+  'headline': 'The Arnault Family Offers €426 a Share for the Rest of Christian Dior SE',
+  'hook': 'The Arnaults want *the rest of Christian Dior SE.*',
+  'payoff': "Not the dresses: it's *the company above LVMH,* at *€426 a share.*",
+  'stats': [('€426', 'Cash offer per share'),
+            ('95%', 'Of revalued net assets'),
+            ('Q1 2027', 'Offer expected to open')],
+  'fb_hook': "The Arnault family is offering €426 a share for the rest of Christian Dior SE. It isn't the fashion "
+             'house.',
+  'caption': 'The family that controls LVMH would like a little more of itself. The Arnault group will offer €426 a '
+             "share, in cash, for the Christian Dior SE shares it doesn't already own.\n"
+             '\n'
+             'Not the dresses, darling. Christian Dior SE is the holding company above LVMH; the couture house and '
+             "the Lady Dior belong to LVMH. The offer goes to France's market regulator in January, and nothing "
+             'changes at the register.\n'
+             '\n'
+             'Confidence, or housekeeping?\n'
+             '\n'
+             'Full story from Fashion Aunt: link in bio.\n'
+             '\n'
+             '#dior #lvmh #arnault #luxury #fashionaunt'},
+ {'paper': 'casa',
+  'story': 'stone-oak-and-boucle-living-room-pinterest-ancient-abodes-rust-patina-up-320-percent-three-budgets',
+  'kicker': 'Steal the look',
+  'headline': "Pinterest's 'Ancient Abodes' Trend: A Stone, Oak and Bouclé Living Room",
+  'hook': 'Why is everyone searching for *rust?*',
+  'payoff': '*"Rust patina"* searches are up *320%* on Pinterest.',
+  'stats': [('+320%', '"Rust patina" searches'), ('+95%', '"Framed textile"'), ('+85%', '"Integrated stone sink"')],
+  'fb_hook': 'Searches for "rust patina" are up 320% on Pinterest. Would you put rust in your living room?',
+  'caption': 'Rust, but make it a living room. Pinterest\'s 2027 "Ancient Abodes" trend has "rust patina" searches '
+             'up 320% year over year, Apartment Therapy reported.\n'
+             '\n'
+             'Our version: rough stone, pale oak, nubby cream bouclé, aged leather and one rust accent. Renting? '
+             'Peel-and-stick stone, a cream throw and a rust vase get you there, and it all moves with you.\n'
+             '\n'
+             'Timeworn and beautiful, or just old?\n'
+             '\n'
+             'Full story from Casa Aunt: link in bio.\n'
+             '\n'
+             '#ancientabodes #livingroomdecor #boucle #interiordesign #casaaunt'}]
 # ------------------------------------------------------------------- helpers
 def slugify(text, maxlen=72):
     """Same as the papers' build.py, so the links match the story pages."""
