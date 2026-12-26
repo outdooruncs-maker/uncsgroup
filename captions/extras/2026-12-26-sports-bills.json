@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-26",
+ "slot": "sports-bills",
+ "note": "Owner's add-on (Dec. 26, 2026, 5:53 a.m.): a separate Bills-Broncos Reel for @sportsunc.og and the Sports Unc Facebook Page. The midday calendar carousel is still due.",
+ "posts": [
+  {
+   "paper": "sports",
+   "story": "s-bills-beat-broncos-24-20-allen-moore-christmas",
+   "edition": "2026-12-25-sports.json",
+   "key": "sports-bills",
+   "kicker": "Football",
+   "headline": "Allen Finds Moore for 46 Late, Bills Steal One in Denver 24-20",
+   "stats": [
+    [
+     "24-20",
+     "Bills over Broncos"
+    ],
+    [
+     "46 yds",
+     "Allen to Moore, the winner"
+    ],
+    [
+     "13-2",
+     "Buffalo's record"
+    ]
+   ],
+   "hook": "He left hurt. Then he *beat Denver on Christmas.*",
+   "payoff": "DJ Moore's *46-yard TD* from Josh Allen: *Bills 24, Broncos 20.*",
+   "question": "Who stops Buffalo in January?",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fb_hook": "DJ Moore hurt his knee, came back and caught the 46-yard touchdown that beat Denver on Christmas.",
+   "caption": "Up two games for the AFC's top seed, two to play. Josh Allen hit DJ Moore from 46 yards late, and Buffalo (13-2) stole Christmas in Denver, 24-20.\n\nAllen: 291 yards, three TDs. Moore had hurt his knee and fumbled in the third quarter.\n\nWho stops Buffalo in January?\n\nFull story: link in bio.\n\n#nfl #billsmafia #joshallen #broncos #sportsunc"
+  }
+ ]
+}

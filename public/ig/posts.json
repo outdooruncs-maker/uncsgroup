@@ -1,6 +1,21 @@
 [
  {
   "date": "2026-12-26",
+  "order": 100,
+  "paper": "sports",
+  "paper_name": "Sports Unc",
+  "accent": "#b3261e",
+  "story": "s-bills-beat-broncos-24-20-allen-moore-christmas",
+  "headline": "Allen Finds Moore for 46 Late, Bills Steal One in Denver 24-20",
+  "url": "https://www.sportsunc.com/football/allen-finds-moore-for-46-late-bills-steal-one-in-denver-24-20/",
+  "image": "2026-12-26-sports-bills.jpg",
+  "key": "sports-bills",
+  "extra": true,
+  "alt": "Sports Unc: Allen Finds Moore for 46 Late, Bills Steal One in Denver 24-20. Photo: Bills quarterback Josh Allen, No. 17, points before the snap at Lambeau Field, with Buffalo's offense lined up in white",
+  "credit": "Photo: Buffalo Bills"
+ },
+ {
+  "date": "2026-12-26",
   "order": 8,
   "paper": "casa",
   "paper_name": "Casa Aunt",
