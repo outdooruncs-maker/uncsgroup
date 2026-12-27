@@ -13,7 +13,7 @@ Each live paper has its own llms.txt with its sections, reference pages and late
 - [Game Unc](https://www.gameunc.com/): Games news in plain English: new releases and delays, buy-wait-or-skip verdicts, esports, streamers, trading cards, tabletop, anime and comics, gear and deals. Map: https://www.gameunc.com/llms.txt
 - [Fun Unc](https://www.fununc.com/): Plans for the fun stuff near you and worth the trip: weekend plans, food, shows, theme parks, trips and deals in major U.S. cities, with prices and dates. Map: https://www.fununc.com/llms.txt
 - [Drip Unc](https://www.dripunc.com/): Sneaker release dates, watches, streetwear, tech, EDC and rides, with honest cop-or-skip verdicts, real prices and the chatter around every drop. Map: https://www.dripunc.com/llms.txt
-- [Fashion Aunt](https://www.fashionaunt.com/): Fashion news, runway and event dates, shoes, bags and beauty, and checked deals with an honest buy, wait or skip verdict, with prices compared across stores, new and pre-owned. Map: https://www.fashionaunt.com/llms.txt
+- [Fashion Aunt](https://www.fashionaunt.com/): Fashion news, runway and event dates, shoes, bags and beauty, what's trending, complete looks to shop, and deals checked at the store. Map: https://www.fashionaunt.com/llms.txt
 - [Casa Aunt](https://www.casaaunt.com/): Home design for every room and every budget: interiors, exteriors, paint, DIY and finds.
 
 ## Contact
