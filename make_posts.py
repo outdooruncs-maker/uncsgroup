@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-26"
+DATE = "2026-12-27"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -87,194 +87,231 @@ DATE = "2026-12-26"
 # 0 to 1) to choose which part of the photo survives the crop, "edition" to pick a
 # file other than content/editions/<DATE>-<paper>.json or <DATE>.json.
 POSTS = [{'paper': 'outdoor',
-  'story': 's-field-notes-christmas-tree-fish-habitat-kentucky-2026',
-  'edition': '2026-12-25-outdoor.json',
-  'kicker': 'Field Notes',
-  'headline': 'Done With the Christmas Tree? Some Lakes Want It for the Fish',
-  'hook': "Don't trash your Christmas tree. *Fish want it.*",
-  'payoff': 'Kentucky *sinks real trees* so young fish can hide, feed and spawn.',
-  'stats': [('40', 'Kentucky drop-off spots'),
-            ('Jan. 15', 'Last day to drop one off'),
-            ('60+ yrs', 'Average age of its major lakes')],
-  'fb_hook': 'Kentucky wants your old Christmas tree so it can sink it in a lake, and the fish love it.',
-  'caption': 'Your Christmas tree has one more job. Kentucky Fish and Wildlife takes real trees at 40 drop-offs from '
-             'Dec. 26 to Jan. 15, then anchors and sinks them in lakes, where young fish hide, feed and spawn.\n'
+  'story': 's-st-anthony-sand-dunes-egin-hamer-winter-closure-jan-1-2027',
+  'edition': '2026-12-26-outdoor.json',
+  'kicker': 'Off-road',
+  'headline': "St. Anthony's Big Dunes Close Jan. 1 for Deer and Elk",
+  'stats': [('Jan. 1', 'Big dunes close'),
+            ('April 1', 'Big dunes reopen at sunrise'),
+            ('Open', 'Small dunes east of Egin Lakes')],
+  'hook': "Idaho's big dunes *close to everyone* on Jan. 1.",
+  'payoff': "St. Anthony's *deer and elk* get the winter range. *Riders wait until April 1.*",
+  'photo': {'file': 'assets/photos/2026-12-26-outdoor-dunes-deer.jpg', 'credit': 'Photo: Bruce Hallman / BLM'},
+  'focus': (0.5, 0.55),
+  'caption': 'Got a ride planned at St. Anthony? The big dunes close Friday, Jan. 1, so the mule deer, elk and moose '
+             'that winter there are left alone.\n'
              '\n'
-             'The agency publishes the GPS spots, so you can fish your own tree next spring. Strip every light and '
-             'ornament first. Not in Kentucky? Ask your state agency or lake manager, and never sink one on your '
-             'own.\n'
+             'The big dunes and the land south of the Egin-Hamer Road reopen at sunrise April 1. The land north of '
+             'the road reopens at sunrise May 1. The smaller dunes east of Egin Lakes Campground stay open all year, '
+             "though they're usually under snow by now.\n"
              '\n'
-             'Curb, mulch or fish hotel: where does your tree go?\n'
+             "It's closed to people, not just vehicles, and Idaho Fish and Game has warned that violations can mean "
+             "a misdemeanor and a fine. Check the BLM's map before you trailer out.\n"
+             '\n'
+             'Fair trade for the herds, or too much ground closed for too long?\n'
              '\n'
              'Full story from Outdoor Unc: link in bio.\n'
              '\n'
-             '#fishing #bassfishing #christmastree #kentucky #outdoorunc'},
+             '#stanthonysanddunes #idaho #sanddunes #muledeer #outdoorunc',
+  'fb_hook': "Idaho's biggest dunes close to everyone Friday, so the deer and elk get the winter to themselves."},
  {'paper': 'fun',
-  'story': 's-phoenix-las-noches-de-las-luminarias-2026-desert-botanical-garden-worth-it-prices-lego',
-  'edition': '2026-12-26-west.json',
-  'kicker': 'Phoenix',
-  'headline': 'Is Las Noches de las Luminarias Worth $44.95?',
-  'hook': '*200,000 lights* in a cactus garden. Worth $44.95?',
-  'payoff': "Unc says *yes, if it's your first time.* It ends Jan. 3.",
-  'stats': [('200,000+', 'Lights in the garden'), ('$39.95+', 'Adult ticket, by night'), ('Jan. 3', 'Last night')],
-  'fb_hook': 'More than 200,000 lights in a cactus garden, but adult tickets run up to $44.95. Worth it?',
-  'caption': "Saguaros, paper-bag lanterns and more than 200,000 lights. Phoenix's Desert Botanical Garden calls "
-             'this year\'s Las Noches de las Luminarias its "biggest and brightest" yet, and it runs through Sunday, '
-             'Jan. 3.\n'
+  'story': 's-france-menton-fete-du-citron-2027-tickets-exhibition-gardens-of-light',
+  'edition': '2026-12-26-international.json',
+  'kicker': 'Trips',
+  'headline': "Menton's Lemon Festival Builds Giant Sculptures From Real Citrus",
+  'hook': 'This UFO is made of *real oranges and lemons.*',
+  'payoff': "It's *Menton's Lemon Festival* in France. The next one opens *Feb. 13.*",
+  'stats': [('Feb. 13-28', '2027 dates'),
+            ('€12', 'Adult entry, citrus sculptures'),
+            ('€30', 'Grandstand parade seat')],
+  'focus': (0.52, 0.5),
+  'fb_hook': 'A town in France builds flying saucers and aliens out of real oranges and lemons 🍋',
+  'caption': "Yes, that's a flying saucer built from citrus. Every February, Menton, on the French Riviera, fills "
+             'its gardens with towering sculptures made of oranges and lemons, and this alien landed at the 2025 '
+             'festival.\n'
              '\n'
-             'New this week: a community LEGO desert you help build on select nights. Adults pay $39.95 to $44.95 '
-             "depending on the night, kids 2 to 17 pay $18.95. Our take: yes if you've never been, and go at 5 p.m. "
-             'for dusk.\n'
+             'The 93rd Fête du Citron runs Feb. 13 to 28, 2027, and tickets are on sale now. Adult entry to the '
+             "sculptures is €12 (about $13), and a grandstand seat for a parade is €30 (about $32). Unc's move: go "
+             'on a Thursday, when a €37 package covers the sculptures and the night parade.\n'
              '\n'
-             'Worth it, or too much for a light show?\n'
+             'What should they build out of lemons next?\n'
              '\n'
              'Full story from Fun Unc: link in bio.\n'
              '\n'
-             '#phoenix #desertbotanicalgarden #luminarias #arizona #fununc'},
+             '#menton #feteducitron #frenchriviera #travel #fununc'},
  {'paper': 'sports',
-  'story': 's-world-juniors-2027-open-boxing-day-usa-germany-canada-switzerland',
-  'edition': '2026-12-25-sports.json',
-  'kicker': 'Hockey',
-  'headline': 'World Juniors Start Today: USA Opens Against Germany',
-  'hook': 'Sweden has *the target on its back.* It starts today.',
-  'payoff': '*Ten teams, 11 days.* USA faces Germany at 8:30 p.m. ET.',
-  'question': 'Who takes gold on Jan. 5?',
-  'stats': [('10', 'Teams chasing gold'), ('8:30 ET', 'USA vs. Germany'), ('Jan. 5', 'Gold medal game')],
-  'fb_hook': 'Sweden is chasing its first repeat gold ever, and the World Juniors start today. Who stops them?',
-  'caption': 'Sweden has never repeated. Ten teams get 11 days to keep it that way, starting today in Alberta.\n'
+  'story': 's-nfl-sunday-week-16-49ers-at-chiefs-jaguars-cowboys-panthers-steelers',
+  'kicker': 'NFL Week 16',
+  'headline': '13-1 49ers Visit Mahomes and the Chiefs Today',
+  'hook': "The NFL's best team *walks into Arrowhead* today.",
+  'payoff': '*13-1 49ers* vs. a 9-5 Chiefs team *fighting for its playoff life.*',
+  'question': 'Who you got: the 49ers or Mahomes at home?',
+  'stats': [('13-1', '49ers, NFL-best record'), ('9-5', 'Chiefs'), ('4:25 ET', 'Kickoff on CBS')],
+  'photo': {'file': 'assets/photos/2026-12-27-sports-mahomes.jpg',
+            'credit': '2025 photo: All-Pro Reels, CC BY-SA 4.0'},
+  'focus': (0.3, 0.0),
+  'fb_hook': 'The 13-1 49ers walk into Arrowhead today, and the Chiefs are fighting for their playoff lives. Who you '
+             'got?',
+  'caption': 'Best record in football on one side, Mahomes and a playoff fight on the other. 49ers (13-1) at Chiefs '
+             '(9-5), 4:25 ET, CBS.\n'
              '\n'
-             'Canada-Switzerland at 6 ET, USA-Germany at 8:30 ET, NHL Network, per NHL.com.\n'
-             '\n'
-             'Who takes gold on Jan. 5?\n'
+             'Who you got: the 49ers or Mahomes at home?\n'
              '\n'
              'Full story: link in bio.\n'
              '\n'
-             '#worldjuniors #hockey #teamusa #teamcanada #sportsunc'},
+             '#49ers #chiefs #nfl #mahomes #sportsunc'},
  {'paper': 'news',
-  'story': 's-dutch-court-bans-meta-smart-glasses-sales-netherlands',
-  'kicker': 'Science & tech',
-  'headline': 'Dutch Court Orders Meta to Stop Selling Smart Glasses in the Netherlands',
-  'hook': "A Dutch court *banned sales* of Meta's *smart glasses.*",
-  'payoff': 'The worry: *people being recorded unnoticed.* Meta will appeal.',
-  'stats': [('€100,000', 'Daily fine from Jan. 18'),
-            ('€10M', 'Most the fines can reach'),
-            ('7M+', 'Meta AI glasses sold last year')],
-  'fb_hook': 'A Dutch court ordered Meta to stop selling its camera glasses over privacy. Meta says it will appeal.',
-  'caption': 'An Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands immediately, the '
-             'Associated Press reported. It found it plausible that the glasses are used to record people unnoticed, '
-             'and set fines of 100,000 euros a day from Jan. 18, up to 10 million.\n'
+  'story': 's-plaza-hotel-new-york-closing-jan-20-four-years-facade',
+  'kicker': 'New York',
+  'headline': 'Plaza Hotel to Close Jan. 20 for at Least Four Years',
+  'hook': "New York's *Plaza Hotel* is closing *for at least four years.*",
+  'payoff': 'Guests are out *Jan. 20.* The city found its *1907 facade unsafe.*',
+  'stats': [('Jan. 20', 'Closes to guests'), ('4+ years', 'Expected closure'), ('1907', 'Year it opened')],
+  'focus': (0.5, 0.35),
+  'fb_hook': "New York's Plaza Hotel closes to guests Jan. 20, and it won't be back for at least four years.",
+  'caption': "The Plaza Hotel, on Central Park's south side since 1907, will close to guests Jan. 20 for at least "
+             'four years of repairs to its landmark facade, CBS News reported.\n'
              '\n'
-             'Meta will appeal. It says the ruling rests on an "incorrect assessment" and that the glasses\' '
-             "safeguards go beyond any smartphone's.\n"
+             "The city's latest inspection found the facade unsafe. But the Department of Buildings also said no "
+             'city rule would keep the hotel from staying open during the work. Operator Fairmont pointed to the '
+             "building's long-term care and people's safety.\n"
              '\n'
-             'Fair privacy protection, or going too far when everyone carries a phone camera?\n'
+             'The ballroom was booked through 2027, so weddings will have to move, and workers will need new jobs, '
+             'the New York Landmarks Conservancy said.\n'
              '\n'
-             'Pictured: Ray-Ban Stories, an earlier model.\n'
+             'Close it and fix it right, or keep the doors open during repairs?\n'
              '\n'
              'Full story from News Unc: link in bio.\n'
              '\n'
-             '#meta #smartglasses #privacy #tech #newsunc'},
+             '#plazahotel #newyorkcity #nyc #landmarks #newsunc'},
  {'paper': 'game',
-  'story': 's-verdict-hades-6-24-steam-winter-sale-buy',
-  'kicker': 'Deals',
-  'headline': 'Buy, Wait or Skip: Hades at $6.24 Is a Buy',
-  'hook': 'A *93-rated* game for *$6.24.* Buy, wait or skip?',
-  'payoff': '*Buy.* Hades is 75% off on Steam through Jan. 4.',
-  'stats': [('$6.24', 'On Steam, was $24.99'), ('93', 'Metacritic score, PC'), ('Jan. 4', 'Sale ends')],
-  'fb_hook': 'Hades is $6.24 on Steam right now, 75% off. Buy, wait or skip?',
-  'caption': 'Got Steam money for Christmas? Hades is $6.24, down from $24.99, through Jan. 4 in the Steam Winter '
-             'Sale (price checked Dec. 26).\n'
+  'story': 's-verdict-stardew-valley-8-99-steam-winter-sale-buy',
+  'edition': '2026-12-27.json',
+  'kicker': 'Buy, Wait or Skip',
+  'headline': 'Buy, Wait or Skip: Stardew Valley at $8.99 Is a Buy',
+  'hook': '*98% positive* from 400,000 reviews. *Now $8.99.*',
+  'payoff': '*Stardew Valley* is 40% off on Steam through Jan. 4. *Unc says buy.*',
+  'stats': [('$8.99', 'Was $14.99 on Steam'), ('98%', 'Positive English reviews'), ('8', 'Players on one farm')],
+  'focus': (0.62, 0.4),
+  'fb_hook': 'Stardew Valley is $8.99 on Steam, and 98% of its 400,000 English reviews are positive. Buy, wait or '
+             'skip?',
+  'caption': 'Need a game for the rest of the break? Stardew Valley is $8.99 on Steam, 40% off its $14.99 price, '
+             'through Jan. 4.\n'
              '\n'
-             'It has a 93 on Metacritic for PC and more than 289,000 Steam user reviews. Runs are short, you die a '
-             'lot and you come back stronger. Our call: buy.\n'
+             'You inherit an overgrown farm, then plant, fish, mine and get to know the town, with up to seven '
+             'friends on the same land. 98% of its 400,049 English-language Steam reviews are positive, and it holds '
+             'an 89 on Metacritic.\n'
              '\n'
-             "What's the best game you've ever bought for under $10?\n"
+             "Our call: buy, going by those scores. We haven't played it for this story.\n"
+             '\n'
+             'Be honest: how many hours have you lost to this game?\n'
              '\n'
              'Full story from Game Unc: link in bio.\n'
              '\n'
-             '#hades #steamwintersale #steamdeals #roguelike #gameunc'},
+             '#stardewvalley #steamsale #cozygames #pcgaming #gameunc'},
  {'paper': 'finance',
-  'story': 's-mortgage-rates-7-21-dec-24-2026',
-  'edition': '2026-12-25-finance.json',
-  'kicker': 'Housing',
-  'headline': "Freddie Mac's 30-Year Mortgage Rate Climbs Back to 7.21 Percent",
-  'hook': 'Same house loan, *$205 more a month* than last year.',
-  'payoff': 'The 30-year rate is *7.21%,* up from *6.18%* a year ago.',
-  'stats': [('7.21%', '30-year average, Dec. 24'), ('6.18%', 'A year ago'), ('$205', 'More a month on $300,000')],
-  'fb_hook': 'The same $300,000 mortgage now costs about $205 a month more than it did a year ago.',
-  'caption': 'The average 30-year mortgage rate rose to 7.21 percent, Freddie Mac said Dec. 24, up from 7.15 percent '
-             'a week earlier and 6.18 percent a year ago.\n'
+  'story': 's-china-weighs-wider-rare-earth-curbs-chip-bill-dec-2026',
+  'edition': '2026-12-26-finance.json',
+  'kicker': 'Metals',
+  'headline': 'China Weighs Wider Rare Earth Curbs Over U.S. Chip Bill',
+  'hook': 'China may *cut off rare earths* over a U.S. chip bill.',
+  'payoff': 'Reuters: even *an outright ban* is on the table. *No decision yet.*',
+  'stats': [('331-0', 'House vote on the chip bill'),
+            ('Jan. 10', 'Rare earth pause set to end'),
+            ('July 10', 'Trade truce now runs to')],
+  'photo': {'file': 'assets/photos/2026-12-27-finance-rare-earth.jpg', 'credit': 'File photo: Peggy Greb, USDA'},
+  'focus': (0.45, 0.55),
+  'fb_hook': "The metals in EVs and phones could get caught in the U.S.-China chip fight. Here's what Beijing is "
+             'weighing.',
+  'caption': 'These powders are rare earths, and they go into the magnets in electric cars, phones, wind turbines '
+             'and defense gear. China dominates the supply.\n'
              '\n'
-             'By our math, that is about $2,038 a month on a $300,000 loan, principal and interest only, or roughly '
-             '$205 more than last year. Quotes vary by lender, so many borrowers get several on the same day and '
-             'compare APRs.\n'
+             'Beijing is considering broad new export limits, including a possible outright ban, in answer to a U.S. '
+             'bill tightening controls on chipmaking gear, Reuters reported, citing two people familiar with the '
+             "matter. Reuters couldn't determine whether China has decided on anything. The House passed the bill "
+             '331 to 0, and President Trump has said he will sign it.\n'
              '\n'
-             'Buying now, or waiting for lower rates?\n'
+             'It lands just as both sides extended their trade truce to July 10.\n'
              '\n'
-             'Full story from Finance Unc: link in bio.\n'
+             'Is the chip bill worth the risk of losing the metals?\n'
              '\n'
-             '#mortgagerates #housingmarket #homebuying #personalfinance #financeunc'},
+             'Full story from Finance Unc: link in bio. News, not financial advice.\n'
+             '\n'
+             '#rareearths #china #chips #trade #financeunc'},
  {'paper': 'drip',
-  'story': 's-nike-air-foamposite-one-pink-realtree-camo-jf4136-600-mar-12',
-  'kicker': 'Sneakers',
-  'headline': "Nike's Pink Realtree Foamposite One Is Expected Fri, Mar. 12 at $250",
-  'hook': 'Pink camo Foams. *Cop or drop?*',
-  'payoff': 'First *Realtree* Foamposite One, expected *Mar. 12* at *$250.*',
-  'stats': [('$250', 'Reported price'), ('Mar. 12', 'Expected drop, 2027'), ('1st', 'Realtree print on a Foam One')],
-  'fb_hook': 'Nike put pink Realtree camo on the Foamposite One. Heat or way too loud?',
-  'caption': 'Nike took the Foams hunting. The Air Foamposite One "Realtree Camo" (JF4136-600) wraps the whole shell '
-             'in Pink Grapefruit camo, the first Realtree print on the molded One, per Hypebeast.\n'
+  'story': 'b-michael-schumacher-bugatti-eb110-ss-rm-sothebys-paris-feb-3',
+  'edition': '2026-12-25-pm.json',
+  'kicker': 'Grail garage',
+  'headline': "Michael Schumacher's Yellow Bugatti EB110 SS Heads to Auction",
+  'hook': "*Michael Schumacher's Bugatti* is up for auction.",
+  'payoff': 'He ordered it *new in 1994.* Estimate: *up to £6.7 million.*',
+  'stats': [('£5.8M+', 'Low estimate'), ('1 of 30', 'Super Sports built'), ('3,757', 'Miles on it')],
+  'focus': (0.5, 0.6),
+  'fb_hook': 'Michael Schumacher ordered this yellow Bugatti new in 1994. Now it could sell for up to £6.7 million.',
+  'caption': "Schumi's own Bugatti is for sale. Michael Schumacher ordered this 1994 EB110 Super Sport new and kept "
+             "it until 2003. It crosses the block at RM Sotheby's in Paris on Wed, Feb 3, 2027, estimated at £5.8 "
+             'million to £6.7 million.\n'
              '\n'
-             "Three outlets have it at $250 on Fri, Mar. 12, 2027. Nike hasn't posted a launch page we could find, "
-             'so pencil it in.\n'
+             'Giallo Bugatti over Blu Scuro. One of 30 built. Quad-turbo 3.5-liter V12, 594 bhp, 218 mph, and just '
+             '3,757 miles.\n'
              '\n'
-             'Cop or drop?\n'
+             'Would you drive it or lock it away?\n'
              '\n'
              'Full story from Drip Unc: link in bio.\n'
              '\n'
-             '#foamposite #nike #realtree #sneakers #dripunc'},
+             '#schumacher #bugatti #eb110 #supercars #dripunc'},
  {'paper': 'fashion',
-  'story': 's-arnault-family-tender-offer-christian-dior-se-426-euros',
-  'kicker': 'News',
-  'headline': 'The Arnault Family Offers €426 a Share for the Rest of Christian Dior SE',
-  'hook': 'The Arnaults want *the rest of Christian Dior SE.*',
-  'payoff': "Not the dresses: it's *the company above LVMH,* at *€426 a share.*",
-  'stats': [('€426', 'Cash offer per share'),
-            ('95%', 'Of revalued net assets'),
-            ('Q1 2027', 'Offer expected to open')],
-  'fb_hook': "The Arnault family is offering €426 a share for the rest of Christian Dior SE. It isn't the fashion "
-             'house.',
-  'caption': 'The family that controls LVMH would like a little more of itself. The Arnault group will offer €426 a '
-             "share, in cash, for the Christian Dior SE shares it doesn't already own.\n"
+  'story': 's-kendall-jenner-schiaparelli-blue-velvet-elsa-jacket-three-velvet-jackets-3999-to-594',
+  'edition': '2026-12-26.json',
+  'kicker': 'Street Style',
+  'headline': "Kendall Jenner's Christmas Eve Jacket Is Blue Velvet Schiaparelli",
+  'hook': 'Kendall wore *this blue velvet jacket* on Christmas Eve.',
+  'payoff': "It's *Schiaparelli, spring 2027.* A velvet blazer to copy it: *$39.99.*",
+  'stats': [('Look 51', 'Schiaparelli spring 2027'),
+            ('$39.99', 'Steve Madden velvet blazer'),
+            ('$129', 'Its regular price')],
+  'photo': {'file': 'assets/photos/2026-12-27-fashion-schiaparelli-look51.jpg',
+            'credit': 'Runway model: Schiaparelli'},
+  'focus': (0.49, 0.04),
+  'fb_hook': 'Kendall Jenner wore this blue velvet Schiaparelli jacket on Christmas Eve. Copy the velvet for $39.99.',
+  'caption': "Kendall Jenner wore Schiaparelli's blue velvet Elsa jacket to her family's Christmas Eve party, ELLE "
+             'reported. Pictured is the same jacket on the runway: look 51 of spring 2027, embroidered in black '
+             'beads, sequins and rhinestones.\n'
              '\n'
-             'Not the dresses, darling. Christian Dior SE is the holding company above LVMH; the couture house and '
-             "the Lady Dior belong to LVMH. The offer goes to France's market regulator in January, and nothing "
-             'changes at the register.\n'
+             "The part you can copy is the velvet. Steve Madden's Tonia velvet blazer, in red, was $39.99, down from "
+             '$129, when we checked Dec. 26.\n'
              '\n'
-             'Confidence, or housekeeping?\n'
+             'How to wear it: one velvet jacket, black below, nothing else festive.\n'
+             '\n'
+             'Blue velvet: yes or too much?\n'
              '\n'
              'Full story from Fashion Aunt: link in bio.\n'
              '\n'
-             '#dior #lvmh #arnault #luxury #fashionaunt'},
+             '#kendalljenner #schiaparelli #velvet #holidaystyle #fashionaunt'},
  {'paper': 'casa',
-  'story': 'stone-oak-and-boucle-living-room-pinterest-ancient-abodes-rust-patina-up-320-percent-three-budgets',
-  'kicker': 'Steal the look',
-  'headline': "Pinterest's 'Ancient Abodes' Trend: A Stone, Oak and Bouclé Living Room",
-  'hook': 'Why is everyone searching for *rust?*',
-  'payoff': '*"Rust patina"* searches are up *320%* on Pinterest.',
-  'stats': [('+320%', '"Rust patina" searches'), ('+95%', '"Framed textile"'), ('+85%', '"Integrated stone sink"')],
-  'fb_hook': 'Searches for "rust patina" are up 320% on Pinterest. Would you put rust in your living room?',
-  'caption': 'Rust, but make it a living room. Pinterest\'s 2027 "Ancient Abodes" trend has "rust patina" searches '
-             'up 320% year over year, Apartment Therapy reported.\n'
+  'story': 'cpsc-stop-sale-order-immersion-water-heaters-212000-units-459-fire-reports-11-brands-sold-amazon-ebay-stop-using-now',
+  'kicker': 'Safety',
+  'headline': 'Own an Immersion Water Heater? Unplug It, Safety Agency Says',
+  'hook': 'Own one of these? *Unplug it today.*',
+  'payoff': 'These bucket water heaters are tied to *459 fire reports.* Sales are banned *Dec. 31.*',
+  'stats': [('459', 'Fire reports'), ('212,000+', 'Units sold'), ('11', 'Brands covered')],
+  'focus': (0.5, 0.45),
+  'fb_hook': 'If you own one of these bucket water heaters, the safety agency says to stop using it now.',
+  'caption': 'Check the garage, the camper and the dorm box. The U.S. Consumer Product Safety Commission says to '
+             'stop using these electric immersion water heaters right away and throw them out. They can ignite '
+             'within minutes if switched on while out of the water.\n'
              '\n'
-             'Our version: rough stone, pale oak, nubby cream bouclé, aged leather and one rust accent. Renting? '
-             'Peel-and-stick stone, a cream throw and a rust vase get you there, and it all moves with you.\n'
+             'More than 212,000 were sold by 11 brands on Amazon, eBay and other sites, with 459 fire reports, six '
+             'injuries and one death. A ban on selling them starts Dec. 31.\n'
              '\n'
-             'Timeworn and beautiful, or just old?\n'
+             'The brands: GYPNS, HAIYEATBNB, Haster, HeavenBird, Laboomkey, Lakkzoom, LOYCEGUO, Melvyfiore, NJ '
+             'FOREVER, ODAUSI and YIBEICO.\n'
+             '\n'
+             'Know someone who has one? Send them this.\n'
              '\n'
              'Full story from Casa Aunt: link in bio.\n'
              '\n'
-             '#ancientabodes #livingroomdecor #boucle #interiordesign #casaaunt'}]
+             '#cpsc #productsafety #homesafety #recall #casaaunt'}]
 # ------------------------------------------------------------------- helpers
 def slugify(text, maxlen=72):
     """Same as the papers' build.py, so the links match the story pages."""
