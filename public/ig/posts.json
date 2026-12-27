@@ -137,6 +137,21 @@
  {
   "date": "2026-12-26",
   "order": 100,
+  "paper": "news",
+  "paper_name": "News Unc",
+  "accent": "#7a1f3d",
+  "story": "s-noreaster-east-coast-monday-atmospheric-river-california",
+  "headline": "Nor'easter Expected to Hit the East Coast Monday Morning",
+  "url": "https://www.newsunc.com/weather-climate/nor-easter-expected-to-hit-east-coast-monday-as-rain-returns-to/",
+  "image": "2026-12-26-news-noreaster.jpg",
+  "key": "news-noreaster",
+  "extra": true,
+  "alt": "News Unc: Nor'easter Expected to Hit the East Coast Monday Morning. Photo: The Norwich Marina on the Yantic River in Norwich, Connecticut, with docks and houses on the far bank.",
+  "credit": "Image: NOAA GOES-19. Nov. 25 storm, not this one"
+ },
+ {
+  "date": "2026-12-26",
+  "order": 100,
   "paper": "game",
   "paper_name": "Game Unc",
   "accent": "#5b3fd1",

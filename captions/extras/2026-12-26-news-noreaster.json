@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-26",
+ "slot": "news-noreaster",
+ "note": "Owner's ask, Dec. 26, 2026, 9:23 p.m.: just the nor'easter on News Unc's accounts (Reel, Story, Page Reel).",
+ "posts": [
+  {
+   "paper": "news",
+   "story": "s-noreaster-east-coast-monday-atmospheric-river-california",
+   "edition": "2026-12-26-news.json",
+   "key": "news-noreaster",
+   "kicker": "Weather",
+   "headline": "Nor'easter Expected to Hit the East Coast Monday Morning",
+   "stats": [
+    [
+     "Sunday",
+     "Strengthens overnight"
+    ],
+    [
+     "Monday",
+     "Hits morning commute"
+    ],
+    [
+     "I-95",
+     "D.C. to Boston"
+    ]
+   ],
+   "hook": "Traveling *Monday?* A nor'easter is *headed for I-95.*",
+   "payoff": "*D.C. to Boston:* travel disruptions likely, *with flooding possible.*",
+   "photo": {
+    "file": "assets/photos/2026-12-26-news-noreaster-goes19.jpg",
+    "credit": "Image: NOAA GOES-19. Nov. 25 storm, not this one"
+   },
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "caption": "Heading home Monday? A coastal storm is expected to strengthen into a nor'easter Sunday night and hit the East Coast during the Monday morning commute, CBS News and the AP reported Saturday.\n\nTravel disruptions are likely along I-95 from Washington through Baltimore, Philadelphia and New York to Boston. The ground is already soaked from record Christmas Eve rain, so flooding could return, and snow is possible inland. The storm's track will decide how much falls where, so check your local forecast before you go.\n\nAre you changing your plans or riding it out?\n\nPictured: last month's coastal storm on Nov. 25, seen by NOAA's GOES-19 satellite.\n\nFull story from News Unc: link in bio.\n\n#noreaster #weather #i95 #holidaytravel #newsunc"
+  }
+ ]
+}
