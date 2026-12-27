@@ -2,6 +2,36 @@
  "paper": "news",
  "videos": [
   {
+   "id": "1Z8nqbaS6DA",
+   "url": "https://www.youtube.com/watch?v=1Z8nqbaS6DA",
+   "title": "Lamborghini Huracan vs Ferrari 458 Speciale! 🔥😱",
+   "channel": "carwow",
+   "channelId": "UCUhFaUpnq31m6TNX2VKVSVA",
+   "channelThumb": "https://yt3.ggpht.com/-PtulUvAuaVV3-Wqix3BuogI8ql9c5braOWPScH1KKf0V0-DeSv-h2rZpi7K9K_kYpw33zH9=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-27T19:04:28Z",
+   "thumb": "https://i.ytimg.com/vi/1Z8nqbaS6DA/maxresdefault.jpg",
+   "description": "",
+   "source": "@carwow",
+   "seconds": 38,
+   "short": true,
+   "views": 11081
+  },
+  {
+   "id": "r_ZaRD8xWno",
+   "url": "https://www.youtube.com/watch?v=r_ZaRD8xWno",
+   "title": "Have We Reached \"Peak\" Car Already?",
+   "channel": "Doug DeMuro",
+   "channelId": "UCsqjHFMB_JYTaEnf_vmTNqg",
+   "channelThumb": "https://yt3.ggpht.com/W6w6akkZXHRqm2u2RDjhENaOC2ToYUaxZCVS8zy_zJ3Teq0RlTdRRmw9EE_L8hDudLQ6dOz9=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2026-12-27T19:00:30Z",
+   "thumb": "https://i.ytimg.com/vi/r_ZaRD8xWno/maxresdefault.jpg",
+   "description": "",
+   "source": "@DougDeMuro",
+   "seconds": 73,
+   "short": false,
+   "views": 28008
+  },
+  {
    "id": "jUjlIcs9Osk",
    "url": "https://www.youtube.com/watch?v=jUjlIcs9Osk",
    "title": "DRIVING a prototype Aston Martin Valen... the next 007 car? | Henry Catchpole - The Driver&#39;s Seat",
@@ -1170,36 +1200,6 @@
    "seconds": 3112,
    "short": false,
    "views": 147
-  },
-  {
-   "id": "8v_6KZr7WTM",
-   "url": "https://www.youtube.com/watch?v=8v_6KZr7WTM",
-   "title": "This RC plane's made of wood!? 🤯",
-   "channel": "Supercar Blondie",
-   "channelId": "UCKSVUHI9rbbkXhvAXK-2uxA",
-   "channelThumb": "https://yt3.ggpht.com/XV3uIpAqfGYgMFGPGpHD61J8RavWOIIrSu-vsMPvEKAfRDl6FiuNaeFBxGP7nkv2INz7KXyo=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-20T11:00:27Z",
-   "thumb": "https://i.ytimg.com/vi/8v_6KZr7WTM/maxresdefault.jpg",
-   "description": "🎥: @hirscher.daniel_",
-   "source": "@SupercarBlondie",
-   "seconds": 65,
-   "short": false,
-   "views": 4298
-  },
-  {
-   "id": "8mZsUq00X2M",
-   "url": "https://www.youtube.com/watch?v=8mZsUq00X2M",
-   "title": "NEW 2027 C Class AMG | Mercedes Small S Class | Full Night Drive Review",
-   "channel": "MercBenzKing",
-   "channelId": "UCwOzr0x28F-L1u6CHQ7CNUA",
-   "channelThumb": null,
-   "published": "2026-12-20T09:00:21Z",
-   "thumb": "https://i.ytimg.com/vi/8mZsUq00X2M/maxresdefault.jpg",
-   "description": "Welcome to MercBenzKing! #mercedes #mercedesbenz Here with the NEW Generation C Class, the first of C Class which is full ...",
-   "source": "search: new car first drive review",
-   "seconds": 1006,
-   "short": false,
-   "views": 1203
   }
  ]
 }
