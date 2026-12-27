@@ -91,7 +91,11 @@ const MEASURE = () => {
           const m = await page.evaluate(MEASURE);
           m.status = resp && resp.status(); m.url = url;
           out[site][key] = m;
-          await page.screenshot({ path: `shots/${site}-${key}.jpg`, type: 'jpeg', quality: 60 });
+          await page.screenshot({ path: `shots/${site}-${key}.jpg`, type: 'jpeg', quality: 55 });
+          if (dname === 'iphone' && (pname === 'home' || pname === 'story')) {
+            const h = await page.evaluate(() => document.documentElement.scrollHeight);
+            await page.screenshot({ path: `shots/${site}-${key}-long.jpg`, type: 'jpeg', quality: 50, fullPage: true, clip: { x: 0, y: 0, width: page.viewportSize().width, height: Math.min(h, 5200) } });
+          }
         } catch (e) { out[site][key] = { url, error: String(e).slice(0, 200) }; }
       }
       await ctx.close();

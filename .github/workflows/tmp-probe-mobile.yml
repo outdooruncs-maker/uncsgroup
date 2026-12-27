@@ -7,6 +7,8 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     continue-on-error: true
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -14,8 +16,9 @@ jobs:
           node-version: 20
       - run: cd probe-mobile && npm init -y >/dev/null && npm i playwright@1 >/dev/null && npx playwright install --with-deps webkit >/dev/null
       - run: cd probe-mobile && node check.js
-      - uses: actions/upload-artifact@v4
-        with:
-          name: mobile-shots
-          path: probe-mobile/shots
-          retention-days: 1
+      - name: save results to the probe folder
+        run: |
+          rm -rf probe-mobile/out && mv probe-mobile/shots probe-mobile/out
+          git config user.name "${{ github.actor }}"
+          git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
+          git add probe-mobile/out && git commit -qm "tmp probe output [skip ci]" && git pull -q --rebase && git push -q
