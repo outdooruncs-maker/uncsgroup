@@ -137,6 +137,21 @@
  {
   "date": "2026-12-26",
   "order": 100,
+  "paper": "outdoor",
+  "paper_name": "Outdoor Unc",
+  "accent": "#d24a0b",
+  "story": "s-st-anthony-sand-dunes-egin-hamer-winter-closure-jan-1-2027",
+  "headline": "St. Anthony's Big Dunes Close Jan. 1 for Deer and Elk",
+  "url": "https://www.outdoorunc.com/off-road/st-anthony-sand-dunes-big-dunes-close-jan-1-so-deer-and-elk-can-winter/",
+  "image": "2026-12-26-outdoor-dunes.jpg",
+  "key": "outdoor-dunes",
+  "extra": true,
+  "alt": "Outdoor Unc: St. Anthony's Big Dunes Close Jan. 1 for Deer and Elk. Photo: Mule deer standing in snowy sagebrush near the St. Anthony Sand Dunes in eastern Idaho",
+  "credit": "Photo: Bruce Hallman / BLM"
+ },
+ {
+  "date": "2026-12-26",
+  "order": 100,
   "paper": "news",
   "paper_name": "News Unc",
   "accent": "#7a1f3d",
