@@ -1,0 +1,21 @@
+name: tmp-probe-mobile
+on:
+  workflow_dispatch:
+  push:
+    paths: ['probe-mobile/**', '.github/workflows/tmp-probe-mobile.yml']
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: cd probe-mobile && npm init -y >/dev/null && npm i playwright@1 >/dev/null && npx playwright install --with-deps webkit >/dev/null
+      - run: cd probe-mobile && node check.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mobile-shots
+          path: probe-mobile/shots
+          retention-days: 1
