@@ -137,6 +137,21 @@
  {
   "date": "2026-12-26",
   "order": 100,
+  "paper": "game",
+  "paper_name": "Game Unc",
+  "accent": "#5b3fd1",
+  "story": "s-contact-ww1-aces-free-news-unc-arcade-iphone-ipad",
+  "headline": "Contact! WW1 Aces: 22 Fighter Planes on Your Phone, Free",
+  "url": "https://www.gameunc.com/video-games/contact-puts-22-wwi-fighter-planes-on-your-iphone-and-ipad-free/",
+  "image": "2026-12-26-game-contact.jpg",
+  "key": "game-contact",
+  "extra": true,
+  "alt": "Game Unc: Contact! WW1 Aces: 22 Fighter Planes on Your Phone, Free. Photo: A red triplane banks over green and gold farm fields as a smoking plane falls away and a biplane climbs above, with the Contact! logo in the corner",
+  "credit": "Image: News Unc"
+ },
+ {
+  "date": "2026-12-26",
+  "order": 100,
   "paper": "sports",
   "paper_name": "Sports Unc",
   "accent": "#b3261e",
