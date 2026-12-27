@@ -18,7 +18,7 @@ jobs:
       - run: cd probe-mobile && node check.js
       - name: save results to the probe folder
         run: |
-          rm -rf probe-mobile/out && mv probe-mobile/shots probe-mobile/out
+          rm -rf probe-mobile/res && mv probe-mobile/shots probe-mobile/res
           git config user.name "${{ github.actor }}"
           git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
-          git add probe-mobile/out && git commit -qm "tmp probe output [skip ci]" && git pull -q --rebase && git push -q
+          git add probe-mobile/res && git commit -qm "tmp probe output [skip ci]" && git pull -q --rebase && git push -q
