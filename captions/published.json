@@ -1521,19 +1521,23 @@
   },
   "finance": {
    "ig_reel": "done 05:53 via Business Suite (Chrome)",
-   "story": "done 05:54 via Business Suite (Chrome)"
+   "story": "done 05:54 via Business Suite (Chrome)",
+   "page_reel": "done 06:14 via Business Suite (Chrome)"
   },
   "drip": {
    "ig_reel": "done 05:56 via Business Suite (Chrome)",
-   "story": "done 05:57 via Business Suite (Chrome)"
+   "story": "done 05:57 via Business Suite (Chrome)",
+   "page_reel": "done 06:16 via Business Suite (Chrome)"
   },
   "fashion": {
    "ig_reel": "done 05:59 via Business Suite (Chrome)",
-   "story": "done 06:00 via Business Suite (Chrome)"
+   "story": "done 06:00 via Business Suite (Chrome)",
+   "page_reel": "done 06:17 via Business Suite (Chrome)"
   },
   "casa": {
    "ig_reel": "done 06:02 via Business Suite (Chrome)",
-   "story": "done 06:04 via Business Suite (Chrome)"
+   "story": "done 06:04 via Business Suite (Chrome)",
+   "page_reel": "done 06:19 via Business Suite (Chrome)"
   }
  }
 }
