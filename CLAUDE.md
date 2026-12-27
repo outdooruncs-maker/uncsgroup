@@ -367,5 +367,12 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
   the repo.
 - Never create ads. Logins and accepting terms are the owner's job.
 
+## For the Dec. 27, 2026 morning run only (delete this section once posted)
+- **Outdoor's pick is already chosen by the owner:** the St. Anthony Sand Dunes winter closure, story
+  `s-st-anthony-sand-dunes-egin-hamer-winter-closure-jan-1-2027`, `"edition": "2026-12-26-outdoor.json"`. Copy its
+  headline, stats, hook, payoff, photo, focus and caption from `captions/extras/2026-12-26-outdoor-dunes.json` into
+  POSTS (paper `outdoor`, no `key`), add an `fb_hook`, and post it everywhere Outdoor normally goes. It has not been
+  posted anywhere yet, so its posts.json entry doesn't count as a repeat.
+
 ## Status
 2026-12-26: the owner's hand run posted everything through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 05:53, 8 .og Reels + Stories 05:56-06:21 (Sports held), 8 Page Reels 06:24-06:34, 9 Uncs Group Facebook posts 06:38-06:44, link comments 06:46-06:48 as Uncs Group. Owner's extra: a Bills-Broncos Reel on @sportsunc.og (06:22) and the Sports Unc Page (06:35), recorded as `sports-bills`, plus its Story (07:40). Sports' midday posts went up early on his ask: World Juniors Story 07:42, carousel on @sportsunc.og 07:45 and the Sports Unc Page 07:46 (`sports-cal`), so nothing is left for the 11:41 run. Second hand run (pm extras, all nine papers, with Stories on the owner's ask): .og Reels + Stories 14:24-14:51, Page Reels 14:54-15:06, recorded as `<paper>-pm`, so the 5:20 p.m. slot is done. Owner's evening extra, Contact! WW1 Aces on Game Unc's accounts: Reel 19:42, Story 19:43 ("Play free" sticker to the game), Page Reel 19:45, recorded as `game-contact`. Nor'easter extra on News Unc's accounts: Reel 21:27, Story 21:28, Page Reel 21:30, recorded as `news-noreaster`. The 5:04 scheduled session had no Chrome tools, fifth day in a row.
