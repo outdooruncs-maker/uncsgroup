@@ -421,7 +421,7 @@ def stories_from_edition(paper, path):
             path_ = f"/{fashion_secs.get(s.get('kicker'), slugify(s.get('kicker') or ''))}/{re.sub(r'^[sdbw]-', '', s['id'])}/"
         else:  # the original six: slugs rebuilt in edition order, as their build.py does
             section = slugify(s.get("kicker") or "")
-            base = slugify(s.get("headline", s.get("id", "")))
+            base = s.get("url_slug") or slugify(s.get("headline", s.get("id", "")))
             slug, n = base, 2
             while (section, slug) in seen:
                 slug, n = f"{base}-{n}", n + 1
