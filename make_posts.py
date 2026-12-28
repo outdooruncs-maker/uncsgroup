@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-27"
+DATE = "2026-12-28"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -87,231 +87,217 @@ DATE = "2026-12-27"
 # 0 to 1) to choose which part of the photo survives the crop, "edition" to pick a
 # file other than content/editions/<DATE>-<paper>.json or <DATE>.json.
 POSTS = [{'paper': 'outdoor',
-  'story': 's-st-anthony-sand-dunes-egin-hamer-winter-closure-jan-1-2027',
-  'edition': '2026-12-26-outdoor.json',
-  'kicker': 'Off-road',
-  'headline': "St. Anthony's Big Dunes Close Jan. 1 for Deer and Elk",
-  'stats': [('Jan. 1', 'Big dunes close'),
-            ('April 1', 'Big dunes reopen at sunrise'),
-            ('Open', 'Small dunes east of Egin Lakes')],
-  'hook': "Idaho's big dunes *close to everyone* on Jan. 1.",
-  'payoff': "St. Anthony's *deer and elk* get the winter range. *Riders wait until April 1.*",
-  'photo': {'file': 'assets/photos/2026-12-26-outdoor-dunes-deer.jpg', 'credit': 'Photo: Bruce Hallman / BLM'},
+  'story': 's-traeger-sells-meater-wireless-thermometer-business-to-typhur-dec-2026',
+  'edition': '2026-12-27-outdoor.json',
+  'kicker': 'BBQ gear',
+  'headline': 'Traeger Is Selling MEATER, the Wireless Meat Thermometer',
+  'hook': 'Own a MEATER probe? *Traeger is selling the brand.*',
+  'payoff': 'The buyer is *Typhur,* a rival thermometer maker. Traeger bought it for about *$100 million.*',
+  'stats': [('2021', 'Traeger bought MEATER'),
+            ('~$100M', 'That deal, with earn-outs'),
+            ('Dec. 31', 'Sale expected to close by')],
   'focus': (0.5, 0.55),
-  'caption': 'Got a ride planned at St. Anthony? The big dunes close Friday, Jan. 1, so the mule deer, elk and moose '
-             'that winter there are left alone.\n'
+  'fb_hook': 'Got a MEATER probe stuck in your brisket? Traeger is selling the whole brand to a rival.',
+  'caption': "If there's a MEATER probe in your roast, it's about to have a new owner. Traeger is selling the "
+             'wireless thermometer brand to Typhur, which makes its own wireless probes, and expects to close by the '
+             'end of December. No price was given.\n'
              '\n'
-             'The big dunes and the land south of the Egin-Hamer Road reopen at sunrise April 1. The land north of '
-             'the road reopens at sunrise May 1. The smaller dunes east of Egin Lakes Campground stay open all year, '
-             "though they're usually under snow by now.\n"
+             'Traeger bought MEATER in 2021 in a deal worth about $100 million counting earn-outs, CookOut News '
+             "reported. The announcement doesn't say anything specific about the app, warranties or support, so keep "
+             'your receipt handy.\n'
              '\n'
-             "It's closed to people, not just vehicles, and Idaho Fish and Game has warned that violations can mean "
-             "a misdemeanor and a fine. Check the BLM's map before you trailer out.\n"
-             '\n'
-             'Fair trade for the herds, or too much ground closed for too long?\n'
+             'Wireless probe or old-school instant-read: what do you trust with a brisket?\n'
              '\n'
              'Full story from Outdoor Unc: link in bio.\n'
              '\n'
-             '#stanthonysanddunes #idaho #sanddunes #muledeer #outdoorunc',
-  'fb_hook': "Idaho's biggest dunes close to everyone Friday, so the deer and elk get the winter to themselves."},
+             '#meater #traeger #bbq #smokedmeat #outdoorunc'},
  {'paper': 'fun',
-  'story': 's-france-menton-fete-du-citron-2027-tickets-exhibition-gardens-of-light',
-  'edition': '2026-12-26-international.json',
-  'kicker': 'Trips',
-  'headline': "Menton's Lemon Festival Builds Giant Sculptures From Real Citrus",
-  'hook': 'This UFO is made of *real oranges and lemons.*',
-  'payoff': "It's *Menton's Lemon Festival* in France. The next one opens *Feb. 13.*",
-  'stats': [('Feb. 13-28', '2027 dates'),
-            ('€12', 'Adult entry, citrus sculptures'),
-            ('€30', 'Grandstand parade seat')],
-  'focus': (0.52, 0.5),
-  'fb_hook': 'A town in France builds flying saucers and aliens out of real oranges and lemons 🍋',
-  'caption': "Yes, that's a flying saucer built from citrus. Every February, Menton, on the French Riviera, fills "
-             'its gardens with towering sculptures made of oranges and lemons, and this alien landed at the 2025 '
-             'festival.\n'
+  'story': 's-universal-orlando-fast-furious-hollywood-drift-coaster-2027-spinning-coaster',
+  'kicker': 'Theme parks',
+  'headline': "Universal Orlando's Fast & Furious Coaster Is Coming in 2027",
+  'hook': "Rip Ride Rockit's replacement *arrives in 2027.*",
+  'payoff': "It's a *spinning Fast & Furious coaster.* No opening date yet. *Spring is just a guess.*",
+  'stats': [('2027', 'Expected opening year'), ('2', 'Old rides it replaces'), ('No date', 'Announced by Universal')],
+  'focus': (0.5, 0.3),
+  'photo': {'file': 'assets/photos/2026-12-28-fun-rockit.jpg',
+            'credit': 'Rip Ride Rockit, the ride it replaces: Jeremy Thompson, CC BY 2.0'},
+  'fb_hook': 'The coaster replacing Rip Ride Rockit at Universal Orlando arrives in 2027, and it spins.',
+  'caption': "Rip Ride Rockit fans, here's what's taking its spot. A Fast & Furious Hollywood Drift coaster is "
+             "coming to Universal Studios Florida in 2027, Theme Park Insider reports. It's a spinning coaster, with "
+             'a different layout from the one that opened in California, because the Florida park is flat.\n'
              '\n'
-             'The 93rd Fête du Citron runs Feb. 13 to 28, 2027, and tickets are on sale now. Adult entry to the '
-             "sculptures is €12 (about $13), and a grandstand seat for a parade is €30 (about $32). Unc's move: go "
-             'on a Thursday, when a €37 package covers the sculptures and the night parade.\n'
+             "Universal hasn't announced an opening date. Fans are guessing spring, so don't build a trip around it "
+             'yet.\n'
              '\n'
-             'What should they build out of lemons next?\n'
+             'Pictured is Rip Ride Rockit, not the new ride.\n'
+             '\n'
+             'Fair trade, or do you want Rockit back?\n'
              '\n'
              'Full story from Fun Unc: link in bio.\n'
              '\n'
-             '#menton #feteducitron #frenchriviera #travel #fununc'},
+             '#universalorlando #fastandfurious #rollercoaster #themeparks #fununc'},
  {'paper': 'sports',
-  'story': 's-nfl-sunday-week-16-49ers-at-chiefs-jaguars-cowboys-panthers-steelers',
-  'kicker': 'NFL Week 16',
-  'headline': '13-1 49ers Visit Mahomes and the Chiefs Today',
-  'hook': "The NFL's best team *walks into Arrowhead* today.",
-  'payoff': '*13-1 49ers* vs. a 9-5 Chiefs team *fighting for its playoff life.*',
-  'question': 'Who you got: the 49ers or Mahomes at home?',
-  'stats': [('13-1', '49ers, NFL-best record'), ('9-5', 'Chiefs'), ('4:25 ET', 'Kickoff on CBS')],
-  'photo': {'file': 'assets/photos/2026-12-27-sports-mahomes.jpg',
-            'credit': '2025 photo: All-Pro Reels, CC BY-SA 4.0'},
-  'focus': (0.3, 0.0),
-  'fb_hook': 'The 13-1 49ers walk into Arrowhead today, and the Chiefs are fighting for their playoff lives. Who you '
-             'got?',
-  'caption': 'Best record in football on one side, Mahomes and a playoff fight on the other. 49ers (13-1) at Chiefs '
-             '(9-5), 4:25 ET, CBS.\n'
+  'story': 's-circle-tonight-giants-at-lions-gibbs-2031-yards-nfc-north',
+  'kicker': 'Monday Night Football',
+  'headline': 'Lions Have Won Nine of 10. Giants Visit Tonight.',
+  'hook': 'The Lions have won 9 of 10. *Fraud or legit?*',
+  'payoff': '*2,031 yards* from Gibbs. *52 sacks* from the defense. Giants visit *tonight.*',
+  'question': 'Lions: fraud or legit, and why?',
+  'stats': [('9 of 10', 'Lions wins'), ('2,031', 'Gibbs scrimmage yards'), ('8:15 ET', 'Tonight, ESPN and ABC')],
+  'photo': {'file': 'assets/photos/2026-12-28-sports-lions.jpg', 'credit': 'Dec. 20 photo: Detroit Lions'},
+  'focus': (0.45, 0.3),
+  'fb_hook': 'The Lions have won 9 of 10 and host the Giants tonight. Fraud or legit?',
+  'caption': 'Nine wins in the last 10. Jahmyr Gibbs leads the NFL with 2,031 scrimmage yards. The defense leads it '
+             'with 52 sacks. A win over the Giants tonight ties Chicago for first in the NFC North.\n'
              '\n'
-             'Who you got: the 49ers or Mahomes at home?\n'
+             'Lions: fraud or legit, and why?\n'
              '\n'
-             'Full story: link in bio.\n'
+             '8:15 ET, ESPN and ABC. Full story: link in bio.\n'
              '\n'
-             '#49ers #chiefs #nfl #mahomes #sportsunc'},
+             '#lions #onepride #giants #mnf #sportsunc'},
  {'paper': 'news',
-  'story': 's-plaza-hotel-new-york-closing-jan-20-four-years-facade',
-  'kicker': 'New York',
-  'headline': 'Plaza Hotel to Close Jan. 20 for at Least Four Years',
-  'hook': "New York's *Plaza Hotel* is closing *for at least four years.*",
-  'payoff': 'Guests are out *Jan. 20.* The city found its *1907 facade unsafe.*',
-  'stats': [('Jan. 20', 'Closes to guests'), ('4+ years', 'Expected closure'), ('1907', 'Year it opened')],
-  'focus': (0.5, 0.35),
-  'fb_hook': "New York's Plaza Hotel closes to guests Jan. 20, and it won't be back for at least four years.",
-  'caption': "The Plaza Hotel, on Central Park's south side since 1907, will close to guests Jan. 20 for at least "
-             'four years of repairs to its landmark facade, CBS News reported.\n'
+  'story': 's-us-strikes-cuba-havana-naval-shipyard-drones',
+  'kicker': 'Cuba',
+  'headline': 'U.S. Strikes Havana Shipyard in First Attack on Cuba Since 1961',
+  'hook': 'The U.S. *struck Havana* early this morning.',
+  'payoff': "It's the first U.S. attack on Cuba *since 1961.* Trump says it hit a drone program. *Cuba says it has "
+            'no offensive weapons.*',
+  'stats': [('2 a.m. ET', 'When it began, per CBS'),
+            ('1961', 'Last U.S. attack, NPR says'),
+            ('1', 'Person injured, Cuba says')],
+  'focus': (0.6, 0.55),
+  'photo': {'file': 'assets/photos/2026-12-28-news-havana.jpg',
+            'credit': 'Port of Havana, 2016 file photo: Christian Pirkl, CC BY-SA 4.0'},
+  'fb_hook': 'The U.S. struck a shipyard in Havana early this morning, its first attack on Cuba since 1961.',
+  'caption': 'The U.S. military struck a military facility and shipyard in the Port of Havana early Monday, '
+             'President Trump said, calling it "a precision strike" on Cuba\'s "offensive drone and missile '
+             'program." It\'s the first U.S. attack on Cuba since the Bay of Pigs in 1961, NPR reported.\n'
              '\n'
-             "The city's latest inspection found the facade unsafe. But the Department of Buildings also said no "
-             'city rule would keep the hotel from staying open during the work. Operator Fairmont pointed to the '
-             "building's long-term care and people's safety.\n"
+             'Cuban President Miguel Díaz-Canel called it "a limited but completely unjustified attack" and said '
+             'Cuba has no offensive weapons to attack U.S. territory. He said one person was injured. NBC News and '
+             "the AP reported it wasn't clear whether the drone program Trump described exists. Two U.S. officials "
+             'told CBS News no further strikes were planned.\n'
              '\n'
-             'The ballroom was booked through 2027, so weddings will have to move, and workers will need new jobs, '
-             'the New York Landmarks Conservancy said.\n'
-             '\n'
-             'Close it and fix it right, or keep the doors open during repairs?\n'
+             'Pictured: the Port of Havana in 2016. This story is developing.\n'
              '\n'
              'Full story from News Unc: link in bio.\n'
              '\n'
-             '#plazahotel #newyorkcity #nyc #landmarks #newsunc'},
+             '#cuba #havana #worldnews #breakingnews #newsunc'},
  {'paper': 'game',
-  'story': 's-verdict-stardew-valley-8-99-steam-winter-sale-buy',
-  'edition': '2026-12-27.json',
-  'kicker': 'Buy, Wait or Skip',
-  'headline': 'Buy, Wait or Skip: Stardew Valley at $8.99 Is a Buy',
-  'hook': '*98% positive* from 400,000 reviews. *Now $8.99.*',
-  'payoff': '*Stardew Valley* is 40% off on Steam through Jan. 4. *Unc says buy.*',
-  'stats': [('$8.99', 'Was $14.99 on Steam'), ('98%', 'Positive English reviews'), ('8', 'Players on one farm')],
-  'focus': (0.62, 0.4),
-  'fb_hook': 'Stardew Valley is $8.99 on Steam, and 98% of its 400,000 English reviews are positive. Buy, wait or '
-             'skip?',
-  'caption': 'Need a game for the rest of the break? Stardew Valley is $8.99 on Steam, 40% off its $14.99 price, '
-             'through Jan. 4.\n'
+  'story': 's-indie-spotlight-tosha-free-browser-horror',
+  'edition': '2026-12-28-early.json',
+  'kicker': 'Indie Spotlight',
+  'headline': 'TOSHA Is a Free Browser Horror Game Set in the Winter of 2008',
+  'hook': 'A fox lives on this PC. *He wants the lamp off.*',
+  'payoff': '*TOSHA* is a *free horror game* you play in your browser. *No download.*',
+  'stats': [('Free', 'On itch.io'), ('~1 hour', 'To play through'), ('2008', 'When it is set')],
+  'focus': (0.5, 0.45),
+  'fb_hook': "A fox lives on this old PC, and he wants your desk lamp off. It's a free horror game 🦊",
+  'caption': "It's December 2008. You've got a secondhand PC, and a fox named Tosha lives on it. He wants your desk "
+             'lamp off. Then you go to open your door, and the door is gone.\n'
              '\n'
-             'You inherit an overgrown farm, then plant, fish, mine and get to know the town, with up to seven '
-             'friends on the same land. 98% of its 400,049 English-language Steam reviews are positive, and it holds '
-             'an 89 on Metacritic.\n'
+             'TOSHA is a free horror game from Nivermark Games that runs in a desktop browser with no download. Plan '
+             "on about an hour. Expect jump scares, loud noises and quick flashes, so it's not one for the little "
+             'ones. The developer discloses AI assistance in the code, art, audio and writing.\n'
              '\n'
-             "Our call: buy, going by those scores. We haven't played it for this story.\n"
+             "The developer reached out to us. We weren't paid.\n"
              '\n'
-             'Be honest: how many hours have you lost to this game?\n'
+             'Lights on or lights off?\n'
              '\n'
              'Full story from Game Unc: link in bio.\n'
              '\n'
-             '#stardewvalley #steamsale #cozygames #pcgaming #gameunc'},
+             '#indiegame #horrorgames #freegames #itchio #gameunc'},
  {'paper': 'finance',
-  'story': 's-china-weighs-wider-rare-earth-curbs-chip-bill-dec-2026',
-  'edition': '2026-12-26-finance.json',
-  'kicker': 'Metals',
-  'headline': 'China Weighs Wider Rare Earth Curbs Over U.S. Chip Bill',
-  'hook': 'China may *cut off rare earths* over a U.S. chip bill.',
-  'payoff': 'Reuters: even *an outright ban* is on the table. *No decision yet.*',
-  'stats': [('331-0', 'House vote on the chip bill'),
-            ('Jan. 10', 'Rare earth pause set to end'),
-            ('July 10', 'Trade truce now runs to')],
-  'photo': {'file': 'assets/photos/2026-12-27-finance-rare-earth.jpg', 'credit': 'File photo: Peggy Greb, USDA'},
-  'focus': (0.45, 0.55),
-  'fb_hook': "The metals in EVs and phones could get caught in the U.S.-China chip fight. Here's what Beijing is "
-             'weighing.',
-  'caption': 'These powders are rare earths, and they go into the magnets in electric cars, phones, wind turbines '
-             'and defense gear. China dominates the supply.\n'
+  'story': 's-irs-notice-2027-3-education-freedom-credit-expenses',
+  'edition': '2026-12-27-finance.json',
+  'kicker': 'Taxes',
+  'headline': 'New $1,700 Tax Credit for School Scholarship Gifts Starts in 2027',
+  'hook': 'A new *$1,700 tax credit* starts *in 2027.*',
+  'payoff': 'Give to a *school scholarship group,* and it comes *off your tax bill.* States choose whether to join.',
+  'stats': [('$1,700', 'Most one person can claim'),
+            ('$3,400', 'Most for a couple filing jointly'),
+            ('2027', 'First year it counts')],
+  'focus': (0.35, 0.4),
+  'fb_hook': 'A new tax credit worth up to $1,700 starts in 2027, and the IRS just spelled out what it covers.',
+  'caption': 'Starting in 2027, you can get a federal tax credit of up to $1,700 for cash gifts to eligible groups '
+             'that fund K-12 scholarships. Couples filing jointly can claim up to $3,400 if each gives $1,700.\n'
              '\n'
-             'Beijing is considering broad new export limits, including a possible outright ban, in answer to a U.S. '
-             'bill tightening controls on chipmaking gear, Reuters reported, citing two people familiar with the '
-             "matter. Reuters couldn't determine whether China has decided on anything. The House passed the bill "
-             '331 to 0, and President Trump has said he will sign it.\n'
+             'The IRS just listed what those scholarships may cover: tuition, tutoring, books, school supplies, '
+             "special needs services, transportation and more. It's nonrefundable, so it can take your bill to zero "
+             "but won't pay you the rest. States choose whether to take part.\n"
              '\n'
-             'It lands just as both sides extended their trade truce to July 10.\n'
+             'Good way to help families pay for school, or should that money go to public schools?\n'
              '\n'
-             'Is the chip bill worth the risk of losing the metals?\n'
+             'Full story from Finance Unc: link in bio. News, not tax advice.\n'
              '\n'
-             'Full story from Finance Unc: link in bio. News, not financial advice.\n'
-             '\n'
-             '#rareearths #china #chips #trade #financeunc'},
+             '#taxcredit #irs #schoolchoice #personalfinance #financeunc'},
  {'paper': 'drip',
-  'story': 'b-michael-schumacher-bugatti-eb110-ss-rm-sothebys-paris-feb-3',
-  'edition': '2026-12-25-pm.json',
-  'kicker': 'Grail garage',
-  'headline': "Michael Schumacher's Yellow Bugatti EB110 SS Heads to Auction",
-  'hook': "*Michael Schumacher's Bugatti* is up for auction.",
-  'payoff': 'He ordered it *new in 1994.* Estimate: *up to £6.7 million.*',
-  'stats': [('£5.8M+', 'Low estimate'), ('1 of 30', 'Super Sports built'), ('3,757', 'Miles on it')],
-  'focus': (0.5, 0.6),
-  'fb_hook': 'Michael Schumacher ordered this yellow Bugatti new in 1994. Now it could sell for up to £6.7 million.',
-  'caption': "Schumi's own Bugatti is for sale. Michael Schumacher ordered this 1994 EB110 Super Sport new and kept "
-             "it until 2003. It crosses the block at RM Sotheby's in Paris on Wed, Feb 3, 2027, estimated at £5.8 "
-             'million to £6.7 million.\n'
+  'story': 's-apple-japan-daruma-airtag-case-blind-box-jan-2',
+  'edition': '2026-12-27.json',
+  'kicker': 'Blind box',
+  'headline': "Apple's Daruma AirTag Case Is a Blind Box, Only in Japan",
+  'hook': '*Apple is doing blind boxes* now.',
+  'payoff': "*Six Daruma AirTag cases.* You don't know which you got. *The gold one is rare.*",
+  'stats': [('¥3,800', 'About $23.50'), ('6', 'Colors, picked blind'), ('Jan. 2', 'On sale, Japan only')],
+  'photo': {'file': 'assets/photos/2026-12-28-drip-daruma.jpg', 'credit': 'Apple via 9to5Mac'},
+  'focus': (0.5, 0.45),
+  'fb_hook': 'Apple is doing blind boxes now: six Daruma AirTag cases, one rare gold, only in Japan.',
+  'caption': "Apple Japan is selling a Daruma AirTag case as a blind box. It's made with Native Union, costs ¥3,800 "
+             "(about $23.50) and comes in six colors, and you don't know which one you got until you open it. The "
+             'one to pull is the rare gold with a winking Daruma, per 9to5Mac.\n'
              '\n'
-             'Giallo Bugatti over Blu Scuro. One of 30 built. Quad-turbo 3.5-liter V12, 594 bhp, 218 mph, and just '
-             '3,757 miles.\n'
+             "It lands Sat, Jan 2, only in Japan, until Jan 15 or until they're gone. No returns or exchanges.\n"
              '\n'
-             'Would you drive it or lock it away?\n'
+             'Would you take the gamble or just pick your color?\n'
              '\n'
              'Full story from Drip Unc: link in bio.\n'
              '\n'
-             '#schumacher #bugatti #eb110 #supercars #dripunc'},
+             '#apple #airtag #daruma #blindbox #dripunc'},
  {'paper': 'fashion',
-  'story': 's-kendall-jenner-schiaparelli-blue-velvet-elsa-jacket-three-velvet-jackets-3999-to-594',
-  'edition': '2026-12-26.json',
-  'kicker': 'Street Style',
-  'headline': "Kendall Jenner's Christmas Eve Jacket Is Blue Velvet Schiaparelli",
-  'hook': 'Kendall wore *this blue velvet jacket* on Christmas Eve.',
-  'payoff': "It's *Schiaparelli, spring 2027.* A velvet blazer to copy it: *$39.99.*",
-  'stats': [('Look 51', 'Schiaparelli spring 2027'),
-            ('$39.99', 'Steve Madden velvet blazer'),
-            ('$129', 'Its regular price')],
-  'photo': {'file': 'assets/photos/2026-12-27-fashion-schiaparelli-look51.jpg',
-            'credit': 'Runway model: Schiaparelli'},
-  'focus': (0.49, 0.04),
-  'fb_hook': 'Kendall Jenner wore this blue velvet Schiaparelli jacket on Christmas Eve. Copy the velvet for $39.99.',
-  'caption': "Kendall Jenner wore Schiaparelli's blue velvet Elsa jacket to her family's Christmas Eve party, ELLE "
-             'reported. Pictured is the same jacket on the runway: look 51 of spring 2027, embroidered in black '
-             'beads, sequins and rhinestones.\n'
+  'story': 's-holiday-returns-nrf-186-percent-46-percent-longer-windows-what-to-check',
+  'kicker': 'Shopping',
+  'headline': 'Returning a Gift This Week? Check the Final-Sale Rules First',
+  'hook': 'Returning a gift? *Check this first.*',
+  'payoff': '*31% of retailers* are making holiday sale items *final sale.* Look at the receipt.',
+  'stats': [('18.6%', 'Of holiday sales expected back'),
+            ('31%', 'Retailers with final-sale items'),
+            ('46%', 'Giving you longer to return')],
+  'focus': (0.45, 0.45),
+  'fb_hook': 'Returning a gift this week? Look for two words on the receipt first: final sale.',
+  'caption': 'Before you stand in that line: 31% of retailers surveyed are making holiday sale items final sale, and '
+             '37% have stricter tag and receipt rules. The good news is that 46% are giving you longer to return. '
+             "That's from a National Retail Federation and ReturnPro survey of 316 retail leaders.\n"
              '\n'
-             "The part you can copy is the velvet. Steve Madden's Tonia velvet blazer, in red, was $39.99, down from "
-             '$129, when we checked Dec. 26.\n'
+             "Aunt's advice: leave the tags on and bring the gift receipt. Wrong size? Exchange it this week, before "
+             'the sales thin out the sizes.\n'
              '\n'
-             'How to wear it: one velvet jacket, black below, nothing else festive.\n'
-             '\n'
-             'Blue velvet: yes or too much?\n'
+             'Be honest: do you return gifts, or keep them and say nothing?\n'
              '\n'
              'Full story from Fashion Aunt: link in bio.\n'
              '\n'
-             '#kendalljenner #schiaparelli #velvet #holidaystyle #fashionaunt'},
+             '#giftreturns #holidayreturns #shoppingtips #afterchristmassales #fashionaunt'},
  {'paper': 'casa',
-  'story': 'cpsc-stop-sale-order-immersion-water-heaters-212000-units-459-fire-reports-11-brands-sold-amazon-ebay-stop-using-now',
-  'kicker': 'Safety',
-  'headline': 'Own an Immersion Water Heater? Unplug It, Safety Agency Says',
-  'hook': 'Own one of these? *Unplug it today.*',
-  'payoff': 'These bucket water heaters are tied to *459 fire reports.* Sales are banned *Dec. 31.*',
-  'stats': [('459', 'Fire reports'), ('212,000+', 'Units sold'), ('11', 'Brands covered')],
-  'focus': (0.5, 0.45),
-  'fb_hook': 'If you own one of these bucket water heaters, the safety agency says to stop using it now.',
-  'caption': 'Check the garage, the camper and the dorm box. The U.S. Consumer Product Safety Commission says to '
-             'stop using these electric immersion water heaters right away and throw them out. They can ignite '
-             'within minutes if switched on while out of the water.\n'
+  'story': 'apartment-therapy-133-designers-2027-walls-and-doors-return-what-it-means-for-a-small-room',
+  'kicker': '2027 trends',
+  'headline': '133 Designers on 2027: Walls and Doors Are Back',
+  'hook': 'Designers say *the open floor plan is fading.*',
+  'payoff': 'Apartment Therapy asked *133 of them* about 2027. *Walls and doors are coming back.*',
+  'stats': [('133', 'Designers surveyed'), ('Fading', 'Open floor plans'), ('Back', 'Walls, doors, rich color')],
+  'photo': {'file': 'assets/photos/2026-12-28-casa-blue-room.jpg', 'credit': 'Photo: Øyvind Holmstad, CC BY-SA 4.0'},
+  'focus': (0.4, 0.45),
+  'fb_hook': 'Designers say the open floor plan is fading, and walls and doors are coming back in 2027.',
+  'caption': "Kept your walls? You're ahead of the trend. Apartment Therapy surveyed 133 designers for its 2027 "
+             'forecast and says the open floor plan keeps fading while walls and doors make a comeback. Rich color '
+             'and vintage furniture are in too.\n'
              '\n'
-             'More than 212,000 were sold by 11 brands on Amazon, eBay and other sites, with 459 fire reports, six '
-             'injuries and one death. A ban on selling them starts Dec. 31.\n'
+             "Can't build a wall? Aunt's read: hang a floor-to-ceiling curtain on a ceiling track. It closes off a "
+             'sleeping nook at night and opens for the day.\n'
              '\n'
-             'The brands: GYPNS, HAIYEATBNB, Haster, HeavenBird, Laboomkey, Lakkzoom, LOYCEGUO, Melvyfiore, NJ '
-             'FOREVER, ODAUSI and YIBEICO.\n'
-             '\n'
-             'Know someone who has one? Send them this.\n'
+             'Open floor plan or real rooms with doors: which do you want?\n'
              '\n'
              'Full story from Casa Aunt: link in bio.\n'
              '\n'
-             '#cpsc #productsafety #homesafety #recall #casaaunt'}]
+             '#openfloorplan #homedesign #2027trends #interiordesign #casaaunt'}]
 # ------------------------------------------------------------------- helpers
 def slugify(text, maxlen=72):
     """Same as the papers' build.py, so the links match the story pages."""
