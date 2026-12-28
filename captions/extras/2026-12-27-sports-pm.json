@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-27",
+ "slot": "sports-pm",
+ "note": "Owner's evening run, Dec. 27, 2026: Sports, held for the 9:04 p.m. site update.",
+ "posts": [
+  {
+   "paper": "sports",
+   "story": "s-chiefs-20-9-49ers-jaguars-30-24-cowboys-raiders-16-10-titans",
+   "edition": "2026-12-27-sports.json",
+   "key": "sports-pm",
+   "kicker": "NFL Week 16",
+   "headline": "Chiefs Shut Down the 13-1 49ers, 20-9",
+   "stats": [
+    [
+     "20-9",
+     "Chiefs over 49ers"
+    ],
+    [
+     "2",
+     "Mahomes TD passes"
+    ],
+    [
+     "20",
+     "McCaffrey rushing yards"
+    ]
+   ],
+   "hook": "The Chiefs just *knocked off the NFL's best team.*",
+   "payoff": "*20-9.* The league's top-scoring offense got *nine points.*",
+   "question": "Chiefs contenders again, or just one good day?",
+   "photo": {
+    "file": "assets/photos/2026-12-27-sports-mahomes.jpg",
+    "credit": "2025 photo: All-Pro Reels, CC BY-SA 4.0"
+   },
+   "focus": [
+    0.3,
+    0.0
+   ],
+   "caption": "The NFL's highest-scoring offense walked into Arrowhead and left with nine points. Chiefs 20, 49ers 9. Mahomes threw two TDs, and McCaffrey got 20 yards on 10 carries.\n\nChiefs contenders again, or just one good day?\n\nFull story: link in bio.\n\n#chiefs #49ers #mahomes #nfl #sportsunc"
+  }
+ ]
+}
