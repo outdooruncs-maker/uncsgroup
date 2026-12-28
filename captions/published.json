@@ -1577,6 +1577,18 @@
   "news-pm": {
    "ig_reel": "done 20:03 via Business Suite (Chrome)",
    "story": "done 20:04 via Business Suite (Chrome)"
+  },
+  "game-pm": {
+   "ig_reel": "done 20:06 via Business Suite (Chrome)",
+   "story": "done 20:07 via Business Suite (Chrome)"
+  },
+  "finance-pm": {
+   "ig_reel": "done 20:09 via Business Suite (Chrome)",
+   "story": "done 20:10 via Business Suite (Chrome)"
+  },
+  "drip-pm": {
+   "ig_reel": "done 20:12 via Business Suite (Chrome)",
+   "story": "done 20:13 via Business Suite (Chrome)"
   }
  }
 }
