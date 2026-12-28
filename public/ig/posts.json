@@ -136,21 +136,6 @@
  },
  {
   "date": "2026-12-27",
-  "order": 100,
-  "paper": "sports",
-  "paper_name": "Sports Unc",
-  "accent": "#b3261e",
-  "story": "s-illinois-35-14-north-carolina-dukes-mayo-bowl-eisenmenger",
-  "headline": "Freshman's First Start: Three TDs and a Bowl MVP",
-  "url": "https://www.sportsunc.com/football/freshman-eisenmenger-throws-three-tds-as-illinois-routs-unc-35-14/",
-  "image": "2026-12-27-sports-pmbackup.jpg",
-  "key": "sports-pmbackup",
-  "extra": true,
-  "alt": "Sports Unc: Freshman's First Start: Three TDs and a Bowl MVP. Photo: Illinois quarterback Dane Eisenmenger smiles holding the Duke's Mayo Bowl MVP trophy",
-  "credit": "Photo: Illinois Athletics"
- },
- {
-  "date": "2026-12-27",
   "order": 8,
   "paper": "casa",
   "paper_name": "Casa Aunt",
