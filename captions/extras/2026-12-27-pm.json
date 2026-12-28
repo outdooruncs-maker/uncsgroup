@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-27",
+ "slot": "pm",
+ "note": "Owner's hand evening run, Dec. 27, 2026.",
+ "posts": [
+  {
+   "paper": "outdoor",
+   "story": "s-lafd-weighs-billing-influencer-la-river-raft-stunt-dec-2026",
+   "edition": "2026-12-26-outdoor.json",
+   "kicker": "Paddling",
+   "headline": "LAFD May Bill an Influencer for His LA River Raft Stunt",
+   "stats": [
+    [
+     "68 min",
+     "Searching the water"
+    ],
+    [
+     "100+",
+     "Rescue personnel"
+    ],
+    [
+     "$18",
+     "What the raft cost"
+    ]
+   ],
+   "hook": "He rafted the LA River *in a storm.* Should he *get the bill?*",
+   "payoff": "100+ rescuers searched. One estimate of the cost: *$75,000 to $100,000.*",
+   "photo": {
+    "file": "assets/photos/2026-12-27-outdoor-pm-lariver.jpg",
+    "credit": "LA River in calm weather, 2019: Downtowngal, CC BY-SA 4.0"
+   },
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "caption": "An influencer took an $18 inflatable raft down the Los Angeles River on Dec. 1, during a Level 4 excessive rainfall warning. He capsized, and witnesses called 911.\n\nMore than 100 personnel, two helicopters and swiftwater teams searched, Paddling Magazine reported. He got out on his own. LAFD says it's exploring how to recover the cost with the City Attorney's Office. A former battalion chief told CBS News it could run $75,000 to $100,000.\n\nShould he pay for the rescue, or does billing people make them afraid to call 911?\n\nPictured: the river on a calm day in 2019. Stay out of flood channels when it rains.\n\nFull story: link in bio.\n\n#lariver #kayaking #paddling #losangeles #outdoorunc",
+   "key": "outdoor-pm"
+  },
+  {
+   "paper": "fun",
+   "story": "s-los-angeles-rose-parade-2027-rain-forecast-camping-rules-grandstands",
+   "edition": "2026-12-27-west.json",
+   "kicker": "New Year's Day",
+   "headline": "Rain Is in the Forecast for the 138th Rose Parade",
+   "stats": [
+    [
+     "8 a.m.",
+     "Friday, Jan. 1 start"
+    ],
+    [
+     "5.5 mi",
+     "Parade route"
+    ],
+    [
+     "$82-$133",
+     "Grandstand seats"
+    ]
+   ],
+   "hook": "The Rose Parade *could get soaked* this year.",
+   "payoff": "Rain's in the forecast for *Jan. 1,* and *tents are banned* on the route.",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "caption": "Bring a poncho. The National Weather Service forecast issued early Sunday calls for rain in Los Angeles on New Year's Eve and again on New Year's Day, right when the 138th Rose Parade steps off at 8 a.m. Friday.\n\nCamping out? You can hold a sidewalk spot from noon on Dec. 31, but no tents, no sofas and no roping off space. Grandstand seats run $82 to $133, clear bags only.\n\nWould you still camp out in the rain, or is this a couch year?\n\nForecasts change, so check again before you go.\n\nFull story: link in bio.\n\n#roseparade #pasadena #newyearsday #losangeles #fununc",
+   "key": "fun-pm"
+  },
+  {
+   "paper": "news",
+   "story": "s-trump-wont-sign-export-controls-modernization-act-becomes-law",
+   "edition": "2026-12-27-news.json",
+   "kicker": "Washington",
+   "headline": "Trump Won't Sign AI Chip Export Bill but Will Let It Become Law",
+   "stats": [
+    [
+     "Dec. 21",
+     "Bill sent to Trump"
+    ],
+    [
+     "Jan. 1",
+     "Deadline to sign or veto"
+    ],
+    [
+     "Unanimous",
+     "Vote in Congress"
+    ]
+   ],
+   "hook": "Trump *won't sign* the AI chip bill. It *becomes law anyway.*",
+   "payoff": "He says it hurts *ties with China.* Congress passed it *unanimously.*",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "caption": "Three days after saying he would sign it, President Trump said Sunday he won't put his name on a bill tightening exports of advanced chips to China. He'll let it become law without his signature.\n\nTrump wrote that the bill \"does serious damage to our relationship with China\" and hurts farmers. Congress passed it unanimously, aiming to limit the flow of advanced chips to China and improve oversight.\n\nTougher chip rules: needed for security, or not worth the fight with China?\n\nFull story from News Unc: link in bio.\n\n#trump #china #ai #chips #newsunc",
+   "key": "news-pm"
+  },
+  {
+   "paper": "game",
+   "story": "s-monument-valley-3-free-epic-until-monday",
+   "edition": "2026-12-27-pm.json",
+   "kicker": "Free game",
+   "headline": "Monument Valley 3 Is Free on Epic Until Monday Morning",
+   "stats": [
+    [
+     "Free",
+     "On the Epic Games Store"
+    ],
+    [
+     "8 a.m. PT",
+     "Offer ends Monday, Dec. 28"
+    ],
+    [
+     "$14.99",
+     "Regular price on Steam"
+    ]
+   ],
+   "hook": "*Monument Valley 3* is *free* right now.",
+   "payoff": "Claim it on Epic by *8 a.m. PT Monday* and *it's yours to keep.*",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "caption": "Free game alert. Monument Valley 3 is free to claim and keep on the Epic Games Store until 8 a.m. Pacific on Monday, Dec. 28.\n\nIt's a calm puzzle game: you twist impossible buildings until a path appears. It's $14.99 at regular price on Steam. You'll need an Epic account to claim it, and the next mystery game unlocks when this one leaves.\n\nWhat's the best free game you've claimed this month?\n\nFull story from Game Unc: link in bio.\n\n#monumentvalley3 #epicgames #freegames #pcgaming #gameunc",
+   "key": "game-pm"
+  },
+  {
+   "paper": "finance",
+   "story": "s-redfin-home-prices-slip-november-2026",
+   "edition": "2026-12-27-finance.json",
+   "kicker": "Housing",
+   "headline": "Home Prices Slip for the First Time Since July 2025",
+   "stats": [
+    [
+     "-0.1%",
+     "Oct. to Nov., U.S."
+    ],
+    [
+     "-3.8%",
+     "Seattle, steepest drop"
+    ],
+    [
+     "+2.9%",
+     "U.S. vs. a year ago"
+    ]
+   ],
+   "hook": "Home prices *just fell* for the first time since 2025.",
+   "payoff": "Down *0.1%* in November, Redfin says. Seattle fell *3.8%.*",
+   "photo": {
+    "file": "assets/photos/2026-12-27-finance-pm-forsale.jpg",
+    "credit": "2023 photo: Infrogmation of New Orleans, CC BY-SA 4.0"
+   },
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "caption": "U.S. home prices slipped 0.1% from October to November, the first monthly drop since July 2025, Redfin reported. Prices fell in 22 of the 50 biggest metros, led by Seattle at 3.8%.\n\nThey're still 2.9% higher than a year ago. The 30-year mortgage rate averaged 7.2% in November, and sales fell to their lowest level in over a decade.\n\nStart of a real drop, or just a blip?\n\nFull story from Finance Unc: link in bio. News, not financial advice.\n\n#housingmarket #homeprices #realestate #mortgagerates #financeunc",
+   "key": "finance-pm"
+  },
+  {
+   "paper": "drip",
+   "story": "b-lego-speed-champions-f1-collectors-pack-66839",
+   "edition": "2026-12-27-pm.json",
+   "kicker": "LEGO",
+   "headline": "LEGO's F1 Collector's Pack Puts All 11 Teams in One Box",
+   "stats": [
+    [
+     "$329.89",
+     "Pre-order price"
+    ],
+    [
+     "11",
+     "2027 F1 team cars"
+    ],
+    [
+     "Mar. 1",
+     "Ship date"
+    ]
+   ],
+   "hook": "All *11 F1 teams.* One LEGO box.",
+   "payoff": "*$329.89,* only on Amazon. It ships *Monday, March 1.*",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "caption": "The whole grid in one box. LEGO's Speed Champions F1 Collector's Pack (66839) has all 11 of the 2027 Formula 1 team cars plus an exclusive poster, per The Brick Fan. It's an Amazon exclusive at $329.89, pre-orders are open, and it ships Mon, Mar 1.\n\nHeads up: that's the same price as buying the 11 cars one by one, so the poster is the only bonus.\n\nFull grid, or just your team's car?\n\nFull story from Drip Unc: link in bio.\n\n#legof1 #speedchampions #formula1 #lego #dripunc",
+   "key": "drip-pm"
+  },
+  {
+   "paper": "fashion",
+   "story": "s-cabellocorto-tiktok-mexico-no-1-replaces-cabellolargo-three-prices-999-to-16999",
+   "edition": "2026-12-27.json",
+   "kicker": "Hair",
+   "headline": "Short Hair Takes No. 1 From Long Hair on TikTok Mexico",
+   "stats": [
+    [
+     "No. 1",
+     "TikTok Mexico, beauty"
+    ],
+    [
+     "4.6M",
+     "Views in seven days"
+    ],
+    [
+     "$9.99",
+     "Wax stick to style it"
+    ]
+   ],
+   "hook": "Short hair just *knocked long hair off No. 1.*",
+   "payoff": "It's *TikTok Mexico's* top beauty tag. The cut to ask for: *the bixie.*",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "caption": "The big chop is winning. #cabellocorto (short hair) is now No. 1 on TikTok's beauty list for Mexico, with 4.6 million views in seven days. It took the spot from #cabellolargo (long hair).\n\nThe 2027 cuts stylists name are softer than a classic pixie: the bixie, the \"shixie,\" a lived-in bob, a short wolf cut. Aunt's pick is the bixie or the lived-in bob, because they grow out easily.\n\nChop it or keep it long?\n\nFull story from Fashion Aunt: link in bio.\n\n#cabellocorto #shorthair #bixie #haircut #fashionaunt",
+   "key": "fashion-pm"
+  },
+  {
+   "paper": "casa",
+   "story": "3-in-4-homeowners-putting-off-repairs-mr-handyman-survey-december-2026-diyers-finish-49-percent-how-to-finish-yours",
+   "kicker": "DIY",
+   "headline": "DIYers Finish Only About Half the Repairs They Start",
+   "stats": [
+    [
+     "49%",
+     "Of started repairs finished"
+    ],
+    [
+     "3 in 4",
+     "Are putting one off"
+    ],
+    [
+     "44%",
+     "Don't know how to fix it"
+    ]
+   ],
+   "hook": "DIYers finish *only half* the repairs they start.",
+   "payoff": "And *3 in 4 homeowners* are putting one off *right now.*",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "caption": "Be honest, how many half-done projects are in your house? People who do their own repairs say they've completely finished only about 49% of the ones they started. Nearly 75% of homeowners are putting off at least one right now.\n\nThat's from a survey of 2,000 homeowners paid for by Mr. Handyman, which sells repair services, so keep that in mind. Painting is the job people put off most.\n\nCasa Aunt's trick: pick the smallest job that bugs you daily, and buy everything in one trip.\n\nWhat's the repair you keep putting off?\n\nFull story from Casa Aunt: link in bio.\n\n#diy #homerepair #homeowner #homeimprovement #casaaunt",
+   "key": "casa-pm"
+  }
+ ]
+}

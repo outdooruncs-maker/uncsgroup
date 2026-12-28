@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-27",
+ "slot": "sports-backup",
+ "note": "Backup if Sports Unc has no 49ers-Chiefs result story by the end of the run.",
+ "posts": [
+  {
+   "paper": "sports",
+   "story": "s-illinois-35-14-north-carolina-dukes-mayo-bowl-eisenmenger",
+   "edition": "2026-12-26-sports.json",
+   "kicker": "Bowl season",
+   "headline": "Freshman's First Start: Three TDs and a Bowl MVP",
+   "stats": [
+    [
+     "35-14",
+     "Illinois over UNC"
+    ],
+    [
+     "3",
+     "TD passes"
+    ],
+    [
+     "19 of 24",
+     "For 226 yards"
+    ]
+   ],
+   "hook": "His *first college start.* Bowl MVP.",
+   "payoff": "Illinois freshman *Dane Eisenmenger:* 19 of 24, *three TDs,* 35-14 over UNC.",
+   "question": "Is Illinois a playoff team next year?",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "caption": "First career start: 19 of 24, 226 yards, three touchdowns. True freshman Dane Eisenmenger won MVP as Illinois beat UNC 35-14 in the Duke's Mayo Bowl.\n\nIs Illinois a playoff team next year?\n\nFull story: link in bio.\n\n#illini #collegefootball #dukesmayobowl #unc #sportsunc",
+   "key": "sports-pmbackup"
+  }
+ ]
+}
