@@ -1616,19 +1616,23 @@
   "computer": "desktop FalconNW-Arc",
   "outdoor": {
    "ig_reel": "done 06:31 via Business Suite (Chrome)",
-   "story": "done 06:32 via Business Suite (Chrome)"
+   "story": "done 06:32 via Business Suite (Chrome)",
+   "page_reel": "done 07:16 via Business Suite (Chrome)"
   },
   "fun": {
    "ig_reel": "done 06:34 via Business Suite (Chrome)",
-   "story": "done 06:35 via Business Suite (Chrome)"
+   "story": "done 06:35 via Business Suite (Chrome)",
+   "page_reel": "done 07:17 via Business Suite (Chrome)"
   },
   "sports": {
    "ig_reel": "done 06:37 via Business Suite (Chrome)",
-   "story": "done 06:38 via Business Suite (Chrome)"
+   "story": "done 06:38 via Business Suite (Chrome)",
+   "page_reel": "done 07:18 via Business Suite (Chrome)"
   },
   "news": {
    "ig_reel": "done 06:40 via Business Suite (Chrome)",
-   "story": "done 06:42 via Business Suite (Chrome)"
+   "story": "done 06:42 via Business Suite (Chrome)",
+   "page_reel": "done 07:19 via Business Suite (Chrome)"
   },
   "finance": {
    "ig_reel": "done 06:43 via Business Suite (Chrome)",
@@ -1648,7 +1652,8 @@
   },
   "game": {
    "ig_reel": "done 07:10 via Business Suite (Chrome)",
-   "story": "done 07:12 via Business Suite (Chrome)"
+   "story": "done 07:12 via Business Suite (Chrome)",
+   "page_reel": "done 07:21 via Business Suite (Chrome)"
   },
   "uncs_group": "carousel via Business Suite (Chrome), 10 slides, published 07:14"
  }
