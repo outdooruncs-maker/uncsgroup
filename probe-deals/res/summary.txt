@@ -1,0 +1,24 @@
+andaseat.com	andaseat.com	products=59	deals25+=2	
+tikibrand.com	tikibrand.com	products=79	deals25+=4	
+clickandgrow.com	clickandgrow.com	products=137	deals25+=5	
+fanttik.com	fanttik.com	products=225	deals25+=30	
+us.switch-bot.com	us.switch-bot.com	products=176	deals25+=4	
+timex.com	timex.com	products=848	deals25+=57	
+twopagescurtains.com	twopagescurtains.com	products=1824	deals25+=36	
+us.ugreen.com	us.ugreen.com	products=178	deals25+=38	
+kingkoilairbeds.com	kingkoilairbeds.com	products=1	deals25+=1	
+apebornfitness.com	apebornfitness.com	products=154	deals25+=139	
+zapakavintage.com	zapakavintage.com	products=0	deals25+=0	<urlopen error [Errno -2] Name or service not known>
+cashmereboutique.com	cashmereboutique.com	products=135	deals25+=132	
+soccergarage.com	soccergarage.com	products=0	deals25+=0	Expecting value: line 1 column 1 (char 0)
+powersystems.com	powersystems.com	products=539	deals25+=85	
+rarartacabinets.com	rarartacabinets.com	products=0	deals25+=0	Expecting value: line 1 column 1 (char 0)
+perfumania.com	perfumania.com	products=2000	deals25+=426	
+fragranceshop.com	fragranceshop.com	products=0	deals25+=0	HTTP Error 403: Forbidden
+techforless.com	techforless.com	products=2000	deals25+=1003	
+silverrushstyle.com	silverrushstyle.com	products=0	deals25+=0	HTTP Error 404: Not Found
+americanhatmakers.com	americanhatmakers.com	products=802	deals25+=72	
+unice.com	unice.com	products=0	deals25+=0	HTTP Error 404: Not Found
+kingscamo.com	kingscamo.com	products=458	deals25+=376	
+foreo.com	foreo.com	products=0	deals25+=0	HTTP Error 404: Not Found
+opticsplanet.com	opticsplanet.com	products=0	deals25+=0	Expecting value: line 1 column 1 (char 0)
