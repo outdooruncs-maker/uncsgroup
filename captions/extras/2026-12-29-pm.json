@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-29",
+ "slot": "pm",
+ "note": "Owner's hand afternoon run, Dec. 29, 2026.",
+ "posts": [
+  {
+   "paper": "sports",
+   "kicker": "NBA",
+   "headline": "Reports: Warriors Land Anthony Davis for Draymond Green",
+   "stats": [
+    [
+     "4",
+     "Titles Green won there"
+    ],
+    [
+     "24.2",
+     "Davis' points a game"
+    ],
+    [
+     "2032",
+     "First-rounder in the deal"
+    ]
+   ],
+   "hook": "Draymond Green is reportedly *leaving the Warriors.*",
+   "payoff": "Golden State gets *Anthony Davis* to play next to *Steph Curry.*",
+   "caption": "Fifteen years, four titles, and Draymond Green is headed to Washington.\n\nThe Warriors are getting Anthony Davis from the Wizards for Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, ESPN's Shams Charania reports. Neither team had announced it when our story ran.\n\nDavis is averaging 24.2 points and 11.3 rebounds. The Warriors are 16-17.\n\nWho won this trade?\n\nPictured: Davis with the Lakers in November 2023.\n\nFull story: link in bio.\n\n#warriors #anthonydavis #draymondgreen #nba #sportsunc",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "key": "sports-pm",
+   "question": "Who won this trade?",
+   "story": "s-warriors-land-anthony-davis-draymond-green-porzingis-moody-to-wizards",
+   "edition": "2026-12-29-sports.json",
+   "photo": {
+    "file": "assets/photos/2026-12-29-sports-pm.jpg",
+    "credit": "Davis with the Lakers, 2023: Erik Drost, CC BY 2.0"
+   }
+  },
+  {
+   "paper": "outdoor",
+   "kicker": "Snow",
+   "headline": "Blizzard Warning Reaches Yosemite and Sequoia",
+   "stats": [
+    [
+     "7-10 ft",
+     "Above 8,000 feet"
+    ],
+    [
+     "70 mph",
+     "Gusts, mostly up high"
+    ],
+    [
+     "4 a.m. Sat.",
+     "Warning ends"
+    ]
+   ],
+   "hook": "The Blizzard Warning just *reached Yosemite.*",
+   "payoff": "And *Sequoia.* SoCal's mountains are under a *storm watch* from *Thursday.*",
+   "caption": "This isn't just a Tahoe storm anymore. The Sierra above 6,000 feet, from Yosemite south to Tulare County, is under a Blizzard Warning until 4 a.m. Saturday. That covers Yosemite outside the valley, Kings Canyon and Sequoia, with 7 to 10 feet of snow forecast above 8,000 feet.\n\nThe weather service says to travel only in an emergency. If you get stranded, stay with your vehicle.\n\nSoCal: a Winter Storm Watch covers the San Bernardino and Riverside County mountains from Thursday afternoon through Saturday morning, with 2 to 6 feet possible above 8,000 feet.\n\nCheck Caltrans QuickMap or 1-800-427-7623 before you go. Did you have New Year's plans up there? Are you moving them?\n\nPictured: the storm over California at 1:31 p.m. PT Tuesday, Dec. 29, from a NOAA satellite.\n\nFull story: link in bio.\n\n#yosemite #sequoia #bigbear #blizzard #outdoorunc",
+   "focus": [
+    0.52,
+    0.4
+   ],
+   "key": "outdoor-pm",
+   "story": "s-blizzard-warning-yosemite-sequoia-socal-mountains-winter-storm-watch-dec-29",
+   "edition": "2026-12-29-outdoor.json",
+   "photo": {
+    "file": "assets/photos/2026-12-29-outdoor-pm-goes.jpg",
+    "credit": "Dec. 29, 1:31 p.m. PT: NOAA GOES-West"
+   }
+  },
+  {
+   "paper": "fun",
+   "kicker": "Airports",
+   "headline": "7.72 Million Travelers Are Expected at Airports by New Year's Eve",
+   "stats": [
+    [
+     "7.72M",
+     "Expected Dec. 29-31"
+    ],
+    [
+     "7.35M",
+     "Expected Dec. 22-24"
+    ],
+    [
+     "+3.48%",
+     "From last year"
+    ]
+   ],
+   "hook": "The New Year's airport rush is *bigger than Christmas.*",
+   "payoff": "TSA expects *7.72 million people* in *three days.*",
+   "caption": "If the airport feels packed, it is. TSA expects to screen 7.72 million people from Tuesday through Thursday. For Dec. 22 to 24, it projected 7.35 million.\n\nBefore you leave home: check your flight in the app, have your REAL ID or passport ready, and give yourself extra time. If your Dec. 28 or 29 trip touched the Northeast, look up your airline's storm waiver. Several have one.\n\nHow early do you get to the airport: two hours, or when they're boarding?\n\nPictured: a TSA checkpoint in New Orleans in 2020.\n\nFull story: link in bio.\n\n#tsa #airport #newyears #traveltips #fununc",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "key": "fun-pm",
+   "story": "s-tsa-7-72-million-travelers-dec-29-31-new-years-airport-rush-storm-waivers",
+   "edition": "2026-12-29.json",
+   "photo": {
+    "file": "assets/photos/2026-12-29-fun-pm.jpg",
+    "credit": "New Orleans airport, 2020: Tony Webster, CC BY 2.0"
+   }
+  },
+  {
+   "paper": "news",
+   "kicker": "Courts",
+   "headline": "Judge: $100,000-a-Month Truth Social Feed Is Likely Unconstitutional",
+   "stats": [
+    [
+     "$100,000",
+     "Price per month"
+    ],
+    [
+     "Dec. 28",
+     "Ruling"
+    ],
+    [
+     "Not yet",
+     "Service blocked"
+    ]
+   ],
+   "hook": "Real-time access to Trump's posts costs *$100,000 a month.*",
+   "payoff": "A judge says that's *likely unconstitutional.* It *isn't blocked yet.*",
+   "caption": "Trump Media sells \"real-time\" access to Truth Social posts, including President Trump's, for $100,000 a month. On Monday a federal judge in New York said the service likely violates the First and Fifth Amendments, Variety reported.\n\nJudge J. Paul Oetken let the lawsuit go ahead but hasn't blocked the service. He wants more briefing on how far an order should go. The Intercept and the Freedom of the Press Foundation brought the case.\n\nTrump Media has argued it's \"no different than FDR's fireside chats,\" according to a group on the other side of the case.\n\nFair business, or should a president's posts reach everyone at once?\n\nPictured: a Southern District of New York courthouse in 2024.\n\nFull story from News Unc: link in bio.\n\n#truthsocial #firstamendment #courts #news #newsunc",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "key": "news-pm",
+   "story": "s-judge-oetken-truth-social-api-likely-unconstitutional",
+   "edition": "2026-12-29-news.json",
+   "photo": {
+    "file": "assets/photos/2026-12-29-news-pm.jpg",
+    "credit": "Manhattan courthouse, 2024: Kidfly182, CC BY 4.0"
+   }
+  },
+  {
+   "paper": "game",
+   "kicker": "Indie spotlight",
+   "headline": "No More BzZz Makes You Kill All 110 Trillion Mosquitoes",
+   "stats": [
+    [
+     "110 trillion",
+     "Mosquitoes to kill"
+    ],
+    [
+     "4",
+     "Players in co-op"
+    ],
+    [
+     "Dec. 29",
+     "Out on Steam"
+    ]
+   ],
+   "hook": "Your job: kill *every mosquito on Earth.*",
+   "payoff": "All *110 trillion.* Start with *a newspaper.* End with *flamethrowers.*",
+   "caption": "You know the sound. Light on, it stops. Light off, it's back. No More BzZz, out today on Steam, lets you settle the score with all 110 trillion mosquitoes on Earth.\n\nYou start with a rolled-up newspaper and a frying pan, then work up to tennis-ball launchers, a music cannon and giant mosquito bosses. Up to four players can team up online, and yes, you sell the bugs as protein bars.\n\nThe developers say they used AI tools for translations, promo images and some 3D models and menus, reviewed by people. They also sent us two free keys; we weren't paid for this.\n\nWhat's your real-life mosquito weapon of choice?\n\nFull story from Game Unc: link in bio.\n\n#indiegames #steam #coopgames #nomorebzzz #gameunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "key": "game-pm",
+   "story": "b-indie-spotlight-no-more-bzzz-mosquito-co-op",
+   "edition": "2026-12-29.json"
+  },
+  {
+   "paper": "finance",
+   "kicker": "Taxes",
+   "headline": "IRS Sets the 2027 Business Mileage Rate at 76.5 Cents",
+   "stats": [
+    [
+     "76.5¢",
+     "Business miles, 2027"
+    ],
+    [
+     "$7,650",
+     "Deduction on 10,000 miles"
+    ],
+    [
+     "14¢",
+     "Charity miles"
+    ]
+   ],
+   "hook": "Drive for your own business? *Every mile counts.*",
+   "payoff": "The 2027 rate is *76.5 cents.* 10,000 miles is a *$7,650 deduction.*",
+   "caption": "If you're self-employed and drive for work, the IRS just set your 2027 number: 76.5 cents a mile, starting Jan. 1. That's half a cent more than now.\n\nDoing your 2026 taxes this spring? Use 72.5 cents for January through June and 76 cents for July through December. Keep a log of dates, miles and the reason for each trip.\n\nMost employees can't deduct their own mileage, but many employers pay it back at this rate.\n\nDo you actually keep a mileage log, or guess in April?\n\nPictured: an old Citroën's odometer.\n\nFull story from Finance Unc: link in bio. General tax information, not tax advice.\n\n#irs #taxes #selfemployed #mileage #financeunc",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "key": "finance-pm",
+   "story": "s-irs-2027-standard-mileage-rate-76-5-cents",
+   "edition": "2026-12-29-finance.json"
+  },
+  {
+   "paper": "drip",
+   "kicker": "Sneakers",
+   "headline": "Corteiz x Nike Shox \"Black Widow\" Hits SNKRS Wednesday",
+   "stats": [
+    [
+     "$190",
+     "Retail"
+    ],
+    [
+     "7 a.m. PT",
+     "Wednesday, Dec. 30"
+    ],
+    [
+     "IQ9951-002",
+     "Style code"
+    ]
+   ],
+   "hook": "Missed the Corteiz Shox? *Round two is tomorrow.*",
+   "payoff": "SNKRS, *Wednesday, 7 a.m. PT,* for *$190.*",
+   "caption": "Missed the Christmas Day drop? The Corteiz x Nike Shox R419 \"Black Widow\" is on SNKRS Wednesday, Dec. 30 at 10 a.m. ET / 7 a.m. PT for $190.\n\nBlack ribbed upper, red plate and pods, silver columns, plus a Shox keyring. Hypebeast calls it the last of the Marvel-themed trio, after \"Mystique\" and \"Silver Surfer.\"\n\nShox in 2026: back for real, or leave them in 2003?\n\nFull story: link in bio.\n\n#corteiz #nikeshox #snkrs #sneakers #dripunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "key": "drip-pm",
+   "story": "s-corteiz-nike-shox-r419-black-university-red-iq9951-002-snkrs-dec-30",
+   "edition": "2026-12-29-pm.json"
+  },
+  {
+   "paper": "fashion",
+   "kicker": "Kering",
+   "headline": "A Second Leaked Clip: Top Clients Milked \"Like Cows\"",
+   "stats": [
+    [
+     "Dec. 4",
+     "Gucci meeting"
+    ],
+    [
+     "46 sec",
+     "Length of the clip"
+    ],
+    [
+     "~50%",
+     "Kering shares' fall this year"
+    ]
+   ],
+   "hook": "Gucci's parent company has *a second leaked clip.*",
+   "payoff": "Its CEO says big spenders get *milked \"like cows.\"*",
+   "caption": "First it was \"we ripped off the consumer.\" Now there's another video from the same Dec. 4 meeting at Gucci.\n\nThis one shows Luca de Meo, CEO of Gucci's owner Kering, talking about the clients who spend the most. Reuters, citing WWD, translates him as describing people \"you milk like cows until exhaustion.\" He was speaking Italian, and the translations differ between outlets.\n\nReuters couldn't immediately reach Kering for comment. About the first clip, Gucci has said the excerpts don't convey the full discussion.\n\nDoes this change how you feel about luxury shopping, or did you figure?\n\nPictured: Kering's headquarters in Paris.\n\nFull story from Fashion Aunt: link in bio.\n\n#kering #gucci #luxury #fashionnews #fashionaunt",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "key": "fashion-pm",
+   "story": "s-kering-de-meo-leaked-clip-vics-milk-like-cows-gucci-dec-4-meeting",
+   "edition": "2026-12-29.json"
+  },
+  {
+   "paper": "casa",
+   "kicker": "Holiday",
+   "headline": "When Should the Christmas Tree Come Down?",
+   "stats": [
+    [
+     "35%",
+     "Tree fires that hit in January"
+    ],
+    [
+     "143",
+     "Tree home fires a year"
+    ],
+    [
+     "$15M",
+     "Damage a year"
+    ]
+   ],
+   "hook": "Is your Christmas tree *still up?*",
+   "payoff": "*35%* of Christmas tree home fires happen *in January.*",
+   "caption": "When does your tree come down: New Year's Day, Epiphany, or Valentine's?\n\nIf it's a real one, sooner is safer. The National Fire Protection Association says 35% of home fires involving Christmas trees happen in January, because a cut tree keeps drying out. They're rare, about 143 a year, but serious when they start.\n\nStill enjoying it? Keep the stand full every day. When it's done, pull a tree bag up around it, sweep instead of vacuuming, and take it to recycling the same day. Don't keep it in the garage, and never burn it in the fireplace.\n\nFull story from Casa Aunt: link in bio.\n\n#christmastree #homesafety #newyear #hometips #casaaunt",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "key": "casa-pm",
+   "story": "when-to-take-down-your-christmas-tree-nfpa-35-percent-of-tree-fires-in-january-how-to-recycle-it-and-pack-the-lights"
+  }
+ ]
+}
