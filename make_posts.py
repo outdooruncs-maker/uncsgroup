@@ -195,29 +195,30 @@ POSTS = [{'paper': 'outdoor',
   'photo': {'file': 'assets/photos/2026-12-29-news.jpg',
             'credit': 'Not the ship hit. Mozah, 2010: Nakilat, CC BY-SA 4.0'}},
  {'paper': 'game',
-  'story': 'b-indie-spotlight-no-more-bzzz-mosquito-co-op',
-  'kicker': 'Indie spotlight',
-  'headline': 'No More BzZz Makes You Kill All 110 Trillion Mosquitoes',
-  'hook': 'Your job: kill *every mosquito on Earth.*',
-  'payoff': 'All *110 trillion.* Start with *a newspaper.* End with *flamethrowers.*',
-  'stats': [('110 trillion', 'Mosquitoes to kill'), ('4', 'Players in co-op'), ('Today', 'Out on Steam')],
+  'story': 'b-industry-notebook-playstation-privacy-policy-ai-training',
+  'kicker': 'PlayStation',
+  'headline': "PlayStation's New Privacy Policy Covers Training AI",
+  'hook': "PlayStation's policy now lets Sony *train AI on your info.*",
+  'payoff': "No clear *way to opt out.* Sony hasn't said *which data it would use.*",
+  'stats': [('Sept. 29', 'Policy took effect'),
+            ('December', 'When emails went out'),
+            ('None found', 'Clear opt-out')],
   'focus': (0.5, 0.5),
-  'fb_hook': "There's a new co-op game where you kill every mosquito on Earth. All 110 trillion of them.",
-  'caption': "You know the sound. Light on, it stops. Light off, it's back. No More BzZz, set to launch today on "
-             'Steam, lets you settle the score with all 110 trillion mosquitoes on Earth.\n'
+  'fb_hook': 'Got a PlayStation privacy email? The new policy lets Sony use personal info to train AI.',
+  'caption': 'Check your inbox, PlayStation players. Sony is emailing users about a new global privacy policy that '
+             'says it may use personal information for "developing and training artificial intelligence and machine '
+             'learning models." It took effect Sept. 29.\n'
              '\n'
-             'You start with a rolled-up newspaper and a frying pan, then work up to tennis-ball launchers, a music '
-             'cannon and giant mosquito bosses. Up to four players can team up online, and yes, you sell the bugs as '
-             'protein bars.\n'
+             "Polygon and Push Square didn't find a clear way to opt out. Push Square notes the policy doesn't say "
+             "which data is used, and it does say Sony doesn't sell customer data. Sony says you don't need to do "
+             'anything for the changes to apply.\n'
              '\n'
-             'The developers say they used AI tools for translations, promo images and some 3D models and menus, '
-             "reviewed by people. They also sent us two free keys; we weren't paid for this.\n"
-             '\n'
-             "What's your real-life mosquito weapon of choice?\n"
+             'Does this change how you use your PlayStation, or did you assume it already?\n'
              '\n'
              'Full story from Game Unc: link in bio.\n'
              '\n'
-             '#indiegames #steam #coopgames #nomorebzzz #gameunc'},
+             '#playstation #ps5 #sony #ai #gameunc',
+  'edition': '2026-12-28-pm.json'},
  {'paper': 'finance',
   'story': 's-us-goods-trade-deficit-november-2026-162-7-billion',
   'kicker': 'Economy',
