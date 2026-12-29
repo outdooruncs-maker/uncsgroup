@@ -1744,47 +1744,65 @@
   "outdoor": {
    "ig_reel": "done 06:28 via Business Suite (Chrome)",
    "story": "done 06:29 via Business Suite (Chrome)",
-   "page_reel": "done 06:58 via Business Suite (Chrome)"
+   "page_reel": "done 06:58 via Business Suite (Chrome)",
+   "fb_time": "07:12",
+   "fb_url": "https://www.outdoorunc.com/camping/california-maps-out-three-new-central-valley-state-parks/"
   },
   "fun": {
    "ig_reel": "done 06:31 via Business Suite (Chrome)",
    "story": "done 06:33 via Business Suite (Chrome)",
-   "page_reel": "done 06:59 via Business Suite (Chrome)"
+   "page_reel": "done 06:59 via Business Suite (Chrome)",
+   "fb_time": "07:13",
+   "fb_url": "https://www.fununc.com/trips/flying-to-the-caribbean-this-week-what-the-cuba-airspace-ban-means-for/"
   },
   "sports": {
    "ig_reel": "done 06:35 via Business Suite (Chrome)",
    "story": "done 06:36 via Business Suite (Chrome)",
-   "page_reel": "done 07:00 via Business Suite (Chrome)"
+   "page_reel": "done 07:00 via Business Suite (Chrome)",
+   "fb_time": "07:14",
+   "fb_url": "https://www.sportsunc.com/tennis/alcaraz-says-his-right-knee-concerns-me-a-little-bit-before-melbourne/"
   },
   "news": {
    "ig_reel": "done 06:38 via Business Suite (Chrome)",
    "story": "done 06:39 via Business Suite (Chrome)",
-   "page_reel": "done 07:02 via Business Suite (Chrome)"
+   "page_reel": "done 07:02 via Business Suite (Chrome)",
+   "fb_time": "07:14",
+   "fb_url": "https://www.newsunc.com/world/trump-claims-total-control-of-hormuz-as-qatari-gas-carrier-is-hit/"
   },
   "game": {
    "ig_reel": "done 06:41 via Business Suite (Chrome)",
    "story": "done 06:42 via Business Suite (Chrome)",
-   "page_reel": "done 07:03 via Business Suite (Chrome)"
+   "page_reel": "done 07:03 via Business Suite (Chrome)",
+   "fb_time": "07:15",
+   "fb_url": "https://www.gameunc.com/video-games/industry-notebook-playstation-s-new-privacy-policy-covers-training-ai/"
   },
   "finance": {
    "ig_reel": "done 06:45 via Business Suite (Chrome)",
    "story": "done 06:45 via Business Suite (Chrome)",
-   "page_reel": "done 07:05 via Business Suite (Chrome)"
+   "page_reel": "done 07:05 via Business Suite (Chrome)",
+   "fb_time": "07:16",
+   "fb_url": "https://www.financeunc.com/economy/u-s-goods-trade-deficit-widens-to-162-7-billion-in-november/"
   },
   "drip": {
    "ig_reel": "done 06:48 via Business Suite (Chrome)",
    "story": "done 06:49 via Business Suite (Chrome)",
-   "page_reel": "done 07:07 via Business Suite (Chrome)"
+   "page_reel": "done 07:07 via Business Suite (Chrome)",
+   "fb_time": "07:17",
+   "fb_url": "https://www.dripunc.com/rides/porsche-s-all-electric-718-boxster-debuts-tue-feb-23/"
   },
   "fashion": {
    "ig_reel": "done 06:51 via Business Suite (Chrome)",
    "story": "done 06:52 via Business Suite (Chrome)",
-   "page_reel": "done 07:08 via Business Suite (Chrome)"
+   "page_reel": "done 07:08 via Business Suite (Chrome)",
+   "fb_time": "07:17",
+   "fb_url": "https://www.fashionaunt.com/news/gucci-bellettini-ripped-off-consumer-codacons-antitrust-complaint-gg-marmont/"
   },
   "casa": {
    "ig_reel": "done 06:54 via Business Suite (Chrome)",
    "story": "done 06:55 via Business Suite (Chrome)",
-   "page_reel": "done 07:10 via Business Suite (Chrome)"
+   "page_reel": "done 07:10 via Business Suite (Chrome)",
+   "fb_time": "07:18",
+   "fb_url": "https://www.casaaunt.com/trends/2027-paint-color-forecasts-tallied-nahb-13-picks-four-warm-browns-five-muted-tones-four-greens/"
   }
  }
 }
