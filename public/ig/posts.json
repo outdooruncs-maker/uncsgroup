@@ -136,6 +136,21 @@
  },
  {
   "date": "2026-12-28",
+  "order": 100,
+  "paper": "sports",
+  "paper_name": "Sports Unc",
+  "accent": "#b3261e",
+  "story": "s-circle-tonight-giants-at-lions-gibbs-2031-yards-nfc-north",
+  "headline": "Lions Hold Off the Giants 17-10 for a 10th Win in 11",
+  "url": "https://www.sportsunc.com/football/",
+  "image": "2026-12-28-sports-final.jpg",
+  "key": "sports-final",
+  "extra": true,
+  "alt": "Sports Unc: Lions Hold Off the Giants 17-10 for a 10th Win in 11. Photo: Fans fill Ford Field in Detroit before a Lions game, with the Ford Field sign and video board above the end zone",
+  "credit": "Ford Field, 2026: Michael Barera, CC BY-SA 4.0"
+ },
+ {
+  "date": "2026-12-28",
   "order": 8,
   "paper": "casa",
   "paper_name": "Casa Aunt",

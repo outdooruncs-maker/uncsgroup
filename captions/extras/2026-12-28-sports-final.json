@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-28",
+ "slot": "sports-final",
+ "note": "Owner's call, Dec. 28: post the result now; links to the football page because the write-up isn't up yet.",
+ "posts": [
+  {
+   "paper": "sports",
+   "key": "sports-final",
+   "story": "s-circle-tonight-giants-at-lions-gibbs-2031-yards-nfc-north",
+   "kicker": "NFL Week 16",
+   "headline": "Lions Hold Off the Giants 17-10 for a 10th Win in 11",
+   "stats": [
+    [
+     "17-10",
+     "Lions over Giants"
+    ],
+    [
+     "12-3",
+     "Tied with Chicago"
+    ],
+    [
+     "2",
+     "Gibbs touchdowns"
+    ]
+   ],
+   "hook": "The Lions have now *won 10 of 11.*",
+   "payoff": "They led *14-0,* then hung on. *Lions 17, Giants 10.*",
+   "question": "So, fraud or legit?",
+   "url": "https://www.sportsunc.com/football/",
+   "cta_line": "More NFL:",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "photo": {
+    "file": "assets/photos/2026-12-28-sports-final-fordfield.jpg",
+    "credit": "Ford Field, 2026: Michael Barera, CC BY-SA 4.0"
+   },
+   "caption": "We asked this morning. The Lions answered, sort of.\n\nDetroit went up 14-0, watched the Giants score 10 straight, then hung on 17-10. Jahmyr Gibbs scored both Lions touchdowns. That's 10 wins in 11 games.\n\nNow they're 12-3, level with Chicago atop the NFC North. Next up: at Chicago on Sunday.\n\nSo, fraud or legit?\n\nPictured: Ford Field before an earlier home game this year.\n\nMore NFL: link in bio.\n\n#lions #giants #nfl #mondaynightfootball #sportsunc"
+  }
+ ]
+}
