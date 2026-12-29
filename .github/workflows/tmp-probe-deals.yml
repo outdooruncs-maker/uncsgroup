@@ -2,7 +2,7 @@ name: tmp-probe-deals
 on:
   workflow_dispatch:
   push:
-    paths: ['probe-deals/scan.py', '.github/workflows/tmp-probe-deals.yml']
+    paths: ['probe-deals/img.py', '.github/workflows/tmp-probe-deals.yml']
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -11,9 +11,9 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - run: python3 probe-deals/scan.py "andaseat.com,tikibrand.com,clickandgrow.com,fanttik.com,us.switch-bot.com,timex.com,twopagescurtains.com,us.ugreen.com,kingkoilairbeds.com,apebornfitness.com,zapakavintage.com,cashmereboutique.com,soccergarage.com,powersystems.com,rarartacabinets.com,perfumania.com,fragranceshop.com,techforless.com,silverrushstyle.com,americanhatmakers.com,unice.com,kingscamo.com,foreo.com,opticsplanet.com"
+      - run: pip install -q pillow && python3 probe-deals/img.py
       - name: save results to the probe folder
         run: |
           git config user.name "${{ github.actor }}"
           git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
-          git add probe-deals/res && git commit -qm "tmp probe output [skip ci]" && git pull -q --rebase && git push -q
+          git add probe-deals/img && git commit -qm "tmp probe output [skip ci]" && git pull -q --rebase && git push -q
