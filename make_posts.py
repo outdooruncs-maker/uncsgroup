@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-28"
+DATE = "2026-12-29"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -87,217 +87,232 @@ DATE = "2026-12-28"
 # 0 to 1) to choose which part of the photo survives the crop, "edition" to pick a
 # file other than content/editions/<DATE>-<paper>.json or <DATE>.json.
 POSTS = [{'paper': 'outdoor',
-  'story': 's-traeger-sells-meater-wireless-thermometer-business-to-typhur-dec-2026',
-  'edition': '2026-12-27-outdoor.json',
-  'kicker': 'BBQ gear',
-  'headline': 'Traeger Is Selling MEATER, the Wireless Meat Thermometer',
-  'hook': 'Own a MEATER probe? *Traeger is selling the brand.*',
-  'payoff': 'The buyer is *Typhur,* a rival thermometer maker. Traeger bought it for about *$100 million.*',
-  'stats': [('2021', 'Traeger bought MEATER'),
-            ('~$100M', 'That deal, with earn-outs'),
-            ('Dec. 31', 'Sale expected to close by')],
-  'focus': (0.5, 0.55),
-  'fb_hook': 'Got a MEATER probe stuck in your brisket? Traeger is selling the whole brand to a rival.',
-  'caption': "If there's a MEATER probe in your roast, it's about to have a new owner. Traeger is selling the "
-             'wireless thermometer brand to Typhur, which makes its own wireless probes, and expects to close by the '
-             'end of December. No price was given.\n'
+  'story': 's-california-state-parks-forward-three-new-central-valley-parks-henry-coe-mount-stakes',
+  'kicker': 'State parks',
+  'headline': 'California Is Planning Three New State Parks',
+  'hook': 'California wants *three new state parks.*',
+  'payoff': 'All in the *Central Valley.* And Henry Coe is about to grow by *3,856 acres.*',
+  'stats': [('3', 'New parks planned'),
+            ('93,800', 'Acres at Henry Coe, soon'),
+            ('5,700+', 'Californians weighed in')],
+  'focus': (0.5, 0.5),
+  'fb_hook': 'California just mapped out three new state parks, and one of them could get campsites.',
+  'caption': 'Three new California state parks are on the drawing board, all in the Central Valley: Dust Bowl Camp '
+             'in Kern County, Feather River Park in Yuba County, and the San Joaquin River Parkway in Fresno and '
+             'Madera counties.\n'
              '\n'
-             'Traeger bought MEATER in 2021 in a deal worth about $100 million counting earn-outs, CookOut News '
-             "reported. The announcement doesn't say anything specific about the app, warranties or support, so keep "
-             'your receipt handy.\n'
+             "Don't load the car yet. There are no opening dates, and nothing about camping is final.\n"
              '\n'
-             'Wireless probe or old-school instant-read: what do you trust with a brisket?\n'
+             'The nearer win: Henry W. Coe State Park is set to add the 3,856-acre Mount Stakes property early next '
+             'year, growing to nearly 93,800 acres.\n'
+             '\n'
+             'What should the new parks have first: campsites, trails or river access?\n'
+             '\n'
+             'Pictured: looking south from Mount Stakes into Henry Coe.\n'
              '\n'
              'Full story from Outdoor Unc: link in bio.\n'
              '\n'
-             '#meater #traeger #bbq #smokedmeat #outdoorunc'},
+             '#california #stateparks #camping #henrycoe #outdoorunc',
+  'edition': '2026-12-28-outdoor.json'},
  {'paper': 'fun',
-  'story': 's-universal-orlando-fast-furious-hollywood-drift-coaster-2027-spinning-coaster',
-  'kicker': 'Theme parks',
-  'headline': "Universal Orlando's Fast & Furious Coaster Is Coming in 2027",
-  'hook': "Rip Ride Rockit's replacement *arrives in 2027.*",
-  'payoff': "It's a *spinning Fast & Furious coaster.* No opening date yet. *Spring is just a guess.*",
-  'stats': [('2027', 'Expected opening year'), ('2', 'Old rides it replaces'), ('No date', 'Announced by Universal')],
-  'focus': (0.5, 0.3),
-  'photo': {'file': 'assets/photos/2026-12-28-fun-rockit.jpg',
-            'credit': 'Rip Ride Rockit, the ride it replaces: Jeremy Thompson, CC BY 2.0'},
-  'fb_hook': 'The coaster replacing Rip Ride Rockit at Universal Orlando arrives in 2027, and it spins.',
-  'caption': "Rip Ride Rockit fans, here's what's taking its spot. A Fast & Furious Hollywood Drift coaster is "
-             "coming to Universal Studios Florida in 2027, Theme Park Insider reports. It's a spinning coaster, with "
-             'a different layout from the one that opened in California, because the Florida park is flat.\n'
+  'story': 's-cuba-airspace-ban-caribbean-flights-delta-waiver-american-cancels-cuba-through-jan-1',
+  'kicker': 'Travel alert',
+  'headline': 'Flying to the Caribbean This Week? Check Your Flight',
+  'hook': 'Flying to the Caribbean this week? *Check your flight now.*',
+  'payoff': 'Planes are *routing around Cuba.* Delta is waiving changes for *four airports.*',
+  'stats': [('4', "Airports in Delta's waiver"),
+            ('Jan. 1', "American's Cuba flights off through"),
+            ('Jan. 2', 'Rebook and fly by')],
+  'focus': (0.5, 0.45),
+  'fb_hook': 'Flying to Jamaica or Grand Cayman this week? Check your flight before you leave home.',
+  'caption': "Heading to the Caribbean for New Year's? Check your flight before you leave for the airport. After "
+             "Monday's U.S. strikes in Havana, the FAA barred U.S. airlines from Cuban airspace, and flights are "
+             'being routed around it. Some will run longer or late. As of Monday night the ban ran to 9 a.m. ET '
+             "Tuesday, and it wasn't clear if it would be extended.\n"
              '\n'
-             "Universal hasn't announced an opening date. Fans are guessing spring, so don't build a trip around it "
-             'yet.\n'
+             'Delta is letting people change Dec. 29-30 trips to, from or through Havana, Grand Cayman, Kingston and '
+             'Montego Bay. Rebook and fly by Jan. 2 in the same cabin and the fare difference is waived.\n'
              '\n'
-             'Pictured is Rip Ride Rockit, not the new ride.\n'
+             'American canceled its Cuba flights through Jan. 1. Carnival says its Caribbean cruises are sailing as '
+             'planned.\n'
              '\n'
-             'Fair trade, or do you want Rockit back?\n'
+             'Are you flying this week? What is your airline telling you?\n'
+             '\n'
+             "Pictured: a departures board at Miami's airport in 2010.\n"
              '\n'
              'Full story from Fun Unc: link in bio.\n'
              '\n'
-             '#universalorlando #fastandfurious #rollercoaster #themeparks #fununc'},
+             '#caribbean #traveltips #jamaica #flightdelays #fununc',
+  'photo': {'file': 'assets/photos/2026-12-29-fun.jpg', 'credit': 'Miami airport, 2010: Bobby Hidy, CC BY-SA 2.0'}},
  {'paper': 'sports',
-  'story': 's-circle-tonight-giants-at-lions-gibbs-2031-yards-nfc-north',
-  'kicker': 'Monday Night Football',
-  'headline': 'Lions Have Won Nine of 10. Giants Visit Tonight.',
-  'hook': 'The Lions have won 9 of 10. *Fraud or legit?*',
-  'payoff': '*2,031 yards* from Gibbs. *52 sacks* from the defense. Giants visit *tonight.*',
-  'question': 'Lions: fraud or legit, and why?',
-  'stats': [('9 of 10', 'Lions wins'), ('2,031', 'Gibbs scrimmage yards'), ('8:15 ET', 'Tonight, ESPN and ABC')],
-  'photo': {'file': 'assets/photos/2026-12-28-sports-lions.jpg', 'credit': 'Dec. 20 photo: Detroit Lions'},
-  'focus': (0.45, 0.3),
-  'fb_hook': 'The Lions have won 9 of 10 and host the Giants tonight. Fraud or legit?',
-  'caption': 'Nine wins in the last 10. Jahmyr Gibbs leads the NFL with 2,031 scrimmage yards. The defense leads it '
-             'with 52 sacks. A win over the Giants tonight ties Chicago for first in the NFC North.\n'
+  'story': 's-alcaraz-right-knee-treatment-six-kings-third-place-zverev',
+  'kicker': 'Tennis',
+  'headline': 'Alcaraz Says His Right Knee "Concerns" Him',
+  'hook': 'Alcaraz says his knee *concerns him.*',
+  'payoff': "The Australian Open starts *Jan. 17.* He's the *defending champion.*",
+  'stats': [('6-4, 7-5', 'Loss to Musetti'), ('No. 3', "Alcaraz's ranking"), ('Jan. 17', 'Australian Open starts')],
+  'focus': (0.62, 0.35),
+  'fb_hook': 'Alcaraz says his right knee concerns him, less than three weeks before the Australian Open.',
+  'caption': 'His title defense starts in under three weeks, and his knee is on his mind.\n'
              '\n'
-             'Lions: fraud or legit, and why?\n'
+             'Carlos Alcaraz lost to Lorenzo Musetti 6-4, 7-5 on Monday in Riyadh, then said his right knee '
+             '"concerns me a little bit." He also said it isn\'t why he lost, and that it\'ll be okay in the next '
+             'few days. He plays Zverev on Wednesday.\n'
              '\n'
-             '8:15 ET, ESPN and ABC. Full story: link in bio.\n'
+             "Who wins in Melbourne if he isn't 100 percent?\n"
              '\n'
-             '#lions #onepride #giants #mnf #sportsunc'},
+             'Full story: link in bio.\n'
+             '\n'
+             '#alcaraz #tennis #australianopen #sixkingsslam #sportsunc',
+  'question': "Who wins Melbourne if he isn't 100%?",
+  'photo': {'file': 'assets/photos/2026-12-29-sports.jpg', 'credit': 'Davis Cup Finals, Nov. 2026: Asdalol, CC0'}},
  {'paper': 'news',
-  'story': 's-us-strikes-cuba-havana-naval-shipyard-drones',
-  'kicker': 'Cuba',
-  'headline': 'U.S. Strikes Havana Shipyard in First Attack on Cuba Since 1961',
-  'hook': 'The U.S. *struck Havana* early this morning.',
-  'payoff': "It's the first U.S. attack on Cuba *since 1961.* Trump says it hit a drone program. *Cuba says it has "
-            'no offensive weapons.*',
-  'stats': [('2 a.m. ET', 'When it began, per CBS'),
-            ('1961', 'Last U.S. attack, NPR says'),
-            ('1', 'Person injured, Cuba says')],
-  'focus': (0.6, 0.55),
-  'photo': {'file': 'assets/photos/2026-12-28-news-havana.jpg',
-            'credit': 'Port of Havana, 2016 file photo: Christian Pirkl, CC BY-SA 4.0'},
-  'fb_hook': 'The U.S. struck a shipyard in Havana early this morning, its first attack on Cuba since 1961.',
-  'caption': 'The U.S. military struck a military facility and shipyard in the Port of Havana early Monday, '
-             'President Trump said, calling it "a precision strike" on Cuba\'s "offensive drone and missile '
-             'program." It\'s the first U.S. attack on Cuba since the Bay of Pigs in 1961, NPR reported.\n'
+  'story': 's-trump-total-control-hormuz-qatari-lng-carrier-bu-samra-hit',
+  'kicker': 'World',
+  'headline': 'A Gas Carrier Is Hit as Trump Claims "Total Control" of Hormuz',
+  'hook': 'Trump says the U.S. has *total control of Hormuz.*',
+  'payoff': 'The same day, a *Qatari gas carrier was hit* crossing it.',
+  'stats': [('4th', 'Qatari gas carrier incident this month'), ('0', 'Crew injured'), ('Dec. 28', 'Day of both')],
+  'focus': (0.5, 0.5),
+  'fb_hook': 'Trump claimed total control of the Strait of Hormuz the same day a gas carrier was hit there.',
+  'caption': 'President Trump told reporters Monday the U.S. has "total control of the Hormuz Strait" and that the '
+             'war with Iran is in its "final period."\n'
              '\n'
-             'Cuban President Miguel Díaz-Canel called it "a limited but completely unjustified attack" and said '
-             'Cuba has no offensive weapons to attack U.S. territory. He said one person was injured. NBC News and '
-             "the AP reported it wasn't clear whether the drone program Trump described exists. Two U.S. officials "
-             'told CBS News no further strikes were planned.\n'
+             'The same day, the Qatari gas carrier Bu Samra was hit by "unidentified objects" while crossing the '
+             "strait, its owner said Tuesday. No one was hurt, and the owner didn't say who was responsible. Al "
+             'Jazeera counts it as the fourth incident involving a Qatari gas carrier in Gulf waters this month.\n'
              '\n'
-             'Pictured: the Port of Havana in 2016. This story is developing.\n'
+             'The U.S. military also said it destroyed an Iranian sea drone Monday that it suspected of trying to '
+             'lay mines there.\n'
+             '\n'
+             'What would convince you the strait is safe again?\n'
+             '\n'
+             "Pictured: the Mozah, another carrier in the same fleet, in 2010. It isn't the ship that was hit.\n"
              '\n'
              'Full story from News Unc: link in bio.\n'
              '\n'
-             '#cuba #havana #worldnews #breakingnews #newsunc'},
+             '#hormuz #iran #qatar #worldnews #newsunc',
+  'photo': {'file': 'assets/photos/2026-12-29-news.jpg',
+            'credit': 'Not the ship hit. Mozah, 2010: Nakilat, CC BY-SA 4.0'}},
  {'paper': 'game',
-  'story': 's-indie-spotlight-tosha-free-browser-horror',
-  'edition': '2026-12-28-early.json',
-  'kicker': 'Indie Spotlight',
-  'headline': 'TOSHA Is a Free Browser Horror Game Set in the Winter of 2008',
-  'hook': 'A fox lives on this PC. *He wants the lamp off.*',
-  'payoff': '*TOSHA* is a *free horror game* you play in your browser. *No download.*',
-  'stats': [('Free', 'On itch.io'), ('~1 hour', 'To play through'), ('2008', 'When it is set')],
-  'focus': (0.5, 0.45),
-  'fb_hook': "A fox lives on this old PC, and he wants your desk lamp off. It's a free horror game 🦊",
-  'caption': "It's December 2008. You've got a secondhand PC, and a fox named Tosha lives on it. He wants your desk "
-             'lamp off. Then you go to open your door, and the door is gone.\n'
+  'story': 'b-indie-spotlight-no-more-bzzz-mosquito-co-op',
+  'kicker': 'Indie spotlight',
+  'headline': 'No More BzZz Makes You Kill All 110 Trillion Mosquitoes',
+  'hook': 'Your job: kill *every mosquito on Earth.*',
+  'payoff': 'All *110 trillion.* Start with *a newspaper.* End with *flamethrowers.*',
+  'stats': [('110 trillion', 'Mosquitoes to kill'), ('4', 'Players in co-op'), ('Today', 'Out on Steam')],
+  'focus': (0.5, 0.5),
+  'fb_hook': "There's a new co-op game where you kill every mosquito on Earth. All 110 trillion of them.",
+  'caption': "You know the sound. Light on, it stops. Light off, it's back. No More BzZz, set to launch today on "
+             'Steam, lets you settle the score with all 110 trillion mosquitoes on Earth.\n'
              '\n'
-             'TOSHA is a free horror game from Nivermark Games that runs in a desktop browser with no download. Plan '
-             "on about an hour. Expect jump scares, loud noises and quick flashes, so it's not one for the little "
-             'ones. The developer discloses AI assistance in the code, art, audio and writing.\n'
+             'You start with a rolled-up newspaper and a frying pan, then work up to tennis-ball launchers, a music '
+             'cannon and giant mosquito bosses. Up to four players can team up online, and yes, you sell the bugs as '
+             'protein bars.\n'
              '\n'
-             "The developer reached out to us. We weren't paid.\n"
+             'The developers say they used AI tools for translations, promo images and some 3D models and menus, '
+             "reviewed by people. They also sent us two free keys; we weren't paid for this.\n"
              '\n'
-             'Lights on or lights off?\n'
+             "What's your real-life mosquito weapon of choice?\n"
              '\n'
              'Full story from Game Unc: link in bio.\n'
              '\n'
-             '#indiegame #horrorgames #freegames #itchio #gameunc'},
+             '#indiegames #steam #coopgames #nomorebzzz #gameunc'},
  {'paper': 'finance',
-  'story': 's-irs-notice-2027-3-education-freedom-credit-expenses',
-  'edition': '2026-12-27-finance.json',
-  'kicker': 'Taxes',
-  'headline': 'New $1,700 Tax Credit for School Scholarship Gifts Starts in 2027',
-  'hook': 'A new *$1,700 tax credit* starts *in 2027.*',
-  'payoff': 'Give to a *school scholarship group,* and it comes *off your tax bill.* States choose whether to join.',
-  'stats': [('$1,700', 'Most one person can claim'),
-            ('$3,400', 'Most for a couple filing jointly'),
-            ('2027', 'First year it counts')],
-  'focus': (0.35, 0.4),
-  'fb_hook': 'A new tax credit worth up to $1,700 starts in 2027, and the IRS just spelled out what it covers.',
-  'caption': 'Starting in 2027, you can get a federal tax credit of up to $1,700 for cash gifts to eligible groups '
-             'that fund K-12 scholarships. Couples filing jointly can claim up to $3,400 if each gives $1,700.\n'
+  'story': 's-us-goods-trade-deficit-november-2026-162-7-billion',
+  'kicker': 'Economy',
+  'headline': 'U.S. Goods Trade Deficit Widens to $162.7 Billion',
+  'hook': "America's trade gap grew *$13 billion in a month.*",
+  'payoff': 'It hit *$162.7 billion* in November. *Exports fell. Imports rose.*',
+  'stats': [('$162.7B', 'November goods deficit'), ('$149.7B', 'October'), ('-$6.6B', 'Change in exports')],
+  'focus': (0.5, 0.5),
+  'fb_hook': "America's trade gap grew by $13 billion in a single month.",
+  'caption': 'The U.S. bought $162.7 billion more in goods than it sold in November, up from $149.7 billion in '
+             'October, the Census Bureau said Monday. Exports fell $6.6 billion. Imports rose $6.5 billion.\n'
              '\n'
-             'The IRS just listed what those scholarships may cover: tuition, tutoring, books, school supplies, '
-             "special needs services, transportation and more. It's nonrefundable, so it can take your bill to zero "
-             "but won't pay you the rest. States choose whether to take part.\n"
+             "What it means isn't settled. A wider gap can come from strong demand for imports, weaker demand for "
+             'U.S. goods abroad, or companies buying early before tariff changes. These are early numbers, and they '
+             'often get revised.\n'
              '\n'
-             'Good way to help families pay for school, or should that money go to public schools?\n'
+             'Is a big trade gap a problem, or a sign people are buying?\n'
              '\n'
-             'Full story from Finance Unc: link in bio. News, not tax advice.\n'
+             'Pictured: the Port of Savannah in 2021.\n'
              '\n'
-             '#taxcredit #irs #schoolchoice #personalfinance #financeunc'},
+             'Full story from Finance Unc: link in bio. News, not financial advice.\n'
+             '\n'
+             '#economy #trade #tariffs #imports #financeunc',
+  'edition': '2026-12-28-finance.json',
+  'photo': {'file': 'assets/photos/2026-12-29-finance.jpg',
+            'credit': 'Port of Savannah, 2021: U.S. Customs and Border Protection'}},
  {'paper': 'drip',
-  'story': 's-apple-japan-daruma-airtag-case-blind-box-jan-2',
-  'edition': '2026-12-27.json',
-  'kicker': 'Blind box',
-  'headline': "Apple's Daruma AirTag Case Is a Blind Box, Only in Japan",
-  'hook': '*Apple is doing blind boxes* now.',
-  'payoff': "*Six Daruma AirTag cases.* You don't know which you got. *The gold one is rare.*",
-  'stats': [('¥3,800', 'About $23.50'), ('6', 'Colors, picked blind'), ('Jan. 2', 'On sale, Japan only')],
-  'photo': {'file': 'assets/photos/2026-12-28-drip-daruma.jpg', 'credit': 'Apple via 9to5Mac'},
-  'focus': (0.5, 0.45),
-  'fb_hook': 'Apple is doing blind boxes now: six Daruma AirTag cases, one rare gold, only in Japan.',
-  'caption': "Apple Japan is selling a Daruma AirTag case as a blind box. It's made with Native Union, costs ¥3,800 "
-             "(about $23.50) and comes in six colors, and you don't know which one you got until you open it. The "
-             'one to pull is the rare gold with a winking Daruma, per 9to5Mac.\n'
+  'story': 'b-porsche-electric-718-boxster-debut-feb-23',
+  'kicker': 'Rides',
+  'headline': "Porsche's Electric 718 Boxster Debuts Feb. 23",
+  'hook': "Porsche's next Boxster *has no engine.*",
+  'payoff': 'The electric 718 debuts *Feb. 23.* It even gets *paddles and a Boxster sound.*',
+  'stats': [('Feb. 23', 'World debut'),
+            ('40/60', 'Weight split, front to rear'),
+            ('Under 3 sec', '0-100 km/h, top model claim')],
+  'focus': (0.55, 0.5),
+  'fb_hook': "Porsche's next Boxster has no engine. It does have paddles and a recreated Boxster sound.",
+  'caption': 'The electric Boxster finally has a date: Tuesday, Feb. 23, 2027.\n'
              '\n'
-             "It lands Sat, Jan 2, only in Japan, until Jan 15 or until they're gone. No returns or exchanges.\n"
+             'Porsche says the battery sits right behind the seats, where the engine used to go, for a 40/60 weight '
+             'split and a low seat. E-Shift adds steering-wheel paddles and a recreated Boxster sound. The claim for '
+             'the top model: 0-100 km/h in under 3 seconds, per Autocar India. No price yet.\n'
              '\n'
-             'Would you take the gamble or just pick your color?\n'
+             'Fake shifts and a fake flat-six: fun, or keep it?\n'
              '\n'
              'Full story from Drip Unc: link in bio.\n'
              '\n'
-             '#apple #airtag #daruma #blindbox #dripunc'},
+             '#porsche #boxster #718 #electriccars #dripunc'},
  {'paper': 'fashion',
-  'story': 's-holiday-returns-nrf-186-percent-46-percent-longer-windows-what-to-check',
-  'kicker': 'Shopping',
-  'headline': 'Returning a Gift This Week? Check the Final-Sale Rules First',
-  'hook': 'Returning a gift? *Check this first.*',
-  'payoff': '*31% of retailers* are making holiday sale items *final sale.* Look at the receipt.',
-  'stats': [('18.6%', 'Of holiday sales expected back'),
-            ('31%', 'Retailers with final-sale items'),
-            ('46%', 'Giving you longer to return')],
-  'focus': (0.45, 0.45),
-  'fb_hook': 'Returning a gift this week? Look for two words on the receipt first: final sale.',
-  'caption': 'Before you stand in that line: 31% of retailers surveyed are making holiday sale items final sale, and '
-             '37% have stricter tag and receipt rules. The good news is that 46% are giving you longer to return. '
-             "That's from a National Retail Federation and ReturnPro survey of 316 retail leaders.\n"
+  'story': 's-gucci-bellettini-ripped-off-consumer-codacons-antitrust-complaint-gg-marmont',
+  'kicker': 'Gucci',
+  'headline': 'Gucci\'s CEO on Video: "We Ripped Off the Consumer"',
+  'hook': 'Gucci\'s CEO said it: *"we ripped off the consumer."*',
+  'payoff': 'She meant the *GG Marmont bag.* Now an Italian group wants *an investigation.*',
+  'stats': [('€1,700', 'Marmont at launch, about'), ('€2,300', 'Later price'), ('Half', 'Leather cost, by then')],
+  'focus': (0.5, 0.4),
+  'fb_hook': 'Gucci\'s CEO was caught on video saying "we ripped off the consumer."',
+  'caption': 'A leaked clip from a Dec. 4 staff meeting shows Gucci CEO Francesca Bellettini talking about the GG '
+             'Marmont bag and saying "we ripped off the consumer."\n'
              '\n'
-             "Aunt's advice: leave the tags on and bring the gift receipt. Wrong size? Exchange it this week, before "
-             'the sales thin out the sizes.\n'
+             'The numbers in the clip, as FashionUnited and The Fashion Law report them: about €1,700 at launch with '
+             'leather at about €80 a foot, then €2,300 later with leather at €40.\n'
              '\n'
-             'Be honest: do you return gifts, or keep them and say nothing?\n'
+             "Italian consumer group Codacons has asked the competition authority to look into it. That's a request, "
+             'not a ruling. Gucci says quality and value are priorities, the videos are excerpts from an internal '
+             'meeting, and it will answer any questions from the authority. It brought out an updated Marmont in '
+             'better lambskin in mid-2025 without raising the price.\n'
+             '\n'
+             'Would you still buy one new, or go pre-owned?\n'
              '\n'
              'Full story from Fashion Aunt: link in bio.\n'
              '\n'
-             '#giftreturns #holidayreturns #shoppingtips #afterchristmassales #fashionaunt'},
+             '#gucci #ggmarmont #luxurybags #fashionnews #fashionaunt'},
  {'paper': 'casa',
-  'story': 'apartment-therapy-133-designers-2027-walls-and-doors-return-what-it-means-for-a-small-room',
-  'kicker': '2027 trends',
-  'headline': '133 Designers on 2027: Walls and Doors Are Back',
-  'hook': 'Designers say *the open floor plan is fading.*',
-  'payoff': 'Apartment Therapy asked *133 of them* about 2027. *Walls and doors are coming back.*',
-  'stats': [('133', 'Designers surveyed'), ('Fading', 'Open floor plans'), ('Back', 'Walls, doors, rich color')],
-  'photo': {'file': 'assets/photos/2026-12-28-casa-blue-room.jpg', 'credit': 'Photo: Øyvind Holmstad, CC BY-SA 4.0'},
-  'focus': (0.4, 0.45),
-  'fb_hook': 'Designers say the open floor plan is fading, and walls and doors are coming back in 2027.',
-  'caption': "Kept your walls? You're ahead of the trend. Apartment Therapy surveyed 133 designers for its 2027 "
-             'forecast and says the open floor plan keeps fading while walls and doors make a comeback. Rich color '
-             'and vintage furniture are in too.\n'
+  'story': '2027-paint-color-forecasts-tallied-nahb-13-picks-four-warm-browns-five-muted-tones-four-greens',
+  'kicker': 'Color',
+  'headline': '13 Paint Color Picks for 2027, and No Cool Gray',
+  'hook': '13 color picks for 2027. *Zero cool grays.*',
+  'payoff': "Builders' list: *four warm browns, five muted tones, four greens.*",
+  'stats': [('4', 'Warm browns'), ('5', 'Muted tones'), ('4', 'Greens')],
+  'focus': (0.6, 0.5),
+  'fb_hook': 'Thirteen brands named their 2027 colors. Not one picked a cool gray.',
+  'caption': 'Gray is out of the group chat. The National Association of Home Builders rounded up 13 color picks for '
+             '2027, and Aunt counted them: four warm browns, five muted tones, four greens. No stark white and no '
+             'cool gray.\n'
              '\n'
-             "Can't build a wall? Aunt's read: hang a floor-to-ceiling curtain on a ceiling track. It closes off a "
-             'sleeping nook at night and opens for the day.\n'
+             'How to mix them: one color from each family, each with its own job. A brown as the anchor, a smoky '
+             'blue as the quiet second, a green on cabinets or trim. Look at your samples at night, under your own '
+             'bulbs, before you buy gallons.\n'
              '\n'
-             'Open floor plan or real rooms with doors: which do you want?\n'
+             'Is brown the new gray, or are you keeping your gray walls?\n'
              '\n'
              'Full story from Casa Aunt: link in bio.\n'
              '\n'
-             '#openfloorplan #homedesign #2027trends #interiordesign #casaaunt'}]
+             '#paintcolors #2027trends #homedecor #interiordesign #casaaunt'}]
 # ------------------------------------------------------------------- helpers
 def slugify(text, maxlen=72):
     """Same as the papers' build.py, so the links match the story pages."""
