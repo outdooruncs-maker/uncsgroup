@@ -1836,6 +1836,18 @@
   "finance-pm": {
    "ig_reel": "done 16:02 via Business Suite (Chrome)",
    "story": "done 16:04 via Business Suite (Chrome)"
+  },
+  "drip-pm": {
+   "ig_reel": "done 16:06 via Business Suite (Chrome)",
+   "story": "done 16:07 via Business Suite (Chrome)"
+  },
+  "fashion-pm": {
+   "ig_reel": "done 16:09 via Business Suite (Chrome)",
+   "story": "done 16:11 via Business Suite (Chrome)"
+  },
+  "casa-pm": {
+   "ig_reel": "done 16:13 via Business Suite (Chrome)",
+   "story": "done 16:14 via Business Suite (Chrome)"
   }
  }
 }
