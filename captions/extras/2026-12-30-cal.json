@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-30",
+ "slot": "cal",
+ "note": "Sports calendar Reel, owner's request, Dec. 30, 2026.",
+ "posts": [
+  {
+   "paper": "sports",
+   "kicker": "Moment of 2026",
+   "headline": "Alicia Tournebize's First College Dunk",
+   "stats": [
+    [
+     "6-foot-7",
+     "Her height"
+    ],
+    [
+     "Dec. 12",
+     "First college dunk"
+    ],
+    [
+     "116-49",
+     "South Carolina beat Wofford"
+    ]
+   ],
+   "hook": "You missed the *best moment of 2026.*",
+   "payoff": "A 6-foot-7 sophomore *tipped a pass,* broke free and threw down *her first college dunk.*",
+   "caption": "One tipped pass. Open floor. Two hands. The building went crazy.\n\nDec. 12: South Carolina's Alicia Tournebize gets her first college dunk in a 116-49 win over Wofford. She's a 6-foot-7 sophomore, and it's our pick for the best moment of 2026 you missed.\n\nWhat's your moment of the year?\n\nFull story: link in bio.\n\n#gamecocks #womensbasketball #dunk #ncaaw #sportsunc",
+   "focus": [
+    0.5,
+    0.02
+   ],
+   "key": "sports-cal",
+   "question": "What's your moment of the year?",
+   "story": "s-south-carolina-women-rout-wofford-116-49-first-12-0-since-title",
+   "edition": "2026-12-13-sports.json",
+   "photo": {
+    "file": "assets/photos/2026-12-30-sports-cal.jpg",
+    "credit": "Dec. 12, 2026: South Carolina Athletics"
+   }
+  }
+ ]
+}

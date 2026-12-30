@@ -1,6 +1,21 @@
 [
  {
   "date": "2026-12-30",
+  "order": 100,
+  "paper": "sports",
+  "paper_name": "Sports Unc",
+  "accent": "#b3261e",
+  "story": "s-south-carolina-women-rout-wofford-116-49-first-12-0-since-title",
+  "headline": "Alicia Tournebize's First College Dunk",
+  "url": "https://www.sportsunc.com/basketball/no-1-south-carolina-women-roll-wofford-116-49-to-reach-12-0/",
+  "image": "2026-12-30-sports-cal.jpg",
+  "key": "sports-cal",
+  "extra": true,
+  "alt": "Sports Unc: Alicia Tournebize's First College Dunk. Photo: South Carolina's Alicia Tournebize, in white, rises alone toward the rim for a dunk as a Wofford player in black trails at Colonial Life Arena",
+  "credit": "Dec. 12, 2026: South Carolina Athletics"
+ },
+ {
+  "date": "2026-12-30",
   "order": 8,
   "paper": "casa",
   "paper_name": "Casa Aunt",
