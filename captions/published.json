@@ -2011,6 +2011,13 @@
    "story": "s-warriors-land-anthony-davis-draymond-green-porzingis-moody-to-wizards",
    "channel": "@sportsunc_og",
    "audio": "Comin Wit It, Anno Domini Beats (YouTube Audio Library, no credit needed), added in Studio's editor"
+  },
+  "sports-yt-2": {
+   "youtube_short": "https://www.youtube.com/shorts/f-kI8CU-Q8U",
+   "story": "s-eli-manning-not-among-hall-of-fame-class-of-2027-finalists",
+   "channel": "@sportsunc_og",
+   "spec": "plans/shorts/2026-12-30-eli-manning-hall.json",
+   "audio": "computer voice; Legend, Anno Domini Beats (YouTube Audio Library) at mix 13"
   }
  }
 }
