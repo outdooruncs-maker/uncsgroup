@@ -246,10 +246,9 @@ screenshot before the first click):
 Positions for a 1568x618 screenshot frame (the desktop maximized on its wide monitor, Dec. 23, 2026):
 - **Reel:** Post to (650,109), Page row (600,154), .og row (600,178), Escape, caption (600,270; on a Page Reel 600,320),
   Add Video (489,188), upload, wait 10-13 s, Next (1112,586), Share (1111,586), Done (918,227). Page Reels have a
-  second Next (1117,565).
+  second Next (1112,586) in the Feed preview, (1117,565) in the Reel preview.
 - **Story:** Share to (650,76), Page row (600,121), Escape, Add photo (652,242), Edit (735,165), More stickers (502,262),
-  Link (673,167), URL (672,273), sticker text (650,323), Apply (743,352), no resize needed when the sticker already
-  sits on the dark band, dialog Apply (1082,450), wait 9 s, Share (1115,394). Planner lists it about 40 s later.
+  Link (673,167), URL (672,273), sticker text (650,323), Apply (743,352), then resize JS once (step 6 of Story), dialog Apply (1082,450), wait 9 s, Share (1115,394). Planner lists it about 40 s later.
 - **Uncs Group composer:** Post to (210,125), Page row (67,171), Instagram row (67,194), text (200,310), Add
   photo/video (100,207), Publish (345,588), Maybe later (900,372). Paste the text before adding photos.
 
@@ -290,7 +289,8 @@ Uploads are capped at 3.8 MB a call: re-encode a bigger Reel first (`ffmpeg -i I
 4. Click Edit (514,248) > More stickers (220,475) > Link (419,331).
 5. In the Link field (418,159), enter the story URL from public/ig/posts.json. In the sticker text (398,236), enter
    "Read the story". Click Apply (525,279).
-6. Shrink the sticker: run the resize JS below twice (never a third time). It must sit on the dark band below the
+6. Make the "Read the story" sticker a bit smaller than its default size (owner's call), pill and text together: run
+   the resize JS below once, and a second time only if it barely changed. The text must stay easy to read. It must sit on the dark band below the
    photo's subject, not on the subject, headline or stats.
 7. Click the dialog's Apply (1036,756), wait ~8 s, then Share (1085,593).
 8. If no Link sticker is offered, skip that Story and say so.
@@ -368,4 +368,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - Never create ads. Logins and accepting terms are the owner's job.
 
 ## Status
-2026-12-30: the owner's hand run posted everything through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 04:53, nine .og Reels + Stories 04:55-05:23, nine Page Reels 05:25-05:37, nine Uncs Group Facebook posts 05:39-05:46, link comments 05:47-05:49 as Uncs Group. On the owner's OK, Sports (Utah-Miami) went up with the rest instead of being held, and the calendar Reel (Tournebize's first college dunk, key sports-cal) went to @sportsunc.og and its Page 05:51-05:55, so nothing is left for the 11:41 run.
+2026-12-30: the owner's hand run posted everything through Business Suite in Chrome from the desktop FalconNW-Arc: carousel (10 slides) 04:53, nine .og Reels + Stories 04:55-05:23, nine Page Reels 05:25-05:37, nine Uncs Group Facebook posts 05:39-05:46, link comments 05:47-05:49 as Uncs Group. On the owner's OK, Sports (Utah-Miami) went up with the rest instead of being held, and the calendar Reel (Tournebize's first college dunk, key sports-cal) went to @sportsunc.og and its Page 05:51-05:55, so nothing is left for the 11:41 run. Late-morning run (run 2) on the owner's go: Finance (Jan. 1 numbers) and Casa (window water) carousels to .og Instagram and Pages 10:07-10:08; Sports, Outdoor, Fun, News, Game, Drip, Fashion extras (keys *-am) as .og Reels + Stories 10:11-10:32 and Page Reels 10:35-10:45, so the 11:20 "am" extras are done.
