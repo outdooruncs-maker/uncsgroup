@@ -1,0 +1,91 @@
+{
+ "paper": "sports",
+ "date": "2026-12-30",
+ "key": "eli-hall",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "story": "s-eli-manning-not-among-hall-of-fame-class-of-2027-finalists",
+ "beats": [
+  {
+   "say": "Why isn't Eli Manning in the Hall of Fame?",
+   "title": "Why isn't Eli in the *Hall of Fame?*",
+   "photo": "2026-12-30-eli-warmups.jpg",
+   "focus": [
+    0.47,
+    0.42
+   ],
+   "zoom": 1.5,
+   "credit": "Oct. 2009: Marianne O'Leary, CC BY 2.0"
+  },
+  {
+   "say": "He won two Super Bowls, and he was the MVP of both.",
+   "title": "2 Super Bowls. *2 MVPs.*",
+   "photo": "2026-12-30-eli-rally.jpg",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "zoom": 1.0,
+   "credit": "Feb. 2008: Ted Kerwin, CC BY 2.0"
+  },
+  {
+   "say": "But his regular season record? 117 wins, 117 losses.",
+   "speak": "But his regular season record? One seventeen wins, one seventeen losses.",
+   "title": "His record: *117-117*",
+   "photo": "2026-12-30-eli-clip.jpg",
+   "focus": [
+    0.44,
+    0.4
+   ],
+   "zoom": 1.15,
+   "credit": "Oct. 2010: AJ Guel, CC BY 2.0"
+  },
+  {
+   "say": "This year, the Hall changed how it votes. The panel went from 50 people to 28,",
+   "speak": "This year, the Hall changed how it votes. The panel went from fifty people to twenty-eight,",
+   "title": "New rules: the panel *shrank to~28*",
+   "photo": "pro-football-hof-2017.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Dec. 2017: Erik Drost, CC BY 2.0",
+   "gap": 0.02
+  },
+  {
+   "say": "and older players now compete in the same pool.",
+   "title": "Old stars, new stars: *one~pool*",
+   "photo": "pro-football-hof-bust-2010.jpg",
+   "focus": [
+    0.5,
+    0.28
+   ],
+   "zoom": 1.0,
+   "credit": "Barry Sanders' bust, 2010: Joseph Novak, CC BY 2.0"
+  },
+  {
+   "say": "Eli was a finalist two years in a row. This time, he didn't make the final list.",
+   "title": "Finalist twice. *Not~this~year.*",
+   "photo": "2026-12-30-eli-warmups.jpg",
+   "focus": [
+    0.47,
+    0.3
+   ],
+   "zoom": 2.0,
+   "credit": "Oct. 2009: Marianne O'Leary, CC BY 2.0"
+  },
+  {
+   "say": "He can still get in another year. So, Hall of Famer, or not?",
+   "title": "Hall of Famer, *or not?*",
+   "photo": "2026-12-30-eli-rally.jpg",
+   "focus": [
+    0.47,
+    0.3
+   ],
+   "zoom": 1.4,
+   "credit": "Feb. 2008: Ted Kerwin, CC BY 2.0",
+   "end": true
+  }
+ ]
+}
