@@ -1861,6 +1861,22 @@
   "sports-cal": {
    "ig_post": "done 20:13 via Business Suite (Chrome)",
    "fb_post": "done 20:13 via Business Suite (Chrome)"
+  },
+  "sports-eve": {
+   "ig_reel": "done 20:15 via Business Suite (Chrome)",
+   "story": "done 20:16 via Business Suite (Chrome)"
+  },
+  "news-eve": {
+   "ig_reel": "done 20:19 via Business Suite (Chrome)",
+   "story": "done 20:20 via Business Suite (Chrome)"
+  },
+  "drip-eve": {
+   "ig_reel": "done 20:22 via Business Suite (Chrome)",
+   "story": "done 20:23 via Business Suite (Chrome)"
+  },
+  "game-eve": {
+   "ig_reel": "done 20:25 via Business Suite (Chrome)",
+   "story": "done 20:26 via Business Suite (Chrome)"
   }
  }
 }
