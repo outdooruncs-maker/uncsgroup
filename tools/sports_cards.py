@@ -5,7 +5,7 @@ The 30-day calendar (plans/sports-calendar.json) has reel, carousel and image da
 make_posts / make_reels pipeline. This tool makes and posts the other two from a spec file:
 
     plans/carousels/<DATE>-<slug>.json
-    {"date": "YYYY-MM-DD", "paper": "<optional: another paper's key; render only>", "type": "carousel" | "image",
+    {"date": "YYYY-MM-DD", "paper": "<optional: another paper's key; render only>", "footer": "<optional: replaces the handle>", "type": "carousel" | "image",
      "caption": "<caption, under 20 words before the CTA, then 'Full story: link in bio.' if there is a story,
                  3-5 hashtags, and any photo credit>",
      "question": "<the day's question: posted as the account's own first comment>",
@@ -99,7 +99,7 @@ def slide(spec, i):
             r = 9 if k == i else 6
             d.ellipse([x + k * gap - r, H - 110 - r, x + k * gap + r, H - 110 + r],
                       fill=ACCENT if k == i else (sub if dark else (200, 194, 190)))
-    d.text((W / 2, H - 60), m.HANDLE[paper] if isinstance(m.HANDLE, dict) else f"@{m.PAPERS[paper]['repo'].replace('-', '')}.og", font=m.barlow(30, "Bold"), fill=sub, anchor="mm")
+    d.text((W / 2, H - 60), spec.get("footer") or m.HANDLE[paper], font=m.barlow(30, "Bold"), fill=sub, anchor="mm")
     return im
 
 

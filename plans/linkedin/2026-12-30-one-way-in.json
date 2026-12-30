@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-30",
+ "paper": "news",
+ "footer": "newsunc.com",
+ "type": "image",
+ "caption": "",
+ "slides": [
+  {
+   "role": "hook",
+   "title": "Two huge breaches. Both point to employee access.",
+   "body": "Google: code from two AI models, taken through a flaw involving an employee credential.\nBinance: about $6.3 billion in crypto. Early findings point to an engineer's laptop."
+  }
+ ]
+}

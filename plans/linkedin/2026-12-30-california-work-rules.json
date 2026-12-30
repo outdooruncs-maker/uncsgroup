@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-30",
+ "paper": "news",
+ "footer": "newsunc.com",
+ "type": "carousel",
+ "caption": "",
+ "slides": [
+  {
+   "role": "hook",
+   "title": "6 California rules for business change on Friday.",
+   "body": "Pay, layoffs, leave and chatbots. In effect Jan. 1, 2027."
+  },
+  {
+   "role": "value",
+   "title": "$17.40 an hour",
+   "body": "The new state minimum wage, up from $16.90."
+  },
+  {
+   "role": "value",
+   "title": "$72,384 a year",
+   "body": "The new minimum salary for exempt executive, administrative and professional employees."
+  },
+  {
+   "role": "value",
+   "title": "Did AI cause the layoffs?",
+   "body": "Employers filing California mass-layoff notices must now say whether AI or automation caused the job losses. (SB 951)",
+   "tag": "New"
+  },
+  {
+   "role": "value",
+   "title": "5 days",
+   "body": "Workers can take up to five days of bereavement leave for a person they designate, such as a close friend or cousin. (SB 1149)"
+  },
+  {
+   "role": "value",
+   "title": "$500 per offense",
+   "body": "The top civil penalty for employers that track or monitor bathroom use without a court order. (AB 1331)"
+  },
+  {
+   "role": "value",
+   "title": "Bot or human?",
+   "body": "Businesses with more than $500 million in annual revenue must tell customers when they're talking to a chatbot, and offer a way to reach a person. (AB 1609)"
+  },
+  {
+   "role": "cta",
+   "title": "Which one changes your workplace the most?",
+   "body": "Full story, with the other new laws, at newsunc.com. General information, not legal advice."
+  }
+ ]
+}
