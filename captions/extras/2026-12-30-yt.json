@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-30",
+ "slot": "yt",
+ "note": "Sports Unc's first YouTube Short.",
+ "posts": [
+  {
+   "paper": "sports",
+   "kicker": "NBA",
+   "headline": "Reports: Warriors Land Anthony Davis for Draymond Green",
+   "stats": [
+    [
+     "4",
+     "Titles Green won there"
+    ],
+    [
+     "24.2",
+     "Davis' points a game"
+    ],
+    [
+     "2032",
+     "First-rounder in the deal"
+    ]
+   ],
+   "hook": "Draymond Green is reportedly *leaving the Warriors.*",
+   "payoff": "Golden State gets *Anthony Davis* to play next to *Steph Curry.*",
+   "caption": "Fifteen years, four titles, and Draymond Green is headed to Washington.\n\nThe Warriors are getting Anthony Davis from the Wizards for Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, ESPN's Shams Charania reports. Neither team had announced it when our story ran.\n\nDavis is averaging 24.2 points and 11.3 rebounds. The Warriors are 16-17.\n\nWho won this trade?\n\nPictured: Davis with the Lakers in November 2023.\n\nFull story: link in bio.\n\n#warriors #anthonydavis #draymondgreen #nba #sportsunc",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "key": "sports-davis",
+   "question": "Who won this trade?",
+   "story": "s-warriors-land-anthony-davis-draymond-green-porzingis-moody-to-wizards",
+   "edition": "2026-12-29-sports.json",
+   "photo": {
+    "file": "assets/photos/2026-12-29-sports-pm.jpg",
+    "credit": "Davis with the Lakers, 2023: Erik Drost, CC BY 2.0"
+   }
+  }
+ ]
+}
