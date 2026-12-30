@@ -1897,6 +1897,18 @@
   "finance": {
    "ig_reel": "done 05:02 via Business Suite (Chrome)",
    "story": "done 05:03 via Business Suite (Chrome)"
+  },
+  "outdoor": {
+   "ig_reel": "done 05:05 via Business Suite (Chrome)",
+   "story": "done 05:07 via Business Suite (Chrome)"
+  },
+  "fun": {
+   "ig_reel": "done 05:08 via Business Suite (Chrome)",
+   "story": "done 05:10 via Business Suite (Chrome)"
+  },
+  "sports": {
+   "ig_reel": "done 05:11 via Business Suite (Chrome)",
+   "story": "done 05:13 via Business Suite (Chrome)"
   }
  }
 }
