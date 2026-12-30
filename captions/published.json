@@ -1898,7 +1898,8 @@
   },
   "finance": {
    "ig_reel": "done 05:02 via Business Suite (Chrome)",
-   "story": "done 05:03 via Business Suite (Chrome)"
+   "story": "done 05:03 via Business Suite (Chrome)",
+   "page_reel": "done 05:33 via Business Suite (Chrome)"
   },
   "outdoor": {
    "ig_reel": "done 05:05 via Business Suite (Chrome)",
@@ -1917,15 +1918,18 @@
   },
   "drip": {
    "ig_reel": "done 05:15 via Business Suite (Chrome)",
-   "story": "done 05:16 via Business Suite (Chrome)"
+   "story": "done 05:16 via Business Suite (Chrome)",
+   "page_reel": "done 05:35 via Business Suite (Chrome)"
   },
   "fashion": {
    "ig_reel": "done 05:18 via Business Suite (Chrome)",
-   "story": "done 05:19 via Business Suite (Chrome)"
+   "story": "done 05:19 via Business Suite (Chrome)",
+   "page_reel": "done 05:36 via Business Suite (Chrome)"
   },
   "casa": {
    "ig_reel": "done 05:22 via Business Suite (Chrome)",
-   "story": "done 05:23 via Business Suite (Chrome)"
+   "story": "done 05:23 via Business Suite (Chrome)",
+   "page_reel": "done 05:37 via Business Suite (Chrome)"
   }
  }
 }
