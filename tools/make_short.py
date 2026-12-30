@@ -1,5 +1,6 @@
 """Narrated YouTube Short (1080x1920, 30 fps) from a spec in plans/shorts/: computer voice, captions that follow the
-words, a new photo and title per beat. Photos live in assets/photos/shorts/ and must be public domain or CC BY.
+words, a new photo and title per beat. Photos live in assets/photos/shorts/;
+for YouTube they must be public domain or CC BY.
 
     python3 tools/make_short.py plans/shorts/<spec>.json      -> out/shorts/<date>-<key>.mp4
     python3 tools/make_short.py plans/shorts/<spec>.json --ig -> out/shorts/<date>-<key>-ig.mp4 (1080x1350 Instagram and
@@ -7,6 +8,8 @@ words, a new photo and title per beat. Photos live in assets/photos/shorts/ and 
 
 Voice: Kokoro (Apache 2.0). `pip install kokoro-onnx soundfile`, and kokoro-v1.0.int8.onnx + voices-v1.0.bin from the
 github.com/thewh1teagle/kokoro-onnx release "model-files-v1.0" in $KOKORO_DIR (default ../tts).
+Each paper has its own voice (VOICES; a spec's `voice` overrides it).
+Also writes <name>-sheet.jpg, one frame per beat, for checking.
 A beat's `say` is the caption text; `speak` (optional, same number of sentences) is how the voice should read it.
 Text stays clear of YouTube's buttons (right side and bottom 400 px). The file stays under the 3.8 MB browser upload cap. Music is added in YouTube Studio's editor.
 """
@@ -30,6 +33,7 @@ W, H, FPS, SR = 1080, 1920, 30, 24000
 TOP = 640           # photo panel starts here
 CAP_Y = 1330        # center of the captions
 GAP, TAIL = 0.22, 1.2
+VOICES = {"sports": "am_michael", "news": "am_fenrir", "finance": "am_onyx", "game": "am_puck"}
 PILL_Y, TITLE_Y = 150, 262
 IG = "--ig" in sys.argv
 if IG:
@@ -42,7 +46,7 @@ def synth(spec):
     k = Kokoro(str(d / "kokoro-v1.0.int8.onnx"), str(d / "voices-v1.0.bin"))
     parts = []
     for b in spec["beats"]:
-        a, sr = k.create(b.get("speak", b["say"]), voice=spec["voice"], speed=spec.get("speed", 1.0), lang="en-us")
+        a, sr = k.create(b.get("speak", b["say"]), voice=spec.get("voice") or VOICES[spec["paper"]], speed=spec.get("speed", 1.0), lang="en-us")
         on = np.where(np.abs(a) > 0.01)[0]
         parts.append(a[max(0, on[0] - 240):on[-1] + 1200])
     return parts
@@ -109,9 +113,9 @@ def main():
         z, (fx, fy) = b.get("zoom", 1.0), b["focus"]
         s = min(im.width / W, im.height / ph) / z
         cw, ch = W * s, ph * s
-        x0 = min(max(im.width * fx - cw / 2, 0), im.width - cw)
-        y0 = min(max(im.height * fy - ch / 2, 0), im.height - ch)
-        photo = cv2.cvtColor(np.asarray(im.resize((W, ph), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))), cv2.COLOR_RGB2BGR)
+        x0 = max(min(im.width * fx - cw / 2, im.width - cw), 0)
+        y0 = max(min(im.height * fy - ch / 2, im.height - ch), 0)
+        photo = cv2.cvtColor(np.asarray(im.resize((W, ph), Image.LANCZOS, box=(x0, y0, min(x0 + cw, im.width), min(y0 + ch, im.height)))), cv2.COLOR_RGB2BGR)
         L = r.rgba_layer()
         d = ImageDraw.Draw(L)
         pw = logo.width + 2 * r.PILL_PAD
@@ -130,6 +134,7 @@ def main():
                            "-i", "-", "-i", str(wav), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:v", "libx264", "-preset", "slow",
                            "-crf", "23", "-maxrate", "850k", "-bufsize", "2400k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(dst)],
                           stdin=subprocess.PIPE)
+    sheet, shot = Image.new("RGB", (len(beats) * 370, round(360 * H / W)), "white"), set()
     for i in range(int(t * FPS)):
         now = i / FPS
         n = next(j for j, x in enumerate(beats) if now < x[2])
@@ -144,11 +149,17 @@ def main():
         im.alpha_composite(L)
         g = next((g for g in reversed(cs) if g[0][1] <= now - a), cs[0])
         im.alpha_composite(caption(g, now - a, accent), (0, CAP_Y - 130))
+        if n not in shot and now >= (a + e) / 2:
+            shot.add(n)
+            sheet.paste(im.convert("RGB").resize((360, sheet.height)), (n * 370, 0))
         pr.stdin.write(np.asarray(im.convert("RGB"))[:, :, ::-1].tobytes())
     pr.stdin.close()
     pr.wait()
     wav.unlink()
-    print(f"wrote {dst} ({t:.1f} s)", [round(x[1], 1) for x in beats])
+    sheet.save(dst.with_name(dst.stem + "-sheet.jpg"), quality=88)
+    print(f"wrote {dst} ({t:.1f} s, {dst.stat().st_size / 1e6:.1f} MB)", [round(x[1], 1) for x in beats])
+    if t > 32 or dst.stat().st_size > 3.8e6:
+        print("TOO LONG: cut words until it is under 32 s and 3.8 MB")
 
 
 if __name__ == "__main__":

@@ -89,8 +89,8 @@ own first comment.
    so the link sticker sends readers to the site.
 
 ## 5. Second reel days (`second_reel: true`)
-The 5:20 p.m. extra-Reels run makes Sports' pm Reel follow this day's theme (CLAUDE.md, Extra Reels), with a
-hook and question by the rules above. Nothing to do here.
+Sports' second Reel that day follows this theme, with a hook and question by the rules above: the voiced Reel through
+Jan. 6, 2027 (runbooks/voiced-reels.md), after that the "pm" extra (CLAUDE.md, Extra Reels). Nothing to do here.
 
 ## 6. Finish
 Record (CLAUDE.md Recording), commit, push, and send the owner a short push notification: the day's format and

@@ -10,6 +10,7 @@ outdoor, fun, sports, news, game, finance, drip, fashion, casa.
   (`plans/sports-calendar.json`, Dec. 19, 2026 - Jan. 17, 2027).
 - `runbooks/facebook-comments.md`: the backup task that adds missed Facebook link comments.
 - `runbooks/linkedin-comments.md`: adds the story link to scheduled LinkedIn posts once they're live.
+- `runbooks/voiced-reels.md`: one narrated Reel a day for Sports, News, Finance and Game (test, Dec. 31, 2026 - Jan. 6, 2027).
 - `runbooks/deal-sweep.md`: the nightly deal freshness sweep across the sites.
 - Run times live only in the scheduled tasks.
 
@@ -34,7 +35,8 @@ comments go on facebook.com, all posted by helper agents (Posting, below). The G
 - "Uncs Group: Facebook first comments" runs at 7:05 and 9:05 a.m. as a backup. It only adds any link comment
   the morning run missed, on facebook.com in Chrome (runbooks/facebook-comments.md).
 - "Sports Unc: midday Instagram post" runs at 11:41 a.m. and executes runbooks/sports-midday.md.
-- "Uncs Group: paper accounts' extra Reels" runs at about 11:20 a.m. and 5:20 p.m. (see "Extra Reels" below).
+- "Uncs Group: voiced Reels" runs once a day in the late afternoon and executes runbooks/voiced-reels.md.
+- The extra Reels (below) have no scheduled task: they go up when the owner asks for another round.
 - When the Claude desktop app is offline, scheduled tasks can't start. A chat session can still run everything
   through whichever Chrome is connected (desktop first, as below).
 
@@ -341,7 +343,9 @@ results as they come in (a post that failed or was skipped gets `"skipped: <why>
 Entries without `"via": "api"` were posted in Chrome: the (paused) API script treats them as done.
 Then commit, push, and add a one-line note under Status below. Replace the old note; keep only the latest.
 
-## Extra Reels (about 11:20 a.m. "am" and 5:20 p.m. "pm")
+## Extra Reels (by hand; "am" = late morning, "pm" = afternoon or evening)
+- **Dec. 31, 2026 - Jan. 6, 2027:** leave Sports, News, Finance and Game out of the "pm" round; their voiced Reel
+  (runbooks/voiced-reels.md) takes its place.
 - Each .og account gets 2 more of its paper's stories a day as Reels.
 - **Sports Unc:** no "am" extra (its midday calendar post takes that place). Its "pm" Reel follows the calendar:
   on `second_reel: true` days it is the second reel the day's entry describes, with `hook` and `question` per
