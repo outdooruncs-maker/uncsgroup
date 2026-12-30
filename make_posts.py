@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-29"
+DATE = "2026-12-30"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -87,233 +87,236 @@ DATE = "2026-12-29"
 # 0 to 1) to choose which part of the photo survives the crop, "edition" to pick a
 # file other than content/editions/<DATE>-<paper>.json or <DATE>.json.
 POSTS = [{'paper': 'outdoor',
-  'story': 's-california-state-parks-forward-three-new-central-valley-parks-henry-coe-mount-stakes',
-  'kicker': 'State parks',
-  'headline': 'California Is Planning Three New State Parks',
-  'hook': 'California wants *three new state parks.*',
-  'payoff': 'All in the *Central Valley.* And Henry Coe is about to grow by *3,856 acres.*',
-  'stats': [('3', 'New parks planned'),
-            ('93,800', 'Acres at Henry Coe, soon'),
-            ('5,700+', 'Californians weighed in')],
-  'focus': (0.5, 0.5),
-  'fb_hook': 'California just mapped out three new state parks, and one of them could get campsites.',
-  'caption': 'Three new California state parks are on the drawing board, all in the Central Valley: Dust Bowl Camp '
-             'in Kern County, Feather River Park in Yuba County, and the San Joaquin River Parkway in Fresno and '
-             'Madera counties.\n'
+  'story': 's-sierra-blizzard-closes-tahoe-resorts-us50-shasta-avalanche-warning-dec-30',
+  'kicker': 'Snow',
+  'headline': 'Blizzard Shuts Tahoe Ski Resorts and Closes US-50',
+  'hook': 'The blizzard just *shut down Tahoe.*',
+  'payoff': '*10 ski resorts* are closed today. So is *Highway 50* into South Lake.',
+  'stats': [('10', 'Tahoe-area resorts closed'),
+            ('6-9 ft', 'Forecast above 7,000 ft'),
+            ('4 a.m. Sat.', 'Warnings end')],
+  'focus': (0.38, 0.55),
+  'fb_hook': 'Ten Tahoe-area ski resorts are closed today, and Highway 50 into South Lake is shut.',
+  'caption': "If you had a Tahoe ski day planned, it's off. SnowBrains counted 10 Tahoe-area resorts closed "
+             "Wednesday, including Palisades Tahoe, Heavenly and Northstar. Kirkwood canceled its New Year's Eve "
+             'fireworks.\n'
              '\n'
-             "Don't load the car yet. There are no opening dates, and nothing about camping is final.\n"
+             'As of 4:23 a.m., US-50 was closed from Pollock Pines to Meyers. I-80 was open with chain controls.\n'
              '\n'
-             'The nearer win: Henry W. Coe State Park is set to add the 3,856-acre Mount Stakes property early next '
-             'year, growing to nearly 93,800 acres.\n'
+             "The weather service calls for 6 to 9 feet above 7,000 feet and ridge gusts over 100 mph. If you're "
+             "already up there, stay put. If you're in the valley, wait it out, and check Caltrans QuickMap or "
+             '1-800-427-7623 before you go anywhere.\n'
              '\n'
-             'What should the new parks have first: campsites, trails or river access?\n'
+             'Are you up there right now? What does it look like?\n'
              '\n'
-             'Pictured: looking south from Mount Stakes into Henry Coe.\n'
+             'Pictured: snow at Kirkwood in February 2017, not this storm.\n'
              '\n'
              'Full story from Outdoor Unc: link in bio.\n'
              '\n'
-             '#california #stateparks #camping #henrycoe #outdoorunc',
-  'edition': '2026-12-28-outdoor.json'},
+             '#tahoe #blizzard #skiing #sierra #outdoorunc',
+  'edition': '2026-12-30-outdoor.json',
+  'photo': {'file': 'assets/photos/2026-12-30-outdoor.jpg',
+            'credit': 'Kirkwood, Feb. 2017: Zacharymccune, CC BY-SA 4.0'}},
  {'paper': 'fun',
-  'story': 's-cuba-airspace-ban-caribbean-flights-delta-waiver-american-cancels-cuba-through-jan-1',
-  'kicker': 'Travel alert',
-  'headline': 'Flying to the Caribbean This Week? Check Your Flight',
-  'hook': 'Flying to the Caribbean this week? *Check your flight now.*',
-  'payoff': 'Planes are *routing around Cuba.* Delta is waiving changes for *four airports.*',
-  'stats': [('4', "Airports in Delta's waiver"),
-            ('Jan. 1', "American's Cuba flights off through"),
-            ('Jan. 2', 'Rebook and fly by')],
-  'focus': (0.5, 0.45),
-  'fb_hook': 'Flying to Jamaica or Grand Cayman this week? Check your flight before you leave home.',
-  'caption': "Heading to the Caribbean for New Year's? Check your flight before you leave for the airport. After "
-             "Monday's U.S. strikes in Havana, the FAA barred U.S. airlines from Cuban airspace, and flights are "
-             'being routed around it. Some will run longer or late. As of Monday night the ban ran to 9 a.m. ET '
-             "Tuesday, and it wasn't clear if it would be extended.\n"
+  'story': 's-princess-cruises-scam-payment-emails-royal-caribbean-two-factor-accounts-2027',
+  'kicker': 'Cruise scam',
+  'headline': 'The Fake Cruise Email That Knows Your Cabin Number',
+  'hook': 'This scam email knows *your cruise cabin number.*',
+  'payoff': "It has your *booking number, ship and name.* Princess says it *isn't from them.*",
+  'stats': [('5', 'Real details in the fake email'),
+            ('Never', 'Pay from an emailed link'),
+            ('1 call', 'Use the number on your booking')],
+  'focus': (0.5, 0.5),
+  'fb_hook': "Got an email saying your cruise will be canceled unless you pay? Don't click it.",
+  'caption': 'Booked a cruise? Read this before you pay anything.\n'
              '\n'
-             'Delta is letting people change Dec. 29-30 trips to, from or through Havana, Grand Cayman, Kingston and '
-             'Montego Bay. Rebook and fly by Jan. 2 in the same cabin and the fare difference is waived.\n'
+             'Princess guests have been getting fake emails with their real booking number, ship, sailing date, '
+             'stateroom and full name, telling them to update their payment or lose the trip, Cruise Hive reported. '
+             'The link goes to another site.\n'
              '\n'
-             'American canceled its Cuba flights through Jan. 1. Carnival says its Caribbean cruises are sailing as '
-             'planned.\n'
+             'Princess says it "will never call, email or text demanding immediate payment," and that it\'s '
+             'investigating.\n'
              '\n'
-             'Are you flying this week? What is your airline telling you?\n'
+             "The move: never pay from a link. Type the cruise line's address yourself, or call the number on your "
+             'booking documents.\n'
              '\n'
-             "Pictured: a departures board at Miami's airport in 2010.\n"
+             'Send this to the person in your family who books the cruise. Has one of these landed in your inbox?\n'
+             '\n'
+             'Pictured: Sun Princess in Greece, 2024.\n'
              '\n'
              'Full story from Fun Unc: link in bio.\n'
              '\n'
-             '#caribbean #traveltips #jamaica #flightdelays #fununc',
-  'photo': {'file': 'assets/photos/2026-12-29-fun.jpg', 'credit': 'Miami airport, 2010: Bobby Hidy, CC BY-SA 2.0'}},
+             '#cruise #princesscruises #scamalert #traveltips #fununc',
+  'edition': '2026-12-29.json',
+  'photo': {'file': 'assets/photos/2026-12-30-fun.jpg', 'credit': 'Sun Princess, 2024: Adamdl06204917, CC0'}},
  {'paper': 'sports',
-  'story': 's-alcaraz-right-knee-treatment-six-kings-third-place-zverev',
-  'kicker': 'Tennis',
-  'headline': 'Alcaraz Says His Right Knee "Concerns" Him',
-  'hook': 'Alcaraz says his knee *concerns him.*',
-  'payoff': "The Australian Open starts *Jan. 17.* He's the *defending champion.*",
-  'stats': [('6-4, 7-5', 'Loss to Musetti'), ('No. 3', "Alcaraz's ranking"), ('Jan. 17', 'Australian Open starts')],
-  'focus': (0.62, 0.35),
-  'fb_hook': 'Alcaraz says his right knee concerns him, less than three weeks before the Australian Open.',
-  'caption': 'His title defense starts in under three weeks, and his knee is on his mind.\n'
+  'story': 's-circle-tonight-utah-miami-fiesta-bowl-gator-music-city',
+  'kicker': 'Playoff quarterfinal',
+  'headline': 'Unbeaten Utah Meets Miami in the Fiesta Bowl Tonight',
+  'hook': 'Utah is *13-0.* Tonight it plays *Miami.*',
+  'payoff': 'Unbeaten in *2004 and 2008,* Utah never got *a title shot.* This is it.',
+  'stats': [('13-0', 'Utah'), ('12-2', 'Miami'), ('7:30 ET', 'Tonight on TNT')],
+  'focus': (0.6, 0.4),
+  'fb_hook': 'Utah went unbeaten twice before and never got a title shot. Tonight it has one.',
+  'caption': 'Unbeaten twice before, and never a shot at the title. Tonight, Utah gets one.\n'
              '\n'
-             'Carlos Alcaraz lost to Lorenzo Musetti 6-4, 7-5 on Monday in Riyadh, then said his right knee '
-             '"concerns me a little bit." He also said it isn\'t why he lost, and that it\'ll be okay in the next '
-             'few days. He plays Zverev on Wednesday.\n'
+             'No. 2 Utah (13-0) vs. No. 7 Miami (12-2). Fiesta Bowl, playoff quarterfinal, 7:30 p.m. ET / 4:30 p.m. '
+             'PT, TNT.\n'
              '\n'
-             "Who wins in Melbourne if he isn't 100 percent?\n"
+             "Devon Dampier has 45 total touchdowns for the Utes. Miami's Darian Mensah has thrown for 38.\n"
+             '\n'
+             'Who wins tonight?\n'
              '\n'
              'Full story: link in bio.\n'
              '\n'
-             '#alcaraz #tennis #australianopen #sixkingsslam #sportsunc',
-  'question': "Who wins Melbourne if he isn't 100%?",
-  'photo': {'file': 'assets/photos/2026-12-29-sports.jpg', 'credit': 'Davis Cup Finals, Nov. 2026: Asdalol, CC0'}},
+             '#fiestabowl #utah #miami #cfp #sportsunc',
+  'question': 'Who wins tonight?'},
  {'paper': 'news',
-  'story': 's-trump-total-control-hormuz-qatari-lng-carrier-bu-samra-hit',
-  'kicker': 'World',
-  'headline': 'A Gas Carrier Is Hit as Trump Claims "Total Control" of Hormuz',
-  'hook': 'Trump says the U.S. has *total control of Hormuz.*',
-  'payoff': 'The same day, a *Qatari gas carrier was hit* crossing it.',
-  'stats': [('4th', 'Qatari gas carrier incident this month'), ('0', 'Crew injured'), ('Dec. 28', 'Day of both')],
-  'focus': (0.5, 0.5),
-  'fb_hook': 'Trump claimed total control of the Strait of Hormuz the same day a gas carrier was hit there.',
-  'caption': 'President Trump told reporters Monday the U.S. has "total control of the Hormuz Strait" and that the '
-             'war with Iran is in its "final period."\n'
+  'story': 's-rose-parade-possible-postponement-storm-decision-wednesday',
+  'kicker': 'Rose Parade',
+  'headline': 'The Rose Parade Could Be Postponed for the First Time',
+  'hook': 'The Rose Parade has *never been postponed for weather.*',
+  'payoff': 'That could *change today.* Organizers are watching *lightning and high winds.*',
+  'stats': [('138th', 'Rose Parade'),
+            ('8 a.m. Fri.', 'Scheduled start, PT'),
+            ('750,000', 'Spectators expected, about')],
+  'focus': (0.35, 0.5),
+  'fb_hook': 'The Rose Parade has never been postponed for weather. A decision is due today.',
+  'caption': 'Rain has never been enough to move the Rose Parade. This storm might be.\n'
              '\n'
-             'The same day, the Qatari gas carrier Bu Samra was hit by "unidentified objects" while crossing the '
-             "strait, its owner said Tuesday. No one was hurt, and the owner didn't say who was responsible. Al "
-             'Jazeera counts it as the fourth incident involving a Qatari gas carrier in Gulf waters this month.\n'
+             "Organizers said Tuesday evening they're weighing changes to Friday's 8 a.m. parade in Pasadena, with "
+             'heavy rain, strong winds and possible lightning in the forecast. They expected to decide within 24 '
+             'hours.\n'
              '\n'
-             'The U.S. military also said it destroyed an Iranian sea drone Monday that it suspected of trying to '
-             'lay mines there.\n'
+             "The parade's chief executive says rain alone won't stop it. Lightning and high winds could. The Rose "
+             'Bowl Game is expected to go on as scheduled.\n'
              '\n'
-             'What would convince you the strait is safe again?\n'
+             "If you're going, watch the Tournament of Roses' official updates before you leave.\n"
              '\n'
-             "Pictured: the Mozah, another carrier in the same fleet, in 2010. It isn't the ship that was hit.\n"
+             'Move it, or march in the rain?\n'
+             '\n'
+             "Pictured: last New Year's Day's rainy parade.\n"
              '\n'
              'Full story from News Unc: link in bio.\n'
              '\n'
-             '#hormuz #iran #qatar #worldnews #newsunc',
-  'photo': {'file': 'assets/photos/2026-12-29-news.jpg',
-            'credit': 'Not the ship hit. Mozah, 2010: Nakilat, CC BY-SA 4.0'}},
+             '#roseparade #pasadena #losangeles #weather #newsunc',
+  'edition': '2026-12-29-news.json',
+  'photo': {'file': 'assets/photos/2026-12-30-news.jpg',
+            'credit': 'Rose Parade, Jan. 1, 2026: U.S. Air Force, Tech. Sgt. Anthony Hetlage'}},
  {'paper': 'game',
-  'story': 'b-industry-notebook-playstation-privacy-policy-ai-training',
-  'kicker': 'PlayStation',
-  'headline': "PlayStation's New Privacy Policy Covers Training AI",
-  'hook': "PlayStation's policy now lets Sony *train AI on your info.*",
-  'payoff': "No clear *way to opt out.* Sony hasn't said *which data it would use.*",
-  'stats': [('Sept. 29', 'Policy took effect'),
-            ('December', 'When emails went out'),
-            ('None found', 'Clear opt-out')],
-  'focus': (0.5, 0.5),
-  'fb_hook': 'Got a PlayStation privacy email? The new policy lets Sony use personal info to train AI.',
-  'caption': 'Check your inbox, PlayStation players. Sony is emailing users about a new global privacy policy that '
-             'says it may use personal information for "developing and training artificial intelligence and machine '
-             'learning models." It took effect Sept. 29.\n'
+  'story': 's-xbox-lunar-new-year-special-edition-controller-79-99-january-26',
+  'kicker': 'Xbox',
+  'headline': "Xbox's Red and Gold Lunar New Year Controller Lands Jan. 26",
+  'hook': 'Xbox made a *red and gold controller* for Lunar New Year.',
+  'payoff': "*$79.99, out Jan. 26.* It's the *last one* in the Breaker set.",
+  'stats': [('$79.99', 'U.S. price'), ('Jan. 26', 'Release date'), ('4th', 'And final in the Breaker Series')],
+  'focus': (0.72, 0.5),
+  'fb_hook': "Xbox's Lunar New Year controller is red, gold and $79.99. Would you use it or shelf it?",
+  'caption': "Red shell, gold flecks, and a metallic gold D-pad. Xbox's Lunar New Year Special Edition controller "
+             'lands Jan. 26 for $79.99, and Xbox says pre-orders open next week.\n'
              '\n'
-             "Polygon and Push Square didn't find a clear way to opt out. Push Square notes the policy doesn't say "
-             "which data is used, and it does say Sony doesn't sell customer data. Sony says you don't need to do "
-             'anything for the changes to apply.\n'
+             "It's the fourth and final one in the Breaker Series, after Heart Breaker, Ice Breaker and Storm "
+             "Breaker. Xbox doesn't list any new features, so you're paying for the look.\n"
              '\n'
-             'Does this change how you use your PlayStation, or did you assume it already?\n'
+             'Play with it, or keep it in the box?\n'
              '\n'
              'Full story from Game Unc: link in bio.\n'
              '\n'
-             '#playstation #ps5 #sony #ai #gameunc',
-  'edition': '2026-12-28-pm.json'},
+             '#xbox #controller #lunarnewyear #gaming #gameunc'},
  {'paper': 'finance',
-  'story': 's-us-goods-trade-deficit-november-2026-162-7-billion',
-  'kicker': 'Economy',
-  'headline': 'U.S. Goods Trade Deficit Widens to $162.7 Billion',
-  'hook': "America's trade gap grew *$13 billion in a month.*",
-  'payoff': 'It hit *$162.7 billion* in November. *Exports fell. Imports rose.*',
-  'stats': [('$162.7B', 'November goods deficit'), ('$149.7B', 'October'), ('-$6.6B', 'Change in exports')],
-  'focus': (0.5, 0.5),
-  'fb_hook': "America's trade gap grew by $13 billion in a single month.",
-  'caption': 'The U.S. bought $162.7 billion more in goods than it sold in November, up from $149.7 billion in '
-             'October, the Census Bureau said Monday. Exports fell $6.6 billion. Imports rose $6.5 billion.\n'
+  'story': 's-hyundai-kia-80-million-engine-fire-settlement',
+  'kicker': 'Car owners',
+  'headline': 'Hyundai and Kia Agree to Pay $80 Million Over Engine Fires',
+  'hook': 'Own a Hyundai or Kia? *Check your engine.*',
+  'payoff': 'An *$80 million* deal over engine fires makes *repair claims easier.*',
+  'stats': [('$80M', 'To the states'), ('50 + D.C.', 'Attorneys general'), ('$6M+', "More for owners' repairs")],
+  'focus': (0.5, 0.4),
+  'fb_hook': "Hyundai and Kia agreed to pay $80 million over engine fires. Here's what owners can check.",
+  'caption': 'If you drive a Hyundai or Kia with a four-cylinder engine, take two minutes for this.\n'
              '\n'
-             "What it means isn't settled. A wider gap can come from strong demand for imports, weaker demand for "
-             'U.S. goods abroad, or companies buying early before tariff changes. These are early numbers, and they '
-             'often get revised.\n'
+             'The companies agreed Tuesday to pay the states $80 million to settle an investigation into engines '
+             'that could fail and catch fire. The deal still needs court approval. It also sets aside at least $6 '
+             "million more for owners' repair costs and changes how warranty claims are handled.\n"
              '\n'
-             'Is a big trade gap a problem, or a sign people are buying?\n'
+             'What to do: look up your VIN at nhtsa.gov/recalls, ask a dealer if the knock sensor update is '
+             'installed, and keep your oil change receipts. Recall repairs are free.\n'
              '\n'
-             'Pictured: the Port of Savannah in 2021.\n'
+             'Have you ever had an engine claim denied?\n'
              '\n'
-             'Full story from Finance Unc: link in bio. News, not financial advice.\n'
+             'Pictured: a 2011 Hyundai Sonata engine.\n'
              '\n'
-             '#economy #trade #tariffs #imports #financeunc',
-  'edition': '2026-12-28-finance.json',
-  'photo': {'file': 'assets/photos/2026-12-29-finance.jpg',
-            'credit': 'Port of Savannah, 2021: U.S. Customs and Border Protection'}},
+             'Full story from Finance Unc: link in bio. Consumer news, not legal advice.\n'
+             '\n'
+             '#hyundai #kia #recall #carowners #financeunc',
+  'edition': '2026-12-29-finance.json',
+  'photo': {'file': 'assets/photos/2026-12-30-finance.jpg',
+            'credit': '2011 Sonata engine: Dennis Brown, CC BY-SA 3.0'}},
  {'paper': 'drip',
-  'story': 'b-porsche-electric-718-boxster-debut-feb-23',
-  'kicker': 'Rides',
-  'headline': "Porsche's Electric 718 Boxster Debuts Feb. 23",
-  'hook': "Porsche's next Boxster *has no engine.*",
-  'payoff': 'The electric 718 debuts *Feb. 23.* It even gets *paddles and a Boxster sound.*',
-  'stats': [('Feb. 23', 'World debut'),
-            ('40/60', 'Weight split, front to rear'),
-            ('Under 3 sec', '0-100 km/h, top model claim')],
-  'focus': (0.55, 0.5),
-  'fb_hook': "Porsche's next Boxster has no engine. It does have paddles and a recreated Boxster sound.",
-  'caption': 'The electric Boxster finally has a date: Tuesday, Feb. 23, 2027.\n'
+  'story': 's-star-wars-adidas-superstar-darth-vader-spring-2027',
+  'kicker': 'Sneakers',
+  'headline': 'Star Wars x adidas Superstar "Darth Vader" Lands in Spring 2027',
+  'hook': 'Darth Vader is getting *his own Superstar.*',
+  'payoff': 'The three stripes are *a lightsaber.* It lands in *Spring 2027.*',
+  'stats': [('Spring 2027', 'Expected release'), ('50 years', 'Of A New Hope'), ('TBC', 'Price')],
+  'focus': (0.5, 0.5),
+  'fb_hook': 'adidas put Darth Vader on the Superstar, and the three stripes are a lightsaber.',
+  'caption': "The three stripes are a lightsaber. That's the whole pitch, and it works.\n"
              '\n'
-             'Porsche says the battery sits right behind the seats, where the engine used to go, for a 40/60 weight '
-             'split and a low seat. E-Shift adds steering-wheel paddles and a recreated Boxster sound. The claim for '
-             'the top model: 0-100 km/h in under 3 seconds, per Autocar India. No price yet.\n'
+             'The Star Wars x adidas Superstar "Darth Vader" is set for Spring 2027, per Hypebeast, for the 50th '
+             'anniversary of A New Hope. Black quilted leather like the suit, patent heel pulls, Vader masks on the '
+             'tongues, and lace tags that read STAR on one shoe and WARS on the other.\n'
              '\n'
-             'Fake shifts and a fake flat-six: fun, or keep it?\n'
+             "No exact date or price yet, and we couldn't find an adidas product page.\n"
+             '\n'
+             'Dark side or light side: which pair should be next?\n'
              '\n'
              'Full story from Drip Unc: link in bio.\n'
              '\n'
-             '#porsche #boxster #718 #electriccars #dripunc'},
+             '#starwars #darthvader #adidas #superstar #dripunc'},
  {'paper': 'fashion',
-  'story': 's-gucci-bellettini-ripped-off-consumer-codacons-antitrust-complaint-gg-marmont',
-  'kicker': 'Gucci',
-  'headline': 'Gucci\'s CEO on Video: "We Ripped Off the Consumer"',
-  'hook': 'Gucci\'s CEO said it: *"we ripped off the consumer."*',
-  'payoff': 'She meant the *GG Marmont bag.* Now an Italian group wants *an investigation.*',
-  'stats': [('€1,700', 'Marmont at launch, about'), ('€2,300', 'Later price'), ('Half', 'Leather cost, by then')],
-  'focus': (0.5, 0.4),
-  'fb_hook': 'Gucci\'s CEO was caught on video saying "we ripped off the consumer."',
-  'caption': 'A leaked clip from a Dec. 4 staff meeting shows Gucci CEO Francesca Bellettini talking about the GG '
-             'Marmont bag and saying "we ripped off the consumer."\n'
+  'story': 's-faceless-outfit-photos-pinterest-no-2-600-percent-three-textures-1520-to-350',
+  'kicker': 'Trend',
+  'headline': 'Faceless Outfit Photos Are Up 600% on Pinterest',
+  'hook': 'The outfit photo of the moment *has no face.*',
+  'payoff': 'Saves are *up 600%* on Pinterest *in a month.*',
+  'stats': [('+600%', 'Pinterest saves, in a month'), ('No. 2', 'In its trends spotlight'), ('$0', 'To try it')],
+  'focus': (0.72, 0.4),
+  'fb_hook': "Outfit photos with no face in them are up 600% on Pinterest. Here's how to take one.",
+  'caption': 'Phone up, face hidden, outfit front and center. Pinterest says saves of faceless outfit photos are up '
+             '600% in a month.\n'
              '\n'
-             'The numbers in the clip, as FashionUnited and The Fashion Law report them: about €1,700 at launch with '
-             'leather at about €80 a foot, then €2,300 later with leather at €40.\n'
+             'How to take a good one: a big mirror, light from the front or side, a plain background. Hold the phone '
+             'at chest height and crop at the neck, or raise it to cover your face without hiding the neckline.\n'
              '\n'
-             "Italian consumer group Codacons has asked the competition authority to look into it. That's a request, "
-             'not a ruling. Gucci says quality and value are priorities, the videos are excerpts from an internal '
-             'meeting, and it will answer any questions from the authority. It brought out an updated Marmont in '
-             'better lambskin in mid-2025 without raising the price.\n'
+             "Aunt's tip: with no face in the frame, texture does the talking. Think sequins, suede or faux fur.\n"
              '\n'
-             'Would you still buy one new, or go pre-owned?\n'
+             'Face in or face out: which are you?\n'
              '\n'
              'Full story from Fashion Aunt: link in bio.\n'
              '\n'
-             '#gucci #ggmarmont #luxurybags #fashionnews #fashionaunt'},
+             '#ootd #outfitphotos #mirrorselfie #pinteresttrends #fashionaunt'},
  {'paper': 'casa',
-  'story': '2027-paint-color-forecasts-tallied-nahb-13-picks-four-warm-browns-five-muted-tones-four-greens',
-  'kicker': 'Color',
-  'headline': '13 Paint Color Picks for 2027, and No Cool Gray',
-  'hook': '13 color picks for 2027. *Zero cool grays.*',
-  'payoff': "Builders' list: *four warm browns, five muted tones, four greens.*",
-  'stats': [('4', 'Warm browns'), ('5', 'Muted tones'), ('4', 'Greens')],
-  'focus': (0.6, 0.5),
-  'fb_hook': 'Thirteen brands named their 2027 colors. Not one picked a cool gray.',
-  'caption': 'Gray is out of the group chat. The National Association of Home Builders rounded up 13 color picks for '
-             '2027, and Aunt counted them: four warm browns, five muted tones, four greens. No stark white and no '
-             'cool gray.\n'
+  'story': 'how-to-mix-wood-tones-in-one-room-pick-a-lead-wood-70-30-split-use-each-tone-twice-rug-between',
+  'kicker': 'Styles',
+  'headline': 'How to Mix Wood Tones Without It Looking Like a Mistake',
+  'hook': 'Two oaks a shade apart *look like a mistake.*',
+  'payoff': 'Oak and walnut look like *a choice.* Aim for *70/30.*',
+  'stats': [('70/30', 'Lead wood to second wood'), ('2-3', 'Woods in one room'), ('Twice', 'Use each wood at least')],
+  'focus': (0.5, 0.5),
+  'fb_hook': "Your wood floor and your wood table don't have to match. They just can't almost match.",
+  'caption': "Your wood floor and your wood table don't have to match. They just can't almost match.\n"
              '\n'
-             'How to mix them: one color from each family, each with its own job. A brown as the anchor, a smoky '
-             'blue as the quiet second, a green on cabinets or trim. Look at your samples at night, under your own '
-             'bulbs, before you buy gallons.\n'
+             'The rules designers agree on: pick a lead wood, usually the floor or the biggest piece. Stick to two '
+             "or three woods. Use each one at least twice, even if it's just a frame. One Los Angeles designer aims "
+             'for about 70% lead and 30% second wood.\n'
              '\n'
-             'Is brown the new gray, or are you keeping your gray walls?\n'
+             'Still clashing? Put a rug between the table and the floor.\n'
+             '\n'
+             'Come on, count them: how many wood tones are in your living room right now?\n'
              '\n'
              'Full story from Casa Aunt: link in bio.\n'
              '\n'
-             '#paintcolors #2027trends #homedecor #interiordesign #casaaunt'}]
+             '#interiordesign #woodtones #livingroom #hometips #casaaunt'}]
 # ------------------------------------------------------------------- helpers
 def slugify(text, maxlen=72):
     """Same as the papers' build.py, so the links match the story pages."""
