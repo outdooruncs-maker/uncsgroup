@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-29",
+ "slot": "eve",
+ "note": "Owner's hand evening run, Dec. 29, 2026.",
+ "posts": [
+  {
+   "paper": "sports",
+   "kicker": "Hall of Fame",
+   "headline": "Eli Manning Left Off the Hall of Fame's Final List",
+   "stats": [
+    [
+     "13",
+     "Players still in it"
+    ],
+    [
+     "2",
+     "Straight years a finalist"
+    ],
+    [
+     "Feb. 13",
+     "Class of 2027 announced"
+    ]
+   ],
+   "hook": "Eli Manning didn't make the Hall of Fame's *final list.*",
+   "payoff": "*13 players* are still in it. *Bill Belichick* is up too, *as a coach.*",
+   "caption": "Two years a finalist, and this year Eli Manning didn't even make the last cut.\n\nHe isn't among the 13 former players still up for the Pro Football Hall of Fame's Class of 2027, ESPN reported Tuesday. Reggie Wayne and L.C. Greenwood missed out too. Bill Belichick (coach) and Robert Kraft (contributor) will be considered with the 13.\n\nEli can be picked in a later year. The class is announced Feb. 13.\n\nHall of Famer or Hall of Very Good?\n\nPictured: Manning in 2019, his last season with the Giants.\n\nFull story: link in bio.\n\n#elimanning #giants #nfl #halloffame #sportsunc",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "key": "sports-eve",
+   "story": "s-eli-manning-not-among-hall-of-fame-class-of-2027-finalists",
+   "edition": "2026-12-29-sports.json",
+   "question": "Hall of Famer or Hall of Very Good?",
+   "photo": {
+    "file": "assets/photos/2026-12-29-sports-eve.jpg",
+    "credit": "Manning, 2019: All-Pro Reels, CC BY-SA 2.0"
+   }
+  },
+  {
+   "paper": "news",
+   "kicker": "AI in Congress",
+   "headline": "AI Company Chiefs to Testify Before a House Panel Feb. 9",
+   "stats": [
+    [
+     "5",
+     "Company chiefs"
+    ],
+    [
+     "Feb. 9",
+     "Hearing date"
+    ],
+    [
+     "House",
+     "Energy and Commerce"
+    ]
+   ],
+   "hook": "The CEOs of five AI giants are *headed to Congress.*",
+   "payoff": "*Altman, Musk, Zuckerberg, Pichai, Amodei.* One hearing, *Feb. 9.*",
+   "caption": "Sam Altman, Elon Musk, Mark Zuckerberg, Sundar Pichai and Dario Amodei are scheduled to testify on Feb. 9 before the House Energy and Commerce Committee. They run OpenAI, SpaceX, Meta, Google and Anthropic.\n\nRep. Frank Pallone, the New Jersey Democrat set to chair the committee, says he wants \"strong, enforceable guardrails\" for AI. AI companies signed an accord with President Trump in September that focused largely on voluntary safety measures, the AP reported.\n\nWhat's the one question you'd ask them?\n\nPictured: Pallone's official portrait from 2013.\n\nFull story from News Unc: link in bio.\n\n#ai #congress #technews #news #newsunc",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "key": "news-eve",
+   "story": "b-ai-ceos-testify-house-energy-commerce-feb-9",
+   "edition": "2026-12-29-news.json",
+   "photo": {
+    "file": "assets/photos/2026-12-29-news-eve.jpg",
+    "credit": "Rep. Frank Pallone, 2013: U.S. House, public domain"
+   }
+  },
+  {
+   "paper": "drip",
+   "kicker": "Sneakers",
+   "headline": "Well Off Forever x Nike Air DT Proto '92 Drops Wednesday",
+   "stats": [
+    [
+     "$180",
+     "Retail, men's sizes"
+    ],
+    [
+     "7 a.m. PT",
+     "Wednesday, Dec. 30"
+    ],
+    [
+     "JF7593-100",
+     "Style code"
+    ]
+   ],
+   "hook": "Coach Prime's oldest son has *his own Nike.*",
+   "payoff": "SNKRS, *Wednesday, 7 a.m. PT,* for *$180.*",
+   "caption": "Deion Sanders Jr.'s brand gets its own Diamond Turf. The Well Off Forever x Nike Air DT Proto '92 is listed on SNKRS for Wednesday, Dec. 30 at 10 a.m. ET / 7 a.m. PT, $180 in men's sizes.\n\nWhite leather, black strap, gold hits, and a gold PRIME tag on the laces. The strap reads \"The Rejected Will Be Respected.\"\n\nSneaker Bar Detroit says it's the first time one of his sneakers gets a public release.\n\nCop or skip?\n\nFull story: link in bio.\n\n#welloffforever #deionsanders #nike #snkrs #dripunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "key": "drip-eve",
+   "story": "s-well-off-forever-nike-air-dt-proto-92-jf7593-100-dec-30",
+   "edition": "2026-12-29-pm.json"
+  },
+  {
+   "paper": "game",
+   "kicker": "Free game",
+   "headline": "The Survivalists Is Free on Epic Until Wednesday Morning",
+   "stats": [
+    [
+     "Free",
+     "To keep, on Epic"
+    ],
+    [
+     "8 a.m. PT",
+     "Ends Wed., Dec. 30"
+    ],
+    [
+     "4",
+     "Players in co-op"
+    ]
+   ],
+   "hook": "There's a *free game* on Epic, and you can *train the monkeys.*",
+   "payoff": "The Survivalists is *free to keep* until *Wednesday, 8 a.m. PT.*",
+   "caption": "Grab three friends and a monkey. The Survivalists is free to claim and keep on the Epic Games Store until 8 a.m. PT / 11 a.m. ET on Wednesday, Dec. 30.\n\nYou wash up on an island, explore, build and craft with up to three friends, and train monkeys to do the work, fighting included.\n\nSteam players rate it Mostly Positive overall, with recent reviews Mixed. You need an Epic account to claim it. Another mystery game unlocks when this one ends.\n\nWho are you stranding on the island with you?\n\nFull story from Game Unc: link in bio.\n\n#freegames #epicgames #thesurvivalists #coopgames #gameunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "key": "game-eve",
+   "story": "s-the-survivalists-free-epic-until-wednesday",
+   "edition": "2026-12-29-pm.json"
+  }
+ ]
+}
