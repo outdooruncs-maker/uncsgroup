@@ -2,6 +2,8 @@
 words, a new photo and title per beat. Photos live in assets/photos/shorts/ and must be public domain or CC BY.
 
     python3 tools/make_short.py plans/shorts/<spec>.json      -> out/shorts/<date>-<key>.mp4
+    python3 tools/make_short.py plans/shorts/<spec>.json --ig -> out/shorts/<date>-<key>-ig.mp4 (1080x1350 Instagram and
+                                                                 Facebook Reel; voice only, no YouTube Audio Library music)
 
 Voice: Kokoro (Apache 2.0). `pip install kokoro-onnx soundfile`, and kokoro-v1.0.int8.onnx + voices-v1.0.bin from the
 github.com/thewh1teagle/kokoro-onnx release "model-files-v1.0" in $KOKORO_DIR (default ../tts).
@@ -28,6 +30,10 @@ W, H, FPS, SR = 1080, 1920, 30, 24000
 TOP = 640           # photo panel starts here
 CAP_Y = 1330        # center of the captions
 GAP, TAIL = 0.22, 1.2
+PILL_Y, TITLE_Y = 150, 262
+IG = "--ig" in sys.argv
+if IG:
+    H, TOP, CAP_Y, PILL_Y, TITLE_Y = 1350, 480, 985, 64, 166
 
 
 def synth(spec):
@@ -109,17 +115,17 @@ def main():
         L = r.rgba_layer()
         d = ImageDraw.Draw(L)
         pw = logo.width + 2 * r.PILL_PAD
-        y = 150
+        y = PILL_Y
         d.rounded_rectangle([r.SAFE_X0, y, r.SAFE_X0 + pw, y + r.PILL_H], radius=22, fill=m.hex_rgb(p["card"]) + (255,))
         L.paste(logo, (r.SAFE_X0 + r.PILL_PAD, y + (r.PILL_H - r.XH) // 2 - round(p.get("xband", (0, .58))[0] * logo.height)), logo)
         if b.get("end"):
             d.text((r.SAFE_X1, y + r.PILL_H / 2), r.SITE[spec["paper"]], font=m.barlow(40, "Bold"), fill=(255, 255, 255, 255), anchor="rm")
         d.rectangle([0, TOP - 8, W, TOP], fill=accent + (255,))
         d.text((r.SAFE_X0, TOP - 22), b["credit"], font=m.serif(22, 500), fill=(200, 200, 200, 255), anchor="ls")
-        L.alpha_composite(r.text_beat(b["title"], accent, 104, 262, TOP - 64))
+        L.alpha_composite(r.text_beat(b["title"], accent, 104, TITLE_Y, TOP - 64))
         layers.append((photo, L))
 
-    dst = out / f"{spec['date']}-{spec['key']}.mp4"
+    dst = out / f"{spec['date']}-{spec['key']}{'-ig' if IG else ''}.mp4"
     pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS),
                            "-i", "-", "-i", str(wav), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:v", "libx264", "-preset", "slow",
                            "-crf", "23", "-maxrate", "850k", "-bufsize", "2400k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(dst)],
