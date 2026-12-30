@@ -5,7 +5,7 @@ The 30-day calendar (plans/sports-calendar.json) has reel, carousel and image da
 make_posts / make_reels pipeline. This tool makes and posts the other two from a spec file:
 
     plans/carousels/<DATE>-<slug>.json
-    {"date": "YYYY-MM-DD", "type": "carousel" | "image",
+    {"date": "YYYY-MM-DD", "paper": "<optional: another paper's key; render only>", "type": "carousel" | "image",
      "caption": "<caption, under 20 words before the CTA, then 'Full story: link in bio.' if there is a story,
                  3-5 hashtags, and any photo credit>",
      "question": "<the day's question: posted as the account's own first comment>",
@@ -57,13 +57,15 @@ def fit_lines(text, maxsize, minsize, width, maxlines, face):
 
 
 def slide(spec, i):
+    paper = spec.get("paper", "sports")
+    ACCENT, INK, CARD, META = (m.hex_rgb(m.PAPERS[paper][k]) for k in ("accent", "ink", "card", "meta"))
     s = spec["slides"][i]
     n = len(spec["slides"])
     dark = s.get("role") in ("hook", "cta") or spec["type"] == "image"
     bg, fg, sub = (INK, (255, 255, 255), (214, 208, 204)) if dark else (CARD, INK, META)
     im = Image.new("RGB", (W, H), bg)
     d = ImageDraw.Draw(im)
-    logo = m.render_logo("sports", 64)
+    logo = m.render_logo(paper, 64)
     if dark:  # the wire logo is drawn for light cards: put it on a light chip
         chip = Image.new("RGB", (logo.width + 40, logo.height + 28), CARD)
         im.paste(chip, (X0 - 20, 70))
@@ -97,12 +99,13 @@ def slide(spec, i):
             r = 9 if k == i else 6
             d.ellipse([x + k * gap - r, H - 110 - r, x + k * gap + r, H - 110 + r],
                       fill=ACCENT if k == i else (sub if dark else (200, 194, 190)))
-    d.text((W / 2, H - 60), "@sportsunc.og", font=m.barlow(30, "Bold"), fill=sub, anchor="mm")
+    d.text((W / 2, H - 60), m.HANDLE[paper] if isinstance(m.HANDLE, dict) else f"@{m.PAPERS[paper]['repo'].replace('-', '')}.og", font=m.barlow(30, "Bold"), fill=sub, anchor="mm")
     return im
 
 
 def names(spec):
-    return [f"cal-{spec['date']}-{i + 1}.jpg" for i in range(len(spec["slides"]))]
+    who = "" if spec.get("paper", "sports") == "sports" else spec["paper"] + "-"
+    return [f"cal-{spec['date']}-{who}{i + 1}.jpg" for i in range(len(spec["slides"]))]
 
 
 def render(path):
@@ -115,6 +118,8 @@ def render(path):
 
 def publish(path, go=False):
     spec = json.loads(Path(path).read_text(encoding="utf-8"))
+    if spec.get("paper", "sports") != "sports":
+        sys.exit("publish is for Sports only; post other papers' carousels in Business Suite.")
     date, files = spec["date"], names(spec)
     if spec["type"] == "image" and len(files) != 1:
         sys.exit("An image day has exactly one slide.")

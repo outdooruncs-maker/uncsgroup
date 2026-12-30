@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-30", "paper": "finance", "type": "carousel",
+ "caption": "Eight money numbers change with the new year. At least one is probably yours.\n\nWhich one hits your wallet the most?\n\nSave this for January, and send it to someone turning 65 or starting a new job. More at financeunc.com.\n\nFigures: IRS, Social Security Administration, Medicare and Polsinelli. General information, not tax advice.\n\n#money #2027 #401k #socialsecurity #financeunc",
+ "question": "Which one hits your wallet the most?",
+ "slides": [
+  {"role": "hook", "title": "8 money numbers change on Jan. 1.", "body": "At least one of them is probably yours."},
+  {"role": "value", "title": "16 states", "body": "raise their minimum wage on Friday.\nWashington: $17.73, the highest of any state.\nCalifornia: $17.40.\nMichigan: up $1.27 to $15, the biggest jump."},
+  {"role": "value", "title": "$1,000", "body": "The most the new Saver's Match can add to your retirement account. It's up to 50% of the first $2,000 you put in for 2027, if your income qualifies.", "tag": "New"},
+  {"role": "value", "title": "3.6%", "body": "The Social Security raise, starting with January benefits. It averages about $75 a month for retired workers."},
+  {"role": "value", "title": "$209.40", "body": "Medicare's standard Part B premium each month. That's up $6.50, and for many people it comes right out of that raise."},
+  {"role": "value", "title": "$25,500", "body": "The most you can put into a 401(k) in 2027, up $1,000. The IRA limit stays at $7,500."},
+  {"role": "value", "title": "$33,200", "body": "The 2027 standard deduction for married couples filing jointly. Single filers get $16,600. You'll use it on the return you file in 2028."},
+  {"role": "value", "title": "76.5 cents", "body": "What you can deduct for each business mile you drive, if you're self-employed. 10,000 miles is a $7,650 deduction."},
+  {"role": "value", "title": "$192,300", "body": "Social Security tax stops once your 2027 wages pass this. It was $184,500 in 2026."},
+  {"role": "cta", "title": "Which one hits your wallet the most?", "body": "Tell us in the comments. Save this for January, and send it to someone who needs it."}
+ ]
+}

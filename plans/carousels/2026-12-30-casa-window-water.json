@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-30", "paper": "casa", "type": "carousel",
+ "caption": "Wet windows in the morning? The water is coming from inside the house.\n\nThe University of Missouri Extension added up what a family of four can put into the air in a day: about 6.7 gallons, with a clothes dryer that vents indoors. Vent it outside and that drops to about 3.5.\n\nHow bad are your windows this week: a little fog, or a puddle on the sill?\n\nFull story from Casa Aunt at casaaunt.com.\n\n#windows #condensation #winterhome #hometips #casaaunt",
+ "question": "A little fog, or a puddle on the sill?",
+ "slides": [
+  {"role": "hook", "title": "The water on your windows is coming from you.", "body": "A family of four can put 6.7 gallons into the air. Every day."},
+  {"role": "value", "title": "3.2 gallons", "body": "A clothes dryer that vents indoors. It's nearly half the total. Vent it outside, always."},
+  {"role": "value", "title": "2 gallons", "body": "Breathing and perspiring. You can't fix this one, honey."},
+  {"role": "value", "title": "Half a gallon", "body": "Washing clothes. And skip drying them on a rack indoors when it's cold out."},
+  {"role": "value", "title": "1 quart", "body": "A shower or a bath. Run the fan, and make sure it vents outdoors, not into the attic."},
+  {"role": "value", "title": "40%", "body": "About where to keep your indoor humidity in winter. Go lower if the glass still fogs.", "tag": "Save this one"},
+  {"role": "value", "title": "Fog between the panes?", "body": "That's not humidity. The seal has failed, and no amount of wiping will fix it. You need new glass or a new sash."},
+  {"role": "cta", "title": "A little fog, or a puddle on the sill?", "body": "Tell us how your windows look this week. Send this to the person who keeps closing the curtains."}
+ ]
+}

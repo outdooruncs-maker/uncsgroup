@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-30",
+ "slot": "am",
+ "note": "Owner's hand late-morning run, Dec. 30, 2026.",
+ "posts": [
+  {
+   "paper": "sports",
+   "kicker": "NBA",
+   "headline": "Luka Returns With 40 and 10 as the Lakers Beat the Rockets",
+   "stats": [
+    [
+     "40",
+     "Points"
+    ],
+    [
+     "10",
+     "Assists"
+    ],
+    [
+     "11th",
+     "40-point game this season"
+    ]
+   ],
+   "hook": "Luka says he *didn't move for four days.*",
+   "payoff": "Then he dropped *40 and 10* on the Rockets. *Lakers win, 131-113.*",
+   "caption": "Luka said he \"didn't move for four days.\" Then he scored 40.\n\nLuka Doncic came back Tuesday night from an illness and a bruised quad, and the Lakers beat the Rockets 131-113. It's his 11th 40-point game in 26 games, and nobody else in the NBA has more than nine.\n\nWho's your MVP right now: Luka, Wemby or somebody else?\n\nFull story: link in bio.\n\n#lakers #lukadoncic #nba #rockets #sportsunc",
+   "focus": [
+    0.5,
+    0
+   ],
+   "key": "sports-am",
+   "story": "s-doncic-40-return-lakers-beat-rockets-grimes-seven-threes",
+   "edition": "2026-12-30-sports.json",
+   "question": "Who's your MVP right now?",
+   "photo": {
+    "file": "assets/photos/2026-12-30-sports-am.jpg",
+    "credit": "Doncic, Jan. 2026: Erik Drost, CC BY 4.0"
+   }
+  },
+  {
+   "paper": "outdoor",
+   "kicker": "High surf",
+   "headline": "Big Sur Waves Could Reach 30 Feet",
+   "stats": [
+    [
+     "25-30 ft",
+     "Big Sur, Thu. to Fri."
+    ],
+    [
+     "15-22 ft",
+     "San Luis Obispo, Santa Barbara"
+    ],
+    [
+     "10 a.m. Fri.",
+     "Big Sur warning ends"
+    ]
+   ],
+   "hook": "Big Sur waves could hit *30 feet* this week.",
+   "payoff": "The weather service says *stay out of the water,* and *off the rocks.*",
+   "caption": "This is not a paddle-out week.\n\nThe National Weather Service expects 25 to 30 foot breakers along the San Francisco coast, southern Monterey Bay and Big Sur from 10 a.m. Thursday to 10 a.m. Friday. San Luis Obispo and Santa Barbara County's Central Coast beaches could see 15 to 22 feet through Saturday.\n\nWaves that size can pull people off beaches and rocks. Stay out of the water and off jetties and piers. If you want to watch, do it from well above the high-water line.\n\nWhat's the biggest surf you've ever seen in person?\n\nPictured: high surf at Cambria in December 2018.\n\nFull story from Outdoor Unc: link in bio.\n\n#bigsur #highsurf #centralcoast #california #outdoorunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "key": "outdoor-am",
+   "story": "b-high-surf-warning-central-coast-big-sur-25-30-feet-dec-30",
+   "edition": "2026-12-30-outdoor.json",
+   "photo": {
+    "file": "assets/photos/2026-12-30-outdoor-am.jpg",
+    "credit": "Cambria, Dec. 2018: Peter D. Tillman, CC BY-SA 2.0"
+   }
+  },
+  {
+   "paper": "fun",
+   "kicker": "Theme parks",
+   "headline": "Thunderstorms Are in the Disneyland Forecast Through New Year's Day",
+   "stats": [
+    [
+     "100%",
+     "Chance of rain, Jan. 1"
+    ],
+    [
+     "25 mph",
+     "Gusts Thursday"
+    ],
+    [
+     "Sat., Jan. 2",
+     "The dry day"
+    ]
+   ],
+   "hook": "Disneyland for New Year's? *Pack a poncho.*",
+   "payoff": "Thunderstorms are in the forecast *through Friday.* *Saturday* looks dry.",
+   "caption": "If you're doing New Year's at Disneyland, pack a poncho.\n\nThe forecast for Anaheim has rain today, thunderstorms with gusts up to 25 mph on New Year's Eve, and a 100% chance of rain on New Year's Day. Saturday looks mostly sunny.\n\nTheme Park Insider says Disney almost never closes for rain, but some outdoor rides will likely stop while storms pass. Check the app the morning you go, bring a dry bag for your phone, and save the dark rides for the worst hours.\n\nRainy park day: magic, or never again?\n\nPictured: a rainy day at the castle in January 2015.\n\nFull story from Fun Unc: link in bio.\n\n#disneyland #newyearseve #themeparks #socal #fununc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "key": "fun-am",
+   "story": "s-disneyland-universal-hollywood-knotts-new-years-eve-rain-thunderstorms-forecast-2026",
+   "edition": "2026-12-30.json",
+   "photo": {
+    "file": "assets/photos/2026-12-30-fun-am.jpg",
+    "credit": "Disneyland, Jan. 2015: Fastily, CC BY-SA 4.0"
+   }
+  },
+  {
+   "paper": "news",
+   "kicker": "Crypto",
+   "headline": "North Korea Stole a Record $7 Billion in Crypto, Seoul Says",
+   "stats": [
+    [
+     "$7B",
+     "Stolen in 2026, Seoul says"
+    ],
+    [
+     "$6.3B",
+     "From one exchange, Binance"
+    ],
+    [
+     "$1.5B",
+     "The old record heist"
+    ]
+   ],
+   "hook": "North Korea stole *$7 billion in crypto* this year, Seoul says.",
+   "payoff": "Most of it came from *one hack.* It may have started with *one laptop.*",
+   "caption": "South Korea's spy agency says North Korea stole a record $7 billion in cryptocurrency in 2026.\n\nMost of that was October's theft from Binance, which said about $6.3 billion was taken. It's the largest crypto heist on record. The FBI blamed hackers tied to North Korea. Binance said an early investigation pointed to an engineer's compromised laptop, and that it would cover all losses.\n\nKim Yo Jong, Kim Jong Un's sister, called the claim \"absurd rhetoric.\"\n\nWould you still keep money on a crypto exchange?\n\nPictured: Pyongyang in October 2018.\n\nFull story from News Unc: link in bio.\n\n#crypto #northkorea #binance #cybersecurity #newsunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "key": "news-am",
+   "story": "s-north-korea-record-7-billion-crypto-theft-2026-nis",
+   "edition": "2026-12-29-news.json",
+   "photo": {
+    "file": "assets/photos/2026-12-30-news-am.jpg",
+    "credit": "Pyongyang, Oct. 2018: Christophe95, CC BY-SA 4.0"
+   }
+  },
+  {
+   "paper": "game",
+   "kicker": "Deal",
+   "headline": "A Way Out Is $2.99 on Steam Until Jan. 4",
+   "stats": [
+    [
+     "$2.99",
+     "90% off $29.99"
+    ],
+    [
+     "2",
+     "Players, co-op only"
+    ],
+    [
+     "Jan. 4",
+     "Sale ends"
+    ]
+   ],
+   "hook": "This prison break costs *$2.99,* and your friend *plays free.*",
+   "payoff": "It's *A Way Out.* You *can't* play it alone.",
+   "caption": "Three bucks for a jailbreak you can't pull off alone.\n\nA Way Out is $2.99 on Steam, 90% off, until Jan. 4. It's from Hazelight, the studio behind It Takes Two. One of you plays Leo, the other plays Vincent, and there's no single-player mode.\n\nOnly one of you has to buy it. EA's Friend's Pass lets the other person play free online with an EA account. 88% of the English Steam reviews are positive.\n\nWho's breaking out with you?\n\nFull story from Game Unc: link in bio.\n\n#awayout #steamsale #coopgames #pcgaming #gameunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "key": "game-am",
+   "story": "s-verdict-a-way-out-2-99-steam-winter-sale-buy",
+   "edition": "2026-12-30.json"
+  },
+  {
+   "paper": "drip",
+   "kicker": "Cars",
+   "headline": "Mansory Pushes the Lamborghini Temerario to 1,100 HP",
+   "stats": [
+    [
+     "1,100 hp",
+     "With the kit"
+    ],
+    [
+     "930 Nm",
+     "Torque"
+    ],
+    [
+     "Not posted",
+     "Price"
+    ]
+   ],
+   "hook": "Somebody decided a Lamborghini *wasn't loud enough.*",
+   "payoff": "Mansory took the Temerario to *1,100 hp.* Would you *drive it or hide it?*",
+   "caption": "Stock, the Lamborghini Temerario does 0 to 62 mph in 2.7 seconds and tops out at 213. Mansory looked at that and said more.\n\nThe new kit takes the hybrid V8 to 1,100 hp, per Hypebeast, with a full-carbon body package, a rear wing, forged wheels and yellow calipers. No price posted.\n\nSubtle? Never heard of her.\n\nClean or doing too much?\n\nFull story from Drip Unc: link in bio.\n\n#lamborghini #temerario #mansory #supercars #dripunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "key": "drip-am",
+   "story": "b-mansory-lamborghini-temerario-1100-hp",
+   "edition": "2026-12-30.json"
+  },
+  {
+   "paper": "fashion",
+   "kicker": "Gucci",
+   "headline": "Gucci's CEO Says She Regrets \"We Ripped Off the Consumer\"",
+   "stats": [
+    [
+     "Dec. 4",
+     "The staff meeting"
+    ],
+    [
+     "$1,400",
+     "Smallest new Marmont, starting"
+    ],
+    [
+     "Nearly 3%",
+     "Kering shares' drop Wednesday"
+    ]
+   ],
+   "hook": "Gucci's CEO just *said sorry.*",
+   "payoff": "She told staff they'd *\"ripped off the consumer.\"* Now she says it *wasn't fair to clients.*",
+   "caption": "\"Words matter, even in an internal conversation.\" That's Gucci CEO Francesca Bellettini today, on the leaked video where she told staff the house had \"ripped off the consumer\" on the GG Marmont bag.\n\nShe told Italy's Corriere della Sera the wording wasn't fair to clients or to the people who make the bags, and that the clips are short pieces of a 90-minute meeting about doing better. She says the new Marmont uses better leather at the same price. The smallest starts at $1,400, per Reuters.\n\nAunt's take: an apology isn't a price cut. Compare the new one with a pre-owned one in person before you pay.\n\nApology accepted?\n\nFull story from Fashion Aunt: link in bio.\n\n#gucci #marmont #luxurybags #kering #fashionaunt",
+   "focus": [
+    0.55,
+    0.7
+   ],
+   "key": "fashion-am",
+   "story": "s-gucci-ceo-bellettini-regrets-ripped-off-remark-corriere-interview",
+   "edition": "2026-12-30.json"
+  }
+ ]
+}
