@@ -1889,47 +1889,65 @@
   "news": {
    "ig_reel": "done 04:55 via Business Suite (Chrome)",
    "story": "done 04:56 via Business Suite (Chrome)",
-   "page_reel": "done 05:25 via Business Suite (Chrome)"
+   "page_reel": "done 05:25 via Business Suite (Chrome)",
+   "fb_time": "05:42",
+   "fb_url": "https://www.newsunc.com/weather-climate/rose-parade-could-be-postponed-for-first-time-decision-due-wednesday/"
   },
   "game": {
    "ig_reel": "done 04:58 via Business Suite (Chrome)",
    "story": "done 05:00 via Business Suite (Chrome)",
-   "page_reel": "done 05:31 via Business Suite (Chrome)"
+   "page_reel": "done 05:31 via Business Suite (Chrome)",
+   "fb_time": "05:42",
+   "fb_url": "https://www.gameunc.com/gear/xbox-s-red-and-gold-lunar-new-year-controller-lands-jan-26-for-79-99/"
   },
   "finance": {
    "ig_reel": "done 05:02 via Business Suite (Chrome)",
    "story": "done 05:03 via Business Suite (Chrome)",
-   "page_reel": "done 05:33 via Business Suite (Chrome)"
+   "page_reel": "done 05:33 via Business Suite (Chrome)",
+   "fb_time": "05:43",
+   "fb_url": "https://www.financeunc.com/consumer-alerts/hyundai-and-kia-agree-to-80-million-settlement-over-engine-fire-risk/"
   },
   "outdoor": {
    "ig_reel": "done 05:05 via Business Suite (Chrome)",
    "story": "done 05:07 via Business Suite (Chrome)",
-   "page_reel": "done 05:27 via Business Suite (Chrome)"
+   "page_reel": "done 05:27 via Business Suite (Chrome)",
+   "fb_time": "05:39",
+   "fb_url": "https://www.outdoorunc.com/snow/blizzard-shuts-tahoe-ski-resorts-and-closes-us-50-to-meyers/"
   },
   "fun": {
    "ig_reel": "done 05:08 via Business Suite (Chrome)",
    "story": "done 05:10 via Business Suite (Chrome)",
-   "page_reel": "done 05:28 via Business Suite (Chrome)"
+   "page_reel": "done 05:28 via Business Suite (Chrome)",
+   "fb_time": "05:40",
+   "fb_url": "https://www.fununc.com/cruises/princess-warns-of-fake-payment-emails-that-know-your-booking-and-royal/"
   },
   "sports": {
    "ig_reel": "done 05:11 via Business Suite (Chrome)",
    "story": "done 05:13 via Business Suite (Chrome)",
-   "page_reel": "done 05:29 via Business Suite (Chrome)"
+   "page_reel": "done 05:29 via Business Suite (Chrome)",
+   "fb_time": "05:41",
+   "fb_url": "https://www.sportsunc.com/football/circle-tonight-unbeaten-utah-meets-miami-as-the-playoff-quarterfinals/"
   },
   "drip": {
    "ig_reel": "done 05:15 via Business Suite (Chrome)",
    "story": "done 05:16 via Business Suite (Chrome)",
-   "page_reel": "done 05:35 via Business Suite (Chrome)"
+   "page_reel": "done 05:35 via Business Suite (Chrome)",
+   "fb_time": "05:44",
+   "fb_url": "https://www.dripunc.com/sneakers/star-wars-x-adidas-superstar-darth-vader-lands-spring-2027/"
   },
   "fashion": {
    "ig_reel": "done 05:18 via Business Suite (Chrome)",
    "story": "done 05:19 via Business Suite (Chrome)",
-   "page_reel": "done 05:36 via Business Suite (Chrome)"
+   "page_reel": "done 05:36 via Business Suite (Chrome)",
+   "fb_time": "05:45",
+   "fb_url": "https://www.fashionaunt.com/trends/faceless-outfit-photos-pinterest-no-2-600-percent-three-textures-1520-to-350/"
   },
   "casa": {
    "ig_reel": "done 05:22 via Business Suite (Chrome)",
    "story": "done 05:23 via Business Suite (Chrome)",
-   "page_reel": "done 05:37 via Business Suite (Chrome)"
+   "page_reel": "done 05:37 via Business Suite (Chrome)",
+   "fb_time": "05:46",
+   "fb_url": "https://www.casaaunt.com/styles/how-to-mix-wood-tones-in-one-room-pick-a-lead-wood-70-30-split-use-each-tone-twice-rug-between/"
   }
  }
 }
