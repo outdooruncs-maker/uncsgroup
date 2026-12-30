@@ -1,0 +1,15 @@
+name: tmp-probe-ytshort
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/tmp-probe-ytshort.yml']
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 probe-ytshort/run.py
+      - uses: actions/upload-artifact@v4
+        with: {name: probe, path: probe-ytshort}
