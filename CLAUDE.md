@@ -9,6 +9,7 @@ outdoor, fun, sports, news, game, finance, drip, fashion, casa.
 - `runbooks/sports-midday.md`: Sports Unc's own accounts post at midday from the 30-day calendar
   (`plans/sports-calendar.json`, Dec. 19, 2026 - Jan. 17, 2027).
 - `runbooks/facebook-comments.md`: the backup task that adds missed Facebook link comments.
+- `runbooks/linkedin-comments.md`: adds the story link to scheduled LinkedIn posts once they're live.
 - `runbooks/deal-sweep.md`: the nightly deal freshness sweep across the sites.
 - Run times live only in the scheduled tasks.
 
