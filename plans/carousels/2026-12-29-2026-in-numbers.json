@@ -1,18 +1,59 @@
 {
  "date": "2026-12-29",
  "type": "carousel",
- "caption": "A marathon under two hours. A first Brewers title. 34-0, gone after five sets. This was 2026.\n\nWhich number was your 2026?\n\nMore stories: link in bio.\n\n#sports2026 #yearinreview #marathon #brewers #sportsunc",
+ "caption": "A marathon under two hours. A first Brewers title. 34-0, gone after five sets. This was 2026.\n\nWhich number was your 2026?\n\nMore at sportsunc.com.\n\n#sports2026 #yearinreview #marathon #brewers #sportsunc",
  "question": "Which number was your 2026?",
  "slides": [
-  {"role": "hook", "title": "10 numbers from 2026 you'll still be quoting.", "body": "At least one of them broke somebody's heart."},
-  {"role": "value", "title": "1:59:30 and 3:42.66", "body": "Both in London.\nSabastian Sawe ran the first sub-two-hour marathon in a record-eligible race.\nJosh Kerr broke a mile world record that had stood since 1999."},
-  {"role": "value", "title": "57", "body": "The Brewers won their first World Series in their 57th season in Milwaukee. They beat the Rays in five games."},
-  {"role": "value", "title": "6.31", "body": "Meters. That's how high Mondo Duplantis raised the pole vault world record. It's about 20 feet, 8 inches."},
-  {"role": "value", "title": "40-40", "body": "Pete Crow-Armstrong hit 45 homers and stole 41 bases. It's the seventh 40-40 season ever and the first by a Cub."},
-  {"role": "value", "title": "91 and 43", "body": "Two long streaks, both over in November.\nAlabama had won 91 straight home games against unranked teams. Auburn ended it.\nSpain went 43 matches unbeaten. Ten-man England ended it in Madrid."},
-  {"role": "value", "title": "45-0", "body": "Ohio State's biggest win ever over Michigan, and its first shutout of the Wolverines since 1962.", "tag": "Save this for the group chat"},
-  {"role": "value", "title": "34-0", "body": "Nebraska volleyball's record before Penn State came to Lincoln. The Huskers lost in five sets and finished 34-1."},
-  {"role": "value", "title": "16,216", "body": "Fans at the Detroit Clutch's first PWHL home game. They saw the team's first win, too."},
-  {"role": "cta", "title": "Which number was your 2026?", "body": "Tell us in the comments. Got one we missed? Send it, and save this for the next argument."}
+  {
+   "role": "hook",
+   "title": "10 numbers from 2026 you'll still be quoting.",
+   "body": "At least one of them broke somebody's heart."
+  },
+  {
+   "role": "value",
+   "title": "1:59:30 and 3:42.66",
+   "body": "Both in London.\nSabastian Sawe ran the first sub-two-hour marathon in a record-eligible race.\nJosh Kerr broke a mile world record that had stood since 1999."
+  },
+  {
+   "role": "value",
+   "title": "57",
+   "body": "The Brewers won their first World Series in their 57th season in Milwaukee. They beat the Rays in five games."
+  },
+  {
+   "role": "value",
+   "title": "6.31",
+   "body": "Meters. That's how high Mondo Duplantis raised the pole vault world record. It's about 20 feet, 8 inches."
+  },
+  {
+   "role": "value",
+   "title": "40-40",
+   "body": "Pete Crow-Armstrong hit 45 homers and stole 41 bases. It's the seventh 40-40 season ever and the first by a Cub."
+  },
+  {
+   "role": "value",
+   "title": "91 and 43",
+   "body": "Two long streaks, both over in November.\nAlabama had won 91 straight home games against unranked teams. Auburn ended it.\nSpain went 43 matches unbeaten. Ten-man England ended it in Madrid."
+  },
+  {
+   "role": "value",
+   "title": "45-0",
+   "body": "Ohio State's biggest win ever over Michigan, and its first shutout of the Wolverines since 1962.",
+   "tag": "Save this for the group chat"
+  },
+  {
+   "role": "value",
+   "title": "34-0",
+   "body": "Nebraska volleyball's record before Penn State came to Lincoln. The Huskers lost in five sets and finished 34-1."
+  },
+  {
+   "role": "value",
+   "title": "16,216",
+   "body": "Fans at the Detroit Clutch's first PWHL home game. They saw the team's first win, too."
+  },
+  {
+   "role": "cta",
+   "title": "Which number was your 2026?",
+   "body": "Tell us in the comments. Got one we missed? Send it, and save this for the next argument."
+  }
  ]
 }
