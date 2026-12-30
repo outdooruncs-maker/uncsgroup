@@ -1835,23 +1835,28 @@
   },
   "game-pm": {
    "ig_reel": "done 15:59 via Business Suite (Chrome)",
-   "story": "done 16:00 via Business Suite (Chrome)"
+   "story": "done 16:00 via Business Suite (Chrome)",
+   "page_reel": "done 16:23 via Business Suite (Chrome)"
   },
   "finance-pm": {
    "ig_reel": "done 16:02 via Business Suite (Chrome)",
-   "story": "done 16:04 via Business Suite (Chrome)"
+   "story": "done 16:04 via Business Suite (Chrome)",
+   "page_reel": "done 16:25 via Business Suite (Chrome)"
   },
   "drip-pm": {
    "ig_reel": "done 16:06 via Business Suite (Chrome)",
-   "story": "done 16:07 via Business Suite (Chrome)"
+   "story": "done 16:07 via Business Suite (Chrome)",
+   "page_reel": "done 16:26 via Business Suite (Chrome)"
   },
   "fashion-pm": {
    "ig_reel": "done 16:09 via Business Suite (Chrome)",
-   "story": "done 16:11 via Business Suite (Chrome)"
+   "story": "done 16:11 via Business Suite (Chrome)",
+   "page_reel": "done 16:27 via Business Suite (Chrome)"
   },
   "casa-pm": {
    "ig_reel": "done 16:13 via Business Suite (Chrome)",
-   "story": "done 16:14 via Business Suite (Chrome)"
+   "story": "done 16:14 via Business Suite (Chrome)",
+   "page_reel": "done 16:29 via Business Suite (Chrome)"
   }
  }
 }
