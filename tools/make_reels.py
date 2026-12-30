@@ -6,7 +6,7 @@ top panel, the photo below it never covered by text. The `hook` is on screen fro
 without a payoff, the headline (after a hook) or the first stat. *Asterisks* mark words for the accent marker box.
 Instagram adds music in the app, so the file has no audio.
 
-    python3 tools/make_reels.py [OUTDIR] [--stills] [papers...]   (default OUTDIR: out/reels, gitignored; also writes <DATE>-<paper>-story.jpg,
+    python3 tools/make_reels.py [OUTDIR] [--stills] [--shorts] [papers...]   (default OUTDIR: out/reels, gitignored; also writes <DATE>-<paper>-story.jpg,
     with an empty center band where the Story's "Read the story" link sticker goes)
 """
 import re
@@ -33,6 +33,17 @@ PAD = 72
 # inside x SAFE_X0..SAFE_X1 and end SAFE_BOTTOM px above the bottom; only the photo runs full frame.
 SAFE_X0, SAFE_X1, SAFE_BOTTOM = 175, 905, 260
 SAFE_W = SAFE_X1 - SAFE_X0
+# YouTube Shorts (--shorts): 9:16, the same layout moved down clear of the top buttons, the site's address instead of
+# "link in bio", and the YouTube handle. Text ends well above the title and buttons at the bottom.
+SHORTS = False
+YT_HANDLE = {}  # paper -> "@handle"; without one, the handle and "Follow" line are left out
+SITE = {"outdoor": "outdoorunc.com", "fun": "fununc.com", "sports": "sportsunc.com", "news": "newsunc.com",
+        "game": "gameunc.com", "finance": "financeunc.com", "drip": "dripunc.com", "fashion": "fashionaunt.com",
+        "casa": "casaaunt.com"}
+
+
+def paper_name(paper):
+    return f"{paper.capitalize()} {'Aunt' if paper in ('fashion', 'casa') else 'Unc'}"
 
 
 def rgba_layer():
@@ -150,7 +161,7 @@ def build(post, story):
     pill_w = logo.width + 2 * PILL_PAD
     d.rounded_rectangle([SAFE_X0, PILL_Y, SAFE_X0 + pill_w, PILL_Y + PILL_H], radius=22, fill=card + (255,))
     top.paste(logo, (SAFE_X0 + PILL_PAD, PILL_Y + (PILL_H - XH) // 2 - round(xtop * logo.height)), logo)
-    handle = m.HANDLE.get(paper, "")
+    handle = YT_HANDLE.get(paper, "") if SHORTS else m.HANDLE.get(paper, "")
     hf = m.barlow(30, "Bold")
     while hf.getlength(handle) > SAFE_W - pill_w - 20 and hf.size > 20:
         hf = m.barlow(hf.size - 1, "Bold")
@@ -161,10 +172,13 @@ def build(post, story):
     while cf.getlength(credit) > SAFE_W - 20 and cf.size > 15:
         cf = m.serif(cf.size - 1, 500)
     tw = cf.getlength(credit)
-    d.rounded_rectangle([SAFE_X1 - tw - 16, PHOTO_TOP + 14, SAFE_X1 + 4, PHOTO_TOP + 28 + cf.size], radius=8, fill=(0, 0, 0, 150))
-    d.text((SAFE_X1 - 6, PHOTO_TOP + 21), credit, font=cf, fill=(255, 255, 255, 235), anchor="ra")
+    if SHORTS:  # in the dark panel, so it never covers the photo's subject
+        d.text((SAFE_X0, PHOTO_TOP - 22), credit, font=cf, fill=(200, 200, 200, 255), anchor="ls")
+    else:
+        d.rounded_rectangle([SAFE_X1 - tw - 16, PHOTO_TOP + 14, SAFE_X1 + 4, PHOTO_TOP + 28 + cf.size], radius=8, fill=(0, 0, 0, 150))
+        d.text((SAFE_X1 - 6, PHOTO_TOP + 21), credit, font=cf, fill=(255, 255, 255, 235), anchor="ra")
 
-    t_top, t_bot = PILL_Y + PILL_H + 24, PHOTO_TOP - 40
+    t_top, t_bot = PILL_Y + PILL_H + 24, PHOTO_TOP - (64 if SHORTS else 40)
     head = post.get("headline") or story["headline"]
     hook = post.get("hook") or head
     if post.get("payoff"):
@@ -194,11 +208,14 @@ def build(post, story):
     ff = m.barlow(size)
     d.text((SAFE_X0, y), "Full story:", font=ff, fill=(255, 255, 255, 255), anchor="la")
     y += round(size * 1.17)
-    lw = ff.getlength("link in bio")
+    link = SITE[paper] if SHORTS else "link in bio"
+    while ff.getlength(link) > SAFE_W - 10:
+        ff = m.barlow(ff.size - 2)
+    lw = ff.getlength(link)
     d.rounded_rectangle([SAFE_X0 - 10, y + size * 0.06, SAFE_X0 + lw + 10, y + size * 1.14], radius=12, fill=accent + (255,))
-    d.text((SAFE_X0, y), "link in bio", font=ff, fill=(255, 255, 255, 255), anchor="la")
+    d.text((SAFE_X0, y), link, font=ff, fill=(255, 255, 255, 255), anchor="la")
     y += round(size * 1.55)
-    d.text((SAFE_X0, y), f"Follow {handle} for more", font=m.barlow(44 if q else 48, "Bold"), fill=(205, 205, 205, 255), anchor="la")
+    d.text((SAFE_X0, y), f"Subscribe to {paper_name(paper)}" if SHORTS else f"Follow {handle} for more", font=m.barlow(44 if q else 48, "Bold"), fill=(205, 205, 205, 255), anchor="la")
 
     return dict(photo=photo_bgr, top=to_np(top), hook=to_np(hook_l), payoff=to_np(pay_l), cta=to_np(cta))
 
@@ -340,6 +357,10 @@ def frame_at(L, i):
 
 
 def main():
+    global REEL_H, PHOTO_TOP, PILL_Y, SHORTS
+    if "--shorts" in sys.argv:
+        sys.argv.remove("--shorts")
+        SHORTS, REEL_H, PILL_Y, PHOTO_TOP = True, 1920, 190, 860
     if "--posts" in sys.argv[1:2]:
         sys.argv.insert(1, "--")
     outdir = Path(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else Path(__file__).resolve().parent.parent / "out" / "reels")
@@ -359,7 +380,7 @@ def main():
         global RH
         story_data = m.load_story(post)
         name = m.post_key(post)
-        if not stills:
+        if not stills and not SHORTS:
             # Story image (1080x1920): photo on top, empty center band for the link sticker (build_story_image).
             story = outdir / f"{m.DATE}-{name}-story.jpg"
             build_story_image(post, story_data).save(story, quality=90)
@@ -383,8 +404,8 @@ def main():
             pr.stdin.write(frame_at(L, i).tobytes())
         pr.stdin.close()
         if pr.wait() == 0:
-            tmp.rename(outdir / f"{m.DATE}-{name}-reel.mp4")
-            print("wrote", outdir / f"{m.DATE}-{name}-reel.mp4")
+            tmp.rename(outdir / f"{m.DATE}-{name}-{'short' if SHORTS else 'reel'}.mp4")
+            print("wrote", outdir / f"{m.DATE}-{name}-{'short' if SHORTS else 'reel'}.mp4")
 
 
 if __name__ == "__main__":
