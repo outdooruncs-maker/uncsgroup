@@ -1,0 +1,74 @@
+{
+ "paper": "finance",
+ "date": "2026-12-30",
+ "key": "finance-voice",
+ "speed": 1.08,
+ "story": "s-fed-minutes-december-2026-more-hikes",
+ "beats": [
+  {
+   "say": "Why could your credit card cost more in 2027?",
+   "title": "Your card could *cost~more*",
+   "photo": "2026-11-13-financeunc-credit-reports-scores-explained.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "May 2020: Yuri Samoilov, CC BY 2.0",
+   "speak": "Why could your credit card cost more in twenty twenty-seven?"
+  },
+  {
+   "say": "The Fed raised its key rate this month. Now we know what was said in the room.",
+   "title": "The Fed *raised rates*",
+   "photo": "2026-11-18-financeunc-waller-more-aggressive-hikes.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "The Fed, March 2011: Federal Reserve"
+  },
+  {
+   "say": "Almost every official thought more increases would likely be needed.",
+   "title": "And *more* may be coming",
+   "photo": "2026-11-16-financeunc-warsh-speaks-december-hike.jpg",
+   "focus": [
+    0.38,
+    0.4
+   ],
+   "credit": "Fed Chair Kevin Warsh, May 2026: The White House"
+  },
+  {
+   "say": "One more quarter point adds about $25 a year for every $10,000 you carry.",
+   "title": "*$25* a year per $10,000",
+   "photo": "2026-12-11-financeunc-best-credit-cards-week-contactless.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Dec. 2022: European Commission, CC BY 4.0",
+   "speak": "One more quarter point adds about twenty-five dollars a year for every ten thousand dollars you carry."
+  },
+  {
+   "say": "The flip side? High-yield savings accounts tend to pay more when rates rise.",
+   "title": "Savers *could~win*",
+   "photo": "2026-12-28-financeunc-navy-federal-branch-newport-news.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "May 2023: Aaron F. Stone, CC BY-SA 2.0"
+  },
+  {
+   "say": "The Fed decides again on January 27. What's your guess?",
+   "title": "Next call: *Jan.~27*",
+   "photo": "2026-11-18-financeunc-waller-more-aggressive-hikes.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "The Fed, March 2011: Federal Reserve",
+   "zoom": 1.35,
+   "speak": "The Fed decides again on January twenty-seventh. What's your guess?",
+   "end": true
+  }
+ ]
+}

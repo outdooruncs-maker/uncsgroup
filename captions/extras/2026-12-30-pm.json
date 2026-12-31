@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-30",
+ "slot": "pm",
+ "note": "Owner's hand evening run; sports, outdoor, news and finance Reels are narrated (plans/shorts).",
+ "posts": [
+  {
+   "paper": "sports",
+   "key": "sports-pm",
+   "story": "s-protect-college-sports-act-signing-monday-transfer-window",
+   "kicker": "College sports",
+   "headline": "College Sports Law Will Be Signed Monday",
+   "stats": [
+    [
+     "71-27",
+     "Senate vote"
+    ],
+    [
+     "1",
+     "Penalty-free transfer"
+    ],
+    [
+     "5",
+     "Years to play"
+    ]
+   ],
+   "hook": "College sports gets *new rules Monday.*",
+   "payoff": "One penalty-free transfer, and *$27.5 million more* a year for athletes.",
+   "caption": "One free transfer. Five years to play. New rules land Monday.\n\nThe Protect College Sports Act gets signed Jan. 4, the White House says, the same day the football transfer window opens. Schools can spend another $27.5 million a year to keep athletes.\n\nSupporters say it brings stability. Critics say it comes at the players' expense.\n\nHow many free transfers should a player get?\n\nComputer-generated voice. More photos: Oregon State, Sept. 2023: Thomasg86, CC BY-SA 4.0; Cal, Aug. 2024: Quintin Soloviev, CC BY 4.0; Tennessee, file: Quintin Soloviev, CC BY 4.0; NCAA HQ, Jan. 2010: Shane Lear, CC BY-SA 3.0.\n\nFull story: link in bio.\n\n#collegefootball #transferportal #nil #cfb #sportsunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "question": "How many free transfers?",
+   "edition": "2026-12-29-sports.json"
+  },
+  {
+   "paper": "outdoor",
+   "key": "outdoor-pm",
+   "story": "s-yosemite-closes-entire-park-winter-storm-until-jan-1-2027",
+   "kicker": "Trail reports",
+   "headline": "Yosemite Closes the Whole Park Until New Year's Day",
+   "stats": [
+    [
+     "8-12 in.",
+     "Rain forecast"
+    ],
+    [
+     "50 mph",
+     "Wind gusts"
+    ],
+    [
+     "Fri. 8 a.m.",
+     "Planned reopening"
+    ]
+   ],
+   "hook": "Yosemite just *closed the whole park.*",
+   "payoff": "The storm could bring *up to 12 inches of rain.* It plans to reopen Friday.",
+   "caption": "Yosemite shut the entire park this morning, right before New Year's.\n\nThe forecast: 8 to 12 inches of rain in two and a half days, heavy snow and gusts to 50 mph. The park plans to reopen Friday, Jan. 1, at 8 a.m., unless it extends the closure.\n\nLodge guests with reservations can still get in. Curry Village tent cabins are the exception.\n\nWhere are you going instead?\n\nComputer-generated voice. More photos: Tioga Road, May 2015: Don Graham, CC BY-SA 2.0; Near Tioga Pass, May 2015: Don Graham, CC BY-SA 2.0; Lembert Dome, Sept. 2015: Jarek Tuszyński, CC BY 4.0.\n\nFull story: link in bio.\n\n#yosemite #nationalparks #sierranevada #california #outdoorunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edition": "2026-12-30-outdoor.json"
+  },
+  {
+   "paper": "fun",
+   "key": "fun-pm",
+   "story": "s-qantas-sydney-las-vegas-first-nonstop-qf55-seasonal-through-march-12",
+   "kicker": "Trips",
+   "headline": "Qantas Lands the First Nonstop Between Sydney and Las Vegas",
+   "stats": [
+    [
+     "1st",
+     "Sydney-Vegas nonstop"
+    ],
+    [
+     "5 hrs",
+     "Saved, at most"
+    ],
+    [
+     "March 12",
+     "Season ends"
+    ]
+   ],
+   "hook": "You can now fly *Sydney to Vegas nonstop.*",
+   "payoff": "Qantas landed the *first one ever* on Tuesday. It runs through March 12.",
+   "caption": "Showgirls on the tarmac for a plane from Sydney. Very Vegas.\n\nQantas flight QF55 landed at Harry Reid on Tuesday, the first scheduled nonstop ever between Sydney and Las Vegas. Skipping the connection saves up to five hours, the city's tourism board says.\n\nIt's seasonal: the flights run through March 12.\n\nAussies, what's your first stop on the Strip?\n\nFull story: link in bio.\n\n#lasvegas #sydney #qantas #travel #fununc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "photo": {
+    "file": "assets/photos/2026-12-30-fun-pm.jpg",
+    "credit": "Photo: Las Vegas Convention and Visitors Authority"
+   },
+   "edition": "2026-12-30.json"
+  },
+  {
+   "paper": "news",
+   "key": "news-pm",
+   "story": "s-google-gemini-4-code-stolen-christmas-intrusion",
+   "kicker": "Science & tech",
+   "headline": "Google Says a Hacker Stole Code From Two Gemini 4 Models",
+   "stats": [
+    [
+     "2",
+     "Gemini 4 models"
+    ],
+    [
+     "Dec. 24-25",
+     "When it happened"
+    ],
+    [
+     "0",
+     "Suspects named"
+    ]
+   ],
+   "hook": "A hacker stole *Google's AI code* over Christmas.",
+   "payoff": "The way in was *a flaw involving an employee's login.*",
+   "caption": "Someone got into Google over Christmas and left with AI code.\n\nGoogle says the attacker used a vulnerability involving an employee credential to copy code from two Gemini 4 models on Dec. 24 and 25. Both models are already public, and Google says it saw no sign of access to unreleased ones.\n\nIt didn't say whether any user data was taken. No suspect has been named.\n\nWhen should Google have told people?\n\nComputer-generated voice. More photos: Google, June 2019: Gregory Varnum, CC BY-SA 4.0; Nvidia AI cards, June 2023: Geekerwan, CC BY 3.0.\n\nFull story: link in bio.\n\n#google #gemini #ai #cybersecurity #newsunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edition": "2026-12-30-news.json"
+  },
+  {
+   "paper": "game",
+   "key": "game-pm",
+   "story": "s-another-crabs-treasure-free-epic-until-thursday",
+   "kicker": "Free game",
+   "headline": "Another Crab's Treasure Is Free on Epic Until Thursday Morning",
+   "stats": [
+    [
+     "$0",
+     "Until 8 a.m. PT Thu."
+    ],
+    [
+     "$29.99",
+     "Regular price"
+    ],
+    [
+     "94%",
+     "Positive on Steam"
+    ]
+   ],
+   "hook": "This crab game is *free until tomorrow morning.*",
+   "payoff": "Another Crab's Treasure, *$0 on Epic* until 8 a.m. Pacific Thursday.",
+   "caption": "You fight with a fork. You wear a tin can. It's free until morning.\n\nAnother Crab's Treasure is Epic's mystery game of the day: claim it by 8 a.m. Pacific (11 a.m. ET) on Thursday, Dec. 31, and it's yours to keep. It's normally $29.99, and 94% of its Steam reviews are positive.\n\nYou need an Epic account to claim it.\n\nWhat's the best free game you've grabbed this month?\n\nFull story: link in bio.\n\n#anothercrabstreasure #epicgames #freegames #soulslike #gameunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edition": "2026-12-30-pm.json"
+  },
+  {
+   "paper": "finance",
+   "key": "finance-pm",
+   "story": "s-fed-minutes-december-2026-more-hikes",
+   "kicker": "Rates",
+   "headline": "Almost All Fed Officials Expect More Rate Increases",
+   "stats": [
+    [
+     "4.00-4.25%",
+     "Fed's rate now"
+    ],
+    [
+     "$25",
+     "More a year per $10,000"
+    ],
+    [
+     "Jan. 27",
+     "Next decision"
+    ]
+   ],
+   "hook": "Your credit card could *cost more in 2027.*",
+   "payoff": "Almost all Fed officials think *more rate increases* are likely needed.",
+   "caption": "The Fed just showed its notes, and they point one way: up.\n\nMinutes from the December meeting show almost all officials thought more rate increases would likely be needed. Card and home equity line rates usually follow. Another quarter point adds about $25 a year for every $10,000 you carry on a variable rate.\n\nSavers may see higher yields. The next decision is Jan. 27, and nothing is set.\n\nWhat's your guess for January?\n\nComputer-generated voice. More photos: May 2020: Yuri Samoilov, CC BY 2.0; The Fed, March 2011: Federal Reserve; Dec. 2022: European Commission, CC BY 4.0; May 2023: Aaron F. Stone, CC BY-SA 2.0.\n\nFull story: link in bio.\n\nNews and education, not financial advice.\n\n#federalreserve #interestrates #creditcards #savings #financeunc",
+   "focus": [
+    0.4,
+    0.3
+   ],
+   "photo": {
+    "file": "assets/photos/2026-12-30-finance-pm.jpg",
+    "credit": "Photo: The White House"
+   },
+   "edition": "2026-12-30-finance.json"
+  },
+  {
+   "paper": "drip",
+   "key": "drip-pm",
+   "story": "b-billionaire-boys-club-closing-nyc-miami-flagships-jan-2027",
+   "kicker": "The chatter",
+   "headline": "Billionaire Boys Club Closes Its NYC and Miami Flagships",
+   "stats": [
+    [
+     "2",
+     "Flagships closing"
+    ],
+    [
+     "Jan. 2027",
+     "Both close"
+    ],
+    [
+     "TBA",
+     "New retail plans"
+    ]
+   ],
+   "hook": "Pharrell's Billionaire Boys Club is *closing its flagships.*",
+   "payoff": "New York and Miami *both close in January.*",
+   "caption": "Two flagships, gone within days of each other.\n\nBillionaire Boys Club, the label Pharrell Williams and NIGO started, is closing its New York and Miami flagships in January, Hypebeast reports. That's 7 Mercer Street in SoHo and 2545 NW 3rd Avenue in Wynwood.\n\nThe brand has teased new retail plans for 2027 but hasn't said what.\n\nWhat was your first BBC piece?\n\nFull story: link in bio.\n\n#billionaireboysclub #pharrell #nigo #streetwear #dripunc",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edition": "2026-12-30.json"
+  },
+  {
+   "paper": "fashion",
+   "key": "fashion-pm",
+   "story": "s-new-years-eve-shoes-until-midnight-five-pairs-4897-to-490-checked-dec-30",
+   "kicker": "Shoes",
+   "headline": "New Year's Eve Shoes You Can Wear Until Midnight",
+   "stats": [
+    [
+     "$48.97",
+     "Lowest price"
+    ],
+    [
+     "5",
+     "Pairs on sale"
+    ],
+    [
+     "$89.90",
+     "Gold woven flats"
+    ]
+   ],
+   "hook": "New Year's Eve shoes you'll *still have on at midnight.*",
+   "payoff": "These gold flats are *$89.90,* down from $225.",
+   "caption": "The shoe that matters is the one you're still wearing at 11:59.\n\nAunt checked five pairs on sale today, flattest first: Petal & Pup patent flats at $48.97, these Dolce Vita gold woven flats at $89.90 (down from $225), up to Khaite's patent pumps at $490. Several are final sale, and prices can change.\n\nAunt's take: buy the gold flats. Wear the heels if you're seated by 9.\n\nHeels or flats tomorrow night?\n\nFull story: link in bio.\n\n#newyearseve #nyeoutfit #balletflats #shoes #fashionaunt",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "edition": "2026-12-30.json"
+  },
+  {
+   "paper": "casa",
+   "key": "casa-pm",
+   "story": "samsung-ces-2027-kitchen-lineup-bespoke-ai-french-door-refrigerator-6-8-inch-screen-induction-boil-sensor-dualvent-microwave",
+   "kicker": "CES 2027",
+   "headline": "Samsung's New Fridge Needs More Than 36 Inches",
+   "stats": [
+    [
+     "6.8 in.",
+     "Fridge screen"
+    ],
+    [
+     "36 1/16 in.",
+     "Opening it needs"
+    ],
+    [
+     "Jan. 5-7",
+     "CES 2027"
+    ]
+   ],
+   "hook": "Samsung's new fridge needs *more~than 36~inches.*",
+   "payoff": "*36 1/16 inches,* by our math. Plan the cabinets around it.",
+   "caption": "Remodeling in 2027? Measure before you fall for this one.\n\nSamsung is bringing a new French door fridge to CES next week. For a built-in look it lists an opening of at least 916 mm. Casa Aunt did the math: that's about 36 1/16 inches, so a cabinet framed at exactly 36 comes up short.\n\nAlso coming: an induction cooktop that turns itself down when water boils. No prices yet.\n\nWould you want a screen on your fridge?\n\nFull story: link in bio.\n\n#ces2027 #kitchendesign #samsung #kitchenremodel #casaaunt",
+   "focus": [
+    0.62,
+    0.5
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "paper": "news",
+ "date": "2026-12-30",
+ "key": "news-voice",
+ "speed": 1.08,
+ "story": "s-google-gemini-4-code-stolen-christmas-intrusion",
+ "beats": [
+  {
+   "say": "How did someone steal Google's AI code?",
+   "title": "Google's AI code *was~stolen*",
+   "photo": "2026-12-17-financeunc-google-ftc-settlement-googleplex.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "credit": "Google, June 2019: Gregory Varnum, CC BY-SA 4.0"
+  },
+  {
+   "say": "Google says the attacker used a weak spot involving one employee's login details.",
+   "title": "The way in: *an~employee's login*",
+   "photo": "2026-12-02-newsunc-googleplex-gemini-schools-suit.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Google campus, May 2013: Austin McKinley, CC BY 3.0"
+  },
+  {
+   "say": "It happened on Christmas Eve and Christmas Day.",
+   "title": "It hit on *Christmas*",
+   "photo": "2026-12-02-newsunc-googleplex-gemini-schools-suit.jpg",
+   "focus": [
+    0.35,
+    0.35
+   ],
+   "credit": "Google campus, May 2013: Austin McKinley, CC BY 3.0",
+   "zoom": 1.6
+  },
+  {
+   "say": "They copied code from two Gemini 4 models. Both are already public.",
+   "title": "Code from *2~Gemini models*",
+   "photo": "2026-12-16-newsunc-nvidia-h100-chip.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Nvidia AI cards, June 2023: Geekerwan, CC BY 3.0",
+   "speak": "They copied code from two Gemini Four models. Both are already public."
+  },
+  {
+   "say": "Google saw no sign they reached its unreleased AI. It didn't say if any user data was taken.",
+   "title": "User data? *Google didn't~say*",
+   "photo": "2026-12-17-financeunc-google-ftc-settlement-googleplex.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "credit": "Google, June 2019: Gregory Varnum, CC BY-SA 4.0",
+   "zoom": 1.35
+  },
+  {
+   "say": "No suspect has been named. When should Google have told us?",
+   "title": "Told us *four days~later*",
+   "photo": "2026-12-02-newsunc-googleplex-gemini-schools-suit.jpg",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "credit": "Google campus, May 2013: Austin McKinley, CC BY 3.0",
+   "zoom": 1.3,
+   "end": true
+  }
+ ]
+}
