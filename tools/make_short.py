@@ -1,6 +1,6 @@
 """Narrated YouTube Short (1080x1920, 30 fps) from a spec in plans/shorts/: computer voice, captions that follow the
 words, a new photo and title per beat. Photos live in assets/photos/shorts/;
-for YouTube they must be public domain or CC BY.
+for YouTube they must be Creative Commons (credited on screen) or public domain, not team, brand or press images.
 
     python3 tools/make_short.py plans/shorts/<spec>.json      -> out/shorts/<date>-<key>.mp4
     python3 tools/make_short.py plans/shorts/<spec>.json --ig -> out/shorts/<date>-<key>-ig.mp4 (1080x1350 Instagram and
