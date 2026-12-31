@@ -152,14 +152,15 @@ POSTS = [{'paper': 'outdoor',
              'The Utes trailed 10-7 at the half, then scored on their first four drives of the second. '
              'Wayshawn Parker ran for 153 yards, 85 of them on one play.\n'
              '\n'
-             'Next: Notre Dame or Iowa in the Sugar Bowl, Jan. 15.\n'
+             'Friday: Notre Dame plays Iowa for the spot against Utah, and Wake Forest plays Texas in the Rose '
+             'Bowl.\n'
              '\n'
-             'Who stops Utah?\n'
+             'Lock your picks: who advances?\n'
              '\n'
              'Full story from Sports Unc: link in bio.\n'
              '\n'
              '#utahfootball #cfp #fiestabowl #collegefootball #sportsunc',
-  'question': 'Who stops Utah?',
+  'question': 'Lock your picks: who advances?',
   'edition': '2026-12-30-sports.json'},
  {'paper': 'news',
   'story': 's-trump-signs-connected-vehicle-security-act-chinese-car-ban',
