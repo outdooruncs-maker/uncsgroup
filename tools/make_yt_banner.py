@@ -1,5 +1,5 @@
 """YouTube channel banner (2560x1440): wordmark and tagline inside the 1546x423 center area every device shows.
-    python3 tools/make_yt_banner.py sports "The sports stories people argue about, explained."   -> out/youtube/banner-<paper>.png"""
+    python3 tools/make_yt_banner.py sports "The sports stories people argue about, explained." ["smaller second line"]   -> out/youtube/banner-<paper>.png"""
 import io
 import sys
 from pathlib import Path
@@ -16,16 +16,18 @@ d = ImageDraw.Draw(im)
 if paper == "uncs":
     import resvg_py
     svg = (ROOT / "public/assets/brand/uncsgroup-wordmark-dark.svg").read_text()
-    logo = Image.open(io.BytesIO(bytes(resvg_py.svg_to_bytes(svg_string=svg, height=170)))).convert("RGBA")
-    im.paste(logo, ((W - logo.width) // 2, 590), logo)
+    logo = Image.open(io.BytesIO(bytes(resvg_py.svg_to_bytes(svg_string=svg, height=125 if len(sys.argv) > 3 else 170)))).convert("RGBA")
+    im.paste(logo, ((W - logo.width) // 2, 545 if len(sys.argv) > 3 else 590), logo)
 else:
     logo = m.render_logo(paper, 170)
     pw, ph = logo.width + 120, 250
     x, y = (W - pw) // 2, 540
     d.rounded_rectangle([x, y, x + pw, y + ph], radius=48, fill=m.hex_rgb(m.PAPERS[paper]["card"]))
     im.paste(logo, (x + 60, y + (ph - logo.height) // 2), logo)
-f = m.barlow(72, "SemiBold")
-while f.getlength(tag) > 1460:
-    f = m.barlow(f.size - 2, "SemiBold")
-d.text((W / 2, 860), tag, font=f, fill="white", anchor="mm")
+sub = sys.argv[3] if len(sys.argv) > 3 else ""
+for text, size, y, color in ((tag, 96 if sub else 72, 778 if sub else 860, "white"), (sub, 46, 874, "#c9c4b8")):
+    f = m.barlow(size, "SemiBold")
+    while f.getlength(text) > 1460:
+        f = m.barlow(f.size - 2, "SemiBold")
+    d.text((W / 2, y), text, font=f, fill=color, anchor="mm")
 im.save(ROOT / f"out/youtube/banner-{paper}.png")
