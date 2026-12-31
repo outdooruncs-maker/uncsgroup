@@ -123,7 +123,7 @@ def main():
         d.rounded_rectangle([r.SAFE_X0, y, r.SAFE_X0 + pw, y + r.PILL_H], radius=22, fill=m.hex_rgb(p["card"]) + (255,))
         L.paste(logo, (r.SAFE_X0 + r.PILL_PAD, y + (r.PILL_H - r.XH) // 2 - round(p.get("xband", (0, .58))[0] * logo.height)), logo)
         if b.get("end"):
-            d.text((r.SAFE_X1, y + r.PILL_H / 2), r.SITE[spec["paper"]], font=m.barlow(40, "Bold"), fill=(255, 255, 255, 255), anchor="rm")
+            d.text((r.SAFE_X1, y + r.PILL_H / 2), spec.get("site", r.SITE[spec["paper"]]), font=m.barlow(40, "Bold"), fill=(255, 255, 255, 255), anchor="rm")
         d.rectangle([0, TOP - 8, W, TOP], fill=accent + (255,))
         d.text((r.SAFE_X0, TOP - 22), b["credit"], font=m.serif(22, 500), fill=(200, 200, 200, 255), anchor="ls")
         L.alpha_composite(r.text_beat(b["title"], accent, 104, TITLE_Y, TOP - 64))

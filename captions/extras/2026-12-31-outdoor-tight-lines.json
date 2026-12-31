@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-31",
+ "slot": "outdoor-tight-lines",
+ "note": "Owner's go, Dec. 31, 2026, 9:07 a.m.: Tight Lines on Outdoor Unc's accounts.",
+ "posts": [
+  {
+   "paper": "outdoor",
+   "story": "s-tight-lines-free-3d-fishing-game-from-home",
+   "edition": "2026-12-31-outdoor.json",
+   "key": "outdoor-tight-lines",
+   "kicker": "Fishing at home",
+   "headline": "Can't Get to the Water? Fish From the Couch, Free",
+   "stats": [
+    [
+     "Free",
+     "Nothing to download"
+    ],
+    [
+     "38",
+     "Kinds of fish"
+    ],
+    [
+     "4",
+     "Waters to fish"
+    ]
+   ],
+   "hook": "Can't get to *the~water?*",
+   "payoff": "*Tight Lines:* free fishing, *from the couch.*",
+   "photo": {
+    "file": "assets/photos/2026-12-31-game-tight-lines.jpg",
+    "credit": "Image: Game Unc"
+   },
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "caption": "Can't get to the water? Go fishing from the couch. For free.\n\nTight Lines is a calm 3D fishing game from our sister paper, Game Unc. It runs in your browser with nothing to download. The light and season follow your real local time, so dawn and dusk fish best, same as the real thing.\n\nFour waters and 38 kinds of fish, from bluegill and brook trout to steelhead and alligator gar.\n\nPlay free: gameunc.com/games/tight-lines\n\nWhat's your home water, and who should be fishing it with you?\n\nFull story from Outdoor Unc: link in bio.\n\n#fishing #bassfishing #troutfishing #freegames #outdoorunc"
+  }
+ ]
+}

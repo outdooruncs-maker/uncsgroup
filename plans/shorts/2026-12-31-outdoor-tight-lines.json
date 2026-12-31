@@ -1,0 +1,78 @@
+{
+ "paper": "outdoor",
+ "date": "2026-12-31",
+ "key": "outdoor-tight-lines",
+ "speed": 1.0,
+ "voice": "am_eric",
+ "site": "gameunc.com",
+ "story": "s-tight-lines-free-3d-fishing-game-from-home",
+ "beats": [
+  {
+   "say": "Can't get to the water today?",
+   "title": "Can't get to *the~water?*",
+   "photo": "2026-12-31-gameunc-tight-lines-cypress-bayou-canoe.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "credit": "Tight Lines, a video game: Game Unc"
+  },
+  {
+   "say": "Go fishing from the couch. It's free.",
+   "title": "Fish from *the~couch*",
+   "photo": "2026-12-31-gameunc-tight-lines-kelp-point-sunset.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Tight Lines, a video game: Game Unc"
+  },
+  {
+   "say": "Tight Lines is a calm 3D fishing game from our sister paper, Game Unc.",
+   "title": "It's a *free game*",
+   "photo": "2026-12-31-gameunc-tight-lines-mirror-lake-fight.jpg",
+   "focus": [
+    0.47,
+    0.35
+   ],
+   "credit": "Tight Lines, a video game: Game Unc",
+   "zoom": 1.35,
+   "speak": "Tight Lines is a calm three D fishing game from our sister paper, Game Unk."
+  },
+  {
+   "say": "It keeps your real hours. Dawn and dusk fish best, same as the real thing.",
+   "title": "Best at *dawn~and~dusk*",
+   "photo": "2026-12-31-gameunc-tight-lines-kelp-point-sunset.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "credit": "Tight Lines, a video game: Game Unc",
+   "zoom": 1.12
+  },
+  {
+   "say": "Brook trout, steelhead, alligator gar. 38 kinds of fish in four waters.",
+   "title": "*38 kinds* of fish",
+   "photo": "2026-12-31-gameunc-tight-lines-brook-trout-catch.jpg",
+   "focus": [
+    0.42,
+    0.4
+   ],
+   "credit": "Tight Lines, a video game: Game Unc",
+   "speak": "Brook trout, steelhead, alligator gar. Thirty-eight kinds of fish in four waters."
+  },
+  {
+   "say": "Nothing to download. Just play at gameunc.com.",
+   "title": "*Nothing* to download",
+   "photo": "2026-12-31-gameunc-tight-lines-cypress-bayou-canoe.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "credit": "Tight Lines, a video game: Game Unc",
+   "zoom": 1.1,
+   "speak": "Nothing to download. Just play at game unk dot com.",
+   "end": true
+  }
+ ]
+}

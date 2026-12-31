@@ -2,6 +2,21 @@
  {
   "date": "2026-12-31",
   "order": 100,
+  "paper": "outdoor",
+  "paper_name": "Outdoor Unc",
+  "accent": "#d24a0b",
+  "story": "s-tight-lines-free-3d-fishing-game-from-home",
+  "headline": "Can't Get to the Water? Fish From the Couch, Free",
+  "url": "https://www.outdoorunc.com/fishing/can-t-get-to-the-water-go-fishing-at-home-with-tight-lines/",
+  "image": "2026-12-31-outdoor-tight-lines.jpg",
+  "key": "outdoor-tight-lines",
+  "extra": true,
+  "alt": "Outdoor Unc: Can't Get to the Water? Fish From the Couch, Free. Photo: View from a wooden canoe with a lantern on its bow and a bamboo fishing rod in hand, on still water among rust-colored, moss-hung cypress trees at sunset",
+  "credit": "Image: Game Unc"
+ },
+ {
+  "date": "2026-12-31",
+  "order": 100,
   "paper": "game",
   "paper_name": "Game Unc",
   "accent": "#5b3fd1",
