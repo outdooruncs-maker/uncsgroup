@@ -1,0 +1,75 @@
+{
+ "paper": "drip",
+ "date": "2026-12-31",
+ "key": "drip-cybercab",
+ "speed": 1.08,
+ "story": "b-tesla-cybercab-resale-ban-50000-fine",
+ "beats": [
+  {
+   "say": "Would you buy a car you're not allowed to sell?",
+   "title": "You *can't sell it*",
+   "photo": "2026-12-04-newsunc-tesla-cybercab-deliveries.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "credit": "Tesla Cybercab, Nov. 2026: Wikimedia Commons, CC0"
+  },
+  {
+   "say": "A Tesla Cybercab contract that surfaced online says you need Tesla's written OK first.",
+   "title": "Tesla has to *say~yes*",
+   "photo": "2026-12-04-newsunc-tesla-cybercab-deliveries.jpg",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "credit": "Tesla Cybercab, Nov. 2026: Wikimedia Commons, CC0",
+   "zoom": 1.2,
+   "speak": "A Tesla Cybercab contract that surfaced online says you need Tesla's written okay first."
+  },
+  {
+   "say": "Break the rule and you owe $50,000 or the resale price, whichever is higher.",
+   "title": "Penalty: *$50,000+*",
+   "photo": "2026-12-09-newsunc-gigafactory-texas-tesla-4680.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "credit": "Tesla in Texas, June 2022: Larry D. Moore, CC BY 4.0",
+   "speak": "Break the rule and you owe fifty thousand dollars or the resale price, whichever is higher."
+  },
+  {
+   "say": "Tesla can also shut the car off remotely, per Carscoops.",
+   "title": "It can be *shut off*",
+   "photo": "2026-12-03-newsunc-tesla-fremont-factory.jpg",
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "credit": "Tesla in Fremont, Dec. 2012: Steve Jurvetson, CC BY 2.0"
+  },
+  {
+   "say": "The car is $29,990. Plus a $299 monthly fee.",
+   "title": "$29,990 *+ $299 a~month*",
+   "photo": "2026-12-04-newsunc-tesla-cybercab-deliveries.jpg",
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "credit": "Tesla Cybercab, Nov. 2026: Wikimedia Commons, CC0",
+   "zoom": 1.1,
+   "speak": "The car is twenty-nine thousand, nine hundred ninety dollars. Plus a two ninety-nine monthly fee."
+  },
+  {
+   "say": "Do you really own it?",
+   "title": "Do you *own it?*",
+   "photo": "2026-12-04-newsunc-tesla-cybercab-deliveries.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Tesla Cybercab, Nov. 2026: Wikimedia Commons, CC0",
+   "end": true
+  }
+ ]
+}

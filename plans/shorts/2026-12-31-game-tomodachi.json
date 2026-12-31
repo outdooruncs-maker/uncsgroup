@@ -1,0 +1,75 @@
+{
+ "paper": "game",
+ "date": "2026-12-31",
+ "key": "game-tomodachi",
+ "speed": 1.08,
+ "story": "b-industry-notebook-tomodachi-life-japan-best-selling-physical-game-2026",
+ "beats": [
+  {
+   "say": "What was Japan's best-selling boxed game this year?",
+   "title": "Japan's *No.~1* game",
+   "photo": "2026-12-12-newsunc-game-boy-tetris.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "credit": "Game Boy, Aug. 2019: Sammlung der Medien und Wissenschaft, CC BY 4.0"
+  },
+  {
+   "say": "Not Pokémon. Not Zelda. Not Mario Kart.",
+   "title": "*Not* Mario Kart",
+   "photo": "2026-12-09-fununc-epic-universe-super-nintendo-world.jpg",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "credit": "Super Nintendo World, Orlando, 2026: Brunnofernando, CC BY 4.0"
+  },
+  {
+   "say": "It was Tomodachi Life, the weird little game about your Miis.",
+   "title": "It was *Tomodachi~Life*",
+   "photo": "2026-12-01-fununc-epic-universe-super-nintendo-world-night.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Super Nintendo World, March 2026: Jeremy Thompson, CC BY 4.0",
+   "speak": "It was Tomo-dahchi Life, the weird little game about your Mees."
+  },
+  {
+   "say": "It sold more than 1.7 million boxed copies through December 20.",
+   "title": "*1.7 million* copies",
+   "photo": "2026-12-12-newsunc-game-boy-tetris.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "credit": "Game Boy, Aug. 2019: Sammlung der Medien und Wissenschaft, CC BY 4.0",
+   "zoom": 1.2,
+   "speak": "It sold more than one point seven million boxed copies through December twentieth."
+  },
+  {
+   "say": "Grand Theft Auto 6 only made eighth place. Downloads aren't counted.",
+   "title": "GTA 6 came in *8th*",
+   "photo": "2026-12-01-fununc-epic-universe-super-nintendo-world-night.jpg",
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "credit": "Super Nintendo World, March 2026: Jeremy Thompson, CC BY 4.0",
+   "zoom": 1.2,
+   "speak": "Grand Theft Auto Six only made eighth place. Downloads aren't counted."
+  },
+  {
+   "say": "What was your game of the year?",
+   "title": "*Your* game of 2026?",
+   "photo": "2026-12-09-fununc-epic-universe-super-nintendo-world.jpg",
+   "focus": [
+    0.65,
+    0.5
+   ],
+   "credit": "Super Nintendo World, Orlando, 2026: Brunnofernando, CC BY 4.0",
+   "end": true
+  }
+ ]
+}

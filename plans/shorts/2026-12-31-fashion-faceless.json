@@ -1,0 +1,75 @@
+{
+ "paper": "fashion",
+ "date": "2026-12-31",
+ "key": "fashion-faceless",
+ "speed": 1.08,
+ "story": "s-faceless-outfit-photos-pinterest-no-2-600-percent-three-textures-1520-to-350",
+ "beats": [
+  {
+   "say": "Why is everyone hiding their face in outfit photos?",
+   "title": "The *faceless* photo",
+   "photo": "2026-12-30-fashionaunt-mirror-selfie-6598911.jpg",
+   "focus": [
+    0.85,
+    0.4
+   ],
+   "credit": "Thirdman / Pexels"
+  },
+  {
+   "say": "Faceless outfit photos are up 600% on Pinterest in one month.",
+   "title": "Up *600%* in a month",
+   "photo": "2026-12-30-fashionaunt-mirror-selfie-6598911.jpg",
+   "focus": [
+    0.15,
+    0.5
+   ],
+   "credit": "Thirdman / Pexels",
+   "speak": "Faceless outfit photos are up six hundred percent on Pinterest in one month."
+  },
+  {
+   "say": "The idea is simple. No face, so people look at the clothes.",
+   "title": "It's about *the~clothes*",
+   "photo": "2026-12-02-fashionaunt-camel-coat.jpg",
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "credit": "Stand-in: Richard Stachmann / Unsplash",
+   "zoom": 1.5
+  },
+  {
+   "say": "Use a big mirror, a plain wall, and light from the front or side.",
+   "title": "Light from *the~front*",
+   "photo": "2026-12-30-fashionaunt-mirror-selfie-6598911.jpg",
+   "focus": [
+    0.9,
+    0.5
+   ],
+   "credit": "Thirdman / Pexels",
+   "zoom": 1.15
+  },
+  {
+   "say": "Then hold the phone in front of your face, or crop at the neck.",
+   "title": "Phone up, *or~crop*",
+   "photo": "2026-12-03-fashionaunt-trench-coat-street.jpg",
+   "focus": [
+    0.5,
+    1.0
+   ],
+   "credit": "Stand-in: Allan Lainez / Unsplash",
+   "zoom": 1.6
+  },
+  {
+   "say": "Face in, or face out?",
+   "title": "Face *in or out?*",
+   "photo": "2026-12-30-fashionaunt-mirror-selfie-6598911.jpg",
+   "focus": [
+    0.85,
+    0.4
+   ],
+   "credit": "Thirdman / Pexels",
+   "zoom": 1.1,
+   "end": true
+  }
+ ]
+}

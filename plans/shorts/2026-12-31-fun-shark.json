@@ -1,0 +1,74 @@
+{
+ "paper": "fun",
+ "date": "2026-12-31",
+ "key": "fun-shark",
+ "speed": 1.08,
+ "story": "s-iceland-thorramatur-guide-thorri-2027",
+ "beats": [
+  {
+   "say": "Would you eat shark that's toxic when it's fresh?",
+   "title": "Toxic shark, *for~dinner*",
+   "photo": "2026-12-31-fununc-hakarl-iceland.jpg",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "credit": "Hákarl, 2013: Sikander, CC BY-SA 4.0"
+  },
+  {
+   "say": "In Iceland, people do. It's fermented, then hung to dry for months.",
+   "title": "Fermented, *then dried*",
+   "photo": "2026-12-31-fununc-hakarl-iceland.jpg",
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "credit": "Hákarl, 2013: Sikander, CC BY-SA 4.0",
+   "zoom": 1.25
+  },
+  {
+   "say": "It's called hákarl, and it smells strongly of ammonia.",
+   "title": "It *smells* like ammonia",
+   "photo": "2026-12-31-fununc-harpa-reykjavik-snow.jpg",
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "credit": "Reykjavík, 2012: Tristan Ferne, CC BY 2.0",
+   "speak": "It's called how kartl, and it smells strongly of ammonia."
+  },
+  {
+   "say": "It's a star of Iceland's old midwinter month, which starts January 22. You'll find it in Reykjavík supermarkets.",
+   "title": "Starts *January 22*",
+   "photo": "2026-12-06-fununc-iceland-snaefellsnes-kirkjufell-winter.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Kirkjufell, March 2022: Beardhatcode, CC0",
+   "speak": "It's a star of Iceland's old midwinter month, which starts January twenty-second. You'll find it in Reykjavik supermarkets."
+  },
+  {
+   "say": "Not ready? Start with the smoked lamb. Save the shark for last.",
+   "title": "Start with *the lamb*",
+   "photo": "2026-12-16-fununc-iceland-hangikjot.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "credit": "Smoked lamb: Martin Sønderlev Christensen, CC BY-SA 2.0"
+  },
+  {
+   "say": "So, one bite. Yes or no?",
+   "title": "One bite: *yes or no?*",
+   "photo": "2026-12-31-fununc-hakarl-iceland.jpg",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "credit": "Hákarl, 2013: Sikander, CC BY-SA 4.0",
+   "zoom": 1.1,
+   "end": true
+  }
+ ]
+}

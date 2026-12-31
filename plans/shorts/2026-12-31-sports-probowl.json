@@ -1,0 +1,73 @@
+{
+ "paper": "sports",
+ "date": "2026-12-31",
+ "key": "sports-probowl",
+ "speed": 1.08,
+ "story": "s-pro-bowl-rosters-2027-49ers-10-caleb-williams-bailey-rookie",
+ "beats": [
+  {
+   "say": "Which seven NFL teams got zero Pro Bowlers?",
+   "title": "*Zero* Pro Bowlers",
+   "photo": "2026-12-04-sportsunc-gillette-stadium-patriots.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "The Patriots' stadium, March 2025: Kenneth C. Zirkel, CC BY-SA 4.0"
+  },
+  {
+   "say": "The Patriots, Dolphins, Titans, Chargers, Giants, Commanders and Panthers.",
+   "title": "*7 teams* shut out",
+   "photo": "2026-12-11-sportsunc-dolphins-hard-rock-stadium.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "The Dolphins' stadium, Nov. 2022: Gatorfan252525, CC BY-SA 4.0"
+  },
+  {
+   "say": "Bryce Young threw 31 touchdowns for Carolina. He's not on the list.",
+   "title": "31 TDs, *no Pro~Bowl*",
+   "photo": "2026-12-03-sportsunc-giants-claim-von-miller-metlife.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "The Giants' stadium, June 2026: MiracleMiles, CC BY 4.0",
+   "speak": "Bryce Young threw thirty-one touchdowns for Carolina. He's not on the list."
+  },
+  {
+   "say": "Neither is Jordan Love, who leads the league in passing yards.",
+   "title": "The passing leader? *Out*",
+   "photo": "2026-12-27-sportsunc-arrowhead-stadium-chiefs-flyover-file.jpg",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "credit": "A Chiefs game, Dec. 2022: Brenden Beezley, U.S. Air Force"
+  },
+  {
+   "say": "Meanwhile, the 49ers got 10 players in. That's the most in the league.",
+   "title": "49ers: *10 players*",
+   "photo": "2026-12-30-sportsunc-brock-purdy-49ers-2026-file.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "credit": "Brock Purdy, Nov. 2026: Ray Bahner, U.S. Air Force",
+   "speak": "Meanwhile, the Forty Niners got ten players in. That's the most in the league."
+  },
+  {
+   "say": "Who got robbed the most?",
+   "title": "Who got *robbed?*",
+   "photo": "2026-12-30-sportsunc-brock-purdy-49ers-2026-file.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "credit": "Brock Purdy, Nov. 2026: Ray Bahner, U.S. Air Force",
+   "zoom": 1.2,
+   "end": true
+  }
+ ]
+}

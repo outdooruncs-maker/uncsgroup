@@ -1,0 +1,74 @@
+{
+ "paper": "casa",
+ "date": "2026-12-31",
+ "key": "casa-cabinets",
+ "speed": 1.08,
+ "story": "kitchen-cabinet-vanity-tariffs-double-to-50-percent-january-1-2027-upholstered-furniture-30-percent-what-it-means-for-your-remodel",
+ "beats": [
+  {
+   "say": "Is your new kitchen about to cost more?",
+   "title": "Your kitchen could *cost~more*",
+   "photo": "2026-12-31-casaaunt-kitchen-cabinet-vanity-tariffs-double.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "credit": "System SF, CC BY-SA 4.0"
+  },
+  {
+   "say": "The tariff on imported cabinets is set to double on January 1, from 25% to 50%.",
+   "title": "25% to *50%*",
+   "photo": "2026-12-03-financeunc-section-301-proposed-tariff-rates.jpg",
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "credit": "Port of Los Angeles, Sept. 2021: Downtowngal, CC BY-SA 4.0",
+   "speak": "The tariff on imported cabinets is set to double on January first, from twenty-five percent to fifty."
+  },
+  {
+   "say": "That's an extra $250 in duty for every $1,000 of cabinets brought in.",
+   "title": "*+$250* per $1,000",
+   "photo": "2026-12-31-casaaunt-kitchen-cabinet-vanity-tariffs-double.jpg",
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "credit": "System SF, CC BY-SA 4.0",
+   "zoom": 1.15,
+   "speak": "That's an extra two hundred fifty dollars in duty for every thousand dollars of cabinets brought in."
+  },
+  {
+   "say": "How much you pay depends on the seller. Cabinets made in the U.S. pay no tariff.",
+   "title": "U.S.-made: *no~tariff*",
+   "photo": "2026-12-25-casaaunt-how-to-paint-kitchen-cabinets.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "credit": "Smart Renovations / Unsplash"
+  },
+  {
+   "say": "And it could still be delayed. That happened last year, on the last day.",
+   "title": "It could be *delayed*",
+   "photo": "2026-12-12-financeunc-rh-outlook-cut-showroom.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "A furniture showroom, Nov. 2011: Restoration Hardware, CC0"
+  },
+  {
+   "say": "Would you remodel now, or wait?",
+   "title": "Now *or wait?*",
+   "photo": "2026-12-31-casaaunt-kitchen-cabinet-vanity-tariffs-double.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "credit": "System SF, CC BY-SA 4.0",
+   "zoom": 1.1,
+   "end": true
+  }
+ ]
+}

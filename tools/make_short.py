@@ -33,7 +33,7 @@ W, H, FPS, SR = 1080, 1920, 30, 24000
 TOP = 640           # photo panel starts here
 CAP_Y = 1330        # center of the captions
 GAP, TAIL = 0.22, 1.2
-VOICES = {"sports": "am_michael", "news": "am_fenrir", "finance": "am_onyx", "game": "am_puck"}
+VOICES = {"sports": "am_michael", "news": "am_fenrir", "finance": "am_onyx", "game": "am_puck", "outdoor": "am_eric", "fun": "am_liam", "drip": "am_adam", "fashion": "af_bella", "casa": "af_sarah"}
 PILL_Y, TITLE_Y = 150, 262
 IG = "--ig" in sys.argv
 if IG:

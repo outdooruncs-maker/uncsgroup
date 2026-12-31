@@ -1,0 +1,77 @@
+{
+ "paper": "sports",
+ "date": "2026-12-31",
+ "key": "sports-kucherov",
+ "speed": 1.08,
+ "story": "s-lightning-suspend-kucherov-without-pay-trade",
+ "beats": [
+  {
+   "say": "Why would a team suspend the NHL's MVP?",
+   "title": "MVP *suspended*",
+   "photo": "2026-12-30-sportsunc-nikita-kucherov-2026-file.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "credit": "Kucherov, 2026: DT8605, CC0"
+  },
+  {
+   "say": "Tampa Bay suspended Nikita Kucherov without pay, until it can trade him.",
+   "title": "No pay *until a~trade*",
+   "photo": "2026-12-30-sportsunc-nikita-kucherov-2026-file.jpg",
+   "focus": [
+    0.5,
+    0.22
+   ],
+   "credit": "Kucherov, 2026: DT8605, CC0",
+   "zoom": 1.2,
+   "speak": "Tampa Bay suspended Nikita Koocherov without pay, until it can trade him."
+  },
+  {
+   "say": "The general manager says his recent behavior fell short of team standards. He gave no specifics.",
+   "title": "The team gave *no~specifics*",
+   "photo": "2026-12-22-sportsunc-boston-college-kelley-rink-file.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "credit": "A college game, Nov. 2012: Cipriansjr, CC BY-SA 3.0"
+  },
+  {
+   "say": "Kucherov asked for a trade in October. He cited poor communication and respect in contract talks.",
+   "title": "He *asked out* in October",
+   "photo": "2026-12-30-sportsunc-nikita-kucherov-2026-file.jpg",
+   "focus": [
+    0.45,
+    0.25
+   ],
+   "credit": "Kucherov, 2026: DT8605, CC0",
+   "zoom": 1.4,
+   "speak": "Koocherov asked for a trade in October. He cited poor communication and respect in contract talks."
+  },
+  {
+   "say": "The trade deadline is March 1.",
+   "title": "Deadline: *March 1*",
+   "photo": "2026-12-22-sportsunc-boston-college-kelley-rink-file.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "credit": "A college game, Nov. 2012: Cipriansjr, CC BY-SA 3.0",
+   "zoom": 1.2,
+   "speak": "The trade deadline is March first."
+  },
+  {
+   "say": "Whose side are you on, the team or the star?",
+   "title": "Team *or star?*",
+   "photo": "2026-12-30-sportsunc-nikita-kucherov-2026-file.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "credit": "Kucherov, 2026: DT8605, CC0",
+   "zoom": 1.1,
+   "end": true
+  }
+ ]
+}
