@@ -2033,6 +2033,20 @@
   "fun-pm": {
    "ig_reel": "done 18:52 via Business Suite (Chrome)",
    "story": "done 18:53 via Business Suite (Chrome)"
+  },
+  "news-pm": {
+   "ig_reel": "done 18:56 via Business Suite (Chrome)",
+   "voice": "plans/shorts/2026-12-30-news-voice.json",
+   "story": "done 18:57 via Business Suite (Chrome)"
+  },
+  "game-pm": {
+   "ig_reel": "done 18:59 via Business Suite (Chrome)",
+   "story": "done 19:00 via Business Suite (Chrome)"
+  },
+  "finance-pm": {
+   "ig_reel": "done 19:02 via Business Suite (Chrome)",
+   "voice": "plans/shorts/2026-12-30-finance-voice.json",
+   "story": "done 19:03 via Business Suite (Chrome)"
   }
  }
 }
