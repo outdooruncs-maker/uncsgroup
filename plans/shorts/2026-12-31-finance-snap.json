@@ -1,0 +1,75 @@
+{
+ "paper": "finance",
+ "date": "2026-12-31",
+ "key": "finance-snap",
+ "speed": 1.08,
+ "story": "s-snap-337-million-state-settlement-teen-protections",
+ "beats": [
+  {
+   "say": "Why is Snapchat about to limit your teen?",
+   "title": "*90 minutes* a day",
+   "photo": "2026-12-31-financeunc-snapchat-on-smartphone.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "April 2018: Santeri Viinamäki, CC BY-SA 4.0"
+  },
+  {
+   "say": "Snap settled with 38 attorneys general. It agreed to pay states $337 million.",
+   "title": "Snap pays *$337~million*",
+   "photo": "2026-11-26-financeunc-ny-ag-novatech-judgment.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "credit": "NY Attorney General Letitia James, Nov. 2026: Adjoajo, CC BY-SA 3.0",
+   "speak": "Snap settled with thirty-eight attorneys general. It agreed to pay states three hundred thirty-seven million dollars."
+  },
+  {
+   "say": "Users under 18 would get 90 minutes a day. Messages don't count.",
+   "title": "Messages *don't count*",
+   "photo": "2026-12-31-financeunc-snapchat-on-smartphone.jpg",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "credit": "April 2018: Santeri Viinamäki, CC BY-SA 4.0",
+   "zoom": 1.25,
+   "speak": "Users under eighteen would get ninety minutes a day. Messages don't count."
+  },
+  {
+   "say": "A court still has to approve it.",
+   "title": "Not final: *a court decides*",
+   "photo": "2026-12-12-finance-tax-guide-checklist.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "May 2013: Free-Photos, CC0"
+  },
+  {
+   "say": "The money goes to states, not to you. A text offering you a payout is a red flag for a scam.",
+   "title": "A payout text? *Red flag*",
+   "photo": "2026-12-28-financeunc-finra-holiday-scams-mail-app.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "2020: Brett Jordan, Unsplash"
+  },
+  {
+   "say": "Is 90 minutes too much, or too little?",
+   "title": "Too much *or too little?*",
+   "photo": "2026-12-31-financeunc-snapchat-on-smartphone.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "credit": "April 2018: Santeri Viinamäki, CC BY-SA 4.0",
+   "zoom": 1.15,
+   "speak": "Is ninety minutes too much, or too little?",
+   "end": true
+  }
+ ]
+}

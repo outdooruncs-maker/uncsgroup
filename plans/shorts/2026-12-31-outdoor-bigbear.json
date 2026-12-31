@@ -1,0 +1,74 @@
+{
+ "paper": "outdoor",
+ "date": "2026-12-31",
+ "key": "outdoor-bigbear",
+ "speed": 1.08,
+ "story": "b-big-bear-connect-forest-service-decision-bear-mountain-snow-summit-lifts",
+ "voice": "am_eric",
+ "beats": [
+  {
+   "say": "Could Big Bear become one giant ski mountain?",
+   "title": "One *connected* mountain?",
+   "photo": "2026-12-31-outdoorunc-big-bear-connect-snow-summit.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "credit": "Snow Summit, March 2008: Doc Searls, CC BY-SA 2.0"
+  },
+  {
+   "say": "The Forest Service signed off on a plan to link Bear Mountain and Snow Summit.",
+   "title": "The plan is *signed*",
+   "photo": "2026-12-31-outdoorunc-big-bear-connect-snow-summit.jpg",
+   "focus": [
+    0.35,
+    0.55
+   ],
+   "credit": "Snow Summit, March 2008: Doc Searls, CC BY-SA 2.0",
+   "zoom": 1.3
+  },
+  {
+   "say": "Two new chairlifts would meet at a ski bridge in the ravine between them.",
+   "title": "2 lifts, *1 ski bridge*",
+   "photo": "2026-12-27-outdoorunc-whitefish-big-mountain-forest-service-a.jpg",
+   "focus": [
+    0.95,
+    0.4
+   ],
+   "credit": "A lift in Montana: U.S. Forest Service"
+  },
+  {
+   "say": "The 2023 proposal also added about 60 acres of trails.",
+   "title": "About *60 acres* of trails",
+   "photo": "2026-12-10-outdoor-snow-this-weekend.jpg",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "credit": "Mt. Baker, Jan. 2013: Kallerna, CC BY-SA 3.0",
+   "speak": "The twenty twenty-three proposal also added about sixty acres of trails."
+  },
+  {
+   "say": "There's no construction date yet. For now, it's still the free shuttle.",
+   "title": "For now: *the shuttle*",
+   "photo": "2026-11-25-outdoorunc-mission-ridge-opens-first-washington.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Mission Ridge, Feb. 2025: Buidhe, CC BY-SA 4.0"
+  },
+  {
+   "say": "Which side do you ride first?",
+   "title": "Bear or *Summit?*",
+   "photo": "2026-12-31-outdoorunc-big-bear-connect-snow-summit.jpg",
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "credit": "Snow Summit, March 2008: Doc Searls, CC BY-SA 2.0",
+   "zoom": 1.2,
+   "end": true
+  }
+ ]
+}

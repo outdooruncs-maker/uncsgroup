@@ -1,0 +1,75 @@
+{
+ "paper": "news",
+ "date": "2026-12-31",
+ "key": "news-cars",
+ "speed": 1.08,
+ "story": "s-trump-signs-connected-vehicle-security-act-chinese-car-ban",
+ "beats": [
+  {
+   "say": "Why can't Americans buy a cheap Chinese car?",
+   "title": "The U.S. *banned them*",
+   "photo": "2026-12-09-newsunc-byd-seal-chinese-vehicle-ban.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "credit": "BYD Seal, April 2025: Alexander Migl, CC BY-SA 4.0"
+  },
+  {
+   "say": "The president just signed a ban on cars tied to China. It starts January 1.",
+   "title": "It starts *January 1*",
+   "photo": "2026-12-10-newsunc-trump-xi-busan-trade-truce.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "credit": "Oct. 2025: The White House",
+   "speak": "The president just signed a ban on cars tied to China. It starts January first."
+  },
+  {
+   "say": "It lasts at least 15 years. The final House vote was 405 to 7.",
+   "title": "House vote: *405-7*",
+   "photo": "2026-11-30-newsunc-us-capitol-congress-returns.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "credit": "U.S. Capitol: Martin Falbisoner, CC BY-SA 3.0",
+   "speak": "It lasts at least fifteen years. The final House vote was four oh five to seven."
+  },
+  {
+   "say": "Backers say it protects American jobs. GM and the auto workers' president are on board.",
+   "title": "Backers: *protect jobs*",
+   "photo": "2026-11-30-newsunc-us-capitol-congress-returns.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "credit": "U.S. Capitol: Martin Falbisoner, CC BY-SA 3.0",
+   "zoom": 1.35,
+   "speak": "Backers say it protects American jobs. G M and the auto workers' president are on board."
+  },
+  {
+   "say": "China says the U.S. is breaking the rules of a market economy.",
+   "title": "China *objects*",
+   "photo": "2026-11-23-newsunc-byd-ti7-suv.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "BYD Ti7, Dec. 2025: JustAnotherCarDesigner, CC0"
+  },
+  {
+   "say": "Would you buy one if you could?",
+   "title": "Would *you* buy one?",
+   "photo": "2026-12-09-newsunc-byd-seal-chinese-vehicle-ban.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "credit": "BYD Seal, April 2025: Alexander Migl, CC BY-SA 4.0",
+   "zoom": 1.2,
+   "end": true
+  }
+ ]
+}
