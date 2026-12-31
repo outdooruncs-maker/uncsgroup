@@ -48,5 +48,10 @@ changed the dates above.
 
 ## 5. Post and record
 - Through helper agents ("Keeping the posting run small"): Posting 2 (Reel only), two papers per agent, then Posting 3, one agent for all four. Files: `out/shorts/<DATE>-<paper>-voice-ig.mp4`.
-- published.json, under today: `"<paper>-voice": {"ig_reel": "done <HH:MM> ...", "page_reel": "done <HH:MM> ...", "story": "<id>", "length": "<seconds>"}`.
+- **YouTube Short (owner's call, Dec. 30, 2026):** also post each one to the paper's YouTube channel, or to Uncs Group
+  (@uncs_group) until that paper has its own. Copy the spec to `<DATE>-<paper>-yt.json` (key `<paper>-yt`), swap any photo
+  that isn't public domain or CC BY, and build it without `--ig`. Studio is signed in on the Omnibook laptop's Chrome
+  (ogunc@uncsgroup.com). Title: the question. Description: two sentences, the story URL, "Computer-generated voice.", photo
+  credits. Not made for kids, Public, no link comment. Not signed in: skip YouTube and say so.
+- published.json, under today: `"<paper>-voice": {"ig_reel": "done <HH:MM> ...", "page_reel": "done <HH:MM> ...", "youtube": "<URL>", "story": "<id>", "length": "<seconds>"}`.
 - Runlog `done (voiced Reels)`, commit, push, then a short push notification: the four questions asked, and anything skipped.
