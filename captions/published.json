@@ -2019,6 +2019,20 @@
    "spec": "plans/shorts/2026-12-30-eli-manning-hall.json",
    "audio": "computer voice; Legend, Anno Domini Beats (YouTube Audio Library) at mix 13",
    "ig_reel": "done 13:38 via Business Suite (Chrome) to @sportsunc.og; 4:5, computer voice, no music"
+  },
+  "sports-pm": {
+   "ig_reel": "done 18:45 via Business Suite (Chrome)",
+   "voice": "plans/shorts/2026-12-30-sports-voice.json",
+   "story": "done 18:46 via Business Suite (Chrome)"
+  },
+  "outdoor-pm": {
+   "ig_reel": "done 18:48 via Business Suite (Chrome)",
+   "voice": "plans/shorts/2026-12-30-outdoor-voice.json",
+   "story": "done 18:50 via Business Suite (Chrome)"
+  },
+  "fun-pm": {
+   "ig_reel": "done 18:52 via Business Suite (Chrome)",
+   "story": "done 18:53 via Business Suite (Chrome)"
   }
  }
 }
