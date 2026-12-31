@@ -373,4 +373,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - Never create ads. Logins and accepting terms are the owner's job.
 
 ## Status
-2026-12-30: morning and late-morning rounds went up from the desktop FalconNW-Arc (captions/runlog/2026-12-30.md). Evening round on the owner's go: nine extras (keys *-pm) as .og Reels + Stories 18:45-19:13 and Page Reels 19:16-19:26, all confirmed published; Sports, News, Finance and Outdoor were narrated and also went up as YouTube Shorts (Sports on @sportsunc_og, the rest on @uncs_group); LinkedIn got the Fed notes and college sports videos with link comments, from the Omnibook laptop.
+2026-12-31: morning round run by hand from the owner's chat, all posted from the desktop FalconNW-Arc by 06:05 (captions/runlog/2026-12-31.md), Sports' own accounts included, so the midday run posts nothing. YouTube Shorts for news, finance and outdoor on @uncs_group and one LinkedIn video from the Omnibook laptop. Google's review for more YouTube channels was still pending at 06:08.
