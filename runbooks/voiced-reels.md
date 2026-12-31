@@ -52,7 +52,7 @@ changed the dates above.
   (@uncs_group) until that paper has its own. Build the tall version
   from the same spec and photos: `python3 tools/make_short.py <spec>` (no `--ig`). If a photo is a team's, brand's or press
   image rather than Creative Commons or public domain, swap it for YouTube. Studio is signed in on the Omnibook laptop's Chrome
-  (ogunc@uncsgroup.com). Title: the question. Description: two sentences, the story URL, "Computer-generated voice.", photo
-  credits. Not made for kids, Public, no link comment. Not signed in: skip YouTube and say so.
+  (ogunc@uncsgroup.com). Title: the question. Description: two sentences, the story URL, photo
+  credits, with no line about the voice, and leave "AI use" alone (owner's call). Not made for kids, Public, no link comment. Not signed in: skip YouTube and say so.
 - published.json, under today: `"<paper>-voice": {"ig_reel": "done <HH:MM> ...", "page_reel": "done <HH:MM> ...", "youtube": "<URL>", "story": "<id>", "length": "<seconds>"}`.
 - Runlog `done (voiced Reels)`, commit, push, then a short push notification: the four questions asked, and anything skipped.
