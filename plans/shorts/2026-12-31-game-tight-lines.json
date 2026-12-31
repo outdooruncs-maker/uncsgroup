@@ -1,0 +1,88 @@
+{
+ "paper": "game",
+ "date": "2026-12-31",
+ "key": "game-tight-lines",
+ "speed": 0.98,
+ "voice": "af_heart",
+ "story": "s-tight-lines-free-3d-fishing-game-browser",
+ "beats": [
+  {
+   "say": "Got a little free time? Go fishing. For free.",
+   "title": "Free time? *Free~fishing.*",
+   "photo": "2026-12-31-gameunc-tight-lines-kelp-point-sunset.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Tight Lines: Game Unc"
+  },
+  {
+   "say": "Tight Lines is our new 3D fishing game. No download. No account.",
+   "title": "No download, *no~account*",
+   "photo": "2026-12-31-gameunc-tight-lines-cypress-bayou-canoe.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "credit": "Tight Lines: Game Unc",
+   "speak": "Tight Lines is our new three D fishing game. No download. No account."
+  },
+  {
+   "say": "The light follows your real time of day. Play at sunset, and you fish at sunset.",
+   "title": "It matches *your~sunset*",
+   "photo": "2026-12-31-gameunc-tight-lines-kelp-point-sunset.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "credit": "Tight Lines: Game Unc",
+   "zoom": 1.12
+  },
+  {
+   "say": "Just you, the water, and a line in the lake.",
+   "title": "A little *time~for~you*",
+   "photo": "2026-12-31-gameunc-tight-lines-mirror-lake-fight.jpg",
+   "focus": [
+    0.47,
+    0.35
+   ],
+   "credit": "Tight Lines: Game Unc",
+   "zoom": 1.35
+  },
+  {
+   "say": "Keep your catch in your own aquarium, or let it go.",
+   "title": "Keep it *or let~it~go*",
+   "photo": "2026-12-31-gameunc-tight-lines-brook-trout-catch.jpg",
+   "focus": [
+    0.42,
+    0.4
+   ],
+   "credit": "Tight Lines: Game Unc"
+  },
+  {
+   "say": "Four calm waters. 38 species. Nowhere else to be.",
+   "title": "*Nowhere else* to be",
+   "photo": "2026-12-31-gameunc-tight-lines-cypress-bayou-canoe.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "credit": "Tight Lines: Game Unc",
+   "zoom": 1.1,
+   "speak": "Four calm waters. Thirty-eight species. Nowhere else to be."
+  },
+  {
+   "say": "Play free at gameunc.com.",
+   "title": "Play it *free*",
+   "photo": "2026-12-31-gameunc-tight-lines-kelp-point-sunset.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Tight Lines: Game Unc",
+   "zoom": 1.05,
+   "speak": "Play free at game unk dot com.",
+   "end": true
+  }
+ ]
+}
