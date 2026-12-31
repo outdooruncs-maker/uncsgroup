@@ -2072,6 +2072,15 @@
    "ig_reel": "done 19:12 via Business Suite (Chrome)",
    "story": "done 19:13 via Business Suite (Chrome)",
    "page_reel": "done 19:26 via Business Suite (Chrome)"
+  },
+  "news-rose": {
+   "ig_reel": "done 20:20 via Business Suite (Chrome)",
+   "story": "done 20:21 via Business Suite (Chrome)",
+   "page_reel": "done 20:22 via Business Suite (Chrome)",
+   "fb_time": "20:23",
+   "fb_url": "https://www.newsunc.com/weather-climate/rose-parade-postponed-for-weather-for-first-time-saturday-date/",
+   "fb_comment": "done 20:28 via facebook.com (Chrome) as Uncs Group",
+   "voice": "plans/shorts/2026-12-30-news-rose.json"
   }
  }
 }
