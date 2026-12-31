@@ -227,6 +227,21 @@
  {
   "date": "2026-12-30",
   "order": 100,
+  "paper": "news",
+  "paper_name": "News Unc",
+  "accent": "#7a1f3d",
+  "story": "s-rose-parade-postponed-weather-first-time-jan-2-not-confirmed",
+  "headline": "The Rose Parade Won't Roll on New Year's Day",
+  "url": "https://www.newsunc.com/weather-climate/rose-parade-postponed-for-weather-for-first-time-saturday-date/",
+  "image": "2026-12-30-news-rose.jpg",
+  "key": "news-rose",
+  "extra": true,
+  "alt": "News Unc: The Rose Parade Won't Roll on New Year's Day. Photo: Mounted riders on brown horses and a flag-topped float move down a Pasadena street lined with spectators",
+  "credit": "A past Rose Parade. Photo: Visit Pasadena"
+ },
+ {
+  "date": "2026-12-30",
+  "order": 100,
   "paper": "sports",
   "paper_name": "Sports Unc",
   "accent": "#b3261e",

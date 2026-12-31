@@ -1,0 +1,84 @@
+{
+ "paper": "news",
+ "date": "2026-12-30",
+ "key": "news-rose",
+ "speed": 1.08,
+ "story": "s-rose-parade-postponed-weather-first-time-jan-2-not-confirmed",
+ "beats": [
+  {
+   "say": "Why isn't the Rose Parade on New Year's Day?",
+   "title": "The Rose Parade *is~postponed*",
+   "photo": "2026-12-29-newsunc-rose-parade-2026-cal-poly-float.jpg",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "credit": "Rose Parade, Jan. 2026: U.S. Air Force, T. Sgt. Anthony Hetlage"
+  },
+  {
+   "say": "A storm. Forecasters gave Pasadena their highest flood risk for Friday.",
+   "title": "Friday's parade *is~off*",
+   "photo": "2026-12-27-fununc-rose-parade-colorado-blvd.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "credit": "A past Rose Parade: Visit Pasadena"
+  },
+  {
+   "say": "Weather has never moved this parade before. It even rolled in the rain last January.",
+   "title": "A *first* for the parade",
+   "photo": "2026-12-29-newsunc-rose-parade-2026-cal-poly-float.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "credit": "Rose Parade, Jan. 2026: U.S. Air Force, T. Sgt. Anthony Hetlage",
+   "zoom": 1.25
+  },
+  {
+   "say": "Organizers are aiming for Saturday, but they haven't confirmed it.",
+   "title": "Saturday? *Not~confirmed*",
+   "photo": "2026-12-27-fununc-rose-parade-2024-pasadena.jpg",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "credit": "Rose Parade, 2024: USDA Forest Service"
+  },
+  {
+   "say": "The next word is due Thursday at noon, Pacific time.",
+   "title": "Next update: *Thursday, noon*",
+   "photo": "2026-12-26-fununc-equestfest-rose-parade-horses.jpg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "credit": "Equestfest, 2025: Tournament of Roses"
+  },
+  {
+   "say": "The Rose Bowl game is still set for Friday at 5.",
+   "title": "The game is *still~on*",
+   "photo": "2026-12-27-fununc-rose-parade-colorado-blvd.jpg",
+   "focus": [
+    0.85,
+    0.5
+   ],
+   "credit": "A past Rose Parade: Visit Pasadena",
+   "zoom": 1.2,
+   "speak": "The Rose Bowl game is still set for Friday at five."
+  },
+  {
+   "say": "If you had plans to go, what are you doing now?",
+   "title": "Your plan: *wait or~skip?*",
+   "photo": "2026-12-27-fununc-rose-parade-2024-pasadena.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "credit": "Rose Parade, 2024: USDA Forest Service",
+   "zoom": 1.2,
+   "end": true
+  }
+ ]
+}
