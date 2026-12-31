@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-30"
+DATE = "2026-12-31"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -87,236 +87,233 @@ DATE = "2026-12-30"
 # 0 to 1) to choose which part of the photo survives the crop, "edition" to pick a
 # file other than content/editions/<DATE>-<paper>.json or <DATE>.json.
 POSTS = [{'paper': 'outdoor',
-  'story': 's-sierra-blizzard-closes-tahoe-resorts-us50-shasta-avalanche-warning-dec-30',
+  'story': 'b-big-bear-connect-forest-service-decision-bear-mountain-snow-summit-lifts',
   'kicker': 'Snow',
-  'headline': 'Blizzard Shuts Tahoe Ski Resorts and Closes US-50',
-  'hook': 'The blizzard just *shut down Tahoe.*',
-  'payoff': '*10 ski resorts* are closed today. So is *Highway 50* into South Lake.',
-  'stats': [('10', 'Tahoe-area resorts closed'),
-            ('6-9 ft', 'Forecast above 7,000 ft'),
-            ('4 a.m. Sat.', 'Warnings end')],
-  'focus': (0.38, 0.55),
-  'fb_hook': 'Ten Tahoe-area ski resorts are closed today, and Highway 50 into South Lake is shut.',
-  'caption': "If you had a Tahoe ski day planned, it's off. SnowBrains counted 10 Tahoe-area resorts closed "
-             "Wednesday, including Palisades Tahoe, Heavenly and Northstar. Kirkwood canceled its New Year's Eve "
-             'fireworks.\n'
+  'headline': 'Big Bear Gets the OK to Link Bear Mountain and Snow Summit',
+  'hook': 'Bear Mountain and Snow Summit could become *one~connected mountain.*',
+  'payoff': 'The Forest Service signed off on *two new chairlifts* between them.',
+  'stats': [('2', 'New chairlifts'),
+            ('~60 acres', 'Trails in the 2023 plan'),
+            ('None yet', 'Construction date')],
+  'focus': (0.5, 0.45),
+  'fb_hook': "Big Bear's two ski hills just got the OK to be linked by chairlift.",
+  'caption': 'No more shuttle between hills? Maybe one day.\n'
              '\n'
-             'As of 4:23 a.m., US-50 was closed from Pollock Pines to Meyers. I-80 was open with chain controls.\n'
+             'The Forest Service signed its decision on Big Bear Connect in August, SnowBrains reported today. '
+             'The plan links Bear Mountain and Snow Summit with two new chairlifts that meet at a ski bridge. '
+             'The 2023 proposal also added about 60 acres of trails.\n'
              '\n'
-             "The weather service calls for 6 to 9 feet above 7,000 feet and ridge gusts over 100 mph. If you're "
-             "already up there, stay put. If you're in the valley, wait it out, and check Caltrans QuickMap or "
-             '1-800-427-7623 before you go anywhere.\n'
+             "There's no construction date or price yet. For now, it's still the free shuttle, about 10 "
+             'minutes between bases.\n'
              '\n'
-             'Are you up there right now? What does it look like?\n'
+             'Which side do you ride first?\n'
              '\n'
-             'Pictured: snow at Kirkwood in February 2017, not this storm.\n'
+             'Pictured: Snow Summit from the air, March 2008.\n'
              '\n'
              'Full story from Outdoor Unc: link in bio.\n'
              '\n'
-             '#tahoe #blizzard #skiing #sierra #outdoorunc',
-  'edition': '2026-12-30-outdoor.json',
-  'photo': {'file': 'assets/photos/2026-12-30-outdoor.jpg',
-            'credit': 'Kirkwood, Feb. 2017: Zacharymccune, CC BY-SA 4.0'}},
+             '#bigbear #snowsummit #bearmountain #snowboarding #outdoorunc',
+  'edition': '2026-12-31-outdoor.json'},
  {'paper': 'fun',
-  'story': 's-princess-cruises-scam-payment-emails-royal-caribbean-two-factor-accounts-2027',
-  'kicker': 'Cruise scam',
-  'headline': 'The Fake Cruise Email That Knows Your Cabin Number',
-  'hook': 'This scam email knows *your cruise cabin number.*',
-  'payoff': "It has your *booking number, ship and name.* Princess says it *isn't from them.*",
-  'stats': [('5', 'Real details in the fake email'),
-            ('Never', 'Pay from an emailed link'),
-            ('1 call', 'Use the number on your booking')],
-  'focus': (0.5, 0.5),
-  'fb_hook': "Got an email saying your cruise will be canceled unless you pay? Don't click it.",
-  'caption': 'Booked a cruise? Read this before you pay anything.\n'
+  'story': 's-six-flags-magic-mountain-closed-new-years-eve-storm-tickets-good-through-jan-31',
+  'kicker': 'Theme parks',
+  'headline': "Magic Mountain Is Closed New Year's Eve for the Storm",
+  'hook': "Magic Mountain is *closed on New Year's Eve.*",
+  'payoff': "Got a ticket for today? It's *good through Jan.~31.*",
+  'stats': [('Closed', 'Thursday, Dec. 31'),
+            ('Jan. 31', 'Unused tickets good until'),
+            ('Check first', "Knott's hours today")],
+  'focus': (0.4, 0.6),
+  'fb_hook': "Six Flags Magic Mountain is closed today. If you have a ticket, don't toss it.",
+  'caption': "If your New Year's Eve plan was roller coasters, change it now.\n"
              '\n'
-             'Princess guests have been getting fake emails with their real booking number, ship, sailing date, '
-             'stateroom and full name, telling them to update their payment or lose the trip, Cruise Hive reported. '
-             'The link goes to another site.\n'
+             'Six Flags Magic Mountain in Valencia is closed today, Dec. 31, for the storm. Unused tickets '
+             'dated today work on any public operating day through Jan. 31, 2027, the park says.\n'
              '\n'
-             'Princess says it "will never call, email or text demanding immediate payment," and that it\'s '
-             'investigating.\n'
+             "Knott's website showed no weather closure early this morning, but check before you drive.\n"
              '\n'
-             "The move: never pay from a link. Type the cruise line's address yourself, or call the number on your "
-             'booking documents.\n'
-             '\n'
-             'Send this to the person in your family who books the cruise. Has one of these landed in your inbox?\n'
-             '\n'
-             'Pictured: Sun Princess in Greece, 2024.\n'
+             "What's your backup plan tonight?\n"
              '\n'
              'Full story from Fun Unc: link in bio.\n'
              '\n'
-             '#cruise #princesscruises #scamalert #traveltips #fununc',
-  'edition': '2026-12-29.json',
-  'photo': {'file': 'assets/photos/2026-12-30-fun.jpg', 'credit': 'Sun Princess, 2024: Adamdl06204917, CC0'}},
+             '#sixflags #magicmountain #losangeles #newyearseve #fununc',
+  'edition': '2026-12-31.json'},
  {'paper': 'sports',
-  'story': 's-circle-tonight-utah-miami-fiesta-bowl-gator-music-city',
-  'kicker': 'Playoff quarterfinal',
-  'headline': 'Unbeaten Utah Meets Miami in the Fiesta Bowl Tonight',
-  'hook': 'Utah is *13-0.* Tonight it plays *Miami.*',
-  'payoff': 'Unbeaten in *2004 and 2008,* Utah never got *a title shot.* This is it.',
-  'stats': [('13-0', 'Utah'), ('12-2', 'Miami'), ('7:30 ET', 'Tonight on TNT')],
-  'focus': (0.6, 0.4),
-  'fb_hook': 'Utah went unbeaten twice before and never got a title shot. Tonight it has one.',
-  'caption': 'Unbeaten twice before, and never a shot at the title. Tonight, Utah gets one.\n'
+  'story': 's-utah-35-18-miami-fiesta-bowl-dampier-parker-sugar-bowl',
+  'kicker': 'Fiesta Bowl',
+  'headline': 'Unbeaten Utah Storms Past Miami 35-18',
+  'hook': 'Miami led at halftime. Then Utah scored on *four~straight drives.*',
+  'payoff': '*35-18.* Utah is 14-0 and two wins from a national title.',
+  'stats': [('35-18', 'Final, Fiesta Bowl'), ('14-0', "Utah's record"), ('153', 'Rushing yards, Parker')],
+  'focus': (0.55, 0.4),
+  'fb_hook': 'Miami led Utah at halftime. Then the Utes scored touchdowns on four straight drives.',
+  'caption': 'Two wins from a title, and still unbeaten. Utah 35, Miami 18.\n'
              '\n'
-             'No. 2 Utah (13-0) vs. No. 7 Miami (12-2). Fiesta Bowl, playoff quarterfinal, 7:30 p.m. ET / 4:30 p.m. '
-             'PT, TNT.\n'
+             'The Utes trailed 10-7 at the half, then scored on their first four drives of the second. '
+             'Wayshawn Parker ran for 153 yards, 85 of them on one play.\n'
              '\n'
-             "Devon Dampier has 45 total touchdowns for the Utes. Miami's Darian Mensah has thrown for 38.\n"
+             'Next: Notre Dame or Iowa in the Sugar Bowl, Jan. 15.\n'
              '\n'
-             'Who wins tonight?\n'
+             'Who stops Utah?\n'
              '\n'
-             'Full story: link in bio.\n'
+             'Full story from Sports Unc: link in bio.\n'
              '\n'
-             '#fiestabowl #utah #miami #cfp #sportsunc',
-  'question': 'Who wins tonight?'},
+             '#utahfootball #cfp #fiestabowl #collegefootball #sportsunc',
+  'question': 'Who stops Utah?',
+  'edition': '2026-12-30-sports.json'},
  {'paper': 'news',
-  'story': 's-rose-parade-possible-postponement-storm-decision-wednesday',
-  'kicker': 'Rose Parade',
-  'headline': 'The Rose Parade Could Be Postponed for the First Time',
-  'hook': 'The Rose Parade has *never been postponed for weather.*',
-  'payoff': 'That could *change today.* Organizers are watching *lightning and high winds.*',
-  'stats': [('138th', 'Rose Parade'),
-            ('8 a.m. Fri.', 'Scheduled start, PT'),
-            ('750,000', 'Spectators expected, about')],
-  'focus': (0.35, 0.5),
-  'fb_hook': 'The Rose Parade has never been postponed for weather. A decision is due today.',
-  'caption': 'Rain has never been enough to move the Rose Parade. This storm might be.\n'
+  'story': 's-trump-signs-connected-vehicle-security-act-chinese-car-ban',
+  'kicker': 'Autos',
+  'headline': 'Trump Signs Ban on Chinese-Linked Cars, Lasting at Least 15 Years',
+  'hook': 'The U.S. just *banned Chinese cars* for at~least 15~years.',
+  'payoff': 'It starts *tomorrow.* The House vote was *405-7.*',
+  'stats': [('15 years', 'At least, through 2042'),
+            ('405-7', 'Final House vote'),
+            ('Jan. 1', 'Vehicle ban starts')],
+  'focus': (0.5, 0.5),
+  'fb_hook': 'A new law bans Chinese-linked cars from the U.S. for at least 15 years, starting tomorrow.',
+  'caption': 'The U.S. just shut the door on Chinese cars, through at least 2042.\n'
              '\n'
-             "Organizers said Tuesday evening they're weighing changes to Friday's 8 a.m. parade in Pasadena, with "
-             'heavy rain, strong winds and possible lightning in the forecast. They expected to decide within 24 '
-             'hours.\n'
+             'President Trump signed the Connected Vehicle Security Act on Wednesday. It bars cars, and later '
+             'the connected tech inside them, tied to China, Russia, Iran or North Korea. The vehicle ban '
+             'starts Jan. 1.\n'
              '\n'
-             "The parade's chief executive says rain alone won't stop it. Lightning and high winds could. The Rose "
-             'Bowl Game is expected to go on as scheduled.\n'
+             "Backers, including GM and the UAW's president, call it a win for American industry. China says "
+             'it breaks the rules of a market economy.\n'
              '\n'
-             "If you're going, watch the Tournament of Roses' official updates before you leave.\n"
+             'No Chinese-branded cars were on sale here before this, partly because of a 100% tariff.\n'
              '\n'
-             'Move it, or march in the rain?\n'
+             'Should Americans be able to buy them?\n'
              '\n'
-             "Pictured: last New Year's Day's rainy parade.\n"
+             'Pictured: a BYD Seal, April 2025.\n'
              '\n'
              'Full story from News Unc: link in bio.\n'
              '\n'
-             '#roseparade #pasadena #losangeles #weather #newsunc',
-  'edition': '2026-12-29-news.json',
-  'photo': {'file': 'assets/photos/2026-12-30-news.jpg',
-            'credit': 'Rose Parade, Jan. 1, 2026: U.S. Air Force, Tech. Sgt. Anthony Hetlage'}},
+             '#byd #electriccars #autonews #china #newsunc',
+  'photo': {'file': 'assets/photos/2026-12-31-news.jpg',
+            'credit': 'BYD Seal, April 2025: Alexander Migl, CC BY-SA 4.0'},
+  'edition': '2026-12-31-news.json'},
  {'paper': 'game',
-  'story': 's-xbox-lunar-new-year-special-edition-controller-79-99-january-26',
-  'kicker': 'Xbox',
-  'headline': "Xbox's Red and Gold Lunar New Year Controller Lands Jan. 26",
-  'hook': 'Xbox made a *red and gold controller* for Lunar New Year.',
-  'payoff': "*$79.99, out Jan. 26.* It's the *last one* in the Breaker set.",
-  'stats': [('$79.99', 'U.S. price'), ('Jan. 26', 'Release date'), ('4th', 'And final in the Breaker Series')],
-  'focus': (0.72, 0.5),
-  'fb_hook': "Xbox's Lunar New Year controller is red, gold and $79.99. Would you use it or shelf it?",
-  'caption': "Red shell, gold flecks, and a metallic gold D-pad. Xbox's Lunar New Year Special Edition controller "
-             'lands Jan. 26 for $79.99, and Xbox says pre-orders open next week.\n'
+  'story': 'b-industry-notebook-tomodachi-life-japan-best-selling-physical-game-2026',
+  'kicker': 'Nintendo',
+  'headline': 'Tomodachi Life Outsold Pokémon and Zelda in Japan This Year',
+  'hook': "Japan's best-selling boxed game of 2026 *isn't Pokémon.*",
+  'payoff': "It's *Tomodachi Life,* with 1.7~million copies.",
+  'stats': [('1.71M', 'Tomodachi Life'), ('1.23M', 'Rhythm Heaven Groove'), ('1.17M', 'Pokémon Pokopia')],
+  'focus': (0.5, 0.5),
+  'fb_hook': 'Pokémon, Zelda and Mario Kart all lost to one weird little Nintendo game in Japan this year.',
+  'caption': 'The Miis beat everybody.\n'
              '\n'
-             "It's the fourth and final one in the Breaker Series, after Heart Breaker, Ice Breaker and Storm "
-             "Breaker. Xbox doesn't list any new features, so you're paying for the look.\n"
+             'Tomodachi Life: Living the Dream sold 1,712,215 physical copies in Japan through Dec. 20, per '
+             "Famitsu's totals. That puts it ahead of Rhythm Heaven Groove, Pokémon Pokopia and Zelda: Ocarina "
+             'of Time. Grand Theft Auto VI came in eighth.\n'
              '\n'
-             'Play with it, or keep it in the box?\n'
+             'This counts boxed copies only, not downloads.\n'
+             '\n'
+             'What was your game of 2026?\n'
              '\n'
              'Full story from Game Unc: link in bio.\n'
              '\n'
-             '#xbox #controller #lunarnewyear #gaming #gameunc'},
+             '#tomodachilife #nintendoswitch #pokemon #gaming #gameunc',
+  'edition': '2026-12-31.json'},
  {'paper': 'finance',
-  'story': 's-hyundai-kia-80-million-engine-fire-settlement',
-  'kicker': 'Car owners',
-  'headline': 'Hyundai and Kia Agree to Pay $80 Million Over Engine Fires',
-  'hook': 'Own a Hyundai or Kia? *Check your engine.*',
-  'payoff': 'An *$80 million* deal over engine fires would make *repair claims easier.*',
-  'stats': [('$80M', 'To the states'), ('50 + D.C.', 'Attorneys general'), ('$6M+', "More for owners' repairs")],
-  'focus': (0.5, 0.4),
-  'fb_hook': "Hyundai and Kia agreed to pay $80 million over engine fires. Here's what owners can check.",
-  'caption': 'If you drive a Hyundai or Kia with a four-cylinder engine, take two minutes for this.\n'
-             '\n'
-             'The companies agreed Tuesday to pay the states $80 million to settle an investigation into engines '
-             'that could fail and catch fire. The deal still needs court approval. It also sets aside at least $6 '
-             "million more for owners' repair costs and changes how warranty claims are handled.\n"
-             '\n'
-             'What to do: look up your VIN at nhtsa.gov/recalls, ask a dealer if the knock sensor update is '
-             'installed, and keep your oil change receipts. Recall repairs are free.\n'
-             '\n'
-             'Have you ever had an engine claim denied?\n'
-             '\n'
-             'Pictured: a 2011 Hyundai Sonata engine.\n'
-             '\n'
-             'Full story from Finance Unc: link in bio. Consumer news, not legal advice.\n'
-             '\n'
-             '#hyundai #kia #recall #carowners #financeunc',
-  'edition': '2026-12-29-finance.json',
-  'photo': {'file': 'assets/photos/2026-12-30-finance.jpg',
-            'credit': '2011 Sonata engine: Dennis Brown, CC BY-SA 3.0'}},
- {'paper': 'drip',
-  'story': 's-star-wars-adidas-superstar-darth-vader-spring-2027',
-  'kicker': 'Sneakers',
-  'headline': 'Star Wars x adidas Superstar "Darth Vader" Lands in Spring 2027',
-  'hook': 'Darth Vader is getting *his own Superstar.*',
-  'payoff': 'The three stripes are *a lightsaber.* It lands in *Spring 2027.*',
-  'stats': [('Spring 2027', 'Expected release'), ('50 years', 'Of A New Hope'), ('TBC', 'Price')],
+  'story': 's-snap-337-million-state-settlement-teen-protections',
+  'kicker': 'Settlement',
+  'headline': 'Snap Will Pay States $337 Million and Cap Teens at 90 Minutes a Day',
+  'hook': 'Snapchat has to *cap teens at 90~minutes a~day.*',
+  'payoff': 'Snap also pays states *$337 million.* A court still has to approve.',
+  'stats': [('$337M', 'To the states'), ('90 min.', 'Daily cap, under 18'), ('38', 'Attorneys general')],
   'focus': (0.5, 0.5),
-  'fb_hook': 'adidas put Darth Vader on the Superstar, and the three stripes are a lightsaber.',
-  'caption': "The three stripes are a lightsaber. That's the whole pitch, and it works.\n"
+  'fb_hook': "Snapchat agreed to cap users under 18 at 90 minutes a day. Messaging doesn't count.",
+  'caption': 'Got a teen on Snapchat? The app is about to change.\n'
              '\n'
-             'The Star Wars x adidas Superstar "Darth Vader" is set for Spring 2027, per Hypebeast, for the 50th '
-             'anniversary of A New Hope. Black quilted leather like the suit, patent heel pulls, Vader masks on the '
-             'tongues, and lace tags that read STAR on one shoe and WARS on the other.\n'
+             "Snap agreed to pay 38 states' attorneys general $337 million and limit users under 18 to 90 "
+             'minutes a day, not counting messages. Most notifications to minors would stop during school '
+             'hours and in the evening. A court still has to approve it.\n'
              '\n'
-             "No exact date or price yet, and we couldn't find an adidas product page.\n"
+             "The money goes to states, not users. If you get a text offering you a payout, it's a scam sign.\n"
              '\n'
-             'Dark side or light side: which pair should be next?\n'
+             'Is 90 minutes too much, too little or about right?\n'
+             '\n'
+             'News and education, not legal advice.\n'
+             '\n'
+             'Full story from Finance Unc: link in bio.\n'
+             '\n'
+             '#snapchat #parenting #teens #consumeralert #financeunc',
+  'edition': '2026-12-31-finance.json'},
+ {'paper': 'drip',
+  'story': 'b-slate-truck-production-new-preorders-july-2027',
+  'kicker': 'Rides',
+  'headline': "Slate's $24,950 EV Truck Is in Production",
+  'hook': 'This *$24,950 electric truck* is finally being built.',
+  'payoff': 'Order today and it could be *July 2027* or later.',
+  'stats': [('$24,950', 'Plus $1,450 delivery'), ('205 mi.', 'Estimated range'), ('$300', 'To preorder')],
+  'focus': (0.45, 0.6),
+  'fb_hook': "The $24,950 Slate Truck is finally rolling off the line. Order now, though, and you'll wait.",
+  'caption': 'Two doors, no frills, $24,950.\n'
+             '\n'
+             'Slate Auto started building its electric truck in Warsaw, Indiana, on Dec. 21, TheStreet '
+             'reports. Add $1,450 for delivery. Estimated range is 205 miles.\n'
+             '\n'
+             'The catch: preorder now for $300 and Slate says as soon as July 2027.\n'
+             '\n'
+             'Would you wait for it?\n'
              '\n'
              'Full story from Drip Unc: link in bio.\n'
              '\n'
-             '#starwars #darthvader #adidas #superstar #dripunc'},
+             '#slatetruck #electrictruck #ev #trucks #dripunc',
+  'edition': '2026-12-30.json'},
  {'paper': 'fashion',
-  'story': 's-faceless-outfit-photos-pinterest-no-2-600-percent-three-textures-1520-to-350',
-  'kicker': 'Trend',
-  'headline': 'Faceless Outfit Photos Are Up 600% on Pinterest',
-  'hook': 'The outfit photo of the moment *has no face.*',
-  'payoff': 'Saves are *up 600%* on Pinterest *in a month.*',
-  'stats': [('+600%', 'Pinterest saves, in a month'), ('No. 2', 'In its trends spotlight'), ('$0', 'To try it')],
-  'focus': (0.72, 0.4),
-  'fb_hook': "Outfit photos with no face in them are up 600% on Pinterest. Here's how to take one.",
-  'caption': 'Phone up, face hidden, outfit front and center. Pinterest says saves of faceless outfit photos are up '
-             '600% in a month.\n'
+  'story': 's-what-gen-z-got-for-christmas-2026-after-school-rhode-fourth-year-whatigotforchristmas-no-1',
+  'kicker': 'Christmas hauls',
+  'headline': 'What Gen Z Got for Christmas: Rhode, for a Fourth Year',
+  'hook': "Gen Z's top Christmas gift, *four years running?*",
+  'payoff': '*Rhode* lip products, *$20 to $24.*',
+  'stats': [('4 years', 'In a row at No. 1'),
+            ('$20-$24', 'Rhode lip products'),
+            ('36M', 'Views on the haul tag')],
+  'focus': (0.5, 0.5),
+  'fb_hook': "One $20 lip treatment has topped Gen Z's Christmas hauls four years in a row.",
+  'caption': 'Four Christmases in a row, same winner.\n'
              '\n'
-             'How to take a good one: a big mirror, light from the front or side, a plain background. Hold the phone '
-             'at chest height and crop at the neck, or raise it to cover your face without hiding the neckline.\n'
+             "Rhode's lip products were the most-mentioned brand in Gen Z's TikTok Christmas hauls, says Casey "
+             "Lewis, who tallies them for her After School newsletter. HydroJug's water bottle was No. 2, "
+             "again. It's one careful watcher's count, not a survey.\n"
              '\n'
-             "Aunt's tip: with no face in the frame, texture does the talking. Think sequins, suede or faux fur.\n"
+             "Aunt's take: a $20 lip treatment that wins four years running isn't a fad. It's a habit, and a "
+             'cheap one.\n'
              '\n'
-             'Face in or face out: which are you?\n'
+             'What was the best thing you unwrapped?\n'
              '\n'
              'Full story from Fashion Aunt: link in bio.\n'
              '\n'
-             '#ootd #outfitphotos #mirrorselfie #pinteresttrends #fashionaunt'},
+             '#whatigotforchristmas #christmashaul #rhode #genz #fashionaunt',
+  'edition': '2026-12-31.json'},
  {'paper': 'casa',
-  'story': 'how-to-mix-wood-tones-in-one-room-pick-a-lead-wood-70-30-split-use-each-tone-twice-rug-between',
-  'kicker': 'Styles',
-  'headline': 'How to Mix Wood Tones Without It Looking Like a Mistake',
-  'hook': 'Two oaks a shade apart *look like a mistake.*',
-  'payoff': 'Oak and walnut look like *a choice.* Aim for *70/30.*',
-  'stats': [('70/30', 'Lead wood to second wood'), ('2-3', 'Woods in one room'), ('Twice', 'Use each wood at least')],
-  'focus': (0.5, 0.5),
-  'fb_hook': "Your wood floor and your wood table don't have to match. They just can't almost match.",
-  'caption': "Your wood floor and your wood table don't have to match. They just can't almost match.\n"
+  'story': 'kitchen-cabinet-vanity-tariffs-double-to-50-percent-january-1-2027-upholstered-furniture-30-percent-what-it-means-for-your-remodel',
+  'kicker': 'Remodeling',
+  'headline': 'Tariffs on Imported Cabinets Are Set to Double Tomorrow',
+  'hook': 'Planning a kitchen? Cabinet tariffs *double tomorrow.*',
+  'payoff': "From *25% to 50%* on imports, unless there's a last-minute delay.",
+  'stats': [('25% to 50%', 'Imported cabinets, vanities'),
+            ('+$250', 'Duty per $1,000 imported'),
+            ('30%', 'Upholstered wood furniture')],
+  'focus': (0.4, 0.5),
+  'fb_hook': 'Remodeling in 2027? The tariff on imported cabinets is set to double tomorrow.',
+  'caption': 'If a new kitchen is on your 2027 list, tomorrow matters.\n'
              '\n'
-             'The rules designers agree on: pick a lead wood, usually the floor or the biggest piece. Stick to two '
-             "or three woods. Use each one at least twice, even if it's just a frame. One Los Angeles designer aims "
-             'for about 70% lead and 30% second wood.\n'
+             'The tariff on imported kitchen cabinets and bathroom vanities is set to go from 25% to 50% on '
+             "Jan. 1. By our math, that's another $250 in duty for every $1,000 of cabinets imported. How much "
+             'reaches you depends on the seller.\n'
              '\n'
-             'Still clashing? Put a rug between the table and the floor.\n'
+             "Two things to know: cabinets made in the U.S. pay no tariff, and last year's increase was "
+             'delayed on Dec. 31, so it could happen again.\n'
              '\n'
-             'Come on, count them: how many wood tones are in your living room right now?\n'
+             'Remodel now, or wait it out?\n'
              '\n'
              'Full story from Casa Aunt: link in bio.\n'
              '\n'
-             '#interiordesign #woodtones #livingroom #hometips #casaaunt'}]
+             '#kitchenremodel #cabinets #homerenovation #tariffs #casaaunt'}]
 # ------------------------------------------------------------------- helpers
 def slugify(text, maxlen=72):
     """Same as the papers' build.py, so the links match the story pages."""
