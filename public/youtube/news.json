@@ -2,6 +2,36 @@
  "paper": "news",
  "videos": [
   {
+   "id": "vK-JPfZAD4A",
+   "url": "https://www.youtube.com/watch?v=vK-JPfZAD4A",
+   "title": "BMW iX3: ആദ്യമായി ഓടിച്ചപ്പോൾ! | Malayalam Review",
+   "channel": "Nordic Malayali",
+   "channelId": "UCFSjMLJ5qNEMuru1alwVhAA",
+   "channelThumb": null,
+   "published": "2027-01-01T07:00:02Z",
+   "thumb": "https://i.ytimg.com/vi/vK-JPfZAD4A/maxresdefault.jpg",
+   "description": "This is a first drive experience of the BMW iX3 50 xDrive - BMW's first car on the new Neue Klasse platform. The video covers the ...",
+   "source": "search: new car first drive review",
+   "seconds": 518,
+   "short": false,
+   "views": 0
+  },
+  {
+   "id": "wEwX6oJc0UQ",
+   "url": "https://www.youtube.com/watch?v=wEwX6oJc0UQ",
+   "title": "DENZA Z9GT First Drive: Is This the Most Impressive Chinese Car Yet?",
+   "channel": "Driven by Ryan",
+   "channelId": "UC0WLVfZY7am9L5zJEQVWQPw",
+   "channelThumb": null,
+   "published": "2026-12-31T22:00:05Z",
+   "thumb": "https://i.ytimg.com/vi/wEwX6oJc0UQ/maxresdefault.jpg",
+   "description": "The Denza Z9GT is one of the most interesting electric cars to arrive in Australia. With 850kW, 1210Nm of torque, three electric ...",
+   "source": "search: new car first drive review",
+   "seconds": 1553,
+   "short": false,
+   "views": 2711
+  },
+  {
    "id": "TGCu7VrNSps",
    "url": "https://www.youtube.com/watch?v=TGCu7VrNSps",
    "title": "Here are the Doug Awards for 2026!",
@@ -1170,36 +1200,6 @@
    "seconds": 753,
    "short": false,
    "views": 7271
-  },
-  {
-   "id": "2G2iDdWBSyI",
-   "url": "https://www.youtube.com/watch?v=2G2iDdWBSyI",
-   "title": "This Cadillac CT5-V Blackwing Is the Best Car I’ve Ever Driven",
-   "channel": "Alanis King",
-   "channelId": "UCt32KQnM93Mf0hPHK-iH7xA",
-   "channelThumb": null,
-   "published": "2026-12-24T15:00:27Z",
-   "thumb": "https://i.ytimg.com/vi/2G2iDdWBSyI/maxresdefault.jpg",
-   "description": "Let's test drive and review the Cadillac CT5-V Blackwing (manual)! This 2026 Cadillac CT5-V Blackwing has a 6.2-liter ...",
-   "source": "search: new car first drive review",
-   "seconds": 1313,
-   "short": false,
-   "views": 24885
-  },
-  {
-   "id": "A_e6CZO1d2Y",
-   "url": "https://www.youtube.com/watch?v=A_e6CZO1d2Y",
-   "title": "U-DRAGS RACE: Rivian R2 Performance vs. Tesla Model Y Performance",
-   "channel": "Edmunds Cars",
-   "channelId": "UCF8e8zKZ_yk7cL9DvvWGSEw",
-   "channelThumb": null,
-   "published": "2026-12-24T14:00:15Z",
-   "thumb": "https://i.ytimg.com/vi/A_e6CZO1d2Y/maxresdefault.jpg",
-   "description": "Can the 656-horsepower Rivian R2 Performance outrun a Tesla Model Y Performance in an Edmunds U-Drags race? Watch this ...",
-   "source": "search: new car first drive review",
-   "seconds": 837,
-   "short": false,
-   "views": 24598
   }
  ]
 }

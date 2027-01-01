@@ -2,6 +2,21 @@
  "paper": "fun",
  "videos": [
   {
+   "id": "jMMXdYLvyUk",
+   "url": "https://www.youtube.com/watch?v=jMMXdYLvyUk",
+   "title": "Top 10 bites in 2026 in LA",
+   "channel": "Kathy Xu | LA Foods & Finds",
+   "channelId": "UCs855mTJrQtTDUhXXX3gg9w",
+   "channelThumb": null,
+   "published": "2027-01-01T02:00:07Z",
+   "thumb": "https://i.ytimg.com/vi/jMMXdYLvyUk/maxresdefault.jpg",
+   "description": "This year I've had some of the best food/drinks I've ever had! Sharing my top 10 of the year, which happens to have a lot of sweet ...",
+   "source": "search: los angeles food tour",
+   "seconds": 30,
+   "short": true,
+   "views": 1261
+  },
+  {
    "id": "XYoaCD31O9w",
    "url": "https://www.youtube.com/watch?v=XYoaCD31O9w",
    "title": "Are these the best Los Angeles restaurants of 2026? #LosAngeles #restaurants #Shorts",
@@ -15,6 +30,36 @@
    "seconds": 74,
    "short": false,
    "views": 0
+  },
+  {
+   "id": "tqPFt-lrqcc",
+   "url": "https://www.youtube.com/watch?v=tqPFt-lrqcc",
+   "title": "Hundreds Of Los Angeles Restaurants Are Shutting Down As Chains Go Bankrupt",
+   "channel": "Epic Economist",
+   "channelId": "UCSJx2iNjVaCCPaB8SPU_XXw",
+   "channelThumb": null,
+   "published": "2026-12-31T19:05:10Z",
+   "thumb": "https://i.ytimg.com/vi/tqPFt-lrqcc/maxresdefault.jpg",
+   "description": "Los Angeles had lost at least 301 restaurants, bars and cafes by the middle of November, up from 241 in the whole year before.",
+   "source": "search: los angeles food tour",
+   "seconds": 1594,
+   "short": false,
+   "views": 12648
+  },
+  {
+   "id": "Re44uuE1iAQ",
+   "url": "https://www.youtube.com/watch?v=Re44uuE1iAQ",
+   "title": "Koreas Famous Bakery in LA",
+   "channel": "1 Hour Lunch Break",
+   "channelId": "UCXN9x9-aWEpSEDVDBnxKl4A",
+   "channelThumb": null,
+   "published": "2026-12-31T19:02:28Z",
+   "thumb": "https://i.ytimg.com/vi/Re44uuE1iAQ/maxresdefault.jpg",
+   "description": "",
+   "source": "search: los angeles food tour",
+   "seconds": 61,
+   "short": false,
+   "views": 145564
   },
   {
    "id": "iJ9LBrRObQs",
@@ -1155,51 +1200,6 @@
    "seconds": 34,
    "short": true,
    "views": 11102
-  },
-  {
-   "id": "J5I8UKO2TnQ",
-   "url": "https://www.youtube.com/watch?v=J5I8UKO2TnQ",
-   "title": "Vegetarian Black LA Food Tour",
-   "channel": "Produced by Effie",
-   "channelId": "UCvQpFGGaQTjmY5gHk9o4ltg",
-   "channelThumb": null,
-   "published": "2026-12-21T20:56:46Z",
-   "thumb": "https://i.ytimg.com/vi/J5I8UKO2TnQ/maxresdefault.jpg",
-   "description": "",
-   "source": "search: los angeles food tour",
-   "seconds": 149,
-   "short": false,
-   "views": 84
-  },
-  {
-   "id": "EExXBFCjVuk",
-   "url": "https://www.youtube.com/watch?v=EExXBFCjVuk",
-   "title": "December 20, 2026",
-   "channel": "Kain & Gala",
-   "channelId": "UCIcRP0VNUpRbvu1_DtiZY0Q",
-   "channelThumb": null,
-   "published": "2026-12-21T20:00:13Z",
-   "thumb": "https://i.ytimg.com/vi/EExXBFCjVuk/maxresdefault.jpg",
-   "description": "CALIFORNIA FOOD ADVENTURE CONTINUES! 🍽️❤️ This time, Kain & Gala takes you to the heart of Downtown LA ...",
-   "source": "search: los angeles food tour",
-   "seconds": 20,
-   "short": true,
-   "views": 51
-  },
-  {
-   "id": "kOMz-9D-tyc",
-   "url": "https://www.youtube.com/watch?v=kOMz-9D-tyc",
-   "title": "Cutting cheese, a cheese covered in rosemary! #cheese",
-   "channel": "The Cheese Store of Beverly Hills",
-   "channelId": "UC6WGBR18amua8v6pF7J3TIQ",
-   "channelThumb": null,
-   "published": "2026-12-21T19:50:56Z",
-   "thumb": "https://i.ytimg.com/vi/kOMz-9D-tyc/maxresdefault.jpg",
-   "description": "An excellent haul for your first time at the store, and a delicious cheese covered in rosemary called queso de oveja! The Cheese ...",
-   "source": "search: los angeles food tour",
-   "seconds": 151,
-   "short": false,
-   "views": 28531
   }
  ]
 }
