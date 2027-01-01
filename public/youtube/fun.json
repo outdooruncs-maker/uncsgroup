@@ -2,6 +2,21 @@
  "paper": "fun",
  "videos": [
   {
+   "id": "PbFmFlJnMxs",
+   "url": "https://www.youtube.com/watch?v=PbFmFlJnMxs",
+   "title": "Inside NYC’s Hottest New BBQ Joint Run by Two Texas Barbecue Superstars — Smoke Point",
+   "channel": "Eater",
+   "channelId": "UCRzPUBhXUZHclB7B5bURFXw",
+   "channelThumb": "https://yt3.ggpht.com/jFXVxrMogFx3HppmSZRASK_-WlTlEGrfuE9wMyZ5cLunqe40nV38fgJj_8Q7waV17DRiYOZRIg=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2027-01-01T15:00:33Z",
+   "thumb": "https://i.ytimg.com/vi/PbFmFlJnMxs/maxresdefault.jpg",
+   "description": "Two of Texas’s most acclaimed pitmasters, Jonny White of Goldee’s Barbecue and Chuck Charnichart of Barbs B Q, have joined forces to bring their signature styles of Texas barbecue to Brooklyn. At Kirbee’s in Greenpoint, each pitmaster offers their own barbecue plate featuring three proteins and signature sides. While both plates feature brisket, the remaining meats and sides showcase their distinc",
+   "source": "@Eater",
+   "seconds": 938,
+   "short": false,
+   "views": 103890
+  },
+  {
    "id": "jMMXdYLvyUk",
    "url": "https://www.youtube.com/watch?v=jMMXdYLvyUk",
    "title": "Top 10 bites in 2026 in LA",
@@ -1185,21 +1200,6 @@
    "seconds": 40,
    "short": true,
    "views": 2687
-  },
-  {
-   "id": "9PykacO-k6Q",
-   "url": "https://www.youtube.com/watch?v=9PykacO-k6Q",
-   "title": "Los Angeles fast-food workers",
-   "channel": "Spectrum News California",
-   "channelId": "UCWjTU_HjqoUxcf6YF9yHKCg",
-   "channelThumb": null,
-   "published": "2026-12-21T22:14:38Z",
-   "thumb": "https://i.ytimg.com/vi/9PykacO-k6Q/maxresdefault.jpg",
-   "description": "The Fast Food Fair Workweek Ordinance will provide approximately 50000 workers with scheduling protections and paid ...",
-   "source": "search: los angeles food tour",
-   "seconds": 34,
-   "short": true,
-   "views": 11102
   }
  ]
 }

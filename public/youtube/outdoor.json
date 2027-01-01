@@ -2,6 +2,36 @@
  "paper": "outdoor",
  "videos": [
   {
+   "id": "K5W9zDmHDZA",
+   "url": "https://www.youtube.com/watch?v=K5W9zDmHDZA",
+   "title": "New Year, New Me",
+   "channel": "Chuds BBQ",
+   "channelId": "UCsLTjOX249AJsrl9iJh4CSw",
+   "channelThumb": "https://yt3.ggpht.com/rBakhLqTmTcF9fywSVuW8dmt-5ig6Xj3ycdiVDXqoSGong_jc6JDoW_emBM0YBn8-hzvI5ZaCw=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2027-01-01T19:00:39Z",
+   "thumb": "https://i.ytimg.com/vi/K5W9zDmHDZA/maxresdefault.jpg",
+   "description": "Eating barbecue for a living certainly has its perks, but taking care of yourself is important too! I've partnered with Dose to be a little more proactive about my liver health, one delicious two-ounce shot at a time.\n\nUse Code CHUDS35 for a great discount!\n\n#dosepartner #ChudsBBQ",
+   "source": "@ChudsBBQ",
+   "seconds": 45,
+   "short": true,
+   "views": 1179
+  },
+  {
+   "id": "GnKBU2zqmGM",
+   "url": "https://www.youtube.com/watch?v=GnKBU2zqmGM",
+   "title": "He Took His Ford Into Utah's Mud… BIG Mistake!",
+   "channel": "Matt's Off Road Recovery",
+   "channelId": "UCwdVOry0oNF9WIe_3uCfz9Q",
+   "channelThumb": "https://yt3.ggpht.com/hjBAHGX9Gq8O9LGUe0K3h3XeXE90PDCvrG2eyTMMEJ7G0USUPnZdjon-UbRW6N-fVvNAQwSyVvo=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2027-01-01T12:15:18Z",
+   "thumb": "https://i.ytimg.com/vi/GnKBU2zqmGM/maxresdefault.jpg",
+   "description": "Get your tickets to the Matt's Off-Road Games March 18-20, 2027 \nhttps://mattsoffroadrecovery.com/collections/matts-off-road-games-2027\n\nSo We Got A Call For A Stuck Truck IN Mud and an Rv\n\nIn need of a major rescue that no one else can get? \nhttps://www.morrrescue.com\n\nMORR Adventures & Tours, The most fun you'll have in the sand and rocks:\nhttps://fareharbor.com/embeds/book/madmooserentals/?ref=",
+   "source": "@MattsOffRoadRecovery",
+   "seconds": 839,
+   "short": false,
+   "views": 260641
+  },
+  {
    "id": "7BnOnQagBNU",
    "url": "https://www.youtube.com/watch?v=7BnOnQagBNU",
    "title": "Will It Warn You In Time?  LETWESAF Camping Perimeter Alarm",
@@ -1170,36 +1200,6 @@
    "seconds": 413,
    "short": false,
    "views": 100
-  },
-  {
-   "id": "SmKZxlg1TQA",
-   "url": "https://www.youtube.com/watch?v=SmKZxlg1TQA",
-   "title": "23Zero Bandit 1100 Swag Tent | Setup and Initial Thoughts",
-   "channel": "Tri State Overland",
-   "channelId": "UCRDjcjWRKnkFwBwNKe0Fkjw",
-   "channelThumb": null,
-   "published": "2026-12-26T19:15:02Z",
-   "thumb": "https://i.ytimg.com/vi/SmKZxlg1TQA/maxresdefault.jpg",
-   "description": "Is the 23ZERO Bandit 1100 the ultimate overland camping tent? We're taking a closer look at the 23ZERO Bandit 1100 Swag Tent ...",
-   "source": "search: new overlanding gear review",
-   "seconds": 496,
-   "short": false,
-   "views": 430
-  },
-  {
-   "id": "ugLuN0BqMcM",
-   "url": "https://www.youtube.com/watch?v=ugLuN0BqMcM",
-   "title": "EcoFlow DELTA 3800 Gen4 | One Battery for Home Backup and Overlanding",
-   "channel": "DESTINATION JOURNEY",
-   "channelId": "UCxhqCZEB1wxVvvH8DxJ0Ktg",
-   "channelThumb": null,
-   "published": "2026-12-26T19:07:59Z",
-   "thumb": "https://i.ytimg.com/vi/ugLuN0BqMcM/maxresdefault.jpg",
-   "description": "ECOFLOW DELTA 3800 GEN4 A big thank you to EcoFlow for providing the DELTA 3800 Gen4 for this review. Power every ...",
-   "source": "search: new overlanding gear review",
-   "seconds": 800,
-   "short": false,
-   "views": 1574
   }
  ]
 }
