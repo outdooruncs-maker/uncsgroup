@@ -2226,6 +2226,14 @@
   "casa": {
    "ig_reel": "done 12:12 via Business Suite (Chrome)",
    "page_reel": "done 12:20 via Business Suite (Chrome)"
+  },
+  "news": {
+   "ig_reel": "done 14:37 via Business Suite (Chrome)",
+   "fb_url": "https://www.newsunc.com/health/u-k-law-bars-tobacco-sales-to-anyone-born-in-2009-or-later/"
+  },
+  "outdoor": {
+   "ig_reel": "done 14:38 via Business Suite (Chrome)",
+   "fb_url": "https://www.outdoorunc.com/public-land/ocmulgee-mounds-becomes-georgia-s-first-national-park/"
   }
  }
 }
