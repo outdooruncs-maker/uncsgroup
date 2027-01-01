@@ -1,0 +1,89 @@
+{
+ "paper": "sports",
+ "date": "2027-01-02",
+ "key": "sports-short",
+ "speed": 1.08,
+ "story": "s-warriors-to-retire-draymond-green-23-davis-trade-official",
+ "beats": [
+  {
+   "say": "Does Draymond Green deserve to have his number retired?",
+   "title": "Draymond's No.~23: *does he deserve~it?*",
+   "photo": "2027-01-01-sportsunc-draymond-green-warriors-wizards-2017-file.jpg",
+   "focus": [
+    0.47,
+    1.0
+   ],
+   "credit": "Green, Feb. 2017: Keith Allison, CC BY-SA 2.0",
+   "zoom": 1.3
+  },
+  {
+   "say": "The Warriors say yes. They announced it minutes after his trade to Washington went official.",
+   "title": "Traded, then *honored*",
+   "photo": "2027-01-01-sportsunc-draymond-green-warriors-wizards-2017-file.jpg",
+   "focus": [
+    0.47,
+    1.0
+   ],
+   "credit": "Green, Feb. 2017: Keith Allison, CC BY-SA 2.0",
+   "zoom": 1.5
+  },
+  {
+   "say": "They sent him away to get Anthony Davis, who was wearing 23 for the Wizards.",
+   "title": "Swapped for *Anthony Davis*",
+   "photo": "2026-12-30-sportsunc-anthony-davis-wizards-2026-file.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "credit": "Davis, Dec. 2026: All-Pro Reels, CC BY-SA 4.0",
+   "speak": "They sent him away to get Anthony Davis, who was wearing twenty-three for the Wizards."
+  },
+  {
+   "say": "The case for him: four rings in 15 seasons.",
+   "title": "*4 rings, 15~seasons*",
+   "photo": "2027-01-01-sportsunc-draymond-green-warriors-wizards-2017-file.jpg",
+   "focus": [
+    0.47,
+    1.0
+   ],
+   "credit": "Green, Feb. 2017: Keith Allison, CC BY-SA 2.0",
+   "speak": "The case for him: four rings in fifteen seasons.",
+   "zoom": 1.4
+  },
+  {
+   "say": "And coach Steve Kerr calls him one of the greatest defenders ever.",
+   "title": "Kerr: an *all-time defender*",
+   "photo": "2027-01-01-sportsunc-draymond-green-warriors-wizards-2017-file.jpg",
+   "focus": [
+    0.47,
+    0.9
+   ],
+   "credit": "Green, Feb. 2017: Keith Allison, CC BY-SA 2.0",
+   "zoom": 1.65
+  },
+  {
+   "say": "The case against? You already know it.",
+   "title": "The case *against?*",
+   "photo": "2026-12-29-sportsunc-anthony-davis-2023-file.jpg",
+   "focus": [
+    0.47,
+    1.0
+   ],
+   "credit": "Davis, Nov. 2023: Erik Drost, CC BY 2.0",
+   "zoom": 1.45
+  },
+  {
+   "say": "So, number 23 in the rafters. Earned it, or too much?",
+   "title": "*Earned it* or~too much?",
+   "photo": "2027-01-01-sportsunc-draymond-green-warriors-wizards-2017-file.jpg",
+   "focus": [
+    0.47,
+    1.0
+   ],
+   "credit": "Green, Feb. 2017: Keith Allison, CC BY-SA 2.0",
+   "end": true,
+   "speak": "So, number twenty-three in the rafters. Earned it, or too much?",
+   "zoom": 1.3
+  }
+ ]
+}
