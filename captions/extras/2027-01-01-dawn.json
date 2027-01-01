@@ -1,0 +1,162 @@
+{
+ "date": "2027-01-01",
+ "slot": "dawn",
+ "note": "Second-best stories for the five dawn papers.",
+ "posts": [
+  {
+   "paper": "outdoor",
+   "story": "s-yosemite-reopens-after-winter-storm-closure-dec-31",
+   "kicker": "Yosemite",
+   "headline": "Yosemite Is Open Again, a Day Early",
+   "hook": "Yosemite is *open again.*",
+   "payoff": "It reopened *19 hours early,* but Highway~140 is still closed.",
+   "question": "Where would you go first?",
+   "stats": [
+    [
+     "Open",
+     "Since 1 p.m. Thursday"
+    ],
+    [
+     "Closed",
+     "Hwy 140, Hetch Hetchy Rd."
+    ],
+    [
+     "8:30 a.m.",
+     "Badger Pass, Friday"
+    ]
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fb_hook": "Yosemite reopened a day early after the storm.",
+   "caption": "New Year's in Yosemite is back on.\n\nThe park reopened Thursday at 1 p.m., about 19 hours ahead of plan, after winds came in lower than forecast. Shuttles and most services are running, and Badger Pass opens at 8:30 a.m. Friday.\n\nStill closed: Hetch Hetchy Road, and Highway 140 west of El Portal. Use Highway 41 or 120, carry chains, and call 209-372-0200 before you go.\n\nWhere would you go first?\n\nPictured: Yosemite in February 2008.\n\nFull story from Outdoor Unc: link in bio.\n\n#yosemite #nationalparks #california #winterhiking #outdoorunc",
+   "edition": "2026-12-31-outdoor.json",
+   "key": "outdoor-dawn"
+  },
+  {
+   "paper": "fun",
+   "story": "s-disneyland-california-adventure-close-early-new-years-day-storm-magic-mountain-closed",
+   "kicker": "Theme parks",
+   "headline": "Disneyland Is Closing Early Today for the Storm",
+   "hook": "Disneyland is *closing early today.*",
+   "payoff": "Disneyland at *10~p.m.,* California Adventure at *8.*",
+   "question": "What's your rainy-day ride?",
+   "stats": [
+    [
+     "10 p.m.",
+     "Disneyland Park"
+    ],
+    [
+     "8 p.m.",
+     "California Adventure"
+    ],
+    [
+     "Closed",
+     "Magic Mountain"
+    ]
+   ],
+   "focus": [
+    0.58,
+    0.4
+   ],
+   "fb_hook": "Disneyland is closing early today because of the storm.",
+   "caption": "Tickets for today? Go early.\n\nBecause of the storm, Disneyland Park is scheduled to close at 10 p.m. tonight, two hours early, and Disney California Adventure at 8 p.m., three hours early. Keep the app open for changes.\n\nSix Flags Magic Mountain stays closed today. Unused tickets for Dec. 30, Dec. 31 and Jan. 1 are good through Jan. 31.\n\nWhat's your rainy-day ride?\n\nPictured: Sleeping Beauty Castle, February 2024.\n\nFull story from Fun Unc: link in bio.\n\n#disneyland #californiaadventure #magicmountain #anaheim #fununc",
+   "edition": "2027-01-01.json",
+   "key": "fun-dawn"
+  },
+  {
+   "paper": "sports",
+   "story": "s-warriors-to-retire-draymond-green-23-davis-trade-official",
+   "kicker": "Warriors",
+   "headline": "The Warriors Will Retire Draymond Green's No. 23",
+   "hook": "They traded Draymond. Now they'll *retire~his~number.*",
+   "payoff": "The owner says *No.~23 is going to the rafters.*",
+   "question": "Where does he rank as a defender?",
+   "stats": [
+    [
+     "No. 23",
+     "Headed to the rafters"
+    ],
+    [
+     "4",
+     "Titles"
+    ],
+    [
+     "15",
+     "Seasons"
+    ]
+   ],
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "fb_hook": "The Warriors traded Draymond Green, then promised to retire his number.",
+   "caption": "Traded and honored within minutes.\n\nDraymond Green is officially a Wizard, and Anthony Davis is a Warrior. Minutes after the deal went through Thursday, Golden State owner Joe Lacob said Green's No. 23 will hang at Chase Center. Four titles in 15 seasons. No date yet.\n\nDavis is expected to debut Saturday against Brooklyn.\n\nWhere does Draymond rank among the greatest defenders?\n\nPictured: Green in 2017.\n\nFull story from Sports Unc: link in bio.\n\n#draymondgreen #warriors #anthonydavis #nba #sportsunc",
+   "edition": "2027-01-01-sports.json",
+   "key": "sports-dawn"
+  },
+  {
+   "paper": "news",
+   "story": "s-trump-signs-death-bets-act-prediction-markets-war-death",
+   "kicker": "Politics",
+   "headline": "New Law Bans Betting on War and Death",
+   "hook": "You can no longer *bet on war* in the~U.S.",
+   "payoff": "The DEATH BETS Act covers *war, terrorism and assassination.*",
+   "question": "What else shouldn't be a bet?",
+   "stats": [
+    [
+     "1st",
+     "Federal law on these bets"
+    ],
+    [
+     "Unanimous",
+     "House vote"
+    ],
+    [
+     "U.S. only",
+     "Offshore sites may not comply"
+    ]
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fb_hook": "A new law bans prediction-market bets on war and death.",
+   "caption": "Prediction markets let people bet on almost anything. Now there's a line.\n\nPresident Trump signed the DEATH BETS Act, which bars U.S.-regulated prediction markets from offering bets on war, terrorism, assassination or a person's death. Democrats and Republicans sponsored it, and the House passed it unanimously.\n\nThe gap: sites based outside the U.S. may not have to follow it.\n\nWhat else shouldn't people be able to bet on?\n\nPictured: Sen. Adam Schiff, who introduced the bill.\n\nFull story from News Unc: link in bio.\n\n#predictionmarkets #congress #politics #betting #newsunc",
+   "edition": "2026-12-31-news.json",
+   "key": "news-dawn"
+  },
+  {
+   "paper": "game",
+   "story": "s-payday-3-free-epic-until-january-7",
+   "kicker": "Free game",
+   "headline": "PAYDAY 3 Is Free on Epic Until Jan. 7",
+   "hook": "*PAYDAY 3* is free right now.",
+   "payoff": "Claim it on Epic *by Jan.~7* and keep it.",
+   "question": "Who's on your crew?",
+   "stats": [
+    [
+     "Free",
+     "Was $29.99"
+    ],
+    [
+     "Jan. 7",
+     "8 a.m. Pacific"
+    ],
+    [
+     "1-4",
+     "Players, co-op"
+    ]
+   ],
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "fb_hook": "PAYDAY 3 is free to keep on Epic until Jan. 7.",
+   "caption": "Free, and you keep it.\n\nPAYDAY 3 is the last mystery game on Epic's holiday calendar, and it's free to claim until 8 a.m. Pacific on Thursday, Jan. 7. It's a co-op heist shooter for up to four players, and it's far better with a crew.\n\nHonest note: Steam reviews are mixed. Free is a good price to find out.\n\nWho's on your crew?\n\nFull story from Game Unc: link in bio.\n\n#payday3 #freegames #epicgames #pcgaming #gameunc",
+   "edition": "2026-12-31.json",
+   "key": "game-dawn"
+  }
+ ]
+}

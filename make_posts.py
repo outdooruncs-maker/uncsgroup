@@ -78,7 +78,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2026-12-31"
+DATE = "2027-01-01"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -87,234 +87,238 @@ DATE = "2026-12-31"
 # 0 to 1) to choose which part of the photo survives the crop, "edition" to pick a
 # file other than content/editions/<DATE>-<paper>.json or <DATE>.json.
 POSTS = [{'paper': 'outdoor',
-  'story': 'b-big-bear-connect-forest-service-decision-bear-mountain-snow-summit-lifts',
-  'kicker': 'Snow',
-  'headline': 'Big Bear Gets the OK to Link Bear Mountain and Snow Summit',
-  'hook': 'Bear Mountain and Snow Summit could become *one~connected mountain.*',
-  'payoff': 'The Forest Service signed off on *two new chairlifts* between them.',
-  'stats': [('2', 'New chairlifts'),
-            ('~60 acres', 'Trails in the 2023 plan'),
-            ('None yet', 'Construction date')],
-  'focus': (0.5, 0.45),
-  'fb_hook': "Big Bear's two ski hills just got the OK to be linked by chairlift.",
-  'caption': 'No more shuttle between hills? Maybe one day.\n'
+  'story': 's-ocmulgee-mounds-national-park-georgia-first-redesignation-act-dec-30-2026',
+  'kicker': 'National parks',
+  'headline': 'Georgia Finally Has a National Park',
+  'hook': 'Georgia just got its *first national park.*',
+  'payoff': "It's *Ocmulgee Mounds* in Macon. People have lived there for 12,000~years.",
+  'question': 'Which park should get the title next?',
+  'stats': [('1st', 'National park in Georgia'), ('55 ft', 'Great Temple Mound'), ('8 miles', 'Of trails')],
+  'focus': (0.5, 0.6),
+  'fb_hook': 'Georgia never had a national park. Since Wednesday, it does.',
+  'caption': "Georgia has a national park at last, and it's an easy winter day trip.\n"
              '\n'
-             'The Forest Service signed its decision on Big Bear Connect in August, SnowBrains reported today. '
-             'The plan links Bear Mountain and Snow Summit with two new chairlifts that meet at a ski bridge. '
-             'The 2023 proposal also added about 60 acres of trails.\n'
+             'Ocmulgee Mounds in Macon got the title when President Trump signed the bill Dec. 30. It protects '
+             'ancient mounds along the Ocmulgee River, including one 55 feet tall, and more than 12,000 years '
+             'of human history.\n'
              '\n'
-             "There's no construction date or price yet. For now, it's still the free shuttle, about 10 "
-             'minutes between bases.\n'
+             'No new fees, hours or rules have been announced. Expect bigger crowds.\n'
              '\n'
-             'Which side do you ride first?\n'
-             '\n'
-             'Pictured: Snow Summit from the air, March 2008.\n'
+             'Which park should get the title next?\n'
              '\n'
              'Full story from Outdoor Unc: link in bio.\n'
              '\n'
-             '#bigbear #snowsummit #bearmountain #snowboarding #outdoorunc',
-  'edition': '2026-12-31-outdoor.json'},
+             '#nationalparks #georgia #ocmulgeemounds #macon #outdoorunc',
+  'edition': '2027-01-01-outdoor.json'},
  {'paper': 'fun',
-  'story': 's-six-flags-magic-mountain-closed-new-years-eve-storm-tickets-good-through-jan-31',
-  'kicker': 'Theme parks',
-  'headline': "Magic Mountain Is Closed New Year's Eve for the Storm",
-  'hook': "Magic Mountain is *closed on New Year's Eve.*",
-  'payoff': "Got a ticket for today? It's *good through Jan.~31.*",
-  'stats': [('Closed', 'Thursday, Dec. 31'),
-            ('Jan. 31', 'Unused tickets good until'),
-            ('Check first', "Knott's hours today")],
-  'focus': (0.4, 0.6),
-  'fb_hook': "Six Flags Magic Mountain is closed today. If you have a ticket, don't toss it.",
-  'caption': "If your New Year's Eve plan was roller coasters, change it now.\n"
+  'story': 's-rose-parade-2027-confirmed-saturday-jan-2-8am-every-float-band',
+  'kicker': 'Rose Parade',
+  'headline': "It's Official: The Rose Parade Rolls Saturday at 8 a.m.",
+  'hook': 'The Rose Parade *is~on* for Saturday.',
+  'payoff': '*8~a.m. Pacific,* with every float, band and horse still in.',
+  'question': 'Who are you watching with?',
+  'stats': [('Sat., 8 a.m.', 'Jan. 2, Pacific'),
+            ('1st ever', 'Weather postponement'),
+            ('All in', 'Floats, bands and horses')],
+  'focus': (0.35, 0.5),
+  'fb_hook': 'The Rose Parade has a new date, and every float, band and horse is still in it.',
+  'caption': 'Set the alarm for Saturday instead.\n'
              '\n'
-             'Six Flags Magic Mountain in Valencia is closed today, Dec. 31, for the storm. Unused tickets '
-             'dated today work on any public operating day through Jan. 31, 2027, the park says.\n'
+             "The 138th Rose Parade rolls Jan. 2 at 8 a.m. Pacific, one day late because of the storm. It's "
+             'the first time weather has ever postponed it, and organizers say every float, band and '
+             'equestrian unit is still in.\n'
              '\n'
-             "Knott's website showed no weather closure early this morning, but check before you drive.\n"
+             'Going in person? Overnight camping on the sidewalks opens at noon Friday. Pack rain gear.\n'
              '\n'
-             "What's your backup plan tonight?\n"
+             'Who are you watching with?\n'
              '\n'
              'Full story from Fun Unc: link in bio.\n'
              '\n'
-             '#sixflags #magicmountain #losangeles #newyearseve #fununc',
-  'edition': '2026-12-31.json'},
+             '#roseparade #pasadena #newyear #losangeles #fununc',
+  'edition': '2027-01-01.json'},
  {'paper': 'sports',
-  'story': 's-utah-35-18-miami-fiesta-bowl-dampier-parker-sugar-bowl',
-  'kicker': 'Fiesta Bowl',
-  'headline': 'Unbeaten Utah Storms Past Miami 35-18',
-  'hook': 'Miami led at halftime. Then Utah scored on *four~straight drives.*',
-  'payoff': '*35-18.* Utah is 14-0 and two wins from a national title.',
-  'stats': [('35-18', 'Final, Fiesta Bowl'), ('14-0', "Utah's record"), ('153', 'Rushing yards, Parker')],
-  'focus': (0.55, 0.4),
-  'fb_hook': 'Miami led Utah at halftime. Then the Utes scored touchdowns on four straight drives.',
-  'caption': 'Two wins from a title, and still unbeaten. Utah 35, Miami 18.\n'
+  'story': 's-circle-today-cfp-quarterfinals-cotton-peach-rose-notre-dame-iowa-georgia-byu-wake-forest-texas',
+  'kicker': 'Peach Bowl',
+  'headline': 'No. 1 Georgia Gets BYU in the Peach Bowl Today',
+  'hook': "Georgia hasn't played in *27~days.*",
+  'payoff': 'BYU just knocked out *the defending champs, 31-21.*',
+  'question': 'Rest or rust?',
+  'stats': [('27 days', 'Since Georgia last played'),
+            ('31-21', 'BYU over Indiana'),
+            ('4 p.m. ET', 'Today, ABC')],
+  'focus': (0.5, 0.4),
+  'fb_hook': 'Georgia has had 27 days off. BYU just knocked out the defending champs.',
+  'caption': 'Fresh legs or a hot hand?\n'
              '\n'
-             'The Utes trailed 10-7 at the half, then scored on their first four drives of the second. '
-             'Wayshawn Parker ran for 153 yards, 85 of them on one play.\n'
+             "No. 1 Georgia won the SEC on Dec. 5 and hasn't played since. BYU beat defending champion Indiana "
+             '31-21 two weeks ago. They meet in the Peach Bowl today, 4 p.m. ET on ABC, and the winner is two '
+             'wins from a title.\n'
              '\n'
-             'Friday: Notre Dame plays Iowa for the spot against Utah, and Wake Forest plays Texas in the Rose '
-             'Bowl.\n'
+             'These two last played in 1982. Herschel Walker beat Steve Young, 17-14.\n'
              '\n'
-             'Lock your picks: who advances?\n'
+             'Rest or rust?\n'
              '\n'
              'Full story from Sports Unc: link in bio.\n'
              '\n'
-             '#utahfootball #cfp #fiestabowl #collegefootball #sportsunc',
-  'question': 'Lock your picks: who advances?',
-  'edition': '2026-12-30-sports.json'},
+             '#peachbowl #georgiafootball #byufootball #cfp #sportsunc',
+  'photo': {'file': 'assets/photos/2027-01-01-sports.jpg',
+            'credit': 'SEC title game, Dec. 5: BullDawg2021, CC BY 4.0'},
+  'edition': '2027-01-01-sports.json'},
  {'paper': 'news',
-  'story': 's-trump-signs-connected-vehicle-security-act-chinese-car-ban',
-  'kicker': 'Autos',
-  'headline': 'Trump Signs Ban on Chinese-Linked Cars, Lasting at Least 15 Years',
-  'hook': 'The U.S. just *banned Chinese cars* for at~least 15~years.',
-  'payoff': 'It starts *tomorrow.* The House vote was *405-7.*',
-  'stats': [('15 years', 'At least, through 2042'),
-            ('405-7', 'Final House vote'),
-            ('Jan. 1', 'Vehicle ban starts')],
-  'focus': (0.5, 0.5),
-  'fb_hook': 'A new law bans Chinese-linked cars from the U.S. for at least 15 years, starting tomorrow.',
-  'caption': 'The U.S. just shut the door on Chinese cars, through at least 2042.\n'
+  'story': 's-uk-smoke-free-generation-tobacco-sales-ban-born-2009',
+  'kicker': 'Health',
+  'headline': 'The U.K. Bans Tobacco Sales to Anyone Born Since 2009, for Life',
+  'hook': 'Born in 2009 or later? The U.K. will *never sell you cigarettes.*',
+  'payoff': 'The ban started today, and *it~follows them for life.*',
+  'question': 'Good policy, or too far?',
+  'stats': [('2009', 'Born that year or later'),
+            ('Jan. 1', 'Ban in effect'),
+            ('75,000', 'U.K. smoking deaths a year')],
+  'focus': (0.5, 0.25),
+  'fb_hook': 'In the U.K., anyone born in 2009 or later can now never legally be sold a cigarette.',
+  'caption': "They'll turn 30, 40, 50, and still not be allowed to buy a pack.\n"
              '\n'
-             'President Trump signed the Connected Vehicle Security Act on Wednesday. It bars cars, and later '
-             'the connected tech inside them, tied to China, Russia, Iran or North Korea. The vehicle ban '
-             'starts Jan. 1.\n'
+             "As of today, U.K. shops can't sell tobacco to anyone born in 2009 or later. The cutoff never "
+             "moves, so it covers that generation for life. Smoking itself isn't a crime under the law, and "
+             'the age for vapes stays 18.\n'
              '\n'
-             "Backers, including GM and the UAW's president, call it a win for American industry. China says "
-             'it breaks the rules of a market economy.\n'
+             'The health secretary calls it a historic milestone. Smoking kills 75,000 people a year there, '
+             'the government says.\n'
              '\n'
-             'No Chinese-branded cars were on sale here before this, partly because of a 100% tariff.\n'
+             'Good policy, or too far?\n'
              '\n'
-             'Should Americans be able to buy them?\n'
-             '\n'
-             'Pictured: a BYD Seal, April 2025.\n'
+             'Pictured: Health Secretary Yvette Cooper.\n'
              '\n'
              'Full story from News Unc: link in bio.\n'
              '\n'
-             '#byd #electriccars #autonews #china #newsunc',
-  'photo': {'file': 'assets/photos/2026-12-31-news.jpg',
-            'credit': 'BYD Seal, April 2025: Alexander Migl, CC BY-SA 4.0'},
-  'edition': '2026-12-31-news.json'},
+             '#uknews #health #smokefree #tobacco #newsunc',
+  'edition': '2027-01-01-news.json'},
  {'paper': 'game',
-  'story': 'b-industry-notebook-tomodachi-life-japan-best-selling-physical-game-2026',
-  'kicker': 'Nintendo',
-  'headline': 'Tomodachi Life Outsold Pokémon and Zelda in Japan This Year',
-  'hook': "Japan's best-selling boxed game of 2026 *isn't Pokémon.*",
-  'payoff': "It's *Tomodachi Life,* with 1.7~million copies.",
-  'stats': [('1.71M', 'Tomodachi Life'), ('1.23M', 'Rhythm Heaven Groove'), ('1.17M', 'Pokémon Pokopia')],
-  'focus': (0.5, 0.5),
-  'fb_hook': 'Pokémon, Zelda and Mario Kart all lost to one weird little Nintendo game in Japan this year.',
-  'caption': 'The Miis beat everybody.\n'
+  'story': 's-ps-plus-january-2027-ghost-of-yotei-legends-kena-party-animals-tails-of-iron-2',
+  'kicker': 'PS Plus',
+  'headline': 'PS Plus Adds Ghost of Yōtei Legends in January',
+  'hook': "PS Plus just revealed *January's four~games.*",
+  'payoff': '*Ghost of Yōtei Legends* leads them, from Tuesday.',
+  'question': 'Which one are you playing first?',
+  'stats': [('4', 'Games in January'), ('Jan. 5', 'Yours to claim'), ('Jan. 4', "Last day for December's")],
+  'focus': (0.5, 0.55),
+  'fb_hook': "PS Plus opens 2027 with Ghost of Yōtei Legends. December's games leave Monday.",
+  'caption': "Grab December's games before Monday ends. Then come back Tuesday.\n"
              '\n'
-             'Tomodachi Life: Living the Dream sold 1,712,215 physical copies in Japan through Dec. 20, per '
-             "Famitsu's totals. That puts it ahead of Rhythm Heaven Groove, Pokémon Pokopia and Zelda: Ocarina "
-             'of Time. Grand Theft Auto VI came in eighth.\n'
+             "January's PS Plus lineup: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals and "
+             'Tails of Iron 2, from Jan. 5 to Feb. 1.\n'
              '\n'
-             'This counts boxed copies only, not downloads.\n'
+             "One catch: Legends is the co-op mode on its own. The main Ghost of Yōtei game isn't included.\n"
              '\n'
-             'What was your game of 2026?\n'
+             'Which one are you playing first?\n'
              '\n'
              'Full story from Game Unc: link in bio.\n'
              '\n'
-             '#tomodachilife #nintendoswitch #pokemon #gaming #gameunc',
-  'edition': '2026-12-31.json'},
+             '#psplus #playstation #ghostofyotei #ps5 #gameunc',
+  'edition': '2027-01-01.json'},
  {'paper': 'finance',
-  'story': 's-snap-337-million-state-settlement-teen-protections',
-  'kicker': 'Settlement',
-  'headline': 'Snap Will Pay States $337 Million and Cap Teens at 90 Minutes a Day',
-  'hook': 'Snapchat has to *cap teens at 90~minutes a~day.*',
-  'payoff': 'Snap also pays states *$337 million.* A court still has to approve.',
-  'stats': [('$337M', 'To the states'), ('90 min.', 'Daily cap, under 18'), ('38', 'Attorneys general')],
+  'story': 's-minimum-wage-rises-16-states-jan-1-2027',
+  'kicker': 'Your pay',
+  'headline': 'Minimum Wage Went Up in 16 States Today',
+  'hook': "Did your state's *minimum wage* go up today?",
+  'payoff': "*16 states* raised it. *Michigan's* jump is the biggest.",
+  'question': 'What should it be where you live?',
+  'stats': [('16', 'States raising pay'), ('+$1.27', 'Michigan, to $15.00'), ('$7.25', 'Federal, since 2009')],
   'focus': (0.5, 0.5),
-  'fb_hook': "Snapchat agreed to cap users under 18 at 90 minutes a day. Messaging doesn't count.",
-  'caption': 'Got a teen on Snapchat? The app is about to change.\n'
+  'fb_hook': "Sixteen states raised the minimum wage today. The federal rate hasn't moved since 2009.",
+  'caption': "If you're paid near the minimum, check your next paycheck.\n"
              '\n'
-             "Snap agreed to pay 38 states' attorneys general $337 million and limit users under 18 to 90 "
-             'minutes a day, not counting messages. Most notifications to minors would stop during school '
-             'hours and in the evening. A court still has to approve it.\n'
+             'Sixteen states raised their minimum wage today: Arizona, California, Colorado, Connecticut, '
+             'Maine, Michigan, Minnesota, Montana, Nebraska, New Jersey, Ohio, Rhode Island, South Dakota, '
+             "Vermont, Virginia and Washington. Michigan's jump is the biggest, up $1.27 to $15.00. "
+             "Washington's $17.73 is the highest of any state.\n"
              '\n'
-             "The money goes to states, not users. If you get a text offering you a payout, it's a scam sign.\n"
+             "The federal minimum is still $7.25, where it's been since 2009.\n"
              '\n'
-             'Is 90 minutes too much, too little or about right?\n'
+             'What should the minimum be where you live?\n'
              '\n'
-             'News and education, not legal advice.\n'
+             'News and education, not financial advice.\n'
              '\n'
              'Full story from Finance Unc: link in bio.\n'
              '\n'
-             '#snapchat #parenting #teens #consumeralert #financeunc',
-  'edition': '2026-12-31-finance.json'},
+             '#minimumwage #paycheck #money #jobs #financeunc',
+  'photo': {'file': 'assets/photos/2027-01-01-finance.jpg', 'credit': 'Savings jar, 2015: stevepb, CC0'},
+  'edition': '2027-01-01-finance.json'},
  {'paper': 'drip',
-  'story': 'b-slate-truck-production-new-preorders-july-2027',
-  'kicker': 'Rides',
-  'headline': "Slate's $24,950 EV Truck Is in Production",
-  'hook': 'This *$24,950 electric truck* is finally being built.',
-  'payoff': 'Order today and it could be *July 2027* or later.',
-  'stats': [('$24,950', 'Plus $1,450 delivery'), ('205 mi.', 'Estimated range'), ('$300', 'To preorder')],
-  'focus': (0.45, 0.6),
-  'fb_hook': "The $24,950 Slate Truck is finally rolling off the line. Order now, though, and you'll wait.",
-  'caption': 'Two doors, no frills, $24,950.\n'
+  'story': 's-nike-doernbecher-freestyle-22-snkrs-january-2027',
+  'kicker': 'Sneakers',
+  'headline': "Nike's Doernbecher Freestyle 22 Lands in January",
+  'hook': "*Six kids* designed Nike's *next drop.*",
+  'payoff': '*Doernbecher Freestyle~22* hits SNKRS in January, $120 to $200.',
+  'question': 'Which pair are you after?',
+  'stats': [('6', 'Shoes, each by a patient'), ('$120-$200', 'Price range'), ('January', 'SNKRS, no day yet')],
+  'focus': (0.5, 0.5),
+  'fb_hook': 'Six young hospital patients each designed a Nike. All the profits go back to the hospital.',
+  'caption': "Every pair in this drop was designed by a kid at OHSU Doernbecher Children's Hospital.\n"
              '\n'
-             'Slate Auto started building its electric truck in Warsaw, Indiana, on Dec. 21, TheStreet '
-             'reports. Add $1,450 for delivery. Estimated range is 205 miles.\n'
+             "Nike's Doernbecher Freestyle 22 has six shoes, including an Air Max 1/97 with a dirt-bike charm "
+             "and an Air Jordan 11 Low. It's headed to SNKRS and select U.S. stores in January, $120 to $200. "
+             'No exact day yet.\n'
              '\n'
-             'The catch: preorder now for $300 and Slate says as soon as July 2027.\n'
+             "Nike says all profits go to the hospital's foundation.\n"
              '\n'
-             'Would you wait for it?\n'
+             'Which pair are you after?\n'
              '\n'
              'Full story from Drip Unc: link in bio.\n'
              '\n'
-             '#slatetruck #electrictruck #ev #trucks #dripunc',
-  'edition': '2026-12-30.json'},
+             '#doernbecher #nike #snkrs #sneakers #dripunc',
+  'edition': '2027-01-01.json'},
  {'paper': 'fashion',
-  'story': 's-what-gen-z-got-for-christmas-2026-after-school-rhode-fourth-year-whatigotforchristmas-no-1',
-  'kicker': 'Christmas hauls',
-  'headline': 'What Gen Z Got for Christmas: Rhode, for a Fourth Year',
-  'hook': "Gen Z's top Christmas gift, *four years running?*",
-  'payoff': '*Rhode* lip products, *$20 to $24.*',
-  'stats': [('4 years', 'In a row at No. 1'),
-            ('$20-$24', 'Rhode lip products'),
-            ('36M', 'Views on the haul tag')],
-  'focus': (0.5, 0.5),
-  'fb_hook': "One $20 lip treatment has topped Gen Z's Christmas hauls four years in a row.",
-  'caption': 'Four Christmases in a row, same winner.\n'
+  'story': 's-kering-157000-unsold-products-recycled-2025-eu-disclosure-shoes-bags',
+  'kicker': 'Luxury',
+  'headline': "Gucci's Owner Recycled 157,000 Unsold Pieces in a Year",
+  'hook': 'Where do *unsold designer bags* go?',
+  'payoff': "Gucci's owner sent *157,000 unsold pieces* to recycling in 2025.",
+  'question': 'What should they do with it instead?',
+  'stats': [('157,000', 'Unsold pieces'), ('67,500', 'Were shoes'), ('53,600', 'Bags and leather goods')],
+  'focus': (0.5, 0.4),
+  'fb_hook': "Gucci's owner just revealed how many unsold shoes, bags and clothes it recycled in a year.",
+  'caption': 'For the first time, we have a number.\n'
              '\n'
-             "Rhode's lip products were the most-mentioned brand in Gen Z's TikTok Christmas hauls, says Casey "
-             "Lewis, who tallies them for her After School newsletter. HydroJug's water bottle was No. 2, "
-             "again. It's one careful watcher's count, not a survey.\n"
+             'Kering, the group behind Gucci, Saint Laurent and Bottega Veneta, sent 157,000 unsold pieces to '
+             "recycling in 2025, Reuters reports. That's 67,500 shoes and 53,600 bags and leather goods. New "
+             "EU rules made it say so. It didn't say which brands they came from.\n"
              '\n'
-             "Aunt's take: a $20 lip treatment that wins four years running isn't a fad. It's a habit, and a "
-             'cheap one.\n'
+             'Kering says recycling is a last resort, mostly for pieces several years old or damaged.\n'
              '\n'
-             'What was the best thing you unwrapped?\n'
+             "Aunt's take: I'd have taken one off their hands.\n"
+             '\n'
+             "What should brands do with what doesn't sell?\n"
              '\n'
              'Full story from Fashion Aunt: link in bio.\n'
              '\n'
-             '#whatigotforchristmas #christmashaul #rhode #genz #fashionaunt',
-  'edition': '2026-12-31.json'},
+             '#gucci #kering #luxuryfashion #sustainablefashion #fashionaunt',
+  'edition': '2027-01-01.json'},
  {'paper': 'casa',
-  'story': 'kitchen-cabinet-vanity-tariffs-double-to-50-percent-january-1-2027-upholstered-furniture-30-percent-what-it-means-for-your-remodel',
-  'kicker': 'Remodeling',
-  'headline': 'Tariffs on Imported Cabinets Are Set to Double Tomorrow',
-  'hook': 'Planning a kitchen? Cabinet tariffs *double tomorrow.*',
-  'payoff': "From *25% to 50%* on imports, unless there's a last-minute delay.",
-  'stats': [('25% to 50%', 'Imported cabinets, vanities'),
-            ('+$250', 'Duty per $1,000 imported'),
-            ('30%', 'Upholstered wood furniture')],
-  'focus': (0.4, 0.5),
-  'fb_hook': 'Remodeling in 2027? The tariff on imported cabinets is set to double tomorrow.',
-  'caption': 'If a new kitchen is on your 2027 list, tomorrow matters.\n'
+  'story': 'design-trends-to-leave-in-2026-designers-agree-matching-sets-gray-and-white-open-plan-app-controlled-homes',
+  'kicker': 'Trends',
+  'headline': '4 Design Trends Two Designer Lists Want Gone in 2027',
+  'hook': 'Is your living room *already out?*',
+  'payoff': 'Matching sets, gray and white, open plans, *homes that need an~app.*',
+  'question': 'Which one are you keeping?',
+  'stats': [('2', 'Designer lists compared'), ('4', 'Trends on both'), ('Warmer', 'What replaces gray')],
+  'focus': (0.5, 0.5),
+  'fb_hook': 'Two new designer lists agree on four home trends to leave behind. Gray and white is one.',
+  'caption': 'Check your living room against this list.\n'
              '\n'
-             'The tariff on imported kitchen cabinets and bathroom vanities is set to go from 25% to 50% on '
-             "Jan. 1. By our math, that's another $250 in duty for every $1,000 of cabinets imported. How much "
-             'reaches you depends on the seller.\n'
+             'Two designer roundups came out this week, and four trends made both: matching furniture sets, '
+             'cool gray with stark white, wide-open floor plans and homes that need an app to turn on a '
+             'light.\n'
              '\n'
-             "Two things to know: cabinets made in the U.S. pay no tariff, and last year's increase was "
-             'delayed on Dec. 31, so it could happen again.\n'
+             'What they want instead: warmer colors, mixed old and new pieces, and rooms with walls.\n'
              '\n'
-             'Remodel now, or wait it out?\n'
+             "Aunt's take: if you love your gray, keep it. It's your house.\n"
+             '\n'
+             'Which one are you keeping?\n'
              '\n'
              'Full story from Casa Aunt: link in bio.\n'
              '\n'
-             '#kitchenremodel #cabinets #homerenovation #tariffs #casaaunt'}]
+             '#interiordesign #homedecor #designtrends #livingroom #casaaunt'}]
 # ------------------------------------------------------------------- helpers
 def slugify(text, maxlen=72):
     """Same as the papers' build.py, so the links match the story pages."""
