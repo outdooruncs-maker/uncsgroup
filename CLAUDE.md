@@ -6,7 +6,8 @@ outdoor, fun, sports, news, game, finance, drip, fashion, casa.
 
 ## Runbooks in this repo
 - This file: the daily social posts (the morning posting run and the extra Reels).
-- `runbooks/sports-midday.md`: Sports Unc's own accounts post at midday from the 30-day calendar
+- `runbooks/main-reels.md`: each paper's main Reel at its best hour (noon, afternoon and evening slots).
+- `runbooks/sports-midday.md`: Sports Unc's main Reel at midday from the 30-day calendar
   (`plans/sports-calendar.json`, Dec. 19, 2026 - Jan. 17, 2027).
 - `runbooks/facebook-comments.md`: the backup task that adds missed Facebook link comments.
 - `runbooks/linkedin-comments.md`: adds the story link to scheduled LinkedIn posts once they're live.
@@ -15,26 +16,47 @@ outdoor, fun, sports, news, game, finance, drip, fashion, casa.
 - Run times live only in the scheduled tasks.
 
 ## What goes up each day
-1. **@uncs_group (Instagram):** ONE carousel. Slides: the cover, then each paper's card.
-2. **Each paper's .og Instagram:** a Reel and a Story with a "Read the story" link sticker.
-3. **Each paper's own Facebook Page:** the same Reel.
-   **Sports Unc exception (owner's call, Dec. 18, 2026):** Sports' .og Reel, Story and Page Reel are held for the
-   midday run (runbooks/sports-midday.md); Sports still goes on the carousel (1) and the Uncs Group Page (4) now.
-4. **Uncs Group Facebook Page:** nine posts, one per paper, **ALL PUBLISHED TOGETHER IN THE MORNING** right after
-   steps 1-3 (no scheduling, no spreading across the day). Then a "Read more: <story URL>" first comment goes on each.
+Owner's call, Dec. 31, 2026, from the strategy doc "Uncs Group social strategy: January 2027"
+(https://claude.ai/artifact/Ut79eAsjiT1UL2aQEtXyNk): fewer, later, sharper posts. In December, Reels posted 11 a.m.-6 p.m.
+beat dawn ones on 8 of 9 papers; Stories (2 views), photo posts and the nine Uncs Group Facebook photos (5 views each)
+reached almost no one.
+
+**Dawn (the morning run):**
+1. **@uncs_group (Instagram):** ONE carousel. Slides: the cover, then each paper's card (each paper's main story).
+2. **Dawn Reels, five papers only:** News, Sports, Outdoor, Fun and Game each post a Reel of their SECOND-best story
+   (`captions/extras/<DATE>-dawn.json`, keys `<paper>-dawn`) to their .og Instagram, then their Facebook Page.
+   Finance, Drip, Fashion and Casa post nothing of their own at dawn (their dawn Reels averaged 13-30 views).
+3. **Uncs Group Facebook Page:** ONE post: the cover card with out/cap/uncs-fb.txt (the nine hooks), then its first
+   comment out/cap/uncs-fb-comment.txt (the link to www.uncsgroup.com/ig/).
+
+**Later (held from the morning run, in hand runs too):** each paper's main story as a Reel on its .og Instagram and
+then its Facebook Page, at its best hour: Sports 11:41 a.m. (runbooks/sports-midday.md); Fun, Game, Finance, Fashion
+and Casa around noon; News and Outdoor around 2:30 p.m.; Drip around 7 p.m. (runbooks/main-reels.md).
+
+**Every Reel** has an on-screen `hook` from the first frame, a `payoff`, and a `question` on its last beat (Steps 4),
+and invites @uncs_group as collaborator (the Graph API does it; in Business Suite, where the Reel composer offers
+"Add collaborators"). The owner accepts the invites from the uncs_group Instagram app.
+
+**Stories are paused** on every .og account until it passes 100 Instagram followers (all had 14-20 on Dec. 31,
+2026; the owner checks). Then one a day, with the link sticker and a poll.
 
 How: **Chrome is the default** (owner's call, Dec. 20, 2026, while the Graph API token isn't reaching Meta).
-Everything goes up in Meta Business Suite in Chrome, Instagram first (1, 2), then Facebook (3, 4), and the first
-comments go on facebook.com, all posted by helper agents (Posting, below). The Graph API path is paused: don't run
+Everything goes up in Meta Business Suite in Chrome, Instagram first, then Facebook, and the first comment goes on
+facebook.com, all posted by helper agents (Posting, below). The Graph API path is paused: don't run
 `make_posts.py --publish` until the owner says the token is fixed and switches back.
+When the owner switches back: the morning run's API step is `python -X utf8 make_posts.py --publish --hold all --go`
+(the carousel, the one Uncs Group post and its comment; every main Reel waits for its slot), the slot runs use
+`--publish --only <papers> --go`, and the dawn Reels still go up in Chrome (the API script doesn't post extras).
 
 ## Who runs it
 - The scheduled task "Uncs Group: daily Instagram and Facebook posts" runs at 5:04 a.m. Pacific. It needs no "go"
   from the owner.
 - A run the owner starts by hand (e.g. "Kick off?") is different: show him the nine picks and wait for his **go**.
-- "Uncs Group: Facebook first comments" runs at 7:05 and 9:05 a.m. as a backup. It only adds any link comment
-  the morning run missed, on facebook.com in Chrome (runbooks/facebook-comments.md).
+- "Uncs Group: Facebook first comments" runs at 7:05 a.m. as a backup. It only adds the daily post's link comment
+  if the morning run missed it (runbooks/facebook-comments.md).
 - "Sports Unc: midday Instagram post" runs at 11:41 a.m. and executes runbooks/sports-midday.md.
+- "Uncs Group: main Reels (noon)", "(afternoon)" and "(evening)" run at about 12:07, 2:33 and 7:03 p.m. and execute
+  runbooks/main-reels.md for their papers.
 - "Uncs Group: voiced Reels" runs once a day in the late afternoon and executes runbooks/voiced-reels.md.
 - The extra Reels (below) have no scheduled task: they go up when the owner asks for another round.
 - When the Claude desktop app is offline, scheduled tasks can't start. A chat session can still run everything
@@ -43,7 +65,7 @@ comments go on facebook.com, all posted by helper agents (Posting, below). The G
 ## Run trail, resume and stop reports (every run, scheduled or by hand)
 - **Trail:** keep `captions/runlog/<DATE>.md`. At each stage append one line `HH:MM <stage>` and commit and push
   it right away (it's small): `started`, `cards ready` (built or reused), `reels ready`, `links checked`,
-  `chrome ok (<computer>)`, `carousel`, `og reels+stories`, `page reels`, `uncs fb posts`, `comments`, `done`.
+  `chrome ok (<computer>)`, `carousel`, `dawn reels`, `page reels`, `uncs fb post`, `comment`, `done`.
   A second run the same day appends below the first, starting with `started (run 2)`. If a run is cut off
   (usage limit, time), its last line shows where.
 - **Stop report:** whenever a run stops before `done`, for any reason, append `HH:MM STOPPED: <exact reason>`
@@ -125,6 +147,16 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
    - Exciting must stay true: the hook promises only what the story says, both sides of a dispute are given fairly,
      allegations are called allegations, and deaths and disasters are never played for excitement.
    - In the picks shown to the owner, and in the run's report, give one short reason per pick.
+   - **Second pick for the dawn papers:** News, Sports, Outdoor, Fun and Game also get their second-strongest story
+     for the dawn Reel (What goes up, 2). Write it to `captions/extras/<DATE>-dawn.json` (format in
+     make_posts.main_extras, keys `<paper>-dawn`, same fields as POSTS), run `make_posts.py --extras` and
+     `tools/make_reels.py --posts` on it (Extra Reels, below).
+   - **Each paper's proven angle** (December's data): News, a clash with real stakes; Sports, a star plus a milestone;
+     Outdoor, a closure, limit or rule change with the place name first; Fun, a change to a trip people booked, park
+     or ship name first; Game, something free, esports drama, a POV meme now and then; Finance, one plain question
+     about the viewer's money, answered; Drip, the drop or collab name first, with date and price; Fashion, brand
+     drama, a quote, a celebrity look (deals go in one weekly "sale of the week" Reel); Casa, "Check the ___" plus
+     the risk, or one eye-candy room or product a week.
    - Only from the last 2 days.
    - No topic repeated from the last 7 days (check `captions/` and `public/ig/posts.json`), unless a big story has a
      real new development.
@@ -138,16 +170,15 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
      story that fits its theme (else Sports' strongest story by the rule above). **A huge Sports story bumps the day's theme**: see
      "Huge story" in runbooks/sports-midday.md. Give the Sports post `hook`, `question` and a short `caption` written
      by the rules in runbooks/sports-midday.md ("Writing rules"); the question goes on the Reel's
-     last beat. On carousel and image days the morning still needs a Sports story for the
-     carousel and the Uncs Group Page.
+     last beat. Its main Reel is held for the midday run; its second-best story is its dawn Reel.
    - Story storage:
      - Drip: `content/editions/<date>.json`.
      - Fashion: `_source/content/editions/<date>.json`.
      - Casa: `_build/content.py` (its 15 newest; no credit means "Photo: Unsplash").
      - If a paper has no edition for today yet, set `"edition"` to yesterday's file.
 4. Edit `DATE` and `POSTS` in `make_posts.py`. Each post has:
-   - `paper`, `story`, `kicker`, `headline`, `caption`, `fb_hook`, `hook`, `payoff`, and `stats` (three entries:
-     value and label);
+   - `paper`, `story`, `kicker`, `headline`, `caption`, `fb_hook`, `hook`, `payoff`, `question`, and `stats` (three
+     entries: value and label);
    - optionally `edition`, `focus` (crop center), `photo` and `key`.
 
    About `hook` and `payoff` (the Reel's text, tools/make_reels.py): `hook` is on screen from the first frame, a
@@ -155,6 +186,9 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
    *how IRS penalties work*"). `payoff` follows at 3.6 s with the key fact that answers it. Wrap the 2-4 words that
    matter in `*asterisks*` for the accent marker box; `~` keeps two words on one line (`*6~agree*`). Prefer a
    photo with a person's face when two stories are otherwise equal, and set `focus` on the face.
+
+   About `question`: one open question a viewer can answer in a few seconds, never yes/no. It shows on the Reel's
+   last beat, ends the caption, and is posted as the account's first comment on the Graph API.
 
    About `fb_hook`: one true, curiosity-making sentence under ~110 characters, with no hashtags, no link and at
    most one emoji. (`fb_time`/FB_SLOTS are no longer used.)
@@ -175,15 +209,15 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
 8. Commit and push. The shell can't reach the paper sites (proxy 403), so check every story link in Chrome with
    `performance.getEntriesByType('navigation')[0].responseStatus` (one site per browser_batch).
 9. Hand run only: show the picks and wait for **go**.
-10. Write the caption files to out/cap/ (below), then post in Chrome (Posting 1-5): the carousel, the .og Reels and
-    Stories and the Page Reels for every paper except Sports (held for midday), the nine Uncs Group Facebook posts,
-    then their first comments. Record, commit and push, and report to the owner.
+10. `python -X utf8 make_posts.py --caps` writes out/cap/ (below). Then post in Chrome (Posting 1-5): the carousel,
+    the five dawn Reels (.og, then Page Reels), the one Uncs Group Facebook post, then its first comment. The main
+    Reels stay for their slots (What goes up). Record, commit and push, and report to the owner.
 
-Caption files (out/ is not in git): for each post, `out/cap/<paper>-ig.txt` = `make_posts.full_caption(post,
-make_posts.load_story(post))`, `<paper>-fb.txt` = the same with "link in bio" replaced by its story URL (from
-public/ig/posts.json, today's entries), `<paper>-fbhook.txt` = `make_posts.fb_caption(post, story)`; plus
-`out/cap/carousel.txt` = `make_posts.carousel_caption(pairs)` and `out/cap/urls.json` (paper -> story URL). Turn a
-file into a JS string for the paste helper with `python3 -c "import json;print(json.dumps(open(PATH).read()))"`.
+Caption files (out/ is not in git; `make_posts.py --caps` writes them): `out/cap/<paper>-ig.txt` (full_caption),
+`<paper>-fb.txt` (the same with the story URL for "link in bio"), `<paper>-question.txt`, `carousel.txt`,
+`uncs-fb.txt`, `uncs-fb-comment.txt` and `urls.json`. Extras and dawn Reels: build their captions the same way from
+their extras file. Turn a file into a JS string for the paste helper with
+`python3 -c "import json;print(json.dumps(open(PATH).read()))"`.
 
 ## Keeping the posting run small
 Every screenshot, zoom and page read stays in the session, and all of it is resent on every later step, so one
@@ -191,10 +225,9 @@ session posting 45 times costs far more per post at the end than at the start. S
 - The main session posts the carousel (Posting 1) itself; everything else goes through **fresh helper agents, one
   batch at a time, never in parallel** (one Chrome). Start each batch with the Agent tool (general-purpose,
   `run_in_background: false`) and wait for it before starting the next, in POSTS order:
-  - .og Reel + Story (Posting 2): three papers per agent;
+  - .og Reels (Posting 2): three papers per agent;
   - Page Reels (Posting 3): four papers per agent;
-  - the nine Uncs Group Facebook posts (Posting 4): one agent;
-  - the first comments (Posting 5): one agent.
+  - the Uncs Group Facebook post and its first comment (Posting 4-5): one agent.
 - Give each agent a short brief file (out/cap/AGENT_<step>.md) so it reads nothing else: the date, which browser
   to `select_browser`, its papers with each one's ids from the table, the media paths, which out/cap caption file
   to paste, the story URLs, the rules (Post to check, no Boost/ads, no passwords/terms, never David's personal
@@ -273,7 +306,7 @@ Uploads are capped at 3.8 MB a call: re-encode a bigger Reel first (`ffmpeg -i I
 5. Check: 10 rows read "1080 x 1350", the preview starts with the cover, "Set date and time" is off. Publish, then
    "Maybe later" on the ad prompt.
 
-### 2. Each .og account: Reel, then Story
+### 2. Each .og account: Reel (Story paused; steps kept for later)
 **Reel:**
 1. Open `latest/reels_composer/?asset_id=<Facebook Page id>&business_id=3120713961605285`. Use the Page id; an
    Instagram id fails.
@@ -312,20 +345,20 @@ Start only after every Instagram post is done.
 6. If the Reel fails, post the fallback card from `latest/composer/?asset_id=<Page id>&...` with only the Page
    ticked.
 
-### 4. Uncs Group Facebook Page: nine posts
-Right after 1-3, all nine now, in POSTS order (Sports included), never scheduled.
+### 4. Uncs Group Facebook Page: one daily post
+Right after the dawn Reels, never scheduled.
 1. Open `latest/composer/?asset_id=1582530668268112&business_id=3120713961605285`, wait ~6 s, apply the patch.
 2. Post to: untick the uncs_group Instagram row so it reads "Uncs Group" only.
-3. Add photo/video, `file_upload` public/ig/<DATE>-<paper>-fb.jpg, paste out/cap/<paper>-fbhook.txt.
-4. "Set date and time" off, Publish, "Maybe later". Run the beforeunload stopper, reload, next paper.
+3. Paste out/cap/uncs-fb.txt, then Add photo/video and `file_upload` public/ig/<DATE>-cover.jpg.
+4. "Set date and time" off, Publish, "Maybe later".
 
-### 5. First comments: "Read more: <story URL>" on each Uncs Group post
+### 5. Its first comment on facebook.com
 Business Suite has no comment box, so comment on facebook.com.
 1. Switch the profile first: account menu (top right) > "Switch to Uncs Group". The Uncs Group Page is
    https://www.facebook.com/profile.php?id=61597373069948.
-2. Find each of today's nine posts by its hook text, open its comment box and check it reads "Comment as Uncs
-   Group". If it shows any other name (e.g. David Teng), stop.
-3. Type `Read more: <story URL>` and press Enter. Skip a post that already has a "Read more:" comment.
+2. Find today's post by its first line, "Today's 9 stories worth your scroll", open its comment box and check it
+   reads "Comment as Uncs Group". If it shows any other name (e.g. David Teng), stop.
+3. Paste out/cap/uncs-fb-comment.txt and press Enter, unless that comment is already there.
 4. Leave the profile on Uncs Group and tell the owner, so he can switch back.
 
 ## Recording (captions/published.json)
@@ -334,6 +367,8 @@ results as they come in (a post that failed or was skipped gets `"skipped: <why>
 ```
 "<DATE>": {
  "uncs_group": "carousel via Business Suite (Chrome), 10 slides, published <HH:MM>",
+ "uncs_fb": {"post": "done <HH:MM> via Business Suite (Chrome)", "comment": "done <HH:MM> via facebook.com (Chrome) as Uncs Group"},
+ "<paper>-dawn": {"ig_reel": "...", "page_reel": "..."},
  "<paper>": {"ig_reel": "done <HH:MM> via Business Suite (Chrome)", "story": "done <HH:MM> via Business Suite (Chrome)",
              "page_reel": "done <HH:MM> via Business Suite (Chrome)", "fb_time": "<HH:MM>", "fb_url": "<story URL>",
              "fb_comment": "done <HH:MM> via facebook.com (Chrome) as Uncs Group"},
@@ -346,7 +381,9 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 ## Extra Reels (by hand; "am" = late morning, "pm" = afternoon or evening)
 - **Dec. 31, 2026 - Jan. 6, 2027:** leave Sports, News, Finance and Game out of the "pm" round; their voiced Reel
   (runbooks/voiced-reels.md) takes its place.
-- Each .og account gets 2 more of its paper's stories a day as Reels.
+- The "pm" round: a second Reel for every paper. Post Game and Fashion around 4 p.m. (their evening Reels flopped),
+  Drip around 4-5 p.m. (its main Reel is at 7), the others around 5-6 p.m. The "am" round is replaced by the main
+  Reels (What goes up) and the dawn Reels; don't run it.
 - **Sports Unc:** no "am" extra (its midday calendar post takes that place). Its "pm" Reel follows the calendar:
   on `second_reel: true` days it is the second reel the day's entry describes, with `hook` and `question` per
   runbooks/sports-midday.md; on other days its strongest fresh story, also with a hook and a question. A huge story
@@ -361,7 +398,7 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
   of each Reel on one peek sheet (Steps 7), then commit and push BEFORE posting.
 - Post each Reel to its .og account (2, Reel part), then, after all of them, to each paper's Facebook Page (3),
   through helper agents of three papers each ("Keeping the posting run small").
-- No Story, no carousel, no Uncs Group Facebook post for extras.
+- No Story, no carousel, no Uncs Group Facebook post for extras. Every extra has a `hook`, `payoff` and `question`.
 - published.json: `"<paper>-am": "extra reel via Business Suite (Chrome) to @<handle>; reel to the <Paper> Facebook Page"`.
 - posts.json reuses keys like "outdoor-pm" across days, so filter by date.
 

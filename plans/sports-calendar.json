@@ -1,7 +1,7 @@
 {
  "paper": "sports",
  "handle": "@sportsunc.og",
- "note": "Sports Unc 30-day Instagram calendar (owner approved Dec 18, 2026). Read by runbooks/sports-midday.md. 'confirm' = check the event date on the league or Sports Unc schedule before building; 'second_reel' = the pm extra Reel follows this day's theme.",
+ "note": "Sports Unc 30-day Instagram calendar (owner approved Dec 18, 2026). Read by runbooks/sports-midday.md. 'confirm' = check the event date on the league or Sports Unc schedule before building; 'second_reel' = the pm extra Reel follows this day's theme. From Jan. 1, 2027 every day is a Reel day (owner's call, Dec. 31, 2026).",
  "days": [
   {
    "date": "2026-12-19",
@@ -145,12 +145,12 @@
   },
   {
    "date": "2027-01-02",
-   "type": "carousel",
+   "type": "reel",
    "second_reel": false,
    "confirm": false,
    "theme": "CFP final four",
    "hook": "Four teams left. One stat that favors each.",
-   "main": "A slide per semifinalist: its best number and its weakness.",
+   "main": "(Was a carousel day; Reels only from Jan. 1, 2027, since calendar carousels reached 12 views.) Tell it as a Reel: hook, then 2-3 stat beats, then the question. A slide per semifinalist: its best number and its weakness.",
    "question": "Who's winning it all?"
   },
   {
@@ -165,12 +165,12 @@
   },
   {
    "date": "2027-01-04",
-   "type": "image",
+   "type": "reel",
    "second_reel": false,
    "confirm": false,
    "theme": "Name the team",
    "hook": "4 clues. Name the team.",
-   "main": "4 stat clues on one card; the answer goes in the next day's Story.",
+   "main": "(Was a image day; Reels only from Jan. 1, 2027, since calendar carousels reached 12 views.) Tell it as a Reel: hook, then 2-3 stat beats, then the question. 4 stat clues on one card; the answer goes in the next day's Story.",
    "question": "Your guess?"
   },
   {
@@ -185,12 +185,12 @@
   },
   {
    "date": "2027-01-06",
-   "type": "carousel",
+   "type": "reel",
    "second_reel": false,
    "confirm": false,
    "theme": "NFL playoff seeding explained",
    "hook": "How the NFL decides who gets in, in 6 slides.",
-   "main": "Seeds, byes, and the tiebreakers fans get wrong, in plain words. Check rules against NFL.com.",
+   "main": "(Was a carousel day; Reels only from Jan. 1, 2027, since calendar carousels reached 12 views.) Tell it as a Reel: hook, then 2-3 stat beats, then the question. Seeds, byes, and the tiebreakers fans get wrong, in plain words. Check rules against NFL.com.",
    "question": "Which tiebreaker surprised you?"
   },
   {
@@ -225,22 +225,22 @@
   },
   {
    "date": "2027-01-10",
-   "type": "carousel",
+   "type": "reel",
    "second_reel": false,
    "confirm": false,
    "theme": "Playoff field set",
    "hook": "Every playoff team's scariest stat.",
-   "main": "A slide per contender, one stat each.",
+   "main": "(Was a carousel day; Reels only from Jan. 1, 2027, since calendar carousels reached 12 views.) Tell it as a Reel: hook, then 2-3 stat beats, then the question. A slide per contender, one stat each.",
    "question": "Which team scares you most?"
   },
   {
    "date": "2027-01-11",
-   "type": "image",
+   "type": "reel",
    "second_reel": false,
    "confirm": false,
    "theme": "Pickleball debate",
    "hook": "What's one pickleball rule you'd change tomorrow?",
-   "main": "A one-question card.",
+   "main": "(Was a image day; Reels only from Jan. 1, 2027, since calendar carousels reached 12 views.) Tell it as a Reel: hook, then 2-3 stat beats, then the question. A one-question card.",
    "question": "Your rule?"
   },
   {
@@ -265,12 +265,12 @@
   },
   {
    "date": "2027-01-14",
-   "type": "carousel",
+   "type": "reel",
    "second_reel": false,
    "confirm": false,
    "theme": "Australian Open draw",
    "hook": "The draw's out. 5 matches to circle now.",
-   "main": "5 early-round traps and possible quarterfinals, one slide each (draw is Jan. 14).",
+   "main": "(Was a carousel day; Reels only from Jan. 1, 2027, since calendar carousels reached 12 views.) Tell it as a Reel: hook, then 2-3 stat beats, then the question. 5 early-round traps and possible quarterfinals, one slide each (draw is Jan. 14).",
    "question": "Which match are you circling?"
   },
   {
@@ -295,12 +295,12 @@
   },
   {
    "date": "2027-01-17",
-   "type": "carousel",
+   "type": "reel",
    "second_reel": false,
    "confirm": true,
    "theme": "Wild Card weekend + Australian Open day 1",
    "hook": "Wild Card weekend in 6 numbers.",
-   "main": "The weekend's stats plus the first upset from Melbourne.",
+   "main": "(Was a carousel day; Reels only from Jan. 1, 2027, since calendar carousels reached 12 views.) Tell it as a Reel: hook, then 2-3 stat beats, then the question. The weekend's stats plus the first upset from Melbourne.",
    "question": "Who's your Super Bowl pick now?"
   }
  ]

@@ -5,19 +5,17 @@ midday Pacific, not at dawn, and follow the calendar in `plans/sports-calendar.j
 2027). Why: in the week of Dec. 12-18, Sports reels posted 8:30 a.m.-8 p.m. PT averaged ~95 views; reels before
 7:30 a.m. PT averaged 6. The playbook doc: https://claude.ai/artifact/QALUpwj9HDjPAiu6a5xP3B
 
-The morning run (CLAUDE.md) still puts Sports on the @uncs_group carousel and the Uncs Group Facebook Page at dawn.
-It picks the Sports story to fit the calendar day, writes its hook, caption and question by the rules below, and
-HOLDS Sports' .og Reel, Page Reel and Story (`--hold sports`). This run posts them.
+The morning run (CLAUDE.md) puts Sports on the @uncs_group carousel and the Uncs Group Facebook post at dawn, and
+posts a dawn Reel of Sports' SECOND-best story. It picks the main Sports story to fit the calendar day, writes its
+hook, caption and question by the rules below, and holds its Reel and Page Reel for this run, in hand runs too.
+From Jan. 1, 2027 every calendar day is a Reel day, and .og Stories are paused (owner's call, Dec. 31, 2026).
 
 Follow CLAUDE.md for setup (Steps 1), git identity, browsers, tokens, Rules and Recording. Today = the Los
 Angeles date.
 
 ## 1. Read the day
-- First, read today's entries in captions/published.json:
-  - `sports-cal` `ig_post` done: stop with one line.
-  - `sports` `ig_reel` done on a **reel** day: stop with one line.
-  - `sports` `ig_reel` done on a **carousel or image** day (Sports was posted at dawn): the calendar post is still
-    due. Post it (section 4), and skip the Story if it's already up.
+- First, read today's entries in captions/published.json: `sports` `ig_reel` (or `sports-cal`) done means today's
+  main Sports post is up: stop with one line.
 - `python3 -c "import json;d=json.load(open('plans/sports-calendar.json'));print([x for x in d['days'] if x['date']=='<DATE>'])"`
 - No entry after Jan. 17, 2027 (the calendar ended): post the held Reel as on a reel day, and tell the owner in the
   report that the calendar has run out and needs a new month.
@@ -45,7 +43,7 @@ use the playbook's top-ranked hook frames, best first:
 3. "The scoreboard lied. Here's who actually won."
 4. "Best team in football? It's not who you think."
 5. "You missed this. Nobody else posted it." (for the under-covered sports)
-Don't open a reel with "Circle ___": previews hooked that way flopped as reels (fine inside carousels).
+Don't open a reel with "Circle ___": previews hooked that way flopped as reels.
 Also give the post a `payoff` (the key fact that answers the hook) and mark the hook's and payoff's key words with
 `*asterisks*`, as in CLAUDE.md Steps 4.
 
@@ -65,28 +63,16 @@ own first comment.
    question on the last beat), e.g. with `--stills`, then `python3 tools/peek.py`.
 3. If the morning's hook, caption or question can be made better with news since dawn (a result, an injury
    update), edit only those fields of the Sports entry in make_posts.py, re-render, and commit. Keep the same story.
-4. Post in Business Suite in Chrome (Chrome is the default; CLAUDE.md "Which browser posts"): the @sportsunc.og
-   Reel (CLAUDE.md Posting 2, Reel, caption `make_posts.full_caption`), then its Story with
-   `out/reels/<DATE>-sports-story.jpg` (Posting 2, Story), then the Sports Unc Page Reel (Posting 3, caption with
-   the story URL for "link in bio"). The question is already on the Reel's last beat and in the caption; there's
-   no separate question comment while posting in Chrome. Record them as Chrome posts.
+4. Post in Business Suite in Chrome while Chrome is the default (CLAUDE.md "Which browser posts"): the
+   @sportsunc.og Reel (CLAUDE.md Posting 2, Reel, caption out/cap/sports-ig.txt, @uncs_group as collaborator where
+   the composer offers it), then the Sports Unc Page Reel (Posting 3, out/cap/sports-fb.txt). No Story (paused
+   until @sportsunc.og has 100 followers). Once the owner switches back to the Graph API,
+   `python -X utf8 make_posts.py --publish --only sports --go` posts both, adds @uncs_group as collaborator and
+   posts the question as the account's first comment. Record them.
 
-## 4. Carousel or image day
-1. Use `plans/carousels/<DATE>-*.json` if it exists; otherwise write it (format in tools/sports_cards.py):
-   - carousel: slide 1 the hook, 6-8 value slides (one fact each), last slide the call to action ("Save this...");
-     the slide about two-thirds through carries `"tag": "Save this for game night"` (or a fitting save cue).
-   - image: one slide (the day's hook as the title, the content in the body).
-   - Facts only from Sports Unc stories, league or team sites, or official schedules. Times in ET and PT.
-   - caption and question by the rules above; "link in bio" only when the post points to a story or tool.
-2. `python3 tools/sports_cards.py render <spec>`, check all slides on one peek sheet, commit and push, wait until
-   https://www.uncsgroup.com/ig/sports/cal-<DATE>-1.jpg is live.
-3. Post in Business Suite in Chrome (the default): `latest/composer/?asset_id=<Sports Page
-   id>&business_id=3120713961605285` with the .og account and the Sports Unc Page ticked, all slides in order and
-   the spec's caption ("sportsunc.com" for "link in bio" on Facebook); record them under `sports-cal`.
-4. Don't post the held morning Reel today. In captions/published.json set the `sports` entry's `ig_reel` and
-   `page_reel` to `"held: calendar <type> day"` so no later run posts it.
-5. Still post the Sports .og Story for the morning's story (render it with step 3.1, then post it as in step 3.4),
-   so the link sticker sends readers to the site.
+## 4. Carousels and images
+None from Jan. 1, 2027: calendar carousels reached 12 views against ~80 for Reels. tools/sports_cards.py stays for
+an owner-requested carousel.
 
 ## 5. Second reel days (`second_reel: true`)
 Sports' second Reel that day follows this theme, with a hook and question by the rules above: the voiced Reel through

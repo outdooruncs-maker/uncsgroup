@@ -658,6 +658,25 @@ def fb_comment(story):
     return f"Read more: {story['_url']}"
 
 
+# Owner's call, Dec. 31, 2026: the Uncs Group Facebook Page gets ONE post a day (the cover card and the nine
+# hooks) instead of nine photo posts, which averaged 5 views each. Its first comment links to all nine stories.
+UNCS_FB_LINK = "https://www.uncsgroup.com/ig/"
+COLLAB = "uncs_group"  # every .og Reel invites @uncs_group as a collaborator (owner's call, Dec. 31, 2026)
+
+
+def fb_daily_caption(items):
+    lines = [f"Today's {len(items)} stories worth your scroll 🧢", ""]
+    for post, story in items:
+        p = post["paper"]
+        lines.append(f"{EMOJI.get(p, '•')} {PAPERS[p]['name']}: {fb_caption(post, story)}")
+    lines += ["", "Links to all of them in the first comment."]
+    return "\n".join(lines)
+
+
+def fb_daily_comment():
+    return f"Read all of today's stories: {UNCS_FB_LINK}"
+
+
 def render_fb(post, story):
     p = PAPERS[post["paper"]]
     accent = hex_rgb(p["accent"])
@@ -1169,6 +1188,8 @@ def publish(go=False, only=None, comments_only=False, rehearse=False, hold=None)
     (Instagram containers are left to expire; the Facebook drafts and unpublished photos are deleted)."""
     posts = [p for p in POSTS if not only or p["paper"] in only]
     items = [(p, load_story(p)) for p in posts]
+    if hold and "all" in hold:  # the morning run on the API: carousel + the Uncs Group post; main Reels wait for their slots
+        hold = [p["paper"] for p in POSTS]
     done = json.loads(PUBLISHED.read_text(encoding="utf-8")) if PUBLISHED.exists() else {}
     day = {} if rehearse else done.setdefault(DATE, {})  # a rehearsal tries every step and records nothing
     for p, _ in items:  # entries written by a Chrome run (or a "skipped" note) count as done: never post twice
@@ -1207,11 +1228,14 @@ def publish(go=False, only=None, comments_only=False, rehearse=False, hold=None)
 
     # what's left to do, in order
     carousel_todo = not only and not comments_only and "uncs_group" not in day
-    todo = {"ig_reel": [], "page_reel": [], "fb_post": [], "fb_comment": []}
+    todo = {"ig_reel": [], "page_reel": []}
+    ufb = day.get("uncs_fb") or {}
+    uncs_fb_todo = not only and not comments_only and not ufb.get("post")
+    uncs_comment_todo = not only and not ufb.get("comment")
     for p, s in items:
         r = day.get(post_key(p)) or {}
         for k in todo:
-            if comments_only and k != "fb_comment":
+            if comments_only:
                 continue
             if hold and p["paper"] in hold and k in ("ig_reel", "page_reel"):
                 continue
@@ -1220,7 +1244,7 @@ def publish(go=False, only=None, comments_only=False, rehearse=False, hold=None)
         if not comments_only:
             reel = REELS / f"{DATE}-{post_key(p)}-reel.mp4"
             fb = OUT / f"{DATE}-{post_key(p)}-fb.jpg"
-            for f, k in ((reel, "ig_reel"), (fb, "fb_post")):
+            for f, k in ((reel, "ig_reel"),):
                 if k == "ig_reel" and hold and p["paper"] in hold:
                     continue
                 if not r.get(k) and not f.exists():
@@ -1229,11 +1253,17 @@ def publish(go=False, only=None, comments_only=False, rehearse=False, hold=None)
     print(f"  {DATE}: {'REHEARSAL (nothing will be published)' if rehearse else 'posting' if go else 'dry run'}")
     if carousel_todo:
         print(f"   - @uncs_group carousel: cover + {len(items)} cards")
-    for k, label in (("ig_reel", ".og Instagram Reel"), ("page_reel", "paper Facebook Page Reel"),
-                     ("fb_post", "Uncs Group Facebook post"), ("fb_comment", "first comment")):
+    for k, label in (("ig_reel", ".og Instagram Reel (with @uncs_group as collaborator)"),
+                     ("page_reel", "paper Facebook Page Reel")):
         if todo[k]:
             print(f"   - {label}: {', '.join(post_key(p) for p, _ in todo[k])}")
-    if not carousel_todo and not any(todo.values()):
+    if uncs_fb_todo:
+        print("   - Uncs Group Facebook post: one daily post (cover + nine hooks)")
+    if uncs_comment_todo:
+        print("   - its first comment")
+    if uncs_fb_todo and not (OUT / f"{DATE}-cover.jpg").exists():
+        sys.exit(f"Missing public/ig/{DATE}-cover.jpg: run make_posts.py first.")
+    if not carousel_todo and not any(todo.values()) and not uncs_fb_todo and not uncs_comment_todo:
         print("  Nothing to post: everything for this date is already in captions/published.json.")
         return 0
     if not (go or rehearse):
@@ -1304,8 +1334,13 @@ def publish(go=False, only=None, comments_only=False, rehearse=False, hold=None)
                         save()
                         print(f"  {post_key(p)}: Reel already on @{a['handle']} (media {mid}); recorded")
                         return
-            c = graph("POST", f"{a['ig']}/media", a["token"], media_type="REELS", upload_type="resumable",
-                      caption=caption, share_to_feed="true")["id"]
+            try:
+                c = graph("POST", f"{a['ig']}/media", a["token"], media_type="REELS", upload_type="resumable",
+                          caption=caption, share_to_feed="true", collaborators=json.dumps([COLLAB]))["id"]
+            except GraphError as e:  # a refused collaborator must not cost the Reel
+                print(f"  {post_key(p)}: collaborator refused ({redact(e)[:100]}); posting without it")
+                c = graph("POST", f"{a['ig']}/media", a["token"], media_type="REELS", upload_type="resumable",
+                          caption=caption, share_to_feed="true")["id"]
             rupload(f"https://rupload.facebook.com/ig-api-upload/{GRAPH_VERSION}/{c}", a["token"],
                     REELS / f"{DATE}-{post_key(p)}-reel.mp4")
             wait_ig(c, a["token"])
@@ -1352,51 +1387,43 @@ def publish(go=False, only=None, comments_only=False, rehearse=False, hold=None)
             print(f"  {post_key(p)}: Reel on the {a['name']} Page (video {vid})")
         attempt(f"{post_key(p)} Facebook Page Reel", page_reel)
 
-    # 4. the Uncs Group Facebook Page: all nine now, then the first comments
-    for p, s in todo["fb_post"]:
-        def fb_post(p=p, s=s):
-            hook = fb_caption(p, s)
-            if not rehearse:
-                for pid_, msg in _recent(f"{UNCS_PAGE}/posts", uncs["token"], "message"):
-                    if _same(msg, hook):
-                        rec(p).update(fb_post=pid_, fb_time=la_now(), fb_url=s["_url"])
-                        save()
-                        print(f"  {post_key(p)}: Uncs Group post already up ({pid_}); recorded")
-                        return
-            res = graph("POST", f"{UNCS_PAGE}/photos", uncs["token"], files={"source": OUT / f"{DATE}-{post_key(p)}-fb.jpg"},
-                        message=hook, published="false" if rehearse else "true")
-            if rehearse:
-                try:
-                    cm = graph("POST", f"{res['id']}/comments", uncs["token"], message=fb_comment(s))
-                    graph("DELETE", cm["id"], uncs["token"])
-                    note = "comment added and deleted"
-                except GraphError as e:
-                    note = f"comment test refused on an unpublished photo ({str(e)[:120]})"
-                graph("DELETE", res["id"], uncs["token"])
-                print(f"  rehearsal: {post_key(p)} Uncs Group photo uploaded unpublished, {note}, photo deleted")
-                return
-            rec(p).update(fb_post=res.get("post_id") or res["id"], fb_time=la_now(), fb_url=s["_url"])
-            save()
-            print(f"  {post_key(p)}: Uncs Group post {rec(p)['fb_post']}")
-        attempt(f"{post_key(p)} Uncs Group Facebook post", fb_post)
+    # 4. the Uncs Group Facebook Page: ONE daily post (cover + nine hooks), then its first comment
+    def uncs_fb():
+        text = fb_daily_caption(items)
+        if not rehearse:
+            for pid_, msg in _recent(f"{UNCS_PAGE}/posts", uncs["token"], "message"):
+                if _same(msg, text):
+                    day["uncs_fb"] = {"post": pid_, "time": la_now()}
+                    save()
+                    print(f"  Uncs Group daily post already up ({pid_}); recorded")
+                    return
+        res = graph("POST", f"{UNCS_PAGE}/photos", uncs["token"], files={"source": OUT / f"{DATE}-cover.jpg"},
+                    message=text, published="false" if rehearse else "true")
+        if rehearse:
+            graph("DELETE", res["id"], uncs["token"])
+            print("  rehearsal: Uncs Group daily photo uploaded unpublished, then deleted")
+            return
+        day["uncs_fb"] = {"post": res.get("post_id") or res["id"], "time": la_now()}
+        save()
+        print(f"  Uncs Group daily post {day['uncs_fb']['post']}")
+    if uncs_fb_todo:
+        attempt("Uncs Group daily Facebook post", uncs_fb)
 
-    if not rehearse:
-        for p, s in items:  # first comments, once the posts are up
-            r = day.get(post_key(p)) or {}
-            if r.get("fb_comment") or not r.get("fb_post") or r["fb_post"] == "chrome":
-                continue
-            def comment(p=p, s=s, r=r):
-                text = fb_comment(s)
-                got = graph("GET", f"{r['fb_post']}/comments", uncs["token"], fields="message,from{id}", limit=50, filter="stream")
-                if any((c.get("from") or {}).get("id") == UNCS_PAGE and (c.get("message") or "").startswith("Read more:")
-                       for c in got.get("data", [])):
-                    r["fb_comment"] = f"done {la_now()} (found already up)"
-                else:
-                    graph("POST", f"{r['fb_post']}/comments", uncs["token"], message=text)
-                    r["fb_comment"] = f"done {la_now()}"
-                save()
-                print(f"  {post_key(p)}: first comment {r['fb_comment']}")
-            attempt(f"{post_key(p)} first comment", comment)
+    def uncs_comment():
+        r = day.get("uncs_fb") or {}
+        if not r.get("post") or r["post"] == "chrome":
+            return
+        got = graph("GET", f"{r['post']}/comments", uncs["token"], fields="message,from{id}", limit=50, filter="stream")
+        if any((c.get("from") or {}).get("id") == UNCS_PAGE and UNCS_FB_LINK in (c.get("message") or "")
+               for c in got.get("data", [])):
+            r["comment"] = f"done {la_now()} (found already up)"
+        else:
+            graph("POST", f"{r['post']}/comments", uncs["token"], message=fb_daily_comment())
+            r["comment"] = f"done {la_now()}"
+        save()
+        print(f"  Uncs Group daily post: first comment {r['comment']}")
+    if uncs_comment_todo and not rehearse:
+        attempt("Uncs Group first comment", uncs_comment)
 
     if not rehearse:
         day.setdefault("computer", "cloud session (Graph API)")
@@ -1449,6 +1476,27 @@ def main_extras(path):
     (CAPTIONS / "extras" / f"{DATE}-{data.get('slot', 'x')}.md").write_text("\n".join(md), encoding="utf-8")
 
 
+def write_caps():
+    """out/cap/ caption files for the Chrome run (CLAUDE.md, Steps 10)."""
+    cap = HERE / "out" / "cap"
+    cap.mkdir(parents=True, exist_ok=True)
+    items = [(p, load_story(p)) for p in POSTS]
+    urls = {}
+    for p, s in items:
+        k = post_key(p)
+        ig = full_caption(p, s)
+        (cap / f"{k}-ig.txt").write_text(ig, encoding="utf-8")
+        (cap / f"{k}-fb.txt").write_text(ig.replace("link in bio", s["_url"]), encoding="utf-8")
+        if p.get("question"):
+            (cap / f"{k}-question.txt").write_text(p["question"], encoding="utf-8")
+        urls[k] = s["_url"]
+    (cap / "carousel.txt").write_text(carousel_caption(items), encoding="utf-8")
+    (cap / "uncs-fb.txt").write_text(fb_daily_caption(items), encoding="utf-8")
+    (cap / "uncs-fb-comment.txt").write_text(fb_daily_comment(), encoding="utf-8")
+    (cap / "urls.json").write_text(json.dumps(urls, indent=1) + "\n", encoding="utf-8")
+    print(f"wrote out/cap/ for {len(items)} posts")
+
+
 if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -1461,9 +1509,12 @@ if __name__ == "__main__":
     ap.add_argument("--only", nargs="+", metavar="PAPER", help="with --publish: just these papers (no carousel)")
     ap.add_argument("--hold", nargs="+", metavar="PAPER",
                     help="with --publish: leave these papers' .og Reel and Page Reel for a later run")
+    ap.add_argument("--caps", action="store_true", help="write the out/cap/ caption files for the Chrome run")
     ap.add_argument("--extras", metavar="FILE", help="add a slot's extra posts (captions/extras/<date>-<slot>.json)")
     args = ap.parse_args()
-    if args.extras:
+    if args.caps:
+        write_caps()
+    elif args.extras:
         main_extras(args.extras)
     elif args.publish:
         sys.exit(publish(args.go, args.only, args.comments, args.rehearse, args.hold))
