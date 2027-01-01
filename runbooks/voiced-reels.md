@@ -1,13 +1,12 @@
 # Voiced Reels: one-week test (Dec. 31, 2026 to Jan. 6, 2027)
 
 One narrated Reel a day for **sports, news, finance, game**, on each one's .og Instagram and then its Facebook Page,
-in place of that paper's silent "pm" extra Reel. No Story, carousel or Uncs Group post. The scheduled run needs no
-"go". Follow CLAUDE.md for setup (Steps 1), run trail, browsers, Posting, Recording and Rules. Today = the Los
-Angeles date.
+in place of that paper's silent "pm" extra Reel. It runs inside the "Uncs Group: pm Reels" scheduled run (CLAUDE.md,
+Extra Reels). No Story, carousel or Uncs Group post. Follow CLAUDE.md for setup (Steps 1), run trail, browsers,
+Posting, Recording and Rules. Today = the Los Angeles date.
 
-**Before Dec. 31, 2026:** post nothing and stop with one line.
-**After Jan. 6, 2027:** post nothing, turn this scheduled task off, and stop with one line, unless the owner has
-changed the dates above.
+**Outside Dec. 31, 2026 - Jan. 6, 2027:** no voiced Reels; those four papers post a normal "pm" Reel, and the test's
+results go to the owner for a decision on voices (unless he has changed the dates above).
 
 ## 1. Start
 - Runlog: `started (voiced Reels)`. Read today's published.json: a paper whose `<paper>-voice` is done is finished.

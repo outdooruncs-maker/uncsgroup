@@ -7,15 +7,18 @@ at dawn and posted here, at that paper's best hour:
 
 | Slot (scheduled task) | Papers |
 |---|---|
-| noon: "Uncs Group: main Reels (noon)" | fun, game, finance, fashion, casa |
+| midday: "Uncs Group: main Reels (midday)", 11:41 a.m. | sports (runbooks/sports-midday.md, first), then fun, game, finance, fashion, casa |
 | afternoon: "Uncs Group: main Reels (afternoon)" | news, outdoor |
 | evening: "Uncs Group: main Reels (evening)" | drip |
 
-Sports has its own midday run (runbooks/sports-midday.md). The scheduled prompt names the slot. Follow CLAUDE.md
+The midday run posts Sports first, by runbooks/sports-midday.md, then the other five. The scheduled prompt names
+the slot. Follow CLAUDE.md
 for setup (Steps 1), run trail (runlog stages `started (main <slot>)`, `reels ready`, `chrome ok`, `reels`,
 `page reels`, `done`), browsers, Posting, Recording and Rules. Today = the Los Angeles date.
 
 ## 1. Start
+- Midday slot only, first: if today's `uncs_fb` post is done but its `comment` isn't, add it now by
+  runbooks/facebook-comments.md (this replaced the separate 7:05 a.m. backup task).
 - Read today's published.json: a slot paper whose entry has `ig_reel` done is finished. All done: stop with one line.
 - If today's POSTS (make_posts.py `DATE`) isn't today, the morning run didn't build: stop and report it.
 - `python3 tools/fetch_papers.py <DATE>`, then `python3 tools/make_reels.py out/reels <papers>` (out/ is not in git)

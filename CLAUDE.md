@@ -49,13 +49,14 @@ is off or its Chrome isn't connected, the run stops, writes a stop report and pu
 - The scheduled task "Uncs Group: daily Instagram and Facebook posts" runs at 5:04 a.m. Pacific. It needs no "go"
   from the owner.
 - A run the owner starts by hand (e.g. "Kick off?") is different: show him the nine picks and wait for his **go**.
-- "Uncs Group: Facebook first comments" runs at 7:05 a.m. as a backup. It only adds the daily post's link comment
-  if the morning run missed it (runbooks/facebook-comments.md).
-- "Sports Unc: midday Instagram post" runs at 11:41 a.m. and executes runbooks/sports-midday.md.
-- "Uncs Group: main Reels (noon)", "(afternoon)" and "(evening)" run at about 12:07, 2:33 and 7:03 p.m. and execute
-  runbooks/main-reels.md for their papers.
-- "Uncs Group: voiced Reels" runs once a day in the late afternoon and executes runbooks/voiced-reels.md.
-- "Uncs Group: pm Reels" runs at about 4:17 p.m. and posts the "pm" round (Extra Reels, below).
+- "Uncs Group: main Reels (midday)" runs at 11:41 a.m.: first any missed Facebook link comment
+  (runbooks/facebook-comments.md), then Sports (runbooks/sports-midday.md), then Fun, Game, Finance, Fashion and Casa
+  (runbooks/main-reels.md).
+- "Uncs Group: main Reels (afternoon)" runs at 2:33 p.m. (News, Outdoor) and "(evening)" at 7:03 p.m. (Drip), both by
+  runbooks/main-reels.md.
+- "Uncs Group: pm Reels" runs at 4:17 p.m.: the "pm" round (Extra Reels, below), including the voiced Reels
+  (runbooks/voiced-reels.md) while that test runs.
+- Five posting tasks in all (owner's call, Jan. 1, 2027: one Chrome run at a time, nothing overlapping).
 - When the Claude desktop app is offline, scheduled tasks can't start. A chat session can still run everything
   through whichever Chrome is connected (desktop first, as below).
 
@@ -370,8 +371,8 @@ Entries without `"via": "api"` were posted in Chrome: the (unused) API script tr
 Then commit, push, and add a one-line note under Status below. Replace the old note; keep only the latest.
 
 ## Extra Reels (by hand; "am" = late morning, "pm" = afternoon or evening)
-- **Dec. 31, 2026 - Jan. 6, 2027:** leave Sports, News, Finance and Game out of the "pm" round; their voiced Reel
-  (runbooks/voiced-reels.md) takes its place.
+- **Dec. 31, 2026 - Jan. 6, 2027:** in the "pm" round, Sports, News, Finance and Game each post their voiced Reel
+  (runbooks/voiced-reels.md) instead of a silent one; the other five post as usual.
 - The "pm" round: a second Reel for every paper. Post Game and Fashion around 4 p.m. (their evening Reels flopped),
   Drip around 4-5 p.m. (its main Reel is at 7), the others around 5-6 p.m. The "am" round is replaced by the main
   Reels (What goes up) and the dawn Reels; don't run it.
