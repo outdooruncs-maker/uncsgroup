@@ -409,4 +409,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
     Instagram and Facebook are not affected.
 
 ## Status
-2026-12-31: morning round run by hand from the owner's chat, all posted from the desktop FalconNW-Arc by 06:05 (captions/runlog/2026-12-31.md), Sports' own accounts included, so the midday run posts nothing. YouTube Shorts for news, finance and outdoor on @uncs_group and one LinkedIn video from the Omnibook laptop. Google's review for more YouTube channels was still pending at 06:08.
+2027-01-01: dawn round run by hand from the owner's chat (the 5:04 run ended in under a minute with no runlog line): carousel, five dawn Reels on Instagram and Facebook, the Uncs Group post and its comment, all by 06:54 from the desktop (captions/runlog/2027-01-01.md). Main Reels are built and wait for their slots.
