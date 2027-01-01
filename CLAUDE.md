@@ -409,4 +409,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
     Instagram and Facebook are not affected.
 
 ## Status
-2027-01-01: dawn round run by hand from the owner's chat (the 5:04 run ended in under a minute with no runlog line): carousel, five dawn Reels on Instagram and Facebook, the Uncs Group post and its comment, all by 06:54 from the desktop (captions/runlog/2027-01-01.md). Main Reels are built and wait for their slots.
+2027-01-01: midday run posted only Sports (Peach Bowl Reel to @sportsunc.og and the Sports Unc Page); Fun, Game, Finance, Fashion and Casa skipped because the scheduled tasks can't clone the paper repos (only uncsgroup and sportsunc are added to them).

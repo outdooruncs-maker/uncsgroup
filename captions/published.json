@@ -2204,7 +2204,28 @@
   },
   "sports": {
    "ig_reel": "done 11:44 via Business Suite (Chrome)",
-   "fb_url": "https://www.sportsunc.com/football/circle-today-three-playoff-quarterfinals-from-notre-dame-iowa-to-the/"
+   "fb_url": "https://www.sportsunc.com/football/circle-today-three-playoff-quarterfinals-from-notre-dame-iowa-to-the/",
+   "page_reel": "done 11:46 via Business Suite (Chrome)"
+  },
+  "fun": {
+   "ig_reel": "skipped: midday scheduled task can't clone the paper repos (only uncsgroup and sportsunc are added to it)",
+   "page_reel": "skipped: midday scheduled task can't clone the paper repos (only uncsgroup and sportsunc are added to it)"
+  },
+  "game": {
+   "ig_reel": "skipped: midday scheduled task can't clone the paper repos (only uncsgroup and sportsunc are added to it)",
+   "page_reel": "skipped: midday scheduled task can't clone the paper repos (only uncsgroup and sportsunc are added to it)"
+  },
+  "finance": {
+   "ig_reel": "skipped: midday scheduled task can't clone the paper repos (only uncsgroup and sportsunc are added to it)",
+   "page_reel": "skipped: midday scheduled task can't clone the paper repos (only uncsgroup and sportsunc are added to it)"
+  },
+  "fashion": {
+   "ig_reel": "skipped: midday scheduled task can't clone the paper repos (only uncsgroup and sportsunc are added to it)",
+   "page_reel": "skipped: midday scheduled task can't clone the paper repos (only uncsgroup and sportsunc are added to it)"
+  },
+  "casa": {
+   "ig_reel": "skipped: midday scheduled task can't clone the paper repos (only uncsgroup and sportsunc are added to it)",
+   "page_reel": "skipped: midday scheduled task can't clone the paper repos (only uncsgroup and sportsunc are added to it)"
   }
  }
 }
