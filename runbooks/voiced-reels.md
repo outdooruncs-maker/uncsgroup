@@ -55,5 +55,10 @@ results go to the owner for a decision on voices (unless he has changed the date
   credits, with no line about the voice, and leave "AI use" alone (owner's call). Not made for kids, Public, no link comment. Keep to the
   daily limit per channel (CLAUDE.md, Rules): at the limit, skip YouTube for that channel and say so; Instagram and Facebook go up
   as usual. Not signed in: skip YouTube and say so.
+- **Second Sports Short, YouTube only (owner's call, Jan. 1, 2027):** each run also makes a Short of a different Sports story
+  (sections 2-4, tall version only, key `sports-short`) and uploads it to Sports Unc with Studio's Visibility > Schedule,
+  set for 9:00 a.m. Pacific the next day. So Sports Unc gets one that morning and the voiced one in the evening. Pick a story that will
+  still be true the next morning (no "tonight", no game that will have been played by then). Record it under the day it goes
+  public: `"sports-short": {"youtube": "<URL>", "scheduled": "09:00", "story": "<id>"}`.
 - published.json, under today: `"<paper>-voice": {"ig_reel": "done <HH:MM> ...", "page_reel": "done <HH:MM> ...", "youtube": "<URL>", "story": "<id>", "length": "<seconds>"}`.
 - Runlog `done (voiced Reels)`, commit, push, then a short push notification: the four questions asked, and anything skipped.
