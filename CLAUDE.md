@@ -374,6 +374,10 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - **YouTube Shorts: 2-3 a day per channel, never more than 3**, all runs and hand-made ones together. Before uploading,
   count today's (Pacific) Shorts on that channel in Studio's Content list. If there's room for only some, upload the
   strongest by Steps 3; don't upload the rest later to catch up.
+  - **Spread them out:** never two public on a channel within 4 hours. Publish the first, and set the others with
+    Studio's Visibility > Schedule (Pacific) for later the same day, between 8 a.m. and 9 p.m.
+  - **Uncs Group channel break: no Shorts there through Jan. 3, 2027**; they start again Jan. 4. Sports Unc carries on, and
+    Instagram and Facebook are not affected.
 
 ## Status
 2026-12-31: morning round run by hand from the owner's chat, all posted from the desktop FalconNW-Arc by 06:05 (captions/runlog/2026-12-31.md), Sports' own accounts included, so the midday run posts nothing. YouTube Shorts for news, finance and outdoor on @uncs_group and one LinkedIn video from the Omnibook laptop. Google's review for more YouTube channels was still pending at 06:08.
