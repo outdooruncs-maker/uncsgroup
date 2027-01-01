@@ -55,6 +55,8 @@ results go to the owner for a decision on voices (unless he has changed the date
   credits, with no line about the voice, and leave "AI use" alone (owner's call). Not made for kids, Public, no link comment. Keep to the
   daily limit per channel (CLAUDE.md, Rules): at the limit, skip YouTube for that channel and say so; Instagram and Facebook go up
   as usual. Not signed in: skip YouTube and say so.
+- **Jan. 1, 2027 only (owner's call):** a Sports Short (Draymond's No. 23) went public about 4 p.m., so set tonight's voiced Sports Short
+  with Visibility > Schedule for 8:15 p.m. Pacific, not Public now. Still make the second Short for 9:00 a.m. Jan. 2, on another story.
 - **Second Sports Short, YouTube only (owner's call, Jan. 1, 2027):** each run also makes a Short of a different Sports story
   (sections 2-4, tall version only, key `sports-short`) and uploads it to Sports Unc with Studio's Visibility > Schedule,
   set for 9:00 a.m. Pacific the next day. So Sports Unc gets one that morning and the voiced one in the evening. Pick a story that will
