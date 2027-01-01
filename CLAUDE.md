@@ -113,7 +113,10 @@ update them here when they do.
 ## Steps
 1. Clone or pull only uncsgroup in full, write `started` to today's runlog (Run trail, above), then fetch the nine papers with `python3 tools/fetch_papers.py <date>`.
    It takes about 20 seconds and pulls only their story files, logos, Trend Pulse and the photos of the last
-   2 days, instead of several GB. Run it again to refresh. Never clone the papers in full for this job. In
+   2 days, instead of several GB. Run it again to refresh. Never clone the papers in full for this job.
+   If a paper says "FAILED git clone ... could not read Username", this session wasn't given that repo: call the add_repo
+   tool (owner `outdooruncs-maker`, access read) for each failed one, skip its clone command, and run fetch_papers.py
+   again. Only if add_repo is refused or missing, write the stop report with its exact answer. In
    uncsgroup run `git config user.name OGUnc`, `git config user.email ogunc@uncsgroup.com` and
    `git config core.hooksPath tools/hooks` (its commit-msg hook strips Claude credit lines; never use --no-verify). Install
    Pillow and resvg-py (make_reels also needs opencv-python, numpy and ffmpeg). If resvg_py won't install,
@@ -187,7 +190,8 @@ update them here when they do.
 5. Run `python -X utf8 make_posts.py` (needs Pillow and resvg-py). It makes:
    - `public/ig/<DATE>-<paper>.jpg` (carousel cards), `<DATE>-<paper>-fb.jpg` (Facebook cards) and
      `<DATE>-cover.jpg`;
-   - `captions/<DATE>.md` and the /ig/ link pages.
+   - `captions/<DATE>.md` and the /ig/ link pages;
+   - `assets/kits/<DATE>/`: the main stories, photos and logos the later slots make their Reels from. Commit it.
 6. Run `python3 tools/make_reels.py`. It writes, in out/reels/: `<DATE>-<paper>-reel.mp4` (4:5),
    `-story.jpg` (1080x1920) and `-card.jpg` (the fallback).
 7. Check every card, Facebook card, the cover, one frame of each Reel and each Story image on contact sheets, not

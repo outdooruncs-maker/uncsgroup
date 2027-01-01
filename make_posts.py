@@ -17,11 +17,13 @@ Only stories with a photo are allowed: a story whose only picture is a creator's
 video (YouTube etc.) is refused, and the photo credit is always printed on the image.
 Running it again for the same date replaces that day's posts.
 """
+import datetime as dt
 import hashlib
 import html
 import io
 import json
 import re
+import shutil
 import sys
 import unicodedata
 from pathlib import Path
@@ -506,8 +508,43 @@ def post_key(post):
     return post.get("key") or post["paper"]
 
 
+# Kits: the day's main stories, photos and the logos, saved in this repo by the morning build, so the later slots
+# (runbooks/main-reels.md) can make their Reels when their session can't clone the paper repos.
+KITS = HERE / "assets" / "kits"
+
+
+def write_kits():
+    day = KITS / DATE
+    for old in KITS.glob("20*"):
+        if old.name < (dt.date.fromisoformat(DATE) - dt.timedelta(days=2)).isoformat():
+            shutil.rmtree(old)
+    day.mkdir(parents=True, exist_ok=True)
+    (KITS / "logos").mkdir(exist_ok=True)
+    for post in POSTS:
+        paper = post["paper"]
+        logo = WORKSPACE / PAPERS[paper]["logo"]
+        if logo.exists():
+            shutil.copyfile(logo, KITS / "logos" / f"{paper}.svg")
+        story = load_story(post)
+        photo = day / f"{paper}.jpg"
+        if Path(story["_photo"]).resolve() != photo.resolve():
+            im = ImageOps.exif_transpose(Image.open(story["_photo"])).convert("RGB")
+            im.thumbnail((2000, 2000))
+            im.save(photo, quality=90)
+        keep = {k: story.get(k) for k in ("id", "headline", "_url", "image")}
+        keep["_photo"] = str(photo.relative_to(HERE))
+        (day / f"{paper}.json").write_text(json.dumps(keep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def load_story(post):
     paper = post["paper"]
+    if not (WORKSPACE / PAPERS[paper]["repo"] / ".git").exists():  # a slot run without the paper repos: today's kit
+        kit = KITS / DATE / f"{paper}.json"
+        if kit.exists():
+            found = json.loads(kit.read_text(encoding="utf-8"))
+            if found["id"] == post["story"]:
+                found["_photo"] = HERE / found["_photo"]
+                return found
     stories = stories_for(paper, DATE, post.get("edition"))
     if not stories:
         sys.exit(f"{paper}: no edition for {DATE} in {edition_dir(paper)}")
@@ -534,7 +571,8 @@ def load_story(post):
 
 def render_logo(paper, height):
     p = PAPERS[paper]
-    svg = (WORKSPACE / p["logo"]).read_text(encoding="utf-8")
+    logo = WORKSPACE / p["logo"]
+    svg = (logo if logo.exists() else KITS / "logos" / f"{paper}.svg").read_text(encoding="utf-8")
     colours = {"ink": p["ink"], "meta": p["meta"], "bg": p["card"], "brand": p["accent"], "closed": p["accent"]}
     svg = re.sub(r"var\(--([a-z0-9-]+)(?:\s*,\s*([^)]+))?\)",
                  lambda m: colours.get(m.group(1)) or (m.group(2) or "#000").strip(), svg)
@@ -1524,3 +1562,4 @@ if __name__ == "__main__":
         sys.exit(publish(args.go, args.only, args.comments, args.rehearse, args.hold))
     else:
         main()
+        write_kits()

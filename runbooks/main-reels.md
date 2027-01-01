@@ -21,8 +21,9 @@ for setup (Steps 1), run trail (runlog stages `started (main <slot>)`, `reels re
   runbooks/facebook-comments.md (this replaced the separate 7:05 a.m. backup task).
 - Read today's published.json: a slot paper whose entry has `ig_reel` done is finished. All done: stop with one line.
 - If today's POSTS (make_posts.py `DATE`) isn't today, the morning run didn't build: stop and report it.
-- `python3 tools/fetch_papers.py <DATE>`, then `python3 tools/make_reels.py out/reels <papers>` (out/ is not in git)
-  and `python -X utf8 make_posts.py --caps`.
+- `python3 tools/make_reels.py out/reels <papers>` (out/ is not in git) and `python -X utf8 make_posts.py --caps`. The
+  paper repos aren't needed: the morning build saved the day's stories, photos and logos in `assets/kits/<DATE>/`.
+  Fetch a paper (CLAUDE.md Steps 1) only if its story has to be swapped.
 - Check one frame of each Reel on a peek sheet (CLAUDE.md Steps 7): the hook big from the first frame, the question
   on the last beat, the credit readable.
 - Since dawn the story may have moved on (a result, a correction). If so, edit only that post's hook, payoff, caption
