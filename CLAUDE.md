@@ -34,19 +34,16 @@ then its Facebook Page, at its best hour: Sports 11:41 a.m. (runbooks/sports-mid
 and Casa around noon; News and Outdoor around 2:30 p.m.; Drip around 7 p.m. (runbooks/main-reels.md).
 
 **Every Reel** has an on-screen `hook` from the first frame, a `payoff`, and a `question` on its last beat (Steps 4),
-and invites @uncs_group as collaborator (the Graph API does it; in Business Suite, where the Reel composer offers
-"Add collaborators"). The owner accepts the invites from the uncs_group Instagram app.
+and no collaborator invite (an invite waits for the owner to accept it in the app; everything here runs hands-off).
 
 **Stories are paused** on every .og account until it passes 100 Instagram followers (all had 14-20 on Dec. 31,
 2026; the owner checks). Then one a day, with the link sticker and a poll.
 
-How: **Chrome is the default** (owner's call, Dec. 20, 2026, while the Graph API token isn't reaching Meta).
-Everything goes up in Meta Business Suite in Chrome, Instagram first, then Facebook, and the first comment goes on
-facebook.com, all posted by helper agents (Posting, below). The Graph API path is paused: don't run
-`make_posts.py --publish` until the owner says the token is fixed and switches back.
-When the owner switches back: the morning run's API step is `python -X utf8 make_posts.py --publish --hold all --go`
-(the carousel, the one Uncs Group post and its comment; every main Reel waits for its slot), the slot runs use
-`--publish --only <papers> --go`, and the dawn Reels still go up in Chrome (the API script doesn't post extras).
+How: **everything posts from Chrome on the owner's DESKTOP** (FalconNW-Arc), fully hands-off (owner's call, Jan. 1,
+2027: the Graph API is dropped for good). Meta Business Suite in Chrome for Instagram and Facebook, facebook.com for
+the first comment, all posted by helper agents (Posting, below). Never run `make_posts.py --publish`. If the desktop
+is off or its Chrome isn't connected, the run stops, writes a stop report and push-notifies the owner to turn it on
+(Run trail); it does not post from another computer.
 
 ## Who runs it
 - The scheduled task "Uncs Group: daily Instagram and Facebook posts" runs at 5:04 a.m. Pacific. It needs no "go"
@@ -58,7 +55,7 @@ When the owner switches back: the morning run's API step is `python -X utf8 make
 - "Uncs Group: main Reels (noon)", "(afternoon)" and "(evening)" run at about 12:07, 2:33 and 7:03 p.m. and execute
   runbooks/main-reels.md for their papers.
 - "Uncs Group: voiced Reels" runs once a day in the late afternoon and executes runbooks/voiced-reels.md.
-- The extra Reels (below) have no scheduled task: they go up when the owner asks for another round.
+- "Uncs Group: pm Reels" runs at about 4:17 p.m. and posts the "pm" round (Extra Reels, below).
 - When the Claude desktop app is offline, scheduled tasks can't start. A chat session can still run everything
   through whichever Chrome is connected (desktop first, as below).
 
@@ -79,28 +76,22 @@ When the owner switches back: the morning run's API step is `python -X utf8 make
     run may have half-posted (No duplicates).
   - If published.json shows today complete, stop with one line.
 
-## Graph API access (paused)
-Not used while Chrome is the default; kept for when the owner switches back.
-- The Default cloud environment holds a network secret for graph.facebook.com that signs every request as the
-  owner (David Teng). The script asks Meta for each Page's own token (`me/accounts`) and keeps it in memory only.
-  It needs graph.facebook.com, rupload.facebook.com (video uploads) and www.uncsgroup.com (the carousel check) on
-  the environment's allowed hosts.
-- Never print, log or commit any token: not the secret, not a Page token. Don't call `me/accounts` with
-  `access_token` in the fields yourself; to list Pages, ask only for `name,id,instagram_business_account{username}`.
-- If a call fails for access (HTTP 190 expired token, 10/200 permission), stop and tell the owner: the token or
-  its permissions need renewing in Meta. Never try to log in.
+## Graph API (not used)
+Dropped on Jan. 1, 2027 (owner's call). make_posts.py's `--publish` code stays in the repo but is never run. Never put
+any Meta token in chat, logs or the repo.
 
-## Which browser posts (everything, while Chrome is the default)
-1. `list_connected_browsers`. First choice is the DESKTOP, "FalconNW-Arc" (Chrome deviceId
-   1d20dc55-d4c1-4f16-82b6-c92336762425). `select_browser` it and check:
+## Which browser posts: the desktop only
+1. `list_connected_browsers`, then `select_browser` the DESKTOP, "FalconNW-Arc" (Chrome deviceId
+   1d20dc55-d4c1-4f16-82b6-c92336762425), even when other browsers are listed. Check:
    - Business Suite loads, signed in as David Teng;
    - "Post to" lists the accounts.
-2. Fallback: the OMNIBOOK LAPTOP's Chrome (deviceId 24b0ddf3-56d2-4bb7-b69a-c5c053574267), checked the same way.
-   "DT_Omnibook" is the laptop, not the desktop.
-3. If neither works, stop and notify the owner.
+2. If the desktop's Chrome isn't connected or fails those checks: stop, write the stop report, and push-notify the owner
+   ("Your desktop's Chrome isn't connected; turn the desktop on and open Chrome, then the next run catches up"). Don't
+   post from the Omnibook laptop (deviceId 24b0ddf3-56d2-4bb7-b69a-c5c053574267, "DT_Omnibook").
+3. The next scheduled run resumes whatever was missed (Run trail, Resume), so nothing needs redoing by hand.
 
-In reports, call the computers "your desktop (FalconNW-Arc)" and "your Omnibook laptop", and say which one posted.
-Device ids change when Chrome or the extension is reinstalled: update them here when they do.
+In reports, call it "your desktop (FalconNW-Arc)". Device ids change when Chrome or the extension is reinstalled:
+update them here when they do.
 
 ## Business Suite ids (portfolio business_id 3120713961605285)
 - **Uncs Group** (Facebook Page + @uncs_group): asset_id 1582530668268112. "Post to" has two rows: row 1 is the
@@ -188,7 +179,7 @@ Device ids change when Chrome or the extension is reinstalled: update them here 
    photo with a person's face when two stories are otherwise equal, and set `focus` on the face.
 
    About `question`: one open question a viewer can answer in a few seconds, never yes/no. It shows on the Reel's
-   last beat, ends the caption, and is posted as the account's first comment on the Graph API.
+   last beat, and ends the caption.
 
    About `fb_hook`: one true, curiosity-making sentence under ~110 characters, with no hashtags, no link and at
    most one emoji. (`fb_time`/FB_SLOTS are no longer used.)
@@ -359,7 +350,7 @@ Business Suite has no comment box, so comment on facebook.com.
 2. Find today's post by its first line, "Today's 9 stories worth your scroll", open its comment box and check it
    reads "Comment as Uncs Group". If it shows any other name (e.g. David Teng), stop.
 3. Paste out/cap/uncs-fb-comment.txt and press Enter, unless that comment is already there.
-4. Leave the profile on Uncs Group and tell the owner, so he can switch back.
+4. Switch the profile back to David Teng (account menu > "Switch to David Teng"), so the owner's Facebook is as he left it.
 
 ## Recording (captions/published.json)
 Write with `json.dumps(d, ensure_ascii=False, indent=1)+"\n"` (indent **1**). The main session writes each agent's
@@ -375,7 +366,7 @@ results as they come in (a post that failed or was skipped gets `"skipped: <why>
  "computer": "desktop FalconNW-Arc"
 }
 ```
-Entries without `"via": "api"` were posted in Chrome: the (paused) API script treats them as done.
+Entries without `"via": "api"` were posted in Chrome: the (unused) API script treats them as done.
 Then commit, push, and add a one-line note under Status below. Replace the old note; keep only the latest.
 
 ## Extra Reels (by hand; "am" = late morning, "pm" = afternoon or evening)

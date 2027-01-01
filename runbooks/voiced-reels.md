@@ -51,8 +51,8 @@ changed the dates above.
 - **YouTube Short (owner's call, Dec. 30, 2026):** also post each one to the paper's YouTube channel, or to Uncs Group
   (@uncs_group) until that paper has its own. Build the tall version
   from the same spec and photos: `python3 tools/make_short.py <spec>` (no `--ig`). If a photo is a team's, brand's or press
-  image rather than Creative Commons or public domain, swap it for YouTube. Studio is signed in on the Omnibook laptop's Chrome
-  (ogunc@uncsgroup.com). Title: the question. Description: two sentences, the story URL, photo
+  image rather than Creative Commons or public domain, swap it for YouTube. Use YouTube Studio in the desktop's Chrome
+  (ogunc@uncsgroup.com; CLAUDE.md "Which browser posts"). Title: the question. Description: two sentences, the story URL, photo
   credits, with no line about the voice, and leave "AI use" alone (owner's call). Not made for kids, Public, no link comment. Keep to the
   daily limit per channel (CLAUDE.md, Rules): at the limit, skip YouTube for that channel and say so; Instagram and Facebook go up
   as usual. Not signed in: skip YouTube and say so.

@@ -63,12 +63,9 @@ own first comment.
    question on the last beat), e.g. with `--stills`, then `python3 tools/peek.py`.
 3. If the morning's hook, caption or question can be made better with news since dawn (a result, an injury
    update), edit only those fields of the Sports entry in make_posts.py, re-render, and commit. Keep the same story.
-4. Post in Business Suite in Chrome while Chrome is the default (CLAUDE.md "Which browser posts"): the
-   @sportsunc.og Reel (CLAUDE.md Posting 2, Reel, caption out/cap/sports-ig.txt, @uncs_group as collaborator where
-   the composer offers it), then the Sports Unc Page Reel (Posting 3, out/cap/sports-fb.txt). No Story (paused
-   until @sportsunc.og has 100 followers). Once the owner switches back to the Graph API,
-   `python -X utf8 make_posts.py --publish --only sports --go` posts both, adds @uncs_group as collaborator and
-   posts the question as the account's first comment. Record them.
+4. Post in Business Suite in Chrome on the desktop (CLAUDE.md "Which browser posts"): the @sportsunc.og Reel
+   (CLAUDE.md Posting 2, Reel, caption out/cap/sports-ig.txt), then the Sports Unc Page Reel (Posting 3,
+   out/cap/sports-fb.txt). No Story (paused until @sportsunc.og has 100 followers) and no collaborator invite. Record them.
 
 ## 4. Carousels and images
 None from Jan. 1, 2027: calendar carousels reached 12 views against ~80 for Reels. tools/sports_cards.py stays for

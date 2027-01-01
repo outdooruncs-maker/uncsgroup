@@ -27,12 +27,11 @@ for setup (Steps 1), run trail (runlog stages `started (main <slot>)`, `reels re
   paper's next-strongest story instead (CLAUDE.md Steps 3) and say so in the report.
 
 ## 2. Post
-While Chrome is the default, through helper agents (CLAUDE.md "Keeping the posting run small"):
-1. Each paper's .og Reel (CLAUDE.md Posting 2, Reel), caption out/cap/<paper>-ig.txt. If the composer offers
-   "Add collaborators" / "Invite collaborator", add uncs_group. No Story (paused: CLAUDE.md "What goes up").
+In Chrome on the desktop (CLAUDE.md "Which browser posts"), through helper agents (CLAUDE.md "Keeping the posting
+run small"):
+1. Each paper's .og Reel (CLAUDE.md Posting 2, Reel), caption out/cap/<paper>-ig.txt. No collaborator invite, no
+   Story (CLAUDE.md "What goes up").
 2. Then each paper's Facebook Page Reel (Posting 3), caption out/cap/<paper>-fb.txt.
-When the owner has switched back to the Graph API: `python -X utf8 make_posts.py --publish --only <papers> --go`
-does both, invites @uncs_group as collaborator and posts each Reel's question as the account's first comment.
 
 ## 3. Finish
 Record each post (CLAUDE.md Recording), commit and push, and send the owner one short push notification: the slot,
