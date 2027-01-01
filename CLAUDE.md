@@ -413,4 +413,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
     Instagram and Facebook are not affected.
 
 ## Status
-2027-01-01: midday run posted only Sports (Peach Bowl Reel to @sportsunc.og and the Sports Unc Page); Fun, Game, Finance, Fashion and Casa skipped because the scheduled tasks can't clone the paper repos (only uncsgroup and sportsunc are added to them).
+2027-01-01: all six midday main Reels are up (Sports by the scheduled run; Fun, Game, Finance, Fashion and Casa from a chat after its clones failed). The main-Reel slots now build from `assets/kits/<DATE>/`; the pm round still needs the papers (add_repo, Steps 1).
