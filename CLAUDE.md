@@ -310,6 +310,9 @@ our uploads ("not authorized") and the .og Instagram accounts have no scheduling
      "Publish Original Post". Switch back to David Teng at the end.
    - **Instagram** (as the .og account): More (20,559) > Switch profiles (48,488) > the account, reading the row's name; open the Reel as
      `instagram.com/p/<code>/`, "..." (989,41) > Edit (998,94; Delete is just above it) > Add AI label (1078,285) > Done (1088,60). Switch back to uncs_group at the end.
+   - In the 1568x618 frame: Facebook "..." (912,591), Edit reel (766,456), Add AI label (367,496), Save (198,599); Outdoor's pop-up Next (784,568),
+     label (898,341), Save (784,458). Instagram More (20,589), Switch profiles (48,519), label (1081,298), Done (1090,73).
+   - "Welcome to your new Page!" with settings to choose: the owner's; skip that Page and report it.
    - Reload each: it must show "AI content" under the name. After changing sites in a tab, make the first click a call of its own, then batch.
 
 ### 2B. A Reel: Instagram and Facebook in one upload, scheduled (Story paused; steps kept for later)
@@ -401,4 +404,4 @@ Status below. Replace the old note; keep only the latest.
   only between 8 a.m. and 9 p.m. Pacific. Before uploading, count today's Shorts on that channel in Studio's Content list.
 
 ## Status
-2027-01-02: first noon release uploaded from David's chat (the laptop was off, so its task was held); voiced Reels get their AI label after release.
+2027-01-02: noon release live on all platforms (run from David's chat); Fun's Facebook Reel still needs its AI label (new-Page dialog is the owner's).

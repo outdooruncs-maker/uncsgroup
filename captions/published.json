@@ -2353,24 +2353,24 @@
    "ai_label": "both"
   },
   "game": {
-   "ig_reel": "scheduled 12:00",
+   "ig_reel": "done 12:00",
    "story": "s-xbox-game-pass-january-2027-six-day-one-games-armatus-witchbrook",
-   "page_reel": "scheduled 12:00"
+   "page_reel": "done 12:00"
   },
   "drip": {
-   "ig_reel": "scheduled 12:00",
+   "ig_reel": "done 12:00",
    "story": "s-nike-kobe-4-protro-all-star-iu7481-600-feb-2027",
-   "page_reel": "scheduled 12:00"
+   "page_reel": "done 12:00"
   },
   "fashion": {
-   "ig_reel": "scheduled 12:00",
+   "ig_reel": "done 12:00",
    "story": "s-critics-choice-awards-2027-sunday-4pm-pt-red-carpet-e-fashion-police-tan-france",
-   "page_reel": "scheduled 12:00"
+   "page_reel": "done 12:00"
   },
   "casa": {
-   "ig_reel": "scheduled 12:00",
+   "ig_reel": "done 12:00",
    "story": "california-ab-956-two-detached-adus-january-1-2027-four-foot-setbacks-hoas-impact-fees-750-square-feet",
-   "page_reel": "scheduled 12:00"
+   "page_reel": "done 12:00"
   },
   "outdoor": {
    "ig_reel": "done 12:00 https://www.instagram.com/p/DhtL5qcEVGi/",
@@ -2396,9 +2396,10 @@
    "youtube": "https://youtube.com/shorts/yMLjoWNfx8o",
    "ai_label": "both"
   },
-  "uncs_group": "scheduled 12:00",
+  "uncs_group": "done 12:00",
   "uncs_fb": {
-   "post": "scheduled 12:00"
+   "post": "done 12:00",
+   "comment": "done 12:20 via facebook.com (Chrome) as Uncs Group"
   },
   "linkedin": {
    "post": "done 10:23",
