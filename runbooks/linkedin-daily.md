@@ -3,7 +3,7 @@
 One post, live right away, then its link comment. Setup, run trail, Recording and Rules: CLAUDE.md. Today = the Los Angeles date. No "go" needed.
 
 ## 1. Is a post due?
-- Open the page's posts (section 4, step 1). If Uncs Group already posted today, or a scheduled post is due today (`.../admin/page-posts/scheduled/`), make no new one: only add that post's link comment if it's missing and its row in runbooks/linkedin-comments.md says so, then finish. Never more than one post a day.
+- Two cases mean no new post today: runbooks/linkedin-comments.md has a row for today (that post was scheduled by hand for 8 a.m.), or the page's posts (section 4, step 1, without `?share=true`) show one from today. Then only add its link comment if it's missing, and finish. Never more than one post a day.
 
 ## 2. Pick
 - Run `python3 tools/fetch_papers.py <date>`, then CLAUDE.md Step 2's candidate list. Only stories from the last 2 days, and nothing already on the LinkedIn page in the last 7 days.
