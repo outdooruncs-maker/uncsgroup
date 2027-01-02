@@ -1,0 +1,85 @@
+{
+ "paper": "game",
+ "date": "2027-01-02",
+ "key": "game-yt",
+ "speed": 1.05,
+ "story": "s-tight-lines-free-3d-fishing-game-browser",
+ "beats": [
+  {
+   "say": "What if fishing was free, and you never left the couch?",
+   "title": "Free fishing, *from the~couch*",
+   "photo": "2027-01-01-gameunc-tight-lines-kelp-point-sunset.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Tight Lines, a video game: Game Unc"
+  },
+  {
+   "say": "We made Tight Lines, a calm 3D fishing game you play right in your browser.",
+   "title": "We made *Tight Lines*",
+   "photo": "2027-01-01-gameunc-tight-lines-mirror-lake-fight.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Tight Lines, a video game: Game Unc",
+   "speak": "We made Tight Lines, a calm three D fishing game you play right in your browser."
+  },
+  {
+   "say": "No download. No account.",
+   "title": "*No download,* no account",
+   "photo": "2027-01-01-gameunc-tight-lines-puddingstone-canoe.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Tight Lines, a video game: Game Unc"
+  },
+  {
+   "say": "It follows your real clock. Play at sunset, and it's sunset on the water.",
+   "title": "Your sunset is *its~sunset*",
+   "photo": "2027-01-01-gameunc-tight-lines-kelp-point-sunset.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Tight Lines, a video game: Game Unc",
+   "zoom": 1.2
+  },
+  {
+   "say": "Five waters. 60 species. And one ghost trout that only bites at night.",
+   "title": "*60 species,* one ghost",
+   "photo": "2027-01-01-gameunc-tight-lines-brook-trout-catch.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Tight Lines, a video game: Game Unc",
+   "speak": "Five waters. Sixty species. And one ghost trout that only bites at night."
+  },
+  {
+   "say": "Other people are out there too. You can wave.",
+   "title": "Other anglers *are out~there*",
+   "photo": "2027-01-01-gameunc-tight-lines-cypress-bayou-canoe.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Tight Lines, a video game: Game Unc",
+   "zoom": 1.2
+  },
+  {
+   "say": "What would you want to catch first?",
+   "title": "What's *your first~catch?*",
+   "photo": "2027-01-01-gameunc-tight-lines-mirror-lake-fight.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Tight Lines, a video game: Game Unc",
+   "end": true,
+   "zoom": 1.1
+  }
+ ]
+}

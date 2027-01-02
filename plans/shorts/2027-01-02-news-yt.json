@@ -1,0 +1,74 @@
+{
+ "paper": "news",
+ "date": "2027-01-02",
+ "key": "news-yt",
+ "speed": 1.08,
+ "story": "s-dracula-frankenstein-city-lights-public-domain-2027",
+ "beats": [
+  {
+   "say": "Why can you legally remake Dracula now?",
+   "title": "You can *remake Dracula*",
+   "photo": "2027-01-01-newsunc-bela-lugosi-dracula-1931.jpg",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "credit": "Bela Lugosi, 1931: Universal Studios, public domain"
+  },
+  {
+   "say": "In the U.S., copyright on a film this old runs out after 95 years.",
+   "title": "Copyright ends *at~95*",
+   "photo": "2026-12-27-newsunc-library-of-congress-madison-building.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "U.S. Copyright Office building: ajay_suresh, CC BY 2.0",
+   "speak": "In the U.S., copyright on a film this old runs out after ninety-five years."
+  },
+  {
+   "say": "Bela Lugosi's Dracula came out in 1931. So on January 1, it became everyone's.",
+   "title": "*1931* + 95 = free",
+   "photo": "2027-01-01-newsunc-bela-lugosi-dracula-1931.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "credit": "Bela Lugosi, 1931: Universal Studios, public domain",
+   "zoom": 1.3,
+   "speak": "Bela Lugosi's Dracula came out in nineteen thirty-one. So on January first, it became everyone's."
+  },
+  {
+   "say": "Frankenstein and Charlie Chaplin's City Lights are free now too.",
+   "title": "*Frankenstein,* too",
+   "photo": "2026-11-30-newsunc-tcl-chinese-theatre.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Hollywood's Chinese Theatre, 2005: Carol M. Highsmith, public domain"
+  },
+  {
+   "say": "You can copy it, share it, or make your own. No permission, no payment.",
+   "title": "*No permission* needed",
+   "photo": "2027-01-01-newsunc-bela-lugosi-dracula-1931.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "credit": "Bela Lugosi, 1931: Universal Studios, public domain",
+   "zoom": 1.15
+  },
+  {
+   "say": "What would you do with Dracula?",
+   "title": "What would *you make?*",
+   "photo": "2027-01-01-newsunc-bela-lugosi-dracula-1931.jpg",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "credit": "Bela Lugosi, 1931: Universal Studios, public domain",
+   "end": true
+  }
+ ]
+}

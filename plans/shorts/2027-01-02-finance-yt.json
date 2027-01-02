@@ -1,0 +1,76 @@
+{
+ "paper": "finance",
+ "date": "2027-01-02",
+ "key": "finance-yt",
+ "speed": 1.08,
+ "story": "s-medicare-negotiated-prices-15-drugs-take-effect-2027",
+ "beats": [
+  {
+   "say": "Why did Ozempic just get cheaper for Medicare?",
+   "title": "Ozempic: *cheaper for~Medicare*",
+   "photo": "2026-10-15-financeunc-medicare-open-enrollment-2027.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Sample card: CMS, public domain"
+  },
+  {
+   "say": "Because Medicare negotiated the price. The new ones for 15 drugs started January 1.",
+   "title": "*15 drugs,* new prices",
+   "photo": "2026-12-12-financeunc-medicaid-work-rules-30-states-delay.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Medicare agency lobby: Carol M. Highsmith, public domain",
+   "speak": "Because Medicare negotiated the price. The new ones for fifteen drugs started January first."
+  },
+  {
+   "say": "Ozempic is now $274 for a 30-day supply. The list price in 2024 was $959.",
+   "title": "*$959* to *$274*",
+   "photo": "medicare-open-enrollment-2027.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Illustration: Finance Unc",
+   "speak": "Ozempic is now two hundred seventy-four dollars for a thirty-day supply. The list price in twenty twenty-four was nine hundred fifty-nine."
+  },
+  {
+   "say": "What you pay depends on your plan. At 25 percent, that's about $68.50 a month.",
+   "title": "You might pay *about~$68.50*",
+   "photo": "2026-10-15-financeunc-medicare-open-enrollment-2027.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Sample card: CMS, public domain",
+   "zoom": 1.2,
+   "speak": "What you pay depends on your plan. At twenty-five percent, that's about sixty-eight fifty a month."
+  },
+  {
+   "say": "If your plan has a flat copay, you may not see much change yet.",
+   "title": "Flat copay? *Maybe no~change*",
+   "photo": "medicare-open-enrollment-2027.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Illustration: Finance Unc",
+   "zoom": 1.2
+  },
+  {
+   "say": "So what does your plan charge you?",
+   "title": "What does *your plan* charge?",
+   "photo": "2026-12-12-financeunc-medicaid-work-rules-30-states-delay.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Medicare agency lobby: Carol M. Highsmith, public domain",
+   "zoom": 1.15,
+   "end": true
+  }
+ ]
+}

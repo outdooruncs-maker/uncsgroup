@@ -1,0 +1,74 @@
+{
+ "paper": "drip",
+ "date": "2027-01-02",
+ "key": "drip-yt",
+ "speed": 1.08,
+ "story": "s-nike-terminates-kevin-durant-lifetime-deal",
+ "beats": [
+  {
+   "say": "Nike gave Kevin Durant a lifetime deal. So why is it over?",
+   "title": "KD's lifetime deal: *over*",
+   "photo": "2026-12-21-sportsunc-kevin-durant-rockets-2026.jpg",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "credit": "Durant, Nov. 2026: All-Pro Reels, CC BY-SA 4.0"
+  },
+  {
+   "say": "He signed it in 2023. Nike ended it on December 21.",
+   "title": "It lasted *under 4~years*",
+   "photo": "2026-12-21-dripunc-kevin-durant-nike-kd-shoes.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Durant's Nike KDs: GAMEFACE-PHOTOS, CC BY-SA 2.0",
+   "speak": "He signed it in twenty twenty-three. Nike ended it on December twenty-first."
+  },
+  {
+   "say": "Nike didn't say why. KD did. He says it's because he invested in a youth basketball league.",
+   "title": "KD blames *an~investment*",
+   "photo": "2026-12-21-sportsunc-kevin-durant-rockets-2026.jpg",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "credit": "Durant, Nov. 2026: All-Pro Reels, CC BY-SA 4.0",
+   "zoom": 1.25
+  },
+  {
+   "say": "That league is a rival to the one Nike runs.",
+   "title": "A *rival* to Nike's",
+   "photo": "2026-12-21-dripunc-kevin-durant-nike-kd-shoes.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Durant's Nike KDs: GAMEFACE-PHOTOS, CC BY-SA 2.0",
+   "zoom": 1.3
+  },
+  {
+   "say": "And he's still out there hooping in his Nikes.",
+   "title": "Still *wearing Nikes*",
+   "photo": "2026-12-21-dripunc-kevin-durant-nike-kd-shoes.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Durant's Nike KDs: GAMEFACE-PHOTOS, CC BY-SA 2.0",
+   "zoom": 1.1
+  },
+  {
+   "say": "So who's right here, KD or Nike?",
+   "title": "*KD* or *Nike?*",
+   "photo": "2026-12-21-sportsunc-kevin-durant-rockets-2026.jpg",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "credit": "Durant, Nov. 2026: All-Pro Reels, CC BY-SA 4.0",
+   "end": true
+  }
+ ]
+}

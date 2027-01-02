@@ -1,0 +1,74 @@
+{
+ "paper": "fashion",
+ "date": "2027-01-02",
+ "key": "fashion-yt",
+ "speed": 1.08,
+ "story": "s-kering-157000-unsold-products-recycled-2025-eu-disclosure-shoes-bags",
+ "beats": [
+  {
+   "say": "Where do designer bags go when nobody buys them?",
+   "title": "Where do *unsold bags* go?",
+   "photo": "2026-12-31-fashionaunt-gucci-store-luxury-row-waikiki.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Gucci, Waikiki: Tony Webster, CC BY 2.0"
+  },
+  {
+   "say": "Gucci's owner just had to say. The EU now makes big brands tell.",
+   "title": "Gucci's owner *had to tell*",
+   "photo": "2026-12-29-fashionaunt-kering-headquarters-laennec-paris.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Kering's headquarters, Paris: Donnie28, CC BY-SA 4.0",
+   "speak": "Gucci's owner just had to say. The E.U. now makes big brands tell."
+  },
+  {
+   "say": "In 2025 it sent 157,000 unsold pieces to recycling.",
+   "title": "*157,000* pieces",
+   "photo": "2027-01-01-fashionaunt-gucci-ginza-flagship.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Gucci, Tokyo: Supanut Arunoprayote, CC BY 4.0",
+   "speak": "In twenty twenty-five it sent a hundred and fifty-seven thousand unsold pieces to recycling."
+  },
+  {
+   "say": "67,500 were shoes. Another 53,600 were bags, wallets and leather goods.",
+   "title": "*53,600* bags and leather goods",
+   "photo": "2026-12-29-fashionaunt-gucci-store-king-of-prussia.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Gucci, King of Prussia: Dough4872, CC BY-SA 4.0",
+   "speak": "Sixty-seven thousand five hundred were shoes. Another fifty-three thousand six hundred were bags, wallets and leather goods."
+  },
+  {
+   "say": "The company calls it a last resort, mostly for old or damaged pieces.",
+   "title": "*\"Last resort,\"* it says",
+   "photo": "2026-12-29-fashionaunt-kering-headquarters-laennec-paris.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Kering's headquarters, Paris: Donnie28, CC BY-SA 4.0",
+   "zoom": 1.25
+  },
+  {
+   "say": "Would you rather they put it all on sale?",
+   "title": "Recycle it, or *mark it~down?*",
+   "photo": "2026-12-31-fashionaunt-gucci-store-luxury-row-waikiki.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Gucci, Waikiki: Tony Webster, CC BY 2.0",
+   "end": true
+  }
+ ]
+}

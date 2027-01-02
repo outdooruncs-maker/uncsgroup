@@ -1,0 +1,75 @@
+{
+ "paper": "outdoor",
+ "date": "2027-01-02",
+ "key": "outdoor-yt",
+ "speed": 1.08,
+ "story": "s-ocmulgee-mounds-national-park-georgia-first-redesignation-act-dec-30-2026",
+ "beats": [
+  {
+   "say": "Did you know Georgia never had a national park?",
+   "title": "Georgia had *zero*",
+   "photo": "2027-01-01-outdoorunc-ocmulgee-mounds-national-park-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Ocmulgee Mounds: National Park Service"
+  },
+  {
+   "say": "Now it does. Ocmulgee Mounds, in Macon, became one on December 30.",
+   "title": "Now it has *one*",
+   "photo": "2026-12-31-newsunc-ocmulgee-great-temple-mound.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Great Temple Mound, July 2012: National Park Service",
+   "speak": "Now it does. Oak-mull-ghee Mounds, in Macon, became one on December thirtieth."
+  },
+  {
+   "say": "People have lived on this land for more than 12,000 years.",
+   "title": "*12,000 years* of history",
+   "photo": "2027-01-01-outdoorunc-ocmulgee-mounds-national-park-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Ocmulgee Mounds: National Park Service",
+   "zoom": 1.3,
+   "speak": "People have lived on this land for more than twelve thousand years."
+  },
+  {
+   "say": "The biggest mound stands 55 feet tall, and you can climb it.",
+   "title": "*55 feet.* Yes, you can climb",
+   "photo": "2026-12-31-newsunc-ocmulgee-great-temple-mound.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Great Temple Mound, July 2012: National Park Service",
+   "zoom": 1.25,
+   "speak": "The biggest mound stands fifty-five feet tall, and you can climb it."
+  },
+  {
+   "say": "The Senate passed it without a single objection. City leaders think crowds could triple.",
+   "title": "Crowds *could triple*",
+   "photo": "2026-12-16-sportsunc-us-capitol-west-front.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "U.S. Capitol, 1997: Architect of the Capitol"
+  },
+  {
+   "say": "So which place should be a national park next?",
+   "title": "Who's *next?*",
+   "photo": "2027-01-01-outdoorunc-ocmulgee-mounds-national-park-2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "credit": "Ocmulgee Mounds: National Park Service",
+   "end": true
+  }
+ ]
+}
