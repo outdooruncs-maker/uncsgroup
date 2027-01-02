@@ -2253,6 +2253,18 @@
   },
   "sports-short-2027-01-02": "skipped: no other fresh Sports story with 3 usable Creative Commons photos",
   "news-voice": "skipped: fewer than 3 usable photos; a silent pm Reel went up instead",
-  "game-voice": "skipped: fewer than 3 usable photos; a silent pm Reel went up instead"
+  "game-voice": "skipped: fewer than 3 usable photos; a silent pm Reel went up instead",
+  "drip-pm": {
+   "ig_reel": "done 16:49 via Business Suite (Chrome)"
+  },
+  "game-pm": {
+   "ig_reel": "done 16:50 via Business Suite (Chrome)"
+  },
+  "fashion-pm": {
+   "ig_reel": "done 16:51 via Business Suite (Chrome)"
+  },
+  "news-pm": {
+   "ig_reel": "done 16:52 via Business Suite (Chrome)"
+  }
  }
 }
