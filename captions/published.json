@@ -2335,19 +2335,34 @@
  "2027-01-02": {
   "computer": "desktop FalconNW-Arc",
   "fun": {
-   "ig_reel": "scheduled_12:00",
+   "ig_reel": "scheduled 12:00",
    "story": "s-iran-strikes-gulf-israel-airspace-flights-canceled-emirates-united-tel-aviv-jan-2",
-   "page_reel": "scheduled_12:00"
+   "page_reel": "scheduled 12:00"
   },
   "news": {
-   "ig_reel": "scheduled_12:00",
+   "ig_reel": "scheduled 12:00",
    "story": "s-iran-strikes-gulf-states-dubai-debris-death-jalili-confirmed",
-   "page_reel": "scheduled_12:00"
+   "page_reel": "scheduled 12:00"
   },
   "game": {
-   "ig_reel": "scheduled_12:00",
+   "ig_reel": "scheduled 12:00",
    "story": "s-xbox-game-pass-january-2027-six-day-one-games-armatus-witchbrook",
-   "page_reel": "scheduled_12:00"
+   "page_reel": "scheduled 12:00"
+  },
+  "drip": {
+   "ig_reel": "scheduled 12:00",
+   "story": "s-nike-kobe-4-protro-all-star-iu7481-600-feb-2027",
+   "page_reel": "scheduled 12:00"
+  },
+  "fashion": {
+   "ig_reel": "scheduled 12:00",
+   "story": "s-critics-choice-awards-2027-sunday-4pm-pt-red-carpet-e-fashion-police-tan-france",
+   "page_reel": "scheduled 12:00"
+  },
+  "casa": {
+   "ig_reel": "scheduled 12:00",
+   "story": "california-ab-956-two-detached-adus-january-1-2027-four-foot-setbacks-hoas-impact-fees-750-square-feet",
+   "page_reel": "scheduled 12:00"
   }
  }
 }
