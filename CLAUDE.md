@@ -114,7 +114,7 @@ update them here when they do.
 
 | Channel | Handle | Channel id |
 |---|---|---|
-| Uncs Group | @uncs_group | in Studio's address bar |
+| Uncs Group | @uncs_group | UCHC493rGD35My8JQfMW0Ztw |
 | outdoor | @outdoorunc_og | UCFb_GuPcnif9cnpZOamakTg |
 | fun | @fununc_og | UCSVQ5TOXBM0Wzte_HuvR7TQ |
 | sports | @sportsunc_og | UC0W6rH5yMDmi8Swr4k7BGvg |
