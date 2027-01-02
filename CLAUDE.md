@@ -293,8 +293,8 @@ Uploads are capped at 3.8 MB a call: re-encode a bigger Reel first (`ffmpeg -i I
 3. Click Add photo/video, `find` the input, and `file_upload` the cover then each card in POSTS order, in one call
    (10 files, under 3.8 MB).
 4. Click the text box and paste out/cap/carousel.txt.
-5. Check: 10 rows read "1080 x 1350" and the preview starts with the cover. Turn on "Set date and time", set today and the
-   release time, check both, then Schedule. "Maybe later" on any ad prompt.
+5. Check: 10 rows read "1080 x 1350" and the preview starts with the cover. Turn on "Set date and time" (the date is today), then set the
+   hour, minutes and AM/PM one at a time, check them, then Schedule. Close any tip or "ad post" notice first; they shift the page. "Maybe later" on any ad prompt.
 
 ### 2A. A voiced Reel: schedule by 2B, then add Meta's AI label the minute it's live
 Meta requires its AI label on a Reel with a realistic AI voiceover. Business Suite has no such switch, facebook.com/reels/create refuses
@@ -400,4 +400,4 @@ Status below. Replace the old note; keep only the latest.
   only between 8 a.m. and 9 p.m. Pacific. Before uploading, count today's Shorts on that channel in Studio's Content list.
 
 ## Status
-2027-01-01: switched to two releases a day (runbooks/daily-releases.md), first one noon on Jan. 2.
+2027-01-02: first noon release uploaded from David's chat (the laptop was off, so its task was held); voiced Reels get their AI label after release.

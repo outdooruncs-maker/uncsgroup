@@ -2383,6 +2383,10 @@
    "voiced": true,
    "page_reel": "scheduled 12:00",
    "youtube": "skipped: YouTube daily upload limit reached"
+  },
+  "uncs_group": "scheduled 12:00",
+  "uncs_fb": {
+   "post": "scheduled 12:00"
   }
  }
 }
