@@ -1,0 +1,91 @@
+{
+ "paper": "news",
+ "date": "2027-01-02",
+ "key": "news-noon",
+ "speed": 1.04,
+ "story": "s-iran-strikes-gulf-states-dubai-debris-death-jalili-confirmed",
+ "beats": [
+  {
+   "say": "Why is Iran firing at seven countries?",
+   "title": "Iran strikes *across the region*",
+   "photo": "2027-01-01-newsunc-strait-of-hormuz-jan-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Strait of Hormuz, Dec. 2018: NASA, public domain"
+  },
+  {
+   "say": "It follows a second night of U.S. and Israeli strikes on Iran.",
+   "title": "The *second night* of attacks",
+   "photo": "2026-12-09-newsunc-tehran-grand-bazaar-flu-shutdown.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Tehran, Sept. 2019: Telluride, CC BY-SA 3.0",
+   "speak": "It follows a second night of U S and Israeli strikes on Iran."
+  },
+  {
+   "say": "Iran's Revolutionary Guard says it targeted U.S. bases and a radar site.",
+   "title": "What Iran says it *aimed at*",
+   "photo": "2026-12-02-newsunc-riyadh-skyline-houthi-missile.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Riyadh, Feb. 2018: B.alotaby, CC BY-SA 4.0",
+   "speak": "Iran's Revolutionary Guard says it targeted U S bases and a radar site."
+  },
+  {
+   "say": "In Dubai, officials say falling debris killed one person and wounded 12.",
+   "title": "Dubai, as of *Saturday morning*",
+   "photo": "2027-01-02-newsunc-dubai-airport-dxb.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Dubai airport, file photo: Imre Solt, CC BY-SA 3.0",
+   "speak": "In Dubai, officials say falling debris killed one person and wounded twelve."
+  },
+  {
+   "say": "In Iran, CNN reports at least 37 killed, citing state-affiliated media.",
+   "title": "The toll *inside Iran*",
+   "photo": "2026-12-09-newsunc-tehran-grand-bazaar-flu-shutdown.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.25,
+   "credit": "Tehran, Sept. 2019: Telluride, CC BY-SA 3.0",
+   "speak": "In Iran, C N N reports at least thirty-seven killed, citing state affiliated media."
+  },
+  {
+   "say": "Qatar is calling for an immediate return to talks.",
+   "title": "The call to *de-escalate*",
+   "photo": "2026-08-04-newsunc-doha-skyline.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Doha, Jan. 2023: Zairon, CC BY 4.0"
+  },
+  {
+   "say": "What should happen next?",
+   "title": "What should *happen next?*",
+   "photo": "2027-01-01-newsunc-strait-of-hormuz-jan-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.2,
+   "credit": "Strait of Hormuz, Dec. 2018: NASA, public domain",
+   "end": true
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "paper": "fun",
+ "date": "2027-01-02",
+ "key": "fun-noon",
+ "speed": 1.04,
+ "story": "s-iran-strikes-gulf-israel-airspace-flights-canceled-emirates-united-tel-aviv-jan-2",
+ "beats": [
+  {
+   "say": "Flying through Dubai or Tel Aviv this weekend?",
+   "title": "*Check your flight* first",
+   "photo": "2027-01-02-newsunc-dubai-airport-dxb.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Dubai airport, file photo: Imre Solt, CC BY-SA 3.0"
+  },
+  {
+   "say": "New U.S. and Israeli strikes on Iran, and Iran's response, have closed airspace across the region.",
+   "title": "Why flights are *stopping*",
+   "photo": "2027-01-01-newsunc-strait-of-hormuz-jan-1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Strait of Hormuz, Dec. 2018: NASA, public domain",
+   "speak": "New U S and Israeli strikes on Iran, and Iran's response, have closed airspace across the region."
+  },
+  {
+   "say": "By midday Saturday, Emirates had canceled 88 Dubai flights.",
+   "title": "Dubai: *88 flights* off",
+   "photo": "2027-01-02-fununc-emirates-777-dubai-airport.jpg",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "zoom": 1.0,
+   "credit": "Dubai airport, Sept. 2019: Kgbo, CC BY-SA 4.0",
+   "speak": "By midday Saturday, Emirates had canceled eighty-eight Dubai flights."
+  },
+  {
+   "say": "Israel closed its airspace Friday night. A United flight to Tel Aviv turned back to Newark.",
+   "title": "Tel Aviv: *turned around*",
+   "photo": "2026-12-11-fununc-united-787-9-narita.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "United 787 in Tokyo, June 2025: 4300streetcar, CC BY 4.0"
+  },
+  {
+   "say": "If yours is canceled, rebook or ask for a refund with the airline that sold your ticket.",
+   "title": "Canceled? *Your options*",
+   "photo": "commons-newark-united-baggage-claim.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Newark airport, file photo: formulanone, CC BY-SA 2.0"
+  },
+  {
+   "say": "Where were you headed?",
+   "title": "Where were *you headed?*",
+   "photo": "2027-01-02-newsunc-dubai-airport-dxb.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.2,
+   "credit": "Dubai airport, file photo: Imre Solt, CC BY-SA 3.0",
+   "end": true
+  }
+ ]
+}
