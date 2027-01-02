@@ -39,7 +39,8 @@ Helper agents, one at a time (CLAUDE.md, Keeping the posting run small), in this
 Instagram and Facebook), YouTube (Posting 3), then, noon only, the @uncs_group carousel and the Uncs Group Facebook post
 (Posting 1 and 4). Start the noon uploads by 7:30 a.m. and the 5 p.m. ones by 3:45 p.m.; finish 20 minutes before the release.
 - YouTube title: the question. Description: two sentences, the story URL, photo credits; no line about the voice.
-- Instagram and Facebook captions of a voiced video have the line "Computer-generated voice. More photos: <the other credits>."
+- Captions never mention the voice, on any platform (owner's call). A voiced video's Instagram and Facebook captions end with
+  "More photos: <the other credits>."
 - If a post can't be scheduled, hold it and post it at the release time. If the upload runs past the release time, publish the
   rest right away.
 - Never upload twice: check Planner or the channel's Shorts list first.
