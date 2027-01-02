@@ -2251,14 +2251,8 @@
    "youtube": "https://youtube.com/shorts/F1BRhEhphAo",
    "youtube_scheduled": "20:15 (Sports Unc, scheduled 16:36)"
   },
-  "outdoor-pm": "skipped: repo not reachable in this scheduled task (fetch_papers FAILED git clone; add_repo not available)",
-  "fun-pm": "skipped: repo not reachable in this scheduled task (fetch_papers FAILED git clone; add_repo not available)",
-  "news-voice": "skipped: repo not reachable in this scheduled task (fetch_papers FAILED git clone; add_repo not available)",
-  "game-voice": "skipped: repo not reachable in this scheduled task (fetch_papers FAILED git clone; add_repo not available)",
-  "finance-voice": "skipped: repo not reachable in this scheduled task (fetch_papers FAILED git clone; add_repo not available)",
-  "drip-pm": "skipped: repo not reachable in this scheduled task (fetch_papers FAILED git clone; add_repo not available)",
-  "fashion-pm": "skipped: repo not reachable in this scheduled task (fetch_papers FAILED git clone; add_repo not available)",
-  "casa-pm": "skipped: repo not reachable in this scheduled task (fetch_papers FAILED git clone; add_repo not available)",
-  "sports-short-2027-01-02": "skipped: no other fresh Sports story with 3 usable Creative Commons photos"
+  "sports-short-2027-01-02": "skipped: no other fresh Sports story with 3 usable Creative Commons photos",
+  "news-voice": "skipped: fewer than 3 usable photos; a silent pm Reel went up instead",
+  "game-voice": "skipped: fewer than 3 usable photos; a silent pm Reel went up instead"
  }
 }
