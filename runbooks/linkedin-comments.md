@@ -9,7 +9,7 @@ Adds the story link as the first comment on a scheduled LinkedIn post of the Unc
 | 2027-01-05 | "Words matter, even in an internal conversation." | Read more: https://www.fashionaunt.com/news/gucci-ceo-bellettini-regrets-ripped-off-remark-corriere-interview/ |
 
 1. Take today's row (Los Angeles date), plus any earlier row that captions/runlog/ doesn't show as `linkedin comment <row date>: done`. No row left: stop with one line.
-2. Browser: the desktop's Chrome only (CLAUDE.md "Which browser posts"; owner's call, Jan. 1, 2027: all social posting from the desktop). Not connected, or LinkedIn not signed in there: stop and push-notify the owner (signing in is his job, once).
+2. Browser: as runbooks/linkedin-daily.md section 4 says (the desktop's Chrome if LinkedIn is signed in there, else the laptop's; neither: stop and push-notify the owner).
 3. In a new tab open https://www.linkedin.com/company/144313236/admin/page-posts/published/ and wait 8 s. Find the post by its first words. If it isn't published yet, wait 5 minutes and reload, up to three times; still missing: stop and notify. Never publish it yourself.
 4. If Uncs Group already commented "Read more:" on it, record it as done and skip it.
 5. Click that post's Comment button. The box must read "Comment as Uncs Group…" (any other name: stop). Use the `computer` `type` action (pasting doesn't work there), then a trailing space. Read the box back with the javascript tool, check it's under the right post, click its Comment button, and confirm the comment shows with author Uncs Group.

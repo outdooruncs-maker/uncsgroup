@@ -10,6 +10,7 @@ outdoor, fun, sports, news, game, finance, drip, fashion, casa.
 - `runbooks/voiced-reels.md`: how to make a voiced video.
 - `runbooks/sports-midday.md`: Sports Unc's 30-day calendar and its writing rules.
 - `runbooks/facebook-comments.md`: the Uncs Group Facebook post's link comment.
+- `runbooks/linkedin-daily.md`: the daily LinkedIn post on the Uncs Group page.
 - `runbooks/linkedin-comments.md`: adds the story link to scheduled LinkedIn posts once they're live.
 - `runbooks/deal-sweep.md`: the nightly deal freshness sweep across the sites.
 - Run times live only in the scheduled tasks.
@@ -212,7 +213,7 @@ session posting 45 times costs far more per post at the end than at the start. S
 - The main session posts the carousel (Posting 1) itself; everything else goes through **fresh helper agents, one
   batch at a time, never in parallel** (one Chrome). Start each batch with the Agent tool (general-purpose) and wait for it
   before starting the next, in POSTS order:
-  - Reels, Instagram and Facebook together (Posting 2): three papers per agent;
+  - Reels (Posting 2A voiced, 2B silent), Instagram and Facebook: three papers per agent;
   - YouTube Shorts (Posting 3): three papers per agent;
   - the Uncs Group Facebook post, and the link comment once it's live (Posting 4-5): one agent.
 - Give each agent a short brief file (out/cap/AGENT_<step>.md) so it reads nothing else: the date, which browser
@@ -293,7 +294,34 @@ Uploads are capped at 3.8 MB a call: re-encode a bigger Reel first (`ffmpeg -i I
 5. Check: 10 rows read "1080 x 1350" and the preview starts with the cover. Turn on "Set date and time", set today and the
    release time, check both, then Schedule. "Maybe later" on any ad prompt.
 
-### 2. Each paper's Reel: Instagram and Facebook in one upload, scheduled (Story paused; steps kept for later)
+### 2A. A voiced Reel: with Meta's AI label, scheduled on each site
+Meta requires its AI label on a Reel with a realistic AI voiceover. Business Suite has no such switch, so a voiced Reel goes up
+on facebook.com and instagram.com, both of which have the label and scheduling on one screen. Positions for the 1568x587 frame (Jan. 1, 2027).
+Silent Reels, the carousel and photo posts need no label (2B).
+
+**Facebook** (as the paper's Page):
+1. facebook.com: account picture (1548,15) > See all profiles (1460,153) > the paper ("See more profiles" for the rest). Check the
+   picture at the top right is the paper's.
+2. Open `https://www.facebook.com/reels/create`, `find` the file input, `file_upload` the mp4, wait for the upload to finish. Paste
+   out/cap/<paper>-fb.txt in the text box (150,105) and read it back. Next (165,568).
+3. Turn on **Add AI label** (308,145). Leave Share to groups, Instagram and story, and **Boost post** (308,300), off.
+4. Schedule (90,568): "Schedule for later", today's date, the release time, Done. Read the date, time, label on and Boost off back,
+   then confirm with the blue button, which now schedules. It must not say "Post" or publish now.
+5. After the last paper, switch back to David Teng.
+
+**Instagram** (as the paper's .og account):
+1. instagram.com: More (20,559) > Switch profiles (48,488) > the account. The list's order changes: read the row's name before clicking.
+2. Create (20,391), `find` the file input, `file_upload` the mp4, OK on "shared as reels", Next, Next (the Edit step picks the cover).
+3. Paste out/cap/<paper>-ig.txt in the caption box (975,111) and read it back. Turn on **Add AI label** (1078,285) and **Schedule
+   content** (1078,337), then set today's date and the release time. Leave "Share to David Teng" (Facebook) **off**: never his profile.
+4. The header's link must read "Schedule", not "Share". Click it. After the last paper, switch back to uncs_group.
+
+Both: at least 20 minutes' notice. Once live, a labeled Reel shows "AI content" under the name. If one went up without it, or a
+site's composer fails, post it by 2B and add the label as soon as it's live: on facebook.com as the Page, the Reel's "..." > Edit reel
+> Add AI label > Save (takes about 25 s; on a "Hosting an event?" offer choose "Publish Original Post"); on instagram.com "..." > Edit >
+Add AI label > Done. After changing sites in a tab, make the first click a call of its own, then batch.
+
+### 2B. A silent Reel: Instagram and Facebook in one upload, scheduled (Story paused; steps kept for later)
 Tested Jan. 1, 2027; positions for the 1568x618 frame.
 1. Open `latest/reels_composer/?asset_id=<Facebook Page id>&business_id=3120713961605285` (the Page id; an Instagram id fails),
    wait 8 s, apply the patch. Post to must read "<Paper> and <handle>.og": both, and nothing else.

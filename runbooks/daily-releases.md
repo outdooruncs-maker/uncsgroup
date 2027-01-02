@@ -8,7 +8,7 @@ Everything is uploaded ahead and given a release time, so the desktop only has t
 | **noon** | Reel on the nine .og accounts; the @uncs_group carousel | Reel on the nine paper Pages; the Uncs Group photo post | Short on the nine paper channels | the morning task |
 | **5 p.m.** | Reel on the nine .og accounts | Reel on the nine paper Pages | Short, only where section 2's YouTube rule is met | the afternoon task |
 
-Uncs Group's own YouTube channel stays quiet. No Stories, no collaborator invites, no ads, no other posts. The scheduled
+Uncs Group's own YouTube channel stays quiet. No Stories, no collaborator invites, no ads, no other posts (LinkedIn: runbooks/linkedin-daily.md). The scheduled
 prompt names the release. Follow CLAUDE.md for setup (Steps 1), run trail, browsers, ids, Posting, Recording and Rules.
 Today = the Los Angeles date. A run needs no "go"; a run the owner starts by hand shows him the picks first, unless he says to go ahead.
 
@@ -35,12 +35,13 @@ Today = the Los Angeles date. A run needs no "go"; a run the owner starts by han
   each file under 3.8 MB. Check every story link returns 200. Commit and push before uploading.
 
 ## 3. Upload with the release time
-Helper agents, one at a time (CLAUDE.md, Keeping the posting run small), in this order: Reels (Posting 2: one upload schedules both
-Instagram and Facebook), YouTube (Posting 3), then, noon only, the @uncs_group carousel and the Uncs Group Facebook post
+Helper agents, one at a time (CLAUDE.md, Keeping the posting run small), in this order: Reels (Posting 2A voiced, with Meta's AI
+label; 2B silent), YouTube (Posting 3), then, noon only, the @uncs_group carousel and the Uncs Group Facebook post
 (Posting 1 and 4). Start the noon uploads by 7:30 a.m. and the 5 p.m. ones by 3:45 p.m.; finish 20 minutes before the release.
 - YouTube title: the question. Description: two sentences, the story URL, photo credits; no line about the voice.
 - Captions never mention the voice, on any platform (owner's call). A voiced video's Instagram and Facebook captions end with
   "More photos: <the other credits>."
+- Every voiced Reel carries Meta's AI label on Instagram and Facebook (Meta requires it). YouTube's "AI use" stays alone.
 - If a post can't be scheduled, hold it and post it at the release time. If the upload runs past the release time, publish the
   rest right away.
 - Never upload twice: check Planner or the channel's Shorts list first.
