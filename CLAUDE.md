@@ -433,5 +433,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
   - **Uncs Group channel break: no Shorts there through Jan. 3, 2027**; they start again Jan. 4. Sports Unc carries on, and
     Instagram and Facebook are not affected.
 
-## Status
-2027-01-01: all Reels through the pm round are up (the eight papers the 4:17 run couldn't clone were posted from a chat); Drip's main Reel is next at 7:03 p.m. Scheduled tasks can't reach the paper repos (add_repo isn't available to them), so the morning run and the pm round will fail until that's fixed; the main-Reel slots build from `assets/kits/<DATE>/`.
+P27-01-01: all of today's Reels are up, Drip's main Reel last (7:03 p.m. slot, Instagram and Facebook). Scheduled tasks can't reach the paper repos (add_repo isn't available to them), so the morning run and the pm round will fail until that's fixed; the main-Reel slots build from `assets/kits/<DATE>/`.
