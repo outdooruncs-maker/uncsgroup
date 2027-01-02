@@ -1,0 +1,14 @@
+{
+ "date": "2027-01-02",
+ "paper": "finance",
+ "footer": "financeunc.com",
+ "type": "image",
+ "caption": "",
+ "slides": [
+  {
+   "role": "hook",
+   "title": "Canadian cars: the U.S. tariff goes to 35%.",
+   "body": "Up from 25%, and core auto parts are now included.\nUnder USMCA, it applies only to a vehicle's non-U.S. content.\nCanada's prime minister calls it \"entirely unjustified.\""
+  }
+ ]
+}
