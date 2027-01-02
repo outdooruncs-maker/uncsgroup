@@ -27,7 +27,7 @@ Today = the Los Angeles date. A run needs no "go"; a run the owner starts by han
   (60-80 words, 5-7 beats, every fact from the story, at least 3 different photos). `make_short.py <spec> --ig` makes the
   Reel (Instagram and Facebook), `make_short.py <spec>` the Short. One render takes about 80 seconds: run them in the background.
 - **YouTube rule:** every photo Creative Commons, public domain or the paper's own. Otherwise no Short for that story.
-- **Silent** when it can't be voiced (too few photos, or deaths, disasters and crimes with victims): the Reel from
+- **Silent** when it can't be voiced (too few photos after a real search, or a story mainly about one person's death or a crime victim): the Reel from
   `make_reels.py`, no Short.
 - Noon stories are also `DATE` and `POSTS` in make_posts.py (it makes the carousel cards, the cover and the link pages:
   CLAUDE.md Steps 4-5). 5 p.m. stories are `captions/extras/<DATE>-pm.json` (`<paper>-pm`), run with `--extras`.

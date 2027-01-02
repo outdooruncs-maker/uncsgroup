@@ -10,7 +10,8 @@ https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/<
 ## 2. Pick
 - The story is already picked (daily-releases.md 1). It must answer a **why** or **how**
   question a viewer would ask out loud.
-- Not deaths, disasters or crimes with victims: a computer voice is wrong for them.
+- War, disasters and major news with deaths can be voiced (owner's call, Jan. 2, 2027): a calm, plain script (what happened, who said it, what's
+  next), attributed numbers, no jokes or hype, and a sober closing question. Silent when the story is mainly one person's death or a crime victim.
 - It needs at least 3 different photos: `python3 tools/find_photos.py <paper> <word>` lists the paper's own published
   photos with credits, `--get <src>` copies them. Each must show the person, place or thing the line is about.
   Fewer than 3: make the silent Reel instead (daily-releases.md 2).
