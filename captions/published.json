@@ -2305,6 +2305,26 @@
    "youtube": "https://www.youtube.com/shorts/bZY0URPTBnY",
    "time": "18:05",
    "spec": "plans/shorts/2027-01-02-game-yt.json"
+  },
+  "finance-yt": {
+   "youtube": "https://www.youtube.com/shorts/vG6msdiLM7Q",
+   "time": "18:08",
+   "spec": "plans/shorts/2027-01-02-finance-yt.json"
+  },
+  "drip-yt": {
+   "youtube": "https://www.youtube.com/shorts/MHw9ML-8j98",
+   "time": "18:11",
+   "spec": "plans/shorts/2027-01-02-drip-yt.json"
+  },
+  "fashion-yt": {
+   "youtube": "https://www.youtube.com/shorts/MMVHqsPyakI",
+   "time": "18:13",
+   "spec": "plans/shorts/2027-01-02-fashion-yt.json"
+  },
+  "casa-yt": {
+   "youtube": "https://www.youtube.com/shorts/pT1CWMV6Qyo",
+   "time": "18:15",
+   "spec": "plans/shorts/2027-01-02-casa-yt.json"
   }
  }
 }
