@@ -330,7 +330,7 @@ Tested Jan. 1, 2027; positions for the 1568x618 frame.
 2. Turn on "Customize post for Facebook and Instagram" (465,251). Click Add Video (489,188), `find` "claude-file-input",
    `file_upload` the mp4, wait 10 s. The page moves down: take a screenshot.
 3. Facebook tab: click the Text box (620,430), paste out/cap/<paper>-fb.txt. Instagram tab (549,337): click the Caption box
-   (620,382), paste out/cap/<paper>-ig.txt. Read both back. On the Instagram tab pick the first suggested Thumbnail (477,540).
+   (620,382), paste out/cap/<paper>-ig.txt. Read both back. On the Instagram tab scroll down 10 ticks and pick the first suggested Thumbnail (477,505).
 4. Next (1112,586), Next (1116,565), then Schedule (531,107) under Scheduling options. It shows one date and time for
    Facebook (y 167) and one for Instagram (y 209). The date is already today. Set each time: click the hour (673) and type it,
    click the minutes (687) and type 00, click AM/PM (700) and type P. Scheduling needs at least 20 minutes' notice.
