@@ -1,0 +1,22 @@
+{
+ "date": "2027-01-01",
+ "slot": "voice",
+ "note": "Voiced Reels test (runbooks/voiced-reels.md). Sports only: the other three papers' repos can't be fetched in this scheduled task.",
+ "posts": [
+  {
+   "paper": "sports",
+   "story": "s-gary-patterson-retiring-usc-defensive-coordinator-after-one-season",
+   "kicker": "USC",
+   "headline": "Hall of Famer Gary Patterson Is Retiring After One Season at USC",
+   "hook": "A Hall of Famer is *leaving USC* after one year.",
+   "payoff": "Gary Patterson is *retiring*, sources told ESPN.",
+   "question": "Who should USC hire to fix its defense?",
+   "stats": [["181-79", "At TCU"], ["57", "USC plays of 30+ yards allowed"], ["65th", "In scoring defense"]],
+   "focus": [0.3, 0.3],
+   "fb_hook": "Gary Patterson, a College Football Hall of Famer, is retiring after one season as USC's defensive coordinator.",
+   "caption": "One season, then done.\n\nGary Patterson is retiring as USC's defensive coordinator and won't be back in 2027, sources told ESPN. USC hadn't announced it. This season the Trojans allowed 57 plays of 30 yards or more and ranked 65th nationally in scoring defense, per ESPN.\n\nAt TCU, Patterson went 181-79 with 10 bowl wins, and his Horned Frogs beat Wisconsin in the Rose Bowl to finish 13-0. He's in the College Football Hall of Fame's 2026 class.\n\nWho should USC hire to fix its defense?\n\nComputer-generated voice. More photos: Howard Jones Field, Aug. 2018: Spatms, CC BY-SA 4.0; Amon G. Carter Stadium, June 2017: Michael Barera, CC BY-SA 4.0.\n\nFull story from Sports Unc: link in bio.\n\n#usc #trojans #garypatterson #tcu #collegefootball #sportsunc",
+   "edition": "2027-01-01-sports.json",
+   "key": "sports-voice"
+  }
+ ]
+}

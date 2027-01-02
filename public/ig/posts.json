@@ -62,6 +62,21 @@
  {
   "date": "2027-01-01",
   "order": 100,
+  "paper": "sports",
+  "paper_name": "Sports Unc",
+  "accent": "#b3261e",
+  "story": "s-gary-patterson-retiring-usc-defensive-coordinator-after-one-season",
+  "headline": "Hall of Famer Gary Patterson Is Retiring After One Season at USC",
+  "url": "https://www.sportsunc.com/football/hall-of-famer-gary-patterson-retiring-as-usc-s-defensive-coordinator/",
+  "image": "2027-01-01-sports-voice.jpg",
+  "key": "sports-voice",
+  "extra": true,
+  "alt": "Sports Unc: Hall of Famer Gary Patterson Is Retiring After One Season at USC. Photo: Gary Patterson in a dark suit and purple tie speaks into microphones in front of a Big 12 Conference backdrop",
+  "credit": "Photo: Bobak Ha'Eri, CC BY 3.0, via Wikimedia Commons"
+ },
+ {
+  "date": "2027-01-01",
+  "order": 100,
   "paper": "outdoor",
   "paper_name": "Outdoor Unc",
   "accent": "#d24a0b",
