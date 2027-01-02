@@ -24,3 +24,15 @@ None was selected or opened.
 
 ## Agent tool
 yes
+
+## Test 2: no computer required
+Fri 2027-01-01, fired 19:16 Pacific.
+
+- Tool search (run several times):
+  - mcp__claude-in-chrome__list_connected_browsers: NOT available
+  - mcp__claude-in-chrome__file_upload: NOT available
+  - mcp__claude-in-chrome__browser_batch: NOT available
+- Browsers: could not be listed, since the tool is missing. None was opened.
+- Paper repos checked out next to uncsgroup: all nine (outdoor-unc, fununc, sportsunc, newsunc, gameunc,
+  financeunc, dripunc, fashionaunt, casaaunt).
+- Result: a run without "Require this computer" had no Chrome tools, so it could not post.
