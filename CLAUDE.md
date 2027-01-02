@@ -355,8 +355,9 @@ Positions for the 1568x618 frame; about 3 minutes a Short.
 2. `find` the hidden file input, `file_upload` the mp4, wait 9 s. Title (690,163): ctrl+a, type it. Description (690,245): type it.
    Read both back.
 3. "No, it's not made for kids"; leave "AI use" alone. Next three times (1018,572); the Checks step must show no issues.
-4. Schedule (818,322): the date, then the time box (685,274): ctrl+a, type `12:00 PM` or `5:00 PM`, Enter. Check the date, the time
+4. Schedule (818,322): the date (it defaults to tomorrow: type today), then the time box (685,274): ctrl+a, type `12:00 PM` or `5:00 PM`, Enter. Check the date, the time
    and GMT-0800 (GMT-0700 in summer). Schedule (1010,572). Note the link.
+   "Daily upload limit reached": skip YouTube for the rest of the day and tell the owner; its one-time verification is his job.
 5. Check the channel's Shorts list: it shows once, as Scheduled. Switch back to Sports Unc after the last one.
 
 ### 4. Uncs Group Facebook Page: one daily post
