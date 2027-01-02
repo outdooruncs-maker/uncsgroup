@@ -2335,20 +2335,22 @@
  "2027-01-02": {
   "computer": "desktop FalconNW-Arc",
   "fun": {
-   "ig_reel": "scheduled 12:00",
+   "ig_reel": "done 12:00 https://www.instagram.com/p/DhtL3R9Fx2q/",
    "story": "s-iran-strikes-gulf-israel-airspace-flights-canceled-emirates-united-tel-aviv-jan-2",
-   "page_reel": "scheduled 12:00",
+   "page_reel": "done 12:00 https://www.facebook.com/reel/2093386544950725",
    "voiced": true,
    "youtube": "waiting: channel not verified",
-   "note": "silent version moved to Drafts; voiced version scheduled 12:00"
+   "note": "silent version moved to Drafts; voiced version scheduled 12:00",
+   "ai_label": "Instagram only; Facebook waits for the owner's answer to the new-Page dialog"
   },
   "news": {
-   "ig_reel": "scheduled 12:00",
+   "ig_reel": "done 12:00 https://www.instagram.com/p/DhtL7JzgWK1/",
    "story": "s-iran-strikes-gulf-states-dubai-debris-death-jalili-confirmed",
-   "page_reel": "scheduled 12:00",
+   "page_reel": "done 12:00 https://www.facebook.com/reel/2476230849852792",
    "voiced": true,
    "youtube": "https://youtube.com/shorts/jwQ9lzenusQ",
-   "note": "silent version moved to Drafts; voiced version scheduled 12:00"
+   "note": "silent version moved to Drafts; voiced version scheduled 12:00",
+   "ai_label": "both"
   },
   "game": {
    "ig_reel": "scheduled 12:00",
@@ -2371,25 +2373,28 @@
    "page_reel": "scheduled 12:00"
   },
   "outdoor": {
-   "ig_reel": "scheduled 12:00",
+   "ig_reel": "done 12:00 https://www.instagram.com/p/DhtL5qcEVGi/",
    "story": "s-death-valley-all-entrances-closed-flash-flooding-jan-1-2027",
    "voiced": true,
-   "page_reel": "scheduled 12:00",
-   "youtube": "https://youtube.com/shorts/tafZlAS6SnA"
+   "page_reel": "done 12:00 https://www.facebook.com/reel/1176663581949309",
+   "youtube": "https://youtube.com/shorts/tafZlAS6SnA",
+   "ai_label": "both"
   },
   "sports": {
-   "ig_reel": "scheduled 12:00",
+   "ig_reel": "done 12:00 https://www.instagram.com/p/DhtL42dFfGA/",
    "story": "s-circle-today-rose-bowl-wake-forest-texas-georgia-orange-bowl-citrus-liberty",
    "voiced": true,
-   "page_reel": "scheduled 12:00",
-   "youtube": "skipped: YouTube daily upload limit"
+   "page_reel": "done 12:00 https://www.facebook.com/reel/1725716452379783",
+   "youtube": "skipped: YouTube daily upload limit",
+   "ai_label": "both"
   },
   "finance": {
-   "ig_reel": "scheduled 12:00",
+   "ig_reel": "done 12:00 https://www.instagram.com/p/DhtL3Xciqkp/",
    "story": "s-illinois-junk-fee-ban-takes-effect-jan-1-2027",
    "voiced": true,
-   "page_reel": "scheduled 12:00",
-   "youtube": "https://youtube.com/shorts/yMLjoWNfx8o"
+   "page_reel": "done 12:00 https://www.facebook.com/reel/1802760244753828",
+   "youtube": "https://youtube.com/shorts/yMLjoWNfx8o",
+   "ai_label": "both"
   },
   "uncs_group": "scheduled 12:00",
   "uncs_fb": {
