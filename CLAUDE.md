@@ -413,4 +413,4 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
     Instagram and Facebook are not affected.
 
 ## Status
-2027-01-01: midday and afternoon main Reels are up (News and Outdoor at 2:37-2:44 p.m. on Instagram and Facebook); Drip is next at 7:03 p.m. The main-Reel slots build from `assets/kits/<DATE>/`; the pm round still needs the papers (add_repo, Steps 1).
+2027-01-01: all Reels through the pm round are up (the eight papers the 4:17 run couldn't clone were posted from a chat); Drip's main Reel is next at 7:03 p.m. Scheduled tasks can't reach the paper repos (add_repo isn't available to them), so the morning run and the pm round will fail until that's fixed; the main-Reel slots build from `assets/kits/<DATE>/`.
