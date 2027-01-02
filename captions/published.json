@@ -2337,12 +2337,18 @@
   "fun": {
    "ig_reel": "scheduled 12:00",
    "story": "s-iran-strikes-gulf-israel-airspace-flights-canceled-emirates-united-tel-aviv-jan-2",
-   "page_reel": "scheduled 12:00"
+   "page_reel": "scheduled 12:00",
+   "voiced": true,
+   "youtube": "skipped: YouTube daily upload limit reached",
+   "note": "silent version moved to Drafts; voiced version scheduled 12:00"
   },
   "news": {
    "ig_reel": "scheduled 12:00",
    "story": "s-iran-strikes-gulf-states-dubai-debris-death-jalili-confirmed",
-   "page_reel": "scheduled 12:00"
+   "page_reel": "scheduled 12:00",
+   "voiced": true,
+   "youtube": "skipped: YouTube daily upload limit reached",
+   "note": "silent version moved to Drafts; voiced version scheduled 12:00"
   },
   "game": {
    "ig_reel": "scheduled 12:00",

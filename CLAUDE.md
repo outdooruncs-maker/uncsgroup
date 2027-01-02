@@ -326,7 +326,7 @@ Tested Jan. 1, 2027; positions for the 1568x618 frame.
    Zoom in and check both dates, both times and PM before going on. Leave "Share to Facebook story" and the poll off.
 5. Schedule (1105,586); "Reel scheduled!", Done.
 6. Check `latest/posts/scheduled_posts?asset_id=<Facebook Page id>&business_id=3120713961605285`: one Facebook and one
-   Instagram row, each with the release time. To remove one: its "..." > Manage post > Delete.
+   Instagram row, each with the release time. To pull one: its "..." > hover Manage post > Move to Drafts, confirm, then reload (the list updates late).
 - To post right away instead, leave "Share now" and click Share.
 - If a Reel fails, schedule the fallback card `out/reels/<DATE>-<paper>-card.jpg` from
   `latest/composer/?asset_id=<Facebook Page id>&...` with the same captions.
