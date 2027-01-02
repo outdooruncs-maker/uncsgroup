@@ -2339,7 +2339,7 @@
    "story": "s-iran-strikes-gulf-israel-airspace-flights-canceled-emirates-united-tel-aviv-jan-2",
    "page_reel": "scheduled 12:00",
    "voiced": true,
-   "youtube": "skipped: YouTube daily upload limit reached",
+   "youtube": "waiting: channel not verified",
    "note": "silent version moved to Drafts; voiced version scheduled 12:00"
   },
   "news": {
@@ -2381,7 +2381,8 @@
    "ig_reel": "scheduled 12:00",
    "story": "s-circle-today-rose-bowl-wake-forest-texas-georgia-orange-bowl-citrus-liberty",
    "voiced": true,
-   "page_reel": "scheduled 12:00"
+   "page_reel": "scheduled 12:00",
+   "youtube": "waiting: channel not verified"
   },
   "finance": {
    "ig_reel": "scheduled 12:00",
