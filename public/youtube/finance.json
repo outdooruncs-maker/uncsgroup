@@ -2,6 +2,21 @@
  "paper": "finance",
  "videos": [
   {
+   "id": "P-xpW-Q-TBQ",
+   "url": "https://www.youtube.com/watch?v=P-xpW-Q-TBQ",
+   "title": "LIVE: Top U.S. defense and intelligence officials speak on U.S. airstrikes against Iran — 1/2/2027",
+   "channel": "CNBC Television",
+   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
+   "published": "2027-01-02T02:08:46Z",
+   "thumb": "https://i.ytimg.com/vi/P-xpW-Q-TBQ/maxresdefault.jpg?v=6b385c31",
+   "description": "The U.S. and Israel launched major combat operations against Iran on Friday with the opening salvo targeting military commanders, missile launch sites, and air defenses across the Islamic Republic.\n\nIn a statement posted to his Truth Social account, President Donald Trump said the U.S. bombed Iran “in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Mi",
+   "source": "@CNBCtelevision",
+   "seconds": 0,
+   "short": true,
+   "views": 0
+  },
+  {
    "id": "BPqa0w-KIkQ",
    "url": "https://www.youtube.com/watch?v=BPqa0w-KIkQ",
    "title": "Movie Spending Is Back",
@@ -1185,21 +1200,6 @@
    "seconds": 335,
    "short": false,
    "views": 5196
-  },
-  {
-   "id": "h6Kg38OJ2k0",
-   "url": "https://www.youtube.com/watch?v=h6Kg38OJ2k0",
-   "title": "Peter Boockvar: AI capex may peak as he favors staples, energy hedges",
-   "channel": "CNBC Television",
-   "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "channelThumb": "https://yt3.ggpht.com/m5dRXUmCucfjKzBPXgu_Rztfe2glZ3Otj22pX3hoRkzMYY9A7YcW3CZI-3VMa-KVBQPXE3eQLA=s88-c-k-c0x00ffffff-no-rj",
-   "published": "2026-12-24T16:42:45Z",
-   "thumb": "https://i.ytimg.com/vi/h6Kg38OJ2k0/maxresdefault.jpg",
-   "description": "Peter Boockvar, OnePoint BFG Wealth Partners CIO, warns AI data-center capital spending growth could peak soon and suggests hedging with beaten-down consumer staples, energy and precious metals rather than expensive AI names.",
-   "source": "@CNBCtelevision",
-   "seconds": 327,
-   "short": false,
-   "views": 3886
   }
  ]
 }
