@@ -102,7 +102,7 @@ def main():
     out = ROOT / "out" / "shorts"
     out.mkdir(parents=True, exist_ok=True)
     import soundfile as sf
-    wav = out / ".voice.wav"
+    wav = out / f".voice-{os.getpid()}.wav"  # per run, so two renders never share a voice
     sf.write(wav, np.concatenate(audio), SR)
 
     logo = m.render_logo(spec["paper"], round(r.XH / p.get("xband", (0.0, 0.58))[1]))

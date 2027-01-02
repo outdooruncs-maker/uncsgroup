@@ -1,0 +1,91 @@
+{
+ "paper": "sports",
+ "date": "2027-01-02",
+ "key": "sports-noon",
+ "speed": 1.08,
+ "story": "s-circle-today-rose-bowl-wake-forest-texas-georgia-orange-bowl-citrus-liberty",
+ "beats": [
+  {
+   "say": "Who's winning the national title?",
+   "title": "Three in. *One spot left.*",
+   "photo": "2027-01-01-sportsunc-arch-manning-texas-arkansas-2026-file.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": 1.0,
+   "credit": "Nov. 2026: Johntex, CC BY 4.0"
+  },
+  {
+   "say": "Start with Georgia. The top seed just beat BYU, 31 to 15.",
+   "title": "No. 1 Georgia: *31-15*",
+   "photo": "2027-01-01-sportsunc-georgia-byu-peach-bowl-robinson.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": 1.0,
+   "credit": "Peach Bowl, Jan. 1, 2027: Georgia Athletics",
+   "speak": "Start with Georgia. The top seed just beat B Y U, thirty-one to fifteen."
+  },
+  {
+   "say": "Then there's Utah. They're 14 and 0.",
+   "title": "Utah: *14-0*",
+   "photo": "2026-12-30-sportsunc-utah-fiesta-bowl-wayshawn-parker.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": 1.0,
+   "credit": "Fiesta Bowl, Dec. 30, 2026: Utah Athletics",
+   "speak": "Then there's Utah. They're fourteen and oh."
+  },
+  {
+   "say": "Utah gets Notre Dame in one semifinal, January 15.",
+   "title": "Next up: *Notre Dame*",
+   "photo": "2026-12-30-sportsunc-utah-fiesta-bowl-wayshawn-parker.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": 1.2,
+   "credit": "Fiesta Bowl, Dec. 30, 2026: Utah Athletics",
+   "speak": "Utah gets Notre Dame in one semifinal, January fifteenth."
+  },
+  {
+   "say": "Georgia gets today's Rose Bowl winner. Wake Forest, or Arch Manning and Texas.",
+   "title": "*Wake Forest* or Texas?",
+   "photo": "2026-12-05-sportsunc-acc-title-wake-forest-miami.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": 1.0,
+   "credit": "ACC title game, Dec. 2026: University of Miami Athletics"
+  },
+  {
+   "say": "That one kicks off at 4 Eastern.",
+   "title": "Rose Bowl: *4 p.m. ET*",
+   "photo": "2027-01-01-sportsunc-arch-manning-texas-arkansas-2026-file.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": 1.2,
+   "credit": "Nov. 2026: Johntex, CC BY 4.0",
+   "speak": "That one kicks off at four Eastern."
+  },
+  {
+   "say": "So who's your pick?",
+   "title": "Who's *your* pick?",
+   "photo": "2027-01-01-sportsunc-georgia-byu-peach-bowl-robinson.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": 1.15,
+   "credit": "Peach Bowl, Jan. 1, 2027: Georgia Athletics",
+   "end": true
+  }
+ ]
+}

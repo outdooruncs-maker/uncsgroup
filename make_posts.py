@@ -80,7 +80,7 @@ PAPERS = {
 }
 
 # ---------------------------------------------------------------------- today
-DATE = "2027-01-01"
+DATE = "2027-01-02"
 
 # One entry per paper, in the order you'll post them (the page shows the last one first).
 # "story" is the id in that paper's edition file.
@@ -89,238 +89,244 @@ DATE = "2027-01-01"
 # 0 to 1) to choose which part of the photo survives the crop, "edition" to pick a
 # file other than content/editions/<DATE>-<paper>.json or <DATE>.json.
 POSTS = [{'paper': 'outdoor',
-  'story': 's-ocmulgee-mounds-national-park-georgia-first-redesignation-act-dec-30-2026',
-  'kicker': 'National parks',
-  'headline': 'Georgia Finally Has a National Park',
-  'hook': 'Georgia just got its *first national park.*',
-  'payoff': "It's *Ocmulgee Mounds* in Macon. People have lived there for 12,000~years.",
-  'question': 'Which park should get the title next?',
-  'stats': [('1st', 'National park in Georgia'), ('55 ft', 'Great Temple Mound'), ('8 miles', 'Of trails')],
-  'focus': (0.5, 0.6),
-  'fb_hook': 'Georgia never had a national park. Since Wednesday, it does.',
-  'caption': "Georgia has a national park at last, and it's an easy winter day trip.\n"
+  'story': 's-death-valley-all-entrances-closed-flash-flooding-jan-1-2027',
+  'kicker': 'Death Valley',
+  'headline': 'Flash Floods Closed Every Road Into Death Valley',
+  'hook': '*All of Death Valley* is closed.',
+  'payoff': 'Flash floods cut *every road* in and out.',
+  'question': 'Where would you go instead?',
+  'stats': [('Every road', 'Closed Jan. 1'),
+            ('Several feet', 'Of rock on some roads'),
+            ('None yet', 'Reopening date')],
+  'focus': (0.5, 0.5),
+  'fb_hook': "Every road in and out of Death Valley closed on New Year's Day.",
+  'caption': 'Every road into Death Valley is closed.\n'
              '\n'
-             'Ocmulgee Mounds in Macon got the title when President Trump signed the bill Dec. 30. It protects '
-             'ancient mounds along the Ocmulgee River, including one 55 feet tall, and more than 12,000 years '
-             'of human history.\n'
+             "Flash floods hit the national park on New Year's Day. By 10 a.m., Furnace Creek Wash was "
+             'running over Highway 190, and an hour later water was undercutting Daylight Pass Road. Some '
+             'stretches are under several feet of rock.\n'
              '\n'
-             'No new fees, hours or rules have been announced. Expect bigger crowds.\n'
+             'As of Saturday morning, the park had no reopening date. Check nps.gov/deva before you drive, '
+             "and don't trust a map app's route.\n"
              '\n'
-             'Which park should get the title next?\n'
+             'Where would you go instead?\n'
+             '\n'
+             'More photos: NOAA, public domain.\n'
              '\n'
              'Full story from Outdoor Unc: link in bio.\n'
              '\n'
-             '#nationalparks #georgia #ocmulgeemounds #macon #outdoorunc',
-  'edition': '2027-01-01-outdoor.json'},
+             '#deathvalley #nationalparks #california #flashflood #outdoorunc',
+  'edition': '2027-01-02-outdoor.json'},
  {'paper': 'fun',
-  'story': 's-rose-parade-2027-confirmed-saturday-jan-2-8am-every-float-band',
-  'kicker': 'Rose Parade',
-  'headline': "It's Official: The Rose Parade Rolls Saturday at 8 a.m.",
-  'hook': 'The Rose Parade *is~on* for Saturday.',
-  'payoff': '*8~a.m. Pacific,* with every float, band and horse still in.',
-  'question': 'Who are you watching with?',
-  'stats': [('Sat., 8 a.m.', 'Jan. 2, Pacific'),
-            ('1st ever', 'Weather postponement'),
-            ('All in', 'Floats, bands and horses')],
-  'focus': (0.35, 0.5),
-  'fb_hook': 'The Rose Parade has a new date, and every float, band and horse is still in it.',
-  'caption': 'Set the alarm for Saturday instead.\n'
+  'story': 's-iran-strikes-gulf-israel-airspace-flights-canceled-emirates-united-tel-aviv-jan-2',
+  'kicker': 'Travel alert',
+  'headline': 'Flying Through Dubai or Tel Aviv? Check Your Flight First',
+  'hook': 'Flying through *Dubai or~Tel~Aviv* this weekend?',
+  'payoff': 'Emirates canceled *88~Dubai flights* for Saturday. Check before you leave.',
+  'question': 'Where were you headed?',
+  'stats': [('88', 'Emirates Dubai flights canceled Jan. 2'),
+            ('Closed', "Israel's airspace to civil flights"),
+            ('Jan. 1-4', 'Delta Tel Aviv waiver, reported')],
+  'focus': (0.5, 0.5),
+  'fb_hook': 'Airlines are canceling and turning back flights across the Middle East this weekend.',
+  'caption': 'Check your flight before you leave for the airport.\n'
              '\n'
-             "The 138th Rose Parade rolls Jan. 2 at 8 a.m. Pacific, one day late because of the storm. It's "
-             'the first time weather has ever postponed it, and organizers say every float, band and '
-             'equestrian unit is still in.\n'
+             "New U.S. and Israeli strikes on Iran, and Iran's retaliation, closed airspace and canceled "
+             'flights across the region. By midday Saturday in Dubai, Emirates had canceled 88 flights for '
+             'Jan. 2. Israel closed its airspace to civilian flights Friday night, and a United flight to '
+             'Tel Aviv turned back to Newark.\n'
              '\n'
-             'Going in person? Overnight camping on the sidewalks opens at noon Friday. Pack rain gear.\n'
+             'If yours is canceled, rebook or ask for a refund with the airline that sold the ticket.\n'
              '\n'
-             'Who are you watching with?\n'
+             'Where were you headed?\n'
              '\n'
              'Full story from Fun Unc: link in bio.\n'
              '\n'
-             '#roseparade #pasadena #newyear #losangeles #fununc',
-  'edition': '2027-01-01.json'},
+             '#travelalert #dubai #telaviv #flights #fununc',
+  'edition': '2027-01-02.json'},
  {'paper': 'sports',
-  'story': 's-circle-today-cfp-quarterfinals-cotton-peach-rose-notre-dame-iowa-georgia-byu-wake-forest-texas',
-  'kicker': 'Peach Bowl',
-  'headline': 'No. 1 Georgia Gets BYU in the Peach Bowl Today',
-  'hook': "Georgia hasn't played in *27~days.*",
-  'payoff': 'BYU just knocked out *the defending champs, 31-21.*',
-  'question': 'Rest or rust?',
-  'stats': [('27 days', 'Since Georgia last played'),
-            ('31-21', 'BYU over Indiana'),
-            ('4 p.m. ET', 'Today, ABC')],
-  'focus': (0.5, 0.4),
-  'fb_hook': 'Georgia has had 27 days off. BYU just knocked out the defending champs.',
-  'caption': 'Fresh legs or a hot hand?\n'
+  'story': 's-circle-today-rose-bowl-wake-forest-texas-georgia-orange-bowl-citrus-liberty',
+  'kicker': 'College Football Playoff',
+  'headline': 'Three Teams Are In. One Playoff Spot Is Left.',
+  'hook': 'Three teams are in. *One~spot left.*',
+  'payoff': 'Georgia, Notre Dame and *14-0~Utah* wait for Wake Forest or Texas.',
+  'question': "Who's winning it all?",
+  'stats': [('31-15', 'Georgia over BYU'), ('14-0', 'Utah'), ('4 p.m. ET', 'Rose Bowl, ABC')],
+  'focus': (0.5, 0.35),
+  'fb_hook': 'Three teams are into the playoff semifinals. The last spot is decided today.',
+  'caption': 'Win today, get Georgia. Lose, season over.\n'
              '\n'
-             "No. 1 Georgia won the SEC on Dec. 5 and hasn't played since. BYU beat defending champion Indiana "
-             '31-21 two weeks ago. They meet in the Peach Bowl today, 4 p.m. ET on ABC, and the winner is two '
-             'wins from a title.\n'
+             "Wake Forest and Arch Manning's Texas play for the last semifinal spot in the Rose Bowl, 4 p.m. "
+             'ET on ABC. Unbeaten Utah already has Notre Dame on Jan. 15.\n'
              '\n'
-             'These two last played in 1982. Herschel Walker beat Steve Young, 17-14.\n'
+             "Who's winning it all?\n"
              '\n'
-             'Rest or rust?\n'
+             'More photos: Georgia Athletics; Utah Athletics; University of Miami Athletics.\n'
              '\n'
-             'Full story from Sports Unc: link in bio.\n'
+             'Full story: link in bio.\n'
              '\n'
-             '#peachbowl #georgiafootball #byufootball #cfp #sportsunc',
-  'photo': {'file': 'assets/photos/2027-01-01-sports.jpg',
-            'credit': 'SEC title game, Dec. 5: BullDawg2021, CC BY 4.0'},
-  'edition': '2027-01-01-sports.json'},
+             '#cfp #rosebowl #collegefootball #archmanning #sportsunc',
+  'edition': '2027-01-02-sports.json',
+  'photo': {'file': 'assets/photos/2027-01-02-sports.jpg',
+            'credit': 'Arch Manning, Nov. 2026: Johntex, CC BY 4.0'}},
  {'paper': 'news',
-  'story': 's-uk-smoke-free-generation-tobacco-sales-ban-born-2009',
-  'kicker': 'Health',
-  'headline': 'The U.K. Bans Tobacco Sales to Anyone Born Since 2009, for Life',
-  'hook': 'Born in 2009 or later? The U.K. will *never sell you cigarettes.*',
-  'payoff': 'The ban started today, and *it~follows them for life.*',
-  'question': 'Good policy, or too far?',
-  'stats': [('2009', 'Born that year or later'),
-            ('Jan. 1', 'Ban in effect'),
-            ('75,000', 'U.K. smoking deaths a year')],
-  'focus': (0.5, 0.25),
-  'fb_hook': 'In the U.K., anyone born in 2009 or later can now never legally be sold a cigarette.',
-  'caption': "They'll turn 30, 40, 50, and still not be allowed to buy a pack.\n"
+  'story': 's-iran-strikes-gulf-states-dubai-debris-death-jalili-confirmed',
+  'kicker': 'Middle East',
+  'headline': 'Iran Strikes Israel and Six Arab States',
+  'hook': 'Iran fired on *seven countries* in a day.',
+  'payoff': 'It followed a second night of *U.S. and~Israeli strikes* on Iran.',
+  'question': 'What should happen next?',
+  'stats': [('7', 'Countries targeted Jan. 2'),
+            ('5 p.m. Tehran', "Iran's deadline for tankers"),
+            ('Level 4', 'U.S. travel advisory for the UAE')],
+  'focus': (0.5, 0.5),
+  'fb_hook': 'Iran fired missiles and drones at Israel and six Arab states on Saturday.',
+  'caption': 'Iran fired missiles and drones at Israel, Qatar, the UAE, Kuwait, Saudi Arabia, Bahrain and '
+             'Jordan on Saturday, Al Jazeera reported, after a second night of U.S. and Israeli strikes.\n'
              '\n'
-             "As of today, U.K. shops can't sell tobacco to anyone born in 2009 or later. The cutoff never "
-             "moves, so it covers that generation for life. Smoking itself isn't a crime under the law, and "
-             'the age for vapes stays 18.\n'
+             'Falling debris killed one person and wounded 12 in Dubai, its media office said. CNN, citing '
+             "Iranian state-affiliated media, reported at least 37 people killed in Iran. Iran's "
+             'Revolutionary Guard said it targeted U.S. bases. Qatar called for immediate de-escalation.\n'
              '\n'
-             'The health secretary calls it a historic milestone. Smoking kills 75,000 people a year there, '
-             'the government says.\n'
+             'This is developing. These details are from Saturday morning.\n'
              '\n'
-             'Good policy, or too far?\n'
-             '\n'
-             'Pictured: Health Secretary Yvette Cooper.\n'
+             'What should happen next?\n'
              '\n'
              'Full story from News Unc: link in bio.\n'
              '\n'
-             '#uknews #health #smokefree #tobacco #newsunc',
-  'edition': '2027-01-01-news.json'},
+             '#iran #israel #middleeast #worldnews #newsunc',
+  'edition': '2027-01-02-news.json'},
  {'paper': 'game',
-  'story': 's-ps-plus-january-2027-ghost-of-yotei-legends-kena-party-animals-tails-of-iron-2',
-  'kicker': 'PS Plus',
-  'headline': 'PS Plus Adds Ghost of Yōtei Legends in January',
-  'hook': "PS Plus just revealed *January's four~games.*",
-  'payoff': '*Ghost of Yōtei Legends* leads them, from Tuesday.',
+  'story': 's-xbox-game-pass-january-2027-six-day-one-games-armatus-witchbrook',
+  'kicker': 'Xbox Game Pass',
+  'headline': 'Six Games Hit Game Pass on Day One in January',
+  'hook': '*Six new games* hit Game Pass on day one this month.',
+  'payoff': 'First up: *Armatus,* January 7. Witchbrook lands *January 28.*',
   'question': 'Which one are you playing first?',
-  'stats': [('4', 'Games in January'), ('Jan. 5', 'Yours to claim'), ('Jan. 4', "Last day for December's")],
-  'focus': (0.5, 0.55),
-  'fb_hook': "PS Plus opens 2027 with Ghost of Yōtei Legends. December's games leave Monday.",
-  'caption': "Grab December's games before Monday ends. Then come back Tuesday.\n"
+  'stats': [('6', 'Day-one games so far'),
+            ('Jan. 7', 'Armatus is first'),
+            ('Jan. 28', 'Witchbrook and Tropico 7')],
+  'focus': (0.5, 0.5),
+  'fb_hook': 'Six games are set to land on Game Pass the day they launch this month.',
+  'caption': "January is stacked, and Xbox hasn't even posted the lineup yet.\n"
              '\n'
-             "January's PS Plus lineup: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals and "
-             'Tails of Iron 2, from Jan. 5 to Feb. 1.\n'
+             'Jan. 7: Armatus\n'
+             "Jan. 14: Nubby's Number Factory\n"
+             'Mid-January: Stranger Than Heaven\n'
+             'Jan. 21: Frostrail (PC)\n'
+             'Jan. 28: Tropico 7 and Witchbrook\n'
              '\n'
-             "One catch: Legends is the co-op mode on its own. The main Ghost of Yōtei game isn't included.\n"
+             'All six are listed for Ultimate and PC Game Pass. Nubby is on Premium too.\n'
              '\n'
              'Which one are you playing first?\n'
              '\n'
              'Full story from Game Unc: link in bio.\n'
              '\n'
-             '#psplus #playstation #ghostofyotei #ps5 #gameunc',
-  'edition': '2027-01-01.json'},
+             '#xboxgamepass #witchbrook #strangerthanheaven #xbox #gameunc',
+  'edition': '2027-01-02.json'},
  {'paper': 'finance',
-  'story': 's-minimum-wage-rises-16-states-jan-1-2027',
-  'kicker': 'Your pay',
-  'headline': 'Minimum Wage Went Up in 16 States Today',
-  'hook': "Did your state's *minimum wage* go up today?",
-  'payoff': "*16 states* raised it. *Michigan's* jump is the biggest.",
-  'question': 'What should it be where you live?',
-  'stats': [('16', 'States raising pay'), ('+$1.27', 'Michigan, to $15.00'), ('$7.25', 'Federal, since 2009')],
+  'story': 's-illinois-junk-fee-ban-takes-effect-jan-1-2027',
+  'kicker': 'Junk fees',
+  'headline': 'Illinois Just Banned Junk Fees',
+  'hook': 'Why does the price *jump at checkout?*',
+  'payoff': 'Junk fees. *Illinois just banned them* from hiding until the end.',
+  'question': 'Which fee makes you the maddest?',
+  'stats': [('Jan. 1', 'Ban took effect'),
+            ('$50,000', 'Top penalty per violation'),
+            ('$3,200', "A family of four's yearly fees, one estimate")],
   'focus': (0.5, 0.5),
-  'fb_hook': "Sixteen states raised the minimum wage today. The federal rate hasn't moved since 2009.",
-  'caption': "If you're paid near the minimum, check your next paycheck.\n"
+  'fb_hook': 'In Illinois, the first price you see now has to include the mandatory fees.',
+  'caption': 'The price you see is supposed to be the price you pay.\n'
              '\n'
-             'Sixteen states raised their minimum wage today: Arizona, California, Colorado, Connecticut, '
-             'Maine, Michigan, Minnesota, Montana, Nebraska, New Jersey, Ohio, Rhode Island, South Dakota, '
-             "Vermont, Virginia and Washington. Michigan's jump is the biggest, up $1.27 to $15.00. "
-             "Washington's $17.73 is the highest of any state.\n"
+             "Since Jan. 1, Illinois businesses can't advertise a price that leaves out mandatory fees: "
+             'service, processing, resort and ticket fees. Taxes and shipping can still be added.\n'
              '\n'
-             "The federal minimum is still $7.25, where it's been since 2009.\n"
+             'There are exceptions. Banks are exempt, and stores and restaurants can disclose extra fees '
+             "later, as long as it's before you pay. General information, not legal advice.\n"
              '\n'
-             'What should the minimum be where you live?\n'
+             'Which fee makes you the maddest?\n'
              '\n'
-             'News and education, not financial advice.\n'
+             'More photos: Jens Kreuter, CC0; illustrations by Finance Unc.\n'
              '\n'
              'Full story from Finance Unc: link in bio.\n'
              '\n'
-             '#minimumwage #paycheck #money #jobs #financeunc',
-  'photo': {'file': 'assets/photos/2027-01-01-finance.jpg', 'credit': 'Savings jar, 2015: stevepb, CC0'},
-  'edition': '2027-01-01-finance.json'},
+             '#junkfees #illinois #chicago #hiddenfees #financeunc',
+  'edition': '2027-01-02-finance.json'},
  {'paper': 'drip',
-  'story': 's-nike-doernbecher-freestyle-22-snkrs-january-2027',
+  'story': 's-nike-kobe-4-protro-all-star-iu7481-600-feb-2027',
   'kicker': 'Sneakers',
-  'headline': "Nike's Doernbecher Freestyle 22 Lands in January",
-  'hook': "*Six kids* designed Nike's *next drop.*",
-  'payoff': '*Doernbecher Freestyle~22* hits SNKRS in January, $120 to $200.',
-  'question': 'Which pair are you after?',
-  'stats': [('6', 'Shoes, each by a patient'), ('$120-$200', 'Price range'), ('January', 'SNKRS, no day yet')],
+  'headline': "Kobe's 2009 All-Star Shoe Is Coming Back",
+  'hook': "Kobe's *2009 All-Star* shoe is coming back.",
+  'payoff': 'Nike Kobe 4 Protro, *$190,* expected in *February.*',
+  'question': 'Which Kobe should come back next?',
+  'stats': [('$190', "Men's price, reported"),
+            ('February', 'Expected release'),
+            ('2009', 'He shared MVP with Shaq')],
   'focus': (0.5, 0.5),
-  'fb_hook': 'Six young hospital patients each designed a Nike. All the profits go back to the hospital.',
-  'caption': "Every pair in this drop was designed by a kid at OHSU Doernbecher Children's Hospital.\n"
+  'fb_hook': 'The red and white Kobe 4 from the 2009 All-Star Game is expected back in February.',
+  'caption': 'Kobe wore these the night he shared All-Star MVP with Shaq.\n'
              '\n'
-             "Nike's Doernbecher Freestyle 22 has six shoes, including an Air Max 1/97 with a dirt-bike charm "
-             "and an Air Jordan 11 Low. It's headed to SNKRS and select U.S. stores in January, $120 to $200. "
-             'No exact day yet.\n'
+             'The Nike Kobe 4 Protro "All-Star" (IU7481-600) is expected in February 2027, around All-Star '
+             "Weekend in Phoenix, for $190 in men's sizes, per Sneaker Bar Detroit. Nike hasn't named a day "
+             'yet.\n'
              '\n'
-             "Nike says all profits go to the hospital's foundation.\n"
-             '\n'
-             'Which pair are you after?\n'
+             'Which Kobe should come back next?\n'
              '\n'
              'Full story from Drip Unc: link in bio.\n'
              '\n'
-             '#doernbecher #nike #snkrs #sneakers #dripunc',
-  'edition': '2027-01-01.json'},
+             '#kobe4 #nikekobe #kobebryant #sneakers #dripunc',
+  'edition': '2027-01-02.json'},
  {'paper': 'fashion',
-  'story': 's-kering-157000-unsold-products-recycled-2025-eu-disclosure-shoes-bags',
-  'kicker': 'Luxury',
-  'headline': "Gucci's Owner Recycled 157,000 Unsold Pieces in a Year",
-  'hook': 'Where do *unsold designer bags* go?',
-  'payoff': "Gucci's owner sent *157,000 unsold pieces* to recycling in 2025.",
-  'question': 'What should they do with it instead?',
-  'stats': [('157,000', 'Unsold pieces'), ('67,500', 'Were shoes'), ('53,600', 'Bags and leather goods')],
-  'focus': (0.5, 0.4),
-  'fb_hook': "Gucci's owner just revealed how many unsold shoes, bags and clothes it recycled in a year.",
-  'caption': 'For the first time, we have a number.\n'
+  'story': 's-critics-choice-awards-2027-sunday-4pm-pt-red-carpet-e-fashion-police-tan-france',
+  'kicker': 'Red carpet',
+  'headline': 'The Critics Choice Red Carpet Starts Sunday at 2 p.m. PT',
+  'hook': 'Red carpet season *starts Sunday.*',
+  'payoff': 'Critics Choice, *2~p.m. Pacific* on E!. Then Fashion Police is back.',
+  'question': 'Whose look are you waiting for?',
+  'stats': [('Sun., 2 p.m. PT', 'Red carpet on E!'),
+            ('19', 'Record nods for "The Odyssey"'),
+            ('Tan France', 'Hosts Fashion Police')],
+  'focus': (0.5, 0.5),
+  'fb_hook': 'The first big red carpet of 2027 is Sunday, and Fashion Police is coming back after it.',
+  'caption': 'Clear Sunday afternoon.\n'
              '\n'
-             'Kering, the group behind Gucci, Saint Laurent and Bottega Veneta, sent 157,000 unsold pieces to '
-             "recycling in 2025, Reuters reports. That's 67,500 shoes and 53,600 bags and leather goods. New "
-             "EU rules made it say so. It didn't say which brands they came from.\n"
+             "E!'s red carpet for the Critics Choice Awards starts at 2 p.m. Pacific, and the show follows "
+             'at 4 with Janelle James hosting. "The Odyssey" leads the film side with a record 19 '
+             "nominations, Anne Hathaway's among them. Afterward, Fashion Police returns with Tan France.\n"
              '\n'
-             'Kering says recycling is a last resort, mostly for pieces several years old or damaged.\n'
+             'Whose look are you waiting for?\n'
              '\n'
-             "Aunt's take: I'd have taken one off their hands.\n"
-             '\n'
-             "What should brands do with what doesn't sell?\n"
+             'Pictured: America Ferrera at the 2024 show.\n'
              '\n'
              'Full story from Fashion Aunt: link in bio.\n'
              '\n'
-             '#gucci #kering #luxuryfashion #sustainablefashion #fashionaunt',
-  'edition': '2027-01-01.json'},
+             '#criticschoice #redcarpet #fashionpolice #awardseason #fashionaunt',
+  'edition': '2027-01-02.json'},
  {'paper': 'casa',
-  'story': 'design-trends-to-leave-in-2026-designers-agree-matching-sets-gray-and-white-open-plan-app-controlled-homes',
-  'kicker': 'Trends',
-  'headline': '4 Design Trends Two Designer Lists Want Gone in 2027',
-  'hook': 'Is your living room *already out?*',
-  'payoff': 'Matching sets, gray and white, open plans, *homes that need an~app.*',
-  'question': 'Which one are you keeping?',
-  'stats': [('2', 'Designer lists compared'), ('4', 'Trends on both'), ('Warmer', 'What replaces gray')],
+  'story': 'california-ab-956-two-detached-adus-january-1-2027-four-foot-setbacks-hoas-impact-fees-750-square-feet',
+  'kicker': 'Backyard homes',
+  'headline': 'Californians Can Now Build Two Backyard Homes',
+  'hook': 'Californians can now build *two backyard homes.*',
+  'payoff': 'Cities have to approve both *if they meet the rules.*',
+  'question': 'Who would live in yours?',
+  'stats': [('2', 'Detached ADUs per single-family lot'),
+            ('800 sq ft', 'Size a city can cap each at'),
+            ('4 ft', 'Most a city can ask for side and rear setbacks')],
   'focus': (0.5, 0.5),
-  'fb_hook': 'Two new designer lists agree on four home trends to leave behind. Gray and white is one.',
-  'caption': 'Check your living room against this list.\n'
+  'fb_hook': 'In California, a house can now come with two small homes in the backyard.',
+  'caption': 'One house, two cottages out back.\n'
              '\n'
-             'Two designer roundups came out this week, and four trends made both: matching furniture sets, '
-             'cool gray with stark white, wide-open floor plans and homes that need an app to turn on a '
-             'light.\n'
+             'Since Jan. 1, California cities must approve up to two detached ADUs on a lot with a '
+             "single-family home, as long as they meet the state's rules. Cities can cap each one at 800 "
+             "square feet. HOAs can't ban them on land zoned for single-family homes.\n"
              '\n'
-             'What they want instead: warmer colors, mixed old and new pieces, and rooms with walls.\n'
+             'Fans call it more housing. What about the neighbors?\n'
              '\n'
-             "Aunt's take: if you love your gray, keep it. It's your house.\n"
-             '\n'
-             'Which one are you keeping?\n'
+             'Who would live in yours?\n'
              '\n'
              'Full story from Casa Aunt: link in bio.\n'
              '\n'
-             '#interiordesign #homedecor #designtrends #livingroom #casaaunt'}]
+             '#adu #california #tinyhouse #backyardhome #casaaunt'}]
 # ------------------------------------------------------------------- helpers
 def slugify(text, maxlen=72):
     """Same as the papers' build.py, so the links match the story pages."""

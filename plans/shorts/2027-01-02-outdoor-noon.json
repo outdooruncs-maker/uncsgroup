@@ -1,0 +1,88 @@
+{
+ "paper": "outdoor",
+ "date": "2027-01-02",
+ "key": "outdoor-noon",
+ "speed": 1.08,
+ "story": "s-death-valley-all-entrances-closed-flash-flooding-jan-1-2027",
+ "beats": [
+  {
+   "say": "Why is all of Death Valley closed?",
+   "title": "All of Death Valley: *closed*",
+   "photo": "2027-01-02-outdoorunc-death-valley-sr-190-flooding.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Highway 190, Jan. 1, 2027: NPS"
+  },
+  {
+   "say": "Flash floods. On New Year's Day, the park shut every way in and out.",
+   "title": "Every way in. *Every way out.*",
+   "photo": "2026-12-26-outdoorunc-sierra-travel-window-new-years-atmospheric-river.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Pacific storm, Feb. 2019: NOAA, public domain"
+  },
+  {
+   "say": "By 10 a.m., a wash was running right over Highway 190.",
+   "title": "10 a.m.: a river on *Highway~190*",
+   "photo": "2027-01-02-outdoorunc-death-valley-sr-190-flooding.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.3,
+   "credit": "Highway 190, Jan. 1, 2027: NPS",
+   "speak": "By ten A M, a wash was running right over Highway one ninety."
+  },
+  {
+   "say": "An hour later, water was cutting under Daylight Pass Road.",
+   "title": "11 a.m.: another road *undercut*",
+   "photo": "2026-12-10-outdoorunc-death-valley-badwater-basin-lake-manly.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Badwater Basin, Dec. 2026: NPS"
+  },
+  {
+   "say": "Some stretches are buried in several feet of rock. Others could collapse.",
+   "title": "*Several feet* of rock",
+   "photo": "2027-01-02-outdoorunc-death-valley-sr-190-flooding.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.15,
+   "credit": "Highway 190, Jan. 1, 2027: NPS"
+  },
+  {
+   "say": "As of Saturday morning, there was no reopening date.",
+   "title": "Reopening date: *none yet*",
+   "photo": "2026-12-10-outdoorunc-death-valley-badwater-basin-lake-manly.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.2,
+   "credit": "Badwater Basin, Dec. 2026: NPS"
+  },
+  {
+   "say": "So where would you go instead?",
+   "title": "Where would *you* go instead?",
+   "photo": "2027-01-02-outdoorunc-death-valley-sr-190-flooding.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Highway 190, Jan. 1, 2027: NPS",
+   "end": true
+  }
+ ]
+}

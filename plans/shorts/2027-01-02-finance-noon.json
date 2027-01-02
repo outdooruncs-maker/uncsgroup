@@ -1,0 +1,78 @@
+{
+ "paper": "finance",
+ "date": "2027-01-02",
+ "key": "finance-noon",
+ "speed": 1.08,
+ "story": "s-illinois-junk-fee-ban-takes-effect-jan-1-2027",
+ "beats": [
+  {
+   "say": "Why does the price jump at checkout?",
+   "title": "The price *jumps* at checkout",
+   "photo": "2026-11-17-financeunc-retail-sales-factory-output.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Illustration: Finance Unc"
+  },
+  {
+   "say": "Junk fees. Service fees, resort fees, processing fees, added at the end.",
+   "title": "Blame the *junk fees*",
+   "photo": "2027-01-02-financeunc-chicago-loop-hotel.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Chicago hotel, Nov. 2013: Ken Lund, CC BY-SA 2.0"
+  },
+  {
+   "say": "Since January 1, Illinois bans that. The first price has to include every mandatory fee.",
+   "title": "Illinois: *show it all,* up front",
+   "photo": "2026-12-12-finance-tax-guide-ai-tax-prep.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Jan. 2016: Jens Kreuter, CC0",
+   "speak": "Since January first, Illinois bans that. The first price has to include every mandatory fee."
+  },
+  {
+   "say": "There are exceptions. Stores and restaurants can tell you later, but before you pay.",
+   "title": "The *exceptions*",
+   "photo": "2026-11-17-financeunc-retail-sales-factory-output.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.2,
+   "credit": "Illustration: Finance Unc"
+  },
+  {
+   "say": "Breaking the rule can cost a business up to $50,000.",
+   "title": "Up to *$50,000* a violation",
+   "photo": "2027-01-02-financeunc-chicago-loop-hotel.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.2,
+   "credit": "Chicago hotel, Nov. 2013: Ken Lund, CC BY-SA 2.0",
+   "speak": "Breaking the rule can cost a business up to fifty thousand dollars."
+  },
+  {
+   "say": "Which fee makes you the maddest?",
+   "title": "Which fee makes you *maddest?*",
+   "photo": "2026-11-16-financeunc-maximize-credit-card-points.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Illustration: Finance Unc",
+   "end": true
+  }
+ ]
+}
