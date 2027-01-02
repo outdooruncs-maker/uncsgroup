@@ -39,7 +39,7 @@ Helper agents, one at a time (CLAUDE.md, Keeping the posting run small), in this
 AI label right after the release, 2A), YouTube (Posting 3), then, noon only, the @uncs_group carousel and the Uncs Group Facebook post
 (Posting 1 and 4). Start the noon uploads by 7:30 a.m. and the 5 p.m. ones by 3:45 p.m.; finish 20 minutes before the release.
 - **YouTube order** (unverified channels seem to share one upload limit, roughly 10 in 24 hours): a story that expires today
-  first (a game not yet played), then sports, news, outdoor, drip, fun, fashion, game, finance, casa. Verified channels (so far: news, finance) have
+  first (a game not yet played), then sports, news, outdoor, drip, fun, fashion, game, finance, casa. Verified channels (so far: news, outdoor, finance) have
   their own room: upload them last, and upload them even when the others are blocked. At "Daily upload limit reached" stop the unverified ones, list
   them in the report, and don't hold a Short whose news will be old.
 - YouTube title: the question. Description: two sentences, the story URL, photo credits; no line about the voice.
