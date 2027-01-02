@@ -1,23 +1,12 @@
-# Sports Unc midday post (from the 30-day calendar)
+# Sports Unc: the 30-day calendar and the writing rules
 
-Owner's call, Dec. 18, 2026: Sports Unc's own accounts (@sportsunc.og and the Sports Unc Facebook Page) post at
-midday Pacific, not at dawn, and follow the calendar in `plans/sports-calendar.json` (Dec. 19, 2026 to Jan. 17,
-2027). Why: in the week of Dec. 12-18, Sports reels posted 8:30 a.m.-8 p.m. PT averaged ~95 views; reels before
-7:30 a.m. PT averaged 6. The playbook doc: https://claude.ai/artifact/QALUpwj9HDjPAiu6a5xP3B
-
-The morning run (CLAUDE.md) puts Sports on the @uncs_group carousel and the Uncs Group Facebook post at dawn, and
-posts a dawn Reel of Sports' SECOND-best story. It picks the main Sports story to fit the calendar day, writes its
-hook, caption and question by the rules below, and holds its Reel and Page Reel for this run, in hand runs too.
-From Jan. 1, 2027 every calendar day is a Reel day, and .og Stories are paused (owner's call, Dec. 31, 2026).
-
-Follow CLAUDE.md for setup (Steps 1), git identity, browsers, tokens, Rules and Recording. Today = the Los
-Angeles date.
+Owner's call, Dec. 18, 2026: Sports Unc's posts follow `plans/sports-calendar.json` (Dec. 19, 2026 to Jan. 17, 2027). The day's
+main entry is the noon release, its second reel the 5 p.m. one (runbooks/daily-releases.md). The playbook doc:
+https://claude.ai/artifact/QALUpwj9HDjPAiu6a5xP3B
 
 ## 1. Read the day
-- First, read today's entries in captions/published.json: `sports` `ig_reel` (or `sports-cal`) done means today's
-  main Sports post is up: stop with one line.
 - `python3 -c "import json;d=json.load(open('plans/sports-calendar.json'));print([x for x in d['days'] if x['date']=='<DATE>'])"`
-- No entry after Jan. 17, 2027 (the calendar ended): post the held Reel as on a reel day, and tell the owner in the
+- No entry after Jan. 17, 2027 (the calendar ended): pick by CLAUDE.md Steps 3, and tell the owner in the
   report that the calendar has run out and needs a new month.
 - `confirm: true`: check the event and its date on the league's or Sports Unc's schedule before building. If it
   moved or isn't happening, keep the format and swap in the closest real event; say so in the report.
@@ -28,8 +17,7 @@ Angeles date.
   injuries and rumors don't count; in doubt, keep the calendar.
   - It needs a story on Sports Unc (or a fresh one published first) with a usable photo, and it must not have been
     posted to Sports' accounts already.
-  - Treat the day as a reel day (3) with the huge story. If it broke after the morning run, make its Reel and Story
-    now, and use `captions/extras/<DATE>-sports-breaking.json` so the morning's entry stays as it was.
+  - It takes the next release. If it broke after the morning upload, that is 5 p.m.
   - If the bumped calendar post is still useful, run it in the next free Sports slot; if it's tied to a date (a
     viewing guide), run it the same day as well. Otherwise drop it. Don't shift the rest of the calendar.
   - The report says what bumped what, and why.
@@ -54,27 +42,10 @@ question, "Full story: link in bio.", 3-5 hashtags. The photo credit is added af
 (full_caption). No long paragraphs.
 
 **Question (`question`):** open-ended, answerable in a few seconds, never yes/no (e.g. "Does Tech win without
-him?" is fine as a pick; "Did you watch?" is not). It shows on the Reel's last beat and is posted as the account's
-own first comment.
+him?" is fine as a pick; "Did you watch?" is not). It shows on the Reel's last beat.
 
-## 3. Reel day
-1. `python3 tools/make_reels.py out/reels sports` (out/ is not in git, so re-render from POSTS).
-2. Check two frames: one at ~0.3 s (the hook, big, with the logo and photo credit readable) and one at ~8.5 s (the
-   question on the last beat), e.g. with `--stills`, then `python3 tools/peek.py`.
-3. If the morning's hook, caption or question can be made better with news since dawn (a result, an injury
-   update), edit only those fields of the Sports entry in make_posts.py, re-render, and commit. Keep the same story.
-4. Post in Business Suite in Chrome on the desktop (CLAUDE.md "Which browser posts"): the @sportsunc.og Reel
-   (CLAUDE.md Posting 2, Reel, caption out/cap/sports-ig.txt), then the Sports Unc Page Reel (Posting 3,
-   out/cap/sports-fb.txt). No Story (paused until @sportsunc.og has 100 followers) and no collaborator invite. Record them.
-
-## 4. Carousels and images
-None from Jan. 1, 2027: calendar carousels reached 12 views against ~80 for Reels. tools/sports_cards.py stays for
-an owner-requested carousel.
-
-## 5. Second reel days (`second_reel: true`)
-Sports' second Reel that day follows this theme, with a hook and question by the rules above: the voiced Reel through
-Jan. 6, 2027 (runbooks/voiced-reels.md), after that the "pm" extra (CLAUDE.md, Extra Reels). Nothing to do here.
-
-## 6. Finish
-Record (CLAUDE.md Recording), commit, push, and send the owner a short push notification: the day's format and
-theme, what went up where (and times), the hook used, and anything skipped or swapped.
+## 3. Results and game days
+A game that will be decided before the release can't be the noon story as a preview; use the angle that stays true, or put the
+result in the 5 p.m. release. `second_reel: true` days: 5 p.m. follows the theme the entry describes. Other days: 5 p.m. is the
+strongest fresh Sports story. No carousels (they reached 12 views against ~80 for Reels); tools/sports_cards.py stays for an
+owner-requested one.

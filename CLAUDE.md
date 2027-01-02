@@ -5,65 +5,40 @@ fununc, sportsunc, financeunc, newsunc, gameunc, dripunc, fashionaunt, casaaunt.
 outdoor, fun, sports, news, game, finance, drip, fashion, casa.
 
 ## Runbooks in this repo
-- This file: the daily social posts (the morning posting run and the extra Reels).
-- `runbooks/main-reels.md`: each paper's main Reel at its best hour (noon, afternoon and evening slots).
-- `runbooks/sports-midday.md`: Sports Unc's main Reel at midday from the 30-day calendar
-  (`plans/sports-calendar.json`, Dec. 19, 2026 - Jan. 17, 2027).
-- `runbooks/facebook-comments.md`: the backup task that adds missed Facebook link comments.
+- `runbooks/daily-releases.md`: **the plan.** What goes up, where and when; both daily posting tasks run it.
+- This file: how to build and post (picks, cards, browser, ids, Posting, Recording, Rules).
+- `runbooks/voiced-reels.md`: how to make a voiced video.
+- `runbooks/sports-midday.md`: Sports Unc's 30-day calendar and its writing rules.
+- `runbooks/facebook-comments.md`: the Uncs Group Facebook post's link comment.
 - `runbooks/linkedin-comments.md`: adds the story link to scheduled LinkedIn posts once they're live.
-- `runbooks/voiced-reels.md`: one narrated Reel a day for Sports, News, Finance and Game (test, Dec. 31, 2026 - Jan. 6, 2027).
 - `runbooks/deal-sweep.md`: the nightly deal freshness sweep across the sites.
 - Run times live only in the scheduled tasks.
 
 ## What goes up each day
-Owner's call, Dec. 31, 2026, from the strategy doc "Uncs Group social strategy: January 2027"
-(https://claude.ai/artifact/Ut79eAsjiT1UL2aQEtXyNk): fewer, later, sharper posts. In December, Reels posted 11 a.m.-6 p.m.
-beat dawn ones on 8 of 9 papers; Stories (2 views), photo posts and the nine Uncs Group Facebook photos (5 views each)
-reached almost no one.
+Two releases, noon and 5 p.m. Pacific, each paper's story on Instagram, Facebook and YouTube at the same minute:
+runbooks/daily-releases.md.
 
-**Dawn (the morning run):**
-1. **@uncs_group (Instagram):** ONE carousel. Slides: the cover, then each paper's card (each paper's main story).
-2. **Dawn Reels, five papers only:** News, Sports, Outdoor, Fun and Game each post a Reel of their SECOND-best story
-   (`captions/extras/<DATE>-dawn.json`, keys `<paper>-dawn`) to their .og Instagram, then their Facebook Page.
-   Finance, Drip, Fashion and Casa post nothing of their own at dawn (their dawn Reels averaged 13-30 views).
-3. **Uncs Group Facebook Page:** ONE post: the cover card with out/cap/uncs-fb.txt (the nine hooks), then its first
-   comment out/cap/uncs-fb-comment.txt (the link to www.uncsgroup.com/ig/).
-
-**Later (held from the morning run, in hand runs too):** each paper's main story as a Reel on its .og Instagram and
-then its Facebook Page, at its best hour: Sports 11:41 a.m. (runbooks/sports-midday.md); Fun, Game, Finance, Fashion
-and Casa around noon; News and Outdoor around 2:30 p.m.; Drip around 7 p.m. (runbooks/main-reels.md).
-
-**Every Reel** has an on-screen `hook` from the first frame, a `payoff`, and a `question` on its last beat (Steps 4),
-and no collaborator invite (an invite waits for the owner to accept it in the app; everything here runs hands-off).
+**Every video** has an on-screen `hook` from the first frame, a `payoff`, and a `question` on its last beat (Steps 4), and no
+collaborator invite (an invite waits for the owner to accept it in the app; everything here runs hands-off).
 
 **Stories are paused** on every .og account until it passes 100 Instagram followers (all had 14-20 on Dec. 31,
 2026; the owner checks). Then one a day, with the link sticker and a poll.
 
-How: **everything posts from Chrome on the owner's DESKTOP** (FalconNW-Arc), fully hands-off (owner's call, Jan. 1,
-2027: the Graph API is dropped for good). Meta Business Suite in Chrome for Instagram and Facebook, facebook.com for
-the first comment, all posted by helper agents (Posting, below). Never run `make_posts.py --publish`. If the desktop
-is off or its Chrome isn't connected, the run stops, writes a stop report and push-notifies the owner to turn it on
-(Run trail); it does not post from another computer.
+How: **everything posts from Chrome on the owner's DESKTOP** (FalconNW-Arc), fully hands-off: Meta Business Suite for Instagram
+and Facebook, facebook.com for the link comment, YouTube Studio for Shorts, by helper agents (Posting, below). Never run
+`make_posts.py --publish`. If the desktop is off or its Chrome isn't connected, the run stops, writes a stop report and
+push-notifies the owner to turn it on (Run trail); it does not post from another computer.
 
 ## Who runs it
-- The scheduled task "Uncs Group: daily Instagram and Facebook posts" runs at 5:04 a.m. Pacific. It needs no "go"
-  from the owner.
-- A run the owner starts by hand (e.g. "Kick off?") is different: show him the nine picks and wait for his **go**.
-- "Uncs Group: main Reels (midday)" runs at 11:41 a.m.: first any missed Facebook link comment
-  (runbooks/facebook-comments.md), then Sports (runbooks/sports-midday.md), then Fun, Game, Finance, Fashion and Casa
-  (runbooks/main-reels.md).
-- "Uncs Group: main Reels (afternoon)" runs at 2:33 p.m. (News, Outdoor) and "(evening)" at 7:03 p.m. (Drip), both by
-  runbooks/main-reels.md.
-- "Uncs Group: pm Reels" runs at 4:17 p.m.: the "pm" round (Extra Reels, below), including the voiced Reels
-  (runbooks/voiced-reels.md) while that test runs.
-- Five posting tasks in all (owner's call, Jan. 1, 2027: one Chrome run at a time, nothing overlapping).
-- When the Claude desktop app is offline, scheduled tasks can't start. A chat session can still run everything
-  through whichever Chrome is connected (desktop first, as below).
+- Two scheduled tasks: "Uncs Group: noon release" and "Uncs Group: 5 p.m. release". They need no "go", and were created from a
+  chat with all ten repos, so their sessions start with them.
+- A run the owner starts by hand (e.g. "Kick off?") is different: show him the picks and wait for his **go**.
+- One Chrome run at a time, nothing overlapping.
 
 ## Run trail, resume and stop reports (every run, scheduled or by hand)
 - **Trail:** keep `captions/runlog/<DATE>.md`. At each stage append one line `HH:MM <stage>` and commit and push
   it right away (it's small): `started`, `cards ready` (built or reused), `reels ready`, `links checked`,
-  `chrome ok (<computer>)`, `carousel`, `dawn reels`, `page reels`, `uncs fb post`, `comment`, `done`.
+  `chrome ok (<computer>)`, `reels scheduled`, `shorts scheduled`, `carousel`, `uncs fb post`, `comment`, `done`.
   A second run the same day appends below the first, starting with `started (run 2)`. If a run is cut off
   (usage limit, time), its last line shows where.
 - **Stop report:** whenever a run stops before `done`, for any reason, append `HH:MM STOPPED: <exact reason>`
@@ -163,10 +138,6 @@ update them here when they do.
    - Exciting must stay true: the hook promises only what the story says, both sides of a dispute are given fairly,
      allegations are called allegations, and deaths and disasters are never played for excitement.
    - In the picks shown to the owner, and in the run's report, give one short reason per pick.
-   - **Second pick for the dawn papers:** News, Sports, Outdoor, Fun and Game also get their second-strongest story
-     for the dawn Reel (What goes up, 2). Write it to `captions/extras/<DATE>-dawn.json` (format in
-     make_posts.main_extras, keys `<paper>-dawn`, same fields as POSTS), run `make_posts.py --extras` and
-     `tools/make_reels.py --posts` on it (Extra Reels, below).
    - **Each paper's proven angle** (December's data): News, a clash with real stakes; Sports, a star plus a milestone;
      Outdoor, a closure, limit or rule change with the place name first; Fun, a change to a trip people booked, park
      or ship name first; Game, something free, esports drama, a POV meme now and then; Finance, one plain question
@@ -186,7 +157,7 @@ update them here when they do.
      story that fits its theme (else Sports' strongest story by the rule above). **A huge Sports story bumps the day's theme**: see
      "Huge story" in runbooks/sports-midday.md. Give the Sports post `hook`, `question` and a short `caption` written
      by the rules in runbooks/sports-midday.md ("Writing rules"); the question goes on the Reel's
-     last beat. Its main Reel is held for the midday run; its second-best story is its dawn Reel.
+     last beat.
    - Story storage:
      - Drip: `content/editions/<date>.json`.
      - Fashion: `_source/content/editions/<date>.json`.
@@ -212,7 +183,7 @@ update them here when they do.
    - `public/ig/<DATE>-<paper>.jpg` (carousel cards), `<DATE>-<paper>-fb.jpg` (Facebook cards) and
      `<DATE>-cover.jpg`;
    - `captions/<DATE>.md` and the /ig/ link pages;
-   - `assets/kits/<DATE>/`: the main stories, photos and logos the later slots make their Reels from. Commit it.
+   - `assets/kits/<DATE>/`: the main stories, photos and logos, so a later session can rebuild the Reels. Commit it.
 6. Run `python3 tools/make_reels.py`. It writes, in out/reels/: `<DATE>-<paper>-reel.mp4` (4:5),
    `-story.jpg` (1080x1920) and `-card.jpg` (the fallback).
 7. Check every card, Facebook card, the cover, one frame of each Reel and each Story image on contact sheets, not
@@ -226,13 +197,12 @@ update them here when they do.
 8. Commit and push. The shell can't reach the paper sites (proxy 403), so check every story link in Chrome with
    `performance.getEntriesByType('navigation')[0].responseStatus` (one site per browser_batch).
 9. Hand run only: show the picks and wait for **go**.
-10. `python -X utf8 make_posts.py --caps` writes out/cap/ (below). Then post in Chrome (Posting 1-5): the carousel,
-    the five dawn Reels (.og, then Page Reels), the one Uncs Group Facebook post, then its first comment. The main
-    Reels stay for their slots (What goes up). Record, commit and push, and report to the owner.
+10. `python -X utf8 make_posts.py --caps` writes out/cap/ (below). Then upload with the release time, record, commit and push,
+    and report (runbooks/daily-releases.md 3-5).
 
 Caption files (out/ is not in git; `make_posts.py --caps` writes them): `out/cap/<paper>-ig.txt` (full_caption),
 `<paper>-fb.txt` (the same with the story URL for "link in bio"), `<paper>-question.txt`, `carousel.txt`,
-`uncs-fb.txt`, `uncs-fb-comment.txt` and `urls.json`. Extras and dawn Reels: build their captions the same way from
+`uncs-fb.txt`, `uncs-fb-comment.txt` and `urls.json`. 5 p.m. stories: build their captions the same way from
 their extras file. Turn a file into a JS string for the paste helper with
 `python3 -c "import json;print(json.dumps(open(PATH).read()))"`.
 
@@ -240,11 +210,11 @@ their extras file. Turn a file into a JS string for the paste helper with
 Every screenshot, zoom and page read stays in the session, and all of it is resent on every later step, so one
 session posting 45 times costs far more per post at the end than at the start. So:
 - The main session posts the carousel (Posting 1) itself; everything else goes through **fresh helper agents, one
-  batch at a time, never in parallel** (one Chrome). Start each batch with the Agent tool (general-purpose,
-  `run_in_background: false`) and wait for it before starting the next, in POSTS order:
-  - .og Reels (Posting 2): three papers per agent;
-  - Page Reels (Posting 3): four papers per agent;
-  - the Uncs Group Facebook post and its first comment (Posting 4-5): one agent.
+  batch at a time, never in parallel** (one Chrome). Start each batch with the Agent tool (general-purpose) and wait for it
+  before starting the next, in POSTS order:
+  - Reels, Instagram and Facebook together (Posting 2): three papers per agent;
+  - YouTube Shorts (Posting 3): three papers per agent;
+  - the Uncs Group Facebook post, and the link comment once it's live (Posting 4-5): one agent.
 - Give each agent a short brief file (out/cap/AGENT_<step>.md) so it reads nothing else: the date, which browser
   to `select_browser`, its papers with each one's ids from the table, the media paths, which out/cap caption file
   to paste, the story URLs, the rules (Post to check, no Boost/ads, no passwords/terms, never David's personal
@@ -320,20 +290,27 @@ Uploads are capped at 3.8 MB a call: re-encode a bigger Reel first (`ffmpeg -i I
 3. Click Add photo/video, `find` the input, and `file_upload` the cover then each card in POSTS order, in one call
    (10 files, under 3.8 MB).
 4. Click the text box and paste out/cap/carousel.txt.
-5. Check: 10 rows read "1080 x 1350", the preview starts with the cover, "Set date and time" is off. Publish, then
-   "Maybe later" on the ad prompt.
+5. Check: 10 rows read "1080 x 1350" and the preview starts with the cover. Turn on "Set date and time", set today and the
+   release time, check both, then Schedule. "Maybe later" on any ad prompt.
 
-### 2. Each .og account: Reel (Story paused; steps kept for later)
-**Reel:**
-1. Open `latest/reels_composer/?asset_id=<Facebook Page id>&business_id=3120713961605285`. Use the Page id; an
-   Instagram id fails.
-2. Wait 7 s, then apply the patch.
-3. Post to (390,164): untick the Page row (114,232). Press Escape once, then zoom: it should read the handle only.
-4. Click Add Video (142,284), `find` the input (ref_164), and `file_upload` the mp4.
-5. Click the caption box (ref_46) and paste out/cap/<paper>-ig.txt (`make_posts.full_caption`).
-6. Click Next, then Share (both at (1082,971)), then Done (788,416) on "Reel processing".
-7. If the Reel won't post: post `out/reels/<DATE>-<paper>-card.jpg` from
-   `latest/composer/?asset_id=<Instagram id>&business_id=3120713961605285` (Page unticked) with the same caption.
+### 2. Each paper's Reel: Instagram and Facebook in one upload, scheduled (Story paused; steps kept for later)
+Tested Jan. 1, 2027; positions for the 1568x618 frame.
+1. Open `latest/reels_composer/?asset_id=<Facebook Page id>&business_id=3120713961605285` (the Page id; an Instagram id fails),
+   wait 8 s, apply the patch. Post to must read "<Paper> and <handle>.og": both, and nothing else.
+2. Turn on "Customize post for Facebook and Instagram" (465,251). Click Add Video (489,188), `find` "claude-file-input",
+   `file_upload` the mp4, wait 10 s. The page moves down: take a screenshot.
+3. Facebook tab: click the Text box (620,430), paste out/cap/<paper>-fb.txt. Instagram tab (549,337): click the Caption box
+   (620,382), paste out/cap/<paper>-ig.txt. Read both back. On the Instagram tab pick the first suggested Thumbnail (477,540).
+4. Next (1112,586), Next (1116,565), then Schedule (531,107) under Scheduling options. It shows one date and time for
+   Facebook (y 167) and one for Instagram (y 209). The date is already today. Set each time: click the hour (673) and type it,
+   click the minutes (687) and type 00, click AM/PM (700) and type P. Scheduling needs at least 20 minutes' notice.
+   Zoom in and check both dates, both times and PM before going on. Leave "Share to Facebook story" and the poll off.
+5. Schedule (1105,586); "Reel scheduled!", Done.
+6. Check `latest/posts/scheduled_posts?asset_id=<Facebook Page id>&business_id=3120713961605285`: one Facebook and one
+   Instagram row, each with the release time. To remove one: its "..." > Manage post > Delete.
+- To post right away instead, leave "Share now" and click Share.
+- If a Reel fails, schedule the fallback card `out/reels/<DATE>-<paper>-card.jpg` from
+  `latest/composer/?asset_id=<Facebook Page id>&...` with the same captions.
 
 **Story:**
 1. Open `latest/story_composer/?asset_id=<Instagram id>&business_id=3120713961605285` and apply the patch.
@@ -351,23 +328,23 @@ Uploads are capped at 3.8 MB a call: re-encode a bigger Reel first (`ffmpeg -i I
 Resize JS:
 `const h=document.querySelector('[aria-label="resize"]');const r=h.getBoundingClientRect();let x=r.x+r.width/2,y=r.y+r.height/2;const o=(x,y,u)=>({bubbles:true,cancelable:true,clientX:x,clientY:y,pointerId:1,pointerType:'mouse',isPrimary:true,button:0,buttons:u?0:1,view:window});h.dispatchEvent(new PointerEvent('pointerdown',o(x,y)));h.dispatchEvent(new MouseEvent('mousedown',o(x,y)));for(let i=1;i<=12;i++){for(const t of [h,document,window]){t.dispatchEvent(new PointerEvent('pointermove',o(x-i*3,y+i)));t.dispatchEvent(new MouseEvent('mousemove',o(x-i*3,y+i)));}await new Promise(r=>setTimeout(r,30));}for(const t of [h,document,window]){t.dispatchEvent(new PointerEvent('pointerup',o(x-36,y+12,1)));t.dispatchEvent(new MouseEvent('mouseup',o(x-36,y+12,1)));}`
 
-### 3. Each paper's Facebook Page: Reel
-Start only after every Instagram post is done.
-1. Open the same reels composer with the Page id.
-2. In Post to, keep the Page ticked and untick the .og row (114,266), so it reads the Page name only.
-3. Click Add Video (142,284) and `file_upload` the same mp4 (ref_184).
-4. In Description (ref_55), paste out/cap/<paper>-fb.txt (the full caption with the story URL for "link in bio").
-5. Click Next (1082,971), then the Edit step's Next (1088,852), then Share (1082,971), then Done (788,416). Leave
-   the "Share to Facebook story" toggle off.
-6. If the Reel fails, post the fallback card from `latest/composer/?asset_id=<Page id>&...` with only the Page
-   ticked.
+### 3. Each paper's YouTube Short, scheduled
+Positions for the 1568x618 frame; about 3 minutes a Short.
+1. Switch to the paper's channel (YouTube channels, above), open `https://studio.youtube.com/channel/<id>/videos/upload?d=ud`, wait
+   6 s, and check the id in the address and the channel's name on the left. If the channel changes by itself, another chat is
+   using YouTube: wait 2 minutes, check once more, then stop.
+2. `find` the hidden file input, `file_upload` the mp4, wait 9 s. Title (690,163): ctrl+a, type it. Description (690,245): type it.
+   Read both back.
+3. "No, it's not made for kids"; leave "AI use" alone. Next three times (1018,572); the Checks step must show no issues.
+4. Schedule (818,322): the date, then the time box (685,274): ctrl+a, type `12:00 PM` or `5:00 PM`, Enter. Check the date, the time
+   and GMT-0800 (GMT-0700 in summer). Schedule (1010,572). Note the link.
+5. Check the channel's Shorts list: it shows once, as Scheduled. Switch back to Sports Unc after the last one.
 
 ### 4. Uncs Group Facebook Page: one daily post
-Right after the dawn Reels, never scheduled.
 1. Open `latest/composer/?asset_id=1582530668268112&business_id=3120713961605285`, wait ~6 s, apply the patch.
 2. Post to: untick the uncs_group Instagram row so it reads "Uncs Group" only.
 3. Paste out/cap/uncs-fb.txt, then Add photo/video and `file_upload` public/ig/<DATE>-cover.jpg.
-4. "Set date and time" off, Publish, "Maybe later".
+4. Turn on "Set date and time" and set today and the release time; check both, then Schedule. "Maybe later" on any ad prompt.
 
 ### 5. Its first comment on facebook.com
 Business Suite has no comment box, so comment on facebook.com.
@@ -380,44 +357,18 @@ Business Suite has no comment box, so comment on facebook.com.
 
 ## Recording (captions/published.json)
 Write with `json.dumps(d, ensure_ascii=False, indent=1)+"\n"` (indent **1**). The main session writes each agent's
-results as they come in (a post that failed or was skipped gets `"skipped: <why>"` instead of "done"):
+results as they come in (a post that failed or was skipped gets `"skipped: <why>"`):
 ```
 "<DATE>": {
- "uncs_group": "carousel via Business Suite (Chrome), 10 slides, published <HH:MM>",
- "uncs_fb": {"post": "done <HH:MM> via Business Suite (Chrome)", "comment": "done <HH:MM> via facebook.com (Chrome) as Uncs Group"},
- "<paper>-dawn": {"ig_reel": "...", "page_reel": "..."},
- "<paper>": {"ig_reel": "done <HH:MM> via Business Suite (Chrome)", "story": "done <HH:MM> via Business Suite (Chrome)",
-             "page_reel": "done <HH:MM> via Business Suite (Chrome)", "fb_time": "<HH:MM>", "fb_url": "<story URL>",
-             "fb_comment": "done <HH:MM> via facebook.com (Chrome) as Uncs Group"},
+ "uncs_group": "scheduled 12:00",
+ "uncs_fb": {"post": "scheduled 12:00", "comment": "done <HH:MM> via facebook.com (Chrome) as Uncs Group"},
+ "<paper>": {"ig_reel": "scheduled 12:00", "page_reel": "scheduled 12:00", "youtube": "<URL>", "story": "<id>", "voiced": true},
+ "<paper>-pm": {... "scheduled 17:00" ...},
  "computer": "desktop FalconNW-Arc"
 }
 ```
-Entries without `"via": "api"` were posted in Chrome: the (unused) API script treats them as done.
-Then commit, push, and add a one-line note under Status below. Replace the old note; keep only the latest.
-
-## Extra Reels (by hand; "am" = late morning, "pm" = afternoon or evening)
-- **Dec. 31, 2026 - Jan. 6, 2027:** in the "pm" round, Sports, News, Finance and Game each post their voiced Reel
-  (runbooks/voiced-reels.md) instead of a silent one; the other five post as usual.
-- The "pm" round: a second Reel for every paper. Post Game and Fashion around 4 p.m. (their evening Reels flopped),
-  Drip around 4-5 p.m. (its main Reel is at 7), the others around 5-6 p.m. The "am" round is replaced by the main
-  Reels (What goes up) and the dawn Reels; don't run it.
-- **Sports Unc:** no "am" extra (its midday calendar post takes that place). Its "pm" Reel follows the calendar:
-  on `second_reel: true` days it is the second reel the day's entry describes, with `hook` and `question` per
-  runbooks/sports-midday.md; on other days its strongest fresh story, also with a hook and a question. A huge story
-  (same runbook) bumps the theme here too.
-- Pick per paper: its next strongest story by the rule in Steps 3 (excitement, views, debate), from today or
-  yesterday, with a usable photo and credit. Not the story already posted that morning, and
-  not posted in the last 7 days (check posts.json, captions/, captions/extras/). Fashion may use its 2nd-hottest
-  trend. If a paper has nothing fresh, skip it for the slot.
-- Write `captions/extras/<DATE>-<slot>.json` (format in make_posts.main_extras): key `<paper>-am`/`<paper>-pm`,
-  kicker, `hook`, `payoff` (Steps 4), three stats, caption ending "Full story: link in bio."
-- Fetch the papers with `python3 tools/fetch_papers.py <date>` (Steps 1). Then run `python -X utf8 make_posts.py --extras <file>` and `python3 tools/make_reels.py --posts <file>`. Check a frame
-  of each Reel on one peek sheet (Steps 7), then commit and push BEFORE posting.
-- Post each Reel to its .og account (2, Reel part), then, after all of them, to each paper's Facebook Page (3),
-  through helper agents of three papers each ("Keeping the posting run small").
-- No Story, no carousel, no Uncs Group Facebook post for extras. Every extra has a `hook`, `payoff` and `question`.
-- published.json: `"<paper>-am": "extra reel via Business Suite (Chrome) to @<handle>; reel to the <Paper> Facebook Page"`.
-- posts.json reuses keys like "outdoor-pm" across days, so filter by date.
+The next run changes "scheduled" to "done" once it has seen the post live. Then commit, push, and add a one-line note under
+Status below. Replace the old note; keep only the latest.
 
 ## Rules
 - Keep the photo credit on the image. Never use screenshots of creators' videos.
@@ -425,12 +376,8 @@ Then commit, push, and add a one-line note under Status below. Replace the old n
 - Never put any Meta token (the graph.facebook.com network secret, a Page token, `GRAPH_TOKEN`) in chat, logs or
   the repo.
 - Never create ads. Logins and accepting terms are the owner's job.
-- **YouTube Shorts: 2-3 a day per channel, never more than 3**, all runs and hand-made ones together. Before uploading,
-  count today's (Pacific) Shorts on that channel in Studio's Content list. If there's room for only some, upload the
-  strongest by Steps 3; don't upload the rest later to catch up.
-  - **Spread them out:** never two public on a channel within 4 hours. Publish the first, and set the others with
-    Studio's Visibility > Schedule (Pacific) for later the same day, between 8 a.m. and 9 p.m.
-  - **Uncs Group channel break: no Shorts there through Jan. 3, 2027**; they start again Jan. 4. Sports Unc carries on, and
-    Instagram and Facebook are not affected.
+- **YouTube Shorts: at most 3 a day per channel**, all runs and hand-made ones together, never two public within 4 hours, and
+  only between 8 a.m. and 9 p.m. Pacific. Before uploading, count today's Shorts on that channel in Studio's Content list.
 
-P27-01-01: all of today's Reels are up, Drip's main Reel last (7:03 p.m. slot, Instagram and Facebook). Scheduled tasks can't reach the paper repos (add_repo isn't available to them), so the morning run and the pm round will fail until that's fixed; the main-Reel slots build from `assets/kits/<DATE>/`.
+## Status
+2027-01-01: switched to two releases a day (runbooks/daily-releases.md), first one noon on Jan. 2.

@@ -77,7 +77,10 @@ def main():
             repo = ensure(p["repo"])
             sparse = git(repo, "config", "core.sparseCheckout", check=False).strip() == "true"
             if not sparse:
-                print(f"{paper}: full clone already present, left as is")
+                git(repo, "checkout", "-q", "main", check=False)
+                git(repo, "pull", "-q", "--rebase", check=False)
+                behind = git(repo, "rev-list", "--count", "HEAD..origin/main", check=False).strip()
+                print(f"{paper}: full clone, updated" if behind == "0" else f"{paper}: FAILED full clone is {behind} commits behind main")
                 continue
             tree = set(git(repo, "ls-tree", "-r", "--name-only", "HEAD").splitlines())
             want = photo_paths(paper, repo, dates, tree)

@@ -508,8 +508,8 @@ def post_key(post):
     return post.get("key") or post["paper"]
 
 
-# Kits: the day's main stories, photos and the logos, saved in this repo by the morning build, so the later slots
-# (runbooks/main-reels.md) can make their Reels when their session can't clone the paper repos.
+# Kits: the day's main stories, photos and the logos, saved in this repo by the morning build, so a later
+# session can rebuild the Reels without the paper repos.
 KITS = HERE / "assets" / "kits"
 
 
