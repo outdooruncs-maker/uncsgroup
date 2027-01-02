@@ -1,0 +1,248 @@
+{
+ "date": "2027-01-01",
+ "slot": "pm",
+ "note": "The eight papers the 4:17 run couldn't reach. News and Game are silent: fewer than 3 usable photos for a voiced one.",
+ "posts": [
+  {
+   "paper": "drip",
+   "story": "s-human-made-year-of-the-sheep-2027-jan-2",
+   "kicker": "HUMAN MADE",
+   "headline": "HUMAN MADE's Year of the Sheep Drops Tonight",
+   "hook": "NIGO's *sheep jacket* drops *tonight.*",
+   "payoff": "HUMAN MADE goes live at *9~p.m.~ET,* online and in Japan.",
+   "question": "Jacket, tee or the paper sheep?",
+   "stats": [
+    [
+     "9 p.m. ET",
+     "Tonight, per Hypebeast"
+    ],
+    [
+     "6 pieces",
+     "One curly-horned sheep"
+    ],
+    [
+     "TBA",
+     "Prices"
+    ]
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fb_hook": "NIGO's HUMAN MADE drops its Year of the Sheep collection tonight.",
+   "caption": "NIGO is starting 2027 with a sheep.\n\nHUMAN MADE's Year of the Sheep collection goes live at 9 p.m. ET tonight (11 a.m. Saturday in Japan), online and at participating stores in Japan, per Hypebeast. The headliner is a wool stadium jacket with the sheep on the back. The sleeper is a handmade papier-mâché sheep that's online only.\n\nPrices weren't listed when we checked Thursday, and overseas store dates vary.\n\nJacket, tee or the paper sheep?\n\nFull story from Drip Unc: link in bio.\n\n#humanmade #nigo #yearofthesheep #streetwear #dripunc",
+   "key": "drip-pm",
+   "edition": "2026-12-31.json"
+  },
+  {
+   "paper": "game",
+   "story": "s-verdict-left-4-dead-2-1-99-steam-winter-sale-buy",
+   "kicker": "Steam sale",
+   "headline": "Left 4 Dead 2 Is $1.99 on Steam",
+   "hook": "*$1.99* for one of the best *co-op games ever?*",
+   "payoff": "Left 4 Dead 2 is *80%~off* on Steam until *Jan.~4.*",
+   "question": "Who are your other three?",
+   "stats": [
+    [
+     "$1.99",
+     "Was $9.99"
+    ],
+    [
+     "97%",
+     "Positive Steam reviews"
+    ],
+    [
+     "Jan. 4",
+     "Sale ends"
+    ]
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fb_hook": "Left 4 Dead 2 is $1.99 on Steam until Monday.",
+   "caption": "Grab three friends and a med kit.\n\nLeft 4 Dead 2 is $1.99 on Steam, 80% off its usual $9.99, through Monday, Jan. 4. We checked the price Jan. 1. More than 17 years after launch, 97% of its 236,816 Steam user reviews are positive.\n\nOur call: buy it, based on those reviews. We haven't played it for this one.\n\nWho are your other three?\n\nFull story from Game Unc: link in bio.\n\n#left4dead2 #steamsale #coopgames #pcgaming #gameunc",
+   "key": "game-pm"
+  },
+  {
+   "paper": "fashion",
+   "story": "s-rihanna-lady-dior-2027-campaign-sam-rock-four-bags",
+   "kicker": "Lady Dior",
+   "headline": "Rihanna Is the Face of Lady Dior for 2027",
+   "hook": "Rihanna is carrying *four new Lady~Diors.*",
+   "payoff": "One is *pink lambskin.* One is *fully fringed.*",
+   "question": "Which one are you taking?",
+   "stats": [
+    [
+     "4",
+     "Versions of the bag"
+    ],
+    [
+     "Sam Rock",
+     "Shot the campaign"
+    ],
+    [
+     "TBA",
+     "Prices"
+    ]
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fb_hook": "Rihanna is Lady Dior's face for 2027, with four new versions of the bag.",
+   "caption": "Rihanna is the face of Lady Dior for 2027.\n\nThe campaign came out Dec. 29, shot by Sam Rock under Jonathan Anderson's creative direction. She carries four versions of the bag: pale pink lambskin with a bow and charms, a woven one, a fully fringed one, and a dark one dotted with studs.\n\nThe reports we read gave no prices or dates for the new ones yet.\n\nWhich one are you taking?\n\nFull story from Fashion Aunt: link in bio.\n\n#rihanna #ladydior #dior #jonathananderson #fashionaunt",
+   "key": "fashion-pm"
+  },
+  {
+   "paper": "outdoor",
+   "story": "s-kirkwood-chair-4-avalanche-mammoth-canyon-express-trees-out-jan-1-2027",
+   "kicker": "Sierra snow",
+   "headline": "An Avalanche Knocked Out a Kirkwood Chairlift",
+   "hook": "Kirkwood: an avalanche *hit a chairlift.*",
+   "payoff": "Mammoth lost a lift too. *No~return~date* for either.",
+   "question": "Where are you riding instead?",
+   "stats": [
+    [
+     "Chair 4",
+     "Out at Kirkwood"
+    ],
+    [
+     "Chair 16",
+     "Out at Mammoth"
+    ],
+    [
+     "0",
+     "Hurt at Kirkwood"
+    ]
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fb_hook": "An avalanche knocked out a Kirkwood chairlift, and Mammoth lost one to falling trees.",
+   "caption": "Skiing Kirkwood or Mammoth this weekend? Check your lift first.\n\nAt Kirkwood, an avalanche set off during control work Wednesday ran into Chair 4. The resort was closed, and no one was hurt. At Mammoth, trees fell on the Canyon Express (Chair 16), which the resort expects to be out for an extended period.\n\nNeither lift has a return date. For Mammoth, start at Eagle Lodge or ride the Village Gondola.\n\nWhere are you riding instead?\n\nPictured: near Thimble Peak at Kirkwood, February 2017.\n\nFull story from Outdoor Unc: link in bio.\n\n#kirkwood #mammothmountain #skiing #sierra #outdoorunc",
+   "key": "outdoor-pm"
+  },
+  {
+   "paper": "fun",
+   "story": "s-theme-park-insider-awards-2027-disneyland-best-park-hollywood-drift-best-new",
+   "kicker": "Theme parks",
+   "headline": "Fans Vote Disneyland the World's Best Theme Park",
+   "hook": "Fans just picked the *world's best theme~park.*",
+   "payoff": "*Disneyland,* again. Best new ride: *Hollywood Drift.*",
+   "question": "Which park did they get wrong?",
+   "stats": [
+    [
+     "Disneyland",
+     "Best theme park"
+    ],
+    [
+     "VelociCoaster",
+     "Best roller coaster"
+    ],
+    [
+     "Hollywood Drift",
+     "Best new ride"
+    ]
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fb_hook": "Fans picked the world's best theme park, and Disney World didn't win.",
+   "caption": "The votes are in, and someone's going to be mad.\n\nTheme Park Insider readers named Disneyland in Anaheim the world's best theme park for the second year in a row. Universal Hollywood's Fast & Furious: Hollywood Drift is best new attraction, and VelociCoaster is best roller coaster.\n\nUniversal Orlando holds four of the world's top five rides.\n\nWhich park did they get wrong?\n\nPictured: Fast & Furious: Hollywood Drift.\n\nFull story from Fun Unc: link in bio.\n\n#disneyland #velocicoaster #universalstudios #themeparks #fununc",
+   "key": "fun-pm"
+  },
+  {
+   "paper": "casa",
+   "story": "which-ice-melt-to-use-rock-salt-stops-near-15-degrees-calcium-chloride-minus-20-12-ounce-mug-per-20-foot-driveway-casa-aunt-chart",
+   "kicker": "Outside",
+   "headline": "Check Your Ice Melt: Rock Salt Quits Near 15°F",
+   "hook": "Check your *ice melt.*",
+   "payoff": "Rock salt mostly quits near *15°F.* Calcium chloride goes to *−20°F.*",
+   "question": "What's on your driveway?",
+   "stats": [
+    [
+     "15°F",
+     "Rock salt"
+    ],
+    [
+     "−10°F",
+     "Magnesium chloride"
+    ],
+    [
+     "−20°F",
+     "Calcium chloride"
+    ]
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fb_hook": "Rock salt mostly stops working at about 15°F. Here's what does work.",
+   "caption": "Before you throw more salt, check the temperature.\n\nRock salt stops doing useful work at about 15°F pavement temperature, per the University of Minnesota's guide. Magnesium chloride keeps going to about -10°F, and calcium chloride to about -20°F.\n\nYou also need less than you think: a 12-ounce mug covers a 20-foot driveway, says University of Maryland Extension. Got a dog? Michigan State lists rock salt as harmful to pets.\n\nWhat's on your driveway?\n\nFull story from Casa Aunt: link in bio.\n\n#icemelt #wintertips #homemaintenance #driveway #casaaunt",
+   "key": "casa-pm"
+  },
+  {
+   "paper": "news",
+   "story": "s-dracula-frankenstein-city-lights-public-domain-2027",
+   "kicker": "Public domain",
+   "headline": "'Dracula' and 'Frankenstein' Are Now Free for Anyone to Use",
+   "hook": "As of today, *anyone can use* this *Dracula.*",
+   "payoff": "Films from 1931 just lost their *U.S.~copyright.*",
+   "question": "What would you remake first?",
+   "stats": [
+    [
+     "95 years",
+     "Copyright limit, reached"
+    ],
+    [
+     "1931",
+     "Lugosi's Dracula"
+    ],
+    [
+     "Free",
+     "To copy and adapt"
+    ]
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fb_hook": "As of today, anyone in the U.S. can copy, share or remake 1931's Dracula.",
+   "caption": "Bela Lugosi's Dracula now belongs to everyone.\n\nFilms, books and songs published in 1931 hit the 95-year limit of U.S. copyright on Jan. 1. That includes \"Dracula,\" \"Frankenstein\" with Boris Karloff and Charlie Chaplin's \"City Lights.\" Anyone can copy, share or adapt them without permission or payment, the Associated Press reports.\n\nAlso free now: \"The Joy of Cooking\" and \"Minnie the Moocher.\"\n\nWhat would you remake first?\n\nPictured: Bela Lugosi as Dracula, 1931.\n\nFull story from News Unc: link in bio.\n\n#publicdomain #dracula #frankenstein #classicfilm #newsunc",
+   "key": "news-pm"
+  },
+  {
+   "paper": "finance",
+   "story": "s-medicare-negotiated-prices-15-drugs-take-effect-2027",
+   "kicker": "Medicare",
+   "headline": "Medicare's Lower Price for Ozempic Starts Today",
+   "hook": "Why did Ozempic just get *cheaper for Medicare?*",
+   "payoff": "Medicare *negotiated the price* down to *$274.*",
+   "question": "What does your plan charge?",
+   "stats": [
+    [
+     "$274",
+     "30-day supply, was $959"
+    ],
+    [
+     "15 drugs",
+     "New prices Jan. 1"
+    ],
+    [
+     "$2,400",
+     "2027 out-of-pocket cap"
+    ]
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fb_hook": "Medicare's negotiated price for Ozempic is $274, down from a $959 list price.",
+   "caption": "Medicare now pays less for 15 more drugs.\n\nPrices it negotiated with drugmakers took effect today. Ozempic, Rybelsus and Wegovy share one: $274 for a 30-day supply, 71% below the 2024 list price of $959, Newsweek reported.\n\nWhat you pay depends on your plan. With 25% coinsurance after the deductible, Ozempic works out to about $68.50 a month. A flat copay may not change much. General information, not medical or insurance advice.\n\nWhat does your plan charge?\n\nComputer-generated voice. More photos: CMS, public domain; Carol M. Highsmith, public domain; illustration by Finance Unc.\n\nFull story from Finance Unc: link in bio.\n\n#medicare #ozempic #partd #retirement #financeunc",
+   "key": "finance-voice"
+  }
+ ]
+}
