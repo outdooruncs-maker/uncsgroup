@@ -45,6 +45,8 @@ push-notifies the owner to turn it on (Run trail); it does not post from another
 - **Stop report:** whenever a run stops before `done`, for any reason, append `HH:MM STOPPED: <exact reason>`
   (the error text, or which check failed), commit, push, and send the owner a push notification with that
   reason in one line.
+- **One run at a time:** if today's runlog shows a run whose last line isn't `done` or `STOPPED` and that line is under 60 minutes
+  old, another session is posting: stop with one line. (A task held while its computer was off starts late, on top of a catch-up run.)
 - **Resume, don't redo:** at the start, read today's runlog, `captions/published.json` and the files on disk:
   - If today's cards and captions are already committed (`public/ig/<DATE>-cover.jpg`, `captions/<DATE>.md`
     and `DATE` in make_posts.py is today), skip Steps 2-5 and reuse them; still run Steps 1 and 6 (fetch the
