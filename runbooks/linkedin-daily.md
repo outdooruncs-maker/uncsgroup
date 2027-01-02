@@ -17,7 +17,7 @@ One post, live right away, then its link comment. Setup, run trail, Recording an
 - Commit and push the spec and card.
 
 ## 4. Post
-Browser: the desktop's Chrome if LinkedIn is signed in there, otherwise the Omnibook laptop's (LinkedIn only; CLAUDE.md "Which browser posts" has the device ids). Signed in on neither: stop and push-notify the owner; signing in is his job. If a noon or 5 p.m. release is still uploading (its runlog has no `done` yet), wait for it, up to an hour.
+Browser: the desktop's Chrome if LinkedIn is signed in there, otherwise the Omnibook laptop's (LinkedIn only; CLAUDE.md "Which browser posts" has the device ids). Signed in on neither: stop and push-notify the owner; signing in is his job. If a noon or 5 p.m. release is still uploading (today's runlog has neither `done` nor a "waiting for the release" line), wait for it, up to an hour.
 
 1. New tab: `https://www.linkedin.com/company/144313236/admin/page-posts/published/?share=true`, wait 9 s. The composer opens; it must read "Uncs Group" and "Post to Anyone" (any other name: stop).
 2. Apply CLAUDE.md's file-input patch, click the picture icon under the text, `find` "claude-file-input", `file_upload` the card, wait 5 s, Next.

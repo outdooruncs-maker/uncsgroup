@@ -51,7 +51,7 @@ push-notifies the owner to turn it on (Run trail); it does not post from another
   - If today's cards and captions are already committed (`public/ig/<DATE>-cover.jpg`, `captions/<DATE>.md`
     and `DATE` in make_posts.py is today), skip Steps 2-5 and reuse them; still run Steps 1 and 6 (fetch the
     papers, make the Reels; out/ is not in git) and the Step 7 sheets.
-  - Post only what published.json doesn't show as done, checking Business Suite first for anything a stopped
+  - Post only what published.json doesn't show as `done`, `scheduled` or `skipped` (scheduled counts as posted), checking Business Suite first for anything a stopped
     run may have half-posted (No duplicates).
   - If published.json shows today complete, stop with one line.
 
