@@ -35,8 +35,8 @@ Today = the Los Angeles date. A run needs no "go"; a run the owner starts by han
   each file under 3.8 MB. Check every story link returns 200. Commit and push before uploading.
 
 ## 3. Upload with the release time
-Helper agents, one at a time (CLAUDE.md, Keeping the posting run small), in this order: Reels (Posting 2A voiced, with Meta's AI
-label; 2B silent), YouTube (Posting 3), then, noon only, the @uncs_group carousel and the Uncs Group Facebook post
+Helper agents, one at a time (CLAUDE.md, Keeping the posting run small), in this order: Reels (Posting 2B; voiced ones get Meta's
+AI label right after the release, 2A), YouTube (Posting 3), then, noon only, the @uncs_group carousel and the Uncs Group Facebook post
 (Posting 1 and 4). Start the noon uploads by 7:30 a.m. and the 5 p.m. ones by 3:45 p.m.; finish 20 minutes before the release.
 - YouTube title: the question. Description: two sentences, the story URL, photo credits; no line about the voice.
 - Captions never mention the voice, on any platform (owner's call). A voiced video's Instagram and Facebook captions end with

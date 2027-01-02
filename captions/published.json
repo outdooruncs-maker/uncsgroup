@@ -2363,6 +2363,24 @@
    "ig_reel": "scheduled 12:00",
    "story": "california-ab-956-two-detached-adus-january-1-2027-four-foot-setbacks-hoas-impact-fees-750-square-feet",
    "page_reel": "scheduled 12:00"
+  },
+  "outdoor": {
+   "ig_reel": "scheduled 12:00",
+   "story": "s-death-valley-all-entrances-closed-flash-flooding-jan-1-2027",
+   "voiced": true,
+   "page_reel": "scheduled 12:00"
+  },
+  "sports": {
+   "ig_reel": "scheduled 12:00",
+   "story": "s-circle-today-rose-bowl-wake-forest-texas-georgia-orange-bowl-citrus-liberty",
+   "voiced": true,
+   "page_reel": "scheduled 12:00"
+  },
+  "finance": {
+   "ig_reel": "scheduled 12:00",
+   "story": "s-illinois-junk-fee-ban-takes-effect-jan-1-2027",
+   "voiced": true,
+   "page_reel": "scheduled 12:00"
   }
  }
 }
