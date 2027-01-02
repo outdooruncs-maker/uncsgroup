@@ -1,0 +1,80 @@
+{
+ "paper": "sports",
+ "date": "2027-01-02",
+ "key": "sports-yt-noon",
+ "speed": 1.08,
+ "story": "s-circle-today-rose-bowl-wake-forest-texas-georgia-orange-bowl-citrus-liberty",
+ "beats": [
+  {
+   "say": "Can Arch Manning get Texas past Wake Forest?",
+   "title": "One playoff *spot left*",
+   "photo": "2027-01-01-sportsunc-arch-manning-texas-arkansas-2026-file.jpg",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "zoom": 1.0,
+   "credit": "Nov. 2026: Johntex, CC BY 4.0"
+  },
+  {
+   "say": "The storm pushed the Rose Bowl to today, 4 Eastern.",
+   "title": "A day late. *Game on.*",
+   "photo": "2027-01-01-fununc-rose-bowl-stadium-aerial.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Rose Bowl, June 2018: Ted Eytan, CC BY-SA 2.0",
+   "speak": "The storm pushed the Rose Bowl to today, four Eastern."
+  },
+  {
+   "say": "Manning has 26 touchdowns this season. Wake's Gio Lopez has 25.",
+   "title": "The *quarterback duel*",
+   "photo": "2027-01-01-sportsunc-arch-manning-texas-arkansas-2026-file.jpg",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "zoom": 1.2,
+   "credit": "Nov. 2026: Johntex, CC BY 4.0",
+   "speak": "Manning has twenty-six touchdowns this season. Wake's Geo Lopez has twenty-five."
+  },
+  {
+   "say": "The winner gets Georgia. The top seed just beat BYU, 31 to 15.",
+   "title": "Georgia *is waiting*",
+   "photo": "2026-12-06-sportsunc-georgia-sec-champions-final-title-game.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "SEC title game, Dec. 2026: BullDawg2021, CC BY 4.0",
+   "speak": "The winner gets Georgia. The top seed just beat B Y U, thirty-one to fifteen."
+  },
+  {
+   "say": "That semifinal is January 14, at Hard Rock Stadium.",
+   "title": "Next stop: *Orange Bowl*",
+   "photo": "2026-12-11-sportsunc-dolphins-hard-rock-stadium.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.0,
+   "credit": "Hard Rock Stadium, Nov. 2022: Gatorfan252525, CC BY-SA 4.0",
+   "speak": "That semifinal is January fourteenth, at Hard Rock Stadium."
+  },
+  {
+   "say": "So who are you taking?",
+   "title": "Texas or *Wake Forest?*",
+   "photo": "2027-01-01-sportsunc-arch-manning-texas-arkansas-2026-file.jpg",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "zoom": 1.1,
+   "credit": "Nov. 2026: Johntex, CC BY 4.0",
+   "end": true
+  }
+ ]
+}
