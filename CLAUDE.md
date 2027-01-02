@@ -110,6 +110,27 @@ update them here when they do.
 | fashion | 17841423896536107 | 1400196829854688 |
 | casa | 17841438427326248 | 1498420503353005 |
 
+## YouTube channels (Google account ogunc@uncsgroup.com)
+
+| Channel | Handle | Channel id |
+|---|---|---|
+| Uncs Group | @uncs_group | in Studio's address bar |
+| outdoor | @outdoorunc_og | UCFb_GuPcnif9cnpZOamakTg |
+| fun | @fununc_og | UCSVQ5TOXBM0Wzte_HuvR7TQ |
+| sports | @sportsunc_og | UC0W6rH5yMDmi8Swr4k7BGvg |
+| news | @newsunc_og | UC66n-D6nAVChlrK_0mzij5Q |
+| game | @gameunc_og | UCOos-eMupZZeercPfnyamuA |
+| finance | @financeunc_og | UCfekFT7F8Ku9Y6zrWai4iVg |
+| drip | @dripunc_og | UCaYg8eqEsvVdhMkanQKR2qg |
+| fashion | @fashionaunt_og | UCF9xC5gCufbdjOWMxe0jygQ |
+| casa | @casaaunt_og | UCILppesziJE5HKhpHiVuFNA |
+
+- **Switch inside Studio:** the account picture (top right) > Switch account > the channel. Switching on youtube.com
+  doesn't move Studio. Then open `studio.youtube.com/channel/<id>`: it only loads for the channel you're switched to, so it
+  proves you're on the right one ("you don't have permission" means you aren't). Check the name at the top left before
+  every upload, and switch back to Sports Unc when done.
+- Banners: `tools/make_yt_banner.py` (same letter size on every paper).
+
 ## Steps
 1. Clone or pull only uncsgroup in full, write `started` to today's runlog (Run trail, above), then fetch the nine papers with `python3 tools/fetch_papers.py <date>`.
    It takes about 20 seconds and pulls only their story files, logos, Trend Pulse and the photos of the last

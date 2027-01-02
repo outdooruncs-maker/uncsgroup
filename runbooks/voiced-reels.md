@@ -47,8 +47,8 @@ results go to the owner for a decision on voices (unless he has changed the date
 
 ## 5. Post and record
 - Through helper agents ("Keeping the posting run small"): Posting 2 (Reel only), two papers per agent, then Posting 3, one agent for all four. Files: `out/shorts/<DATE>-<paper>-voice-ig.mp4`.
-- **YouTube Short (owner's call, Dec. 30, 2026):** also post each one to the paper's YouTube channel, or to Uncs Group
-  (@uncs_group) until that paper has its own. Build the tall version
+- **YouTube Short (owner's call, Dec. 30, 2026):** also post each one to that paper's own YouTube channel (ids and how to
+  switch: CLAUDE.md, YouTube channels), never to Uncs Group. Build the tall version
   from the same spec and photos: `python3 tools/make_short.py <spec>` (no `--ig`). If a photo is a team's, brand's or press
   image rather than Creative Commons or public domain, swap it for YouTube. Use YouTube Studio in the desktop's Chrome
   (ogunc@uncsgroup.com; CLAUDE.md "Which browser posts"). Title: the question. Description: two sentences, the story URL, photo
