@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-02",
+ "type": "carousel",
+ "caption": "Arch Manning or Gio Lopez: who do you trust with the season on the line?\n\nNo. 5 Texas vs. No. 4 Wake Forest in the Rose Bowl, today at 4 p.m. ET on ABC. Win and you get Georgia. Lose and it's over.\n\nDrop your score before kickoff.\n\nFull story: link in bio.\n\n#rosebowl #cfp #archmanning #hookem #sportsunc\n\nPhotos: Johntex, CC BY 4.0; University of Miami Athletics; Texas Athletics; Georgia Athletics; Ted Eytan, CC BY-SA 2.0",
+ "question": "Who are you taking?",
+ "slides": [
+  {
+   "role": "hook",
+   "title": "Arch or *Gio?*",
+   "body": "Texas' Arch Manning. Wake Forest's Gio Lopez. One playoff spot left, today in the Rose Bowl.",
+   "photo": "2027-01-01-sportsunc-arch-manning-texas-arkansas-2026-file.jpg",
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "credit": "Arch Manning, Nov. 2026: Johntex, CC BY 4.0"
+  },
+  {
+   "role": "value",
+   "title": "The difference? *Picks.*",
+   "body": "Manning: 26 touchdowns, 12 interceptions.\nLopez: 25 touchdowns, 2 interceptions.",
+   "photo": "2027-01-01-fununc-rose-bowl-stadium-aerial.jpg",
+   "credit": "Rose Bowl, June 2018: Ted Eytan, CC BY-SA 2.0"
+  },
+  {
+   "role": "value",
+   "title": "Picked 13th. *Now 12-1.*",
+   "body": "Wake Forest won the ACC, then lost coach Jake Dickert to Michigan. Interim Justin Kramer has them today.",
+   "photo": "2026-12-05-sportsunc-acc-title-wake-forest-miami.jpg",
+   "credit": "ACC title game, Dec. 5, 2026: University of Miami Athletics"
+  },
+  {
+   "role": "value",
+   "title": "Texas already *won one.*",
+   "body": "The Longhorns beat Boise State in round one. Ryan Wingo caught three touchdowns.",
+   "photo": "2026-12-20-sportsunc-texas-ryan-wingo-boise-state-cfp.jpg",
+   "credit": "Ryan Wingo, Dec. 19, 2026: Texas Athletics",
+   "logo": "right"
+  },
+  {
+   "role": "value",
+   "title": "The prize? *Georgia.*",
+   "body": "The top seed just beat BYU 31-15. Today's winner gets them January 14 in the Orange Bowl.",
+   "photo": "2027-01-01-sportsunc-georgia-byu-peach-bowl-robinson.jpg",
+   "credit": "Peach Bowl, Jan. 1, 2027: Georgia Athletics",
+   "logo": "right"
+  },
+  {
+   "role": "cta",
+   "title": "So who are you *taking?*",
+   "body": "Kickoff is 4 p.m. ET, 1 p.m. PT, on ABC.\nDrop your score in the comments.",
+   "photo": "2027-01-01-sportsunc-arch-manning-texas-arkansas-2026-file.jpg",
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "credit": "Texas vs. Arkansas, Nov. 2026: Johntex, CC BY 4.0"
+  }
+ ]
+}

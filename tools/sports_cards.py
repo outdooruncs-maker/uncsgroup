@@ -23,7 +23,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 
 HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE))
@@ -56,7 +56,51 @@ def fit_lines(text, maxsize, minsize, width, maxlines, face):
     return f, lines[:maxlines]
 
 
+def photo_slide(spec, i):
+    """A slide with "photo" (in assets/photos/shorts/), "focus", "credit" and "logo": "right": photo on top, text below. *Words* get the accent box."""
+    paper, s, n = spec.get("paper", "sports"), spec["slides"][i], len(spec["slides"])
+    ph = 800
+    im = Image.new("RGB", (W, H), INK)
+    src = Image.open(HERE / "assets/photos/shorts" / s["photo"]).convert("RGB")
+    im.paste(ImageOps.fit(src, (W, ph), Image.LANCZOS, centering=tuple(s.get("focus", (0.5, 0.4)))), (0, 0))
+    d = ImageDraw.Draw(im)
+    logo = m.render_logo(paper, 52)
+    lx = W - logo.width - 80 if s.get("logo") == "right" else 40
+    d.rounded_rectangle([lx, 40, lx + logo.width + 40, 40 + logo.height + 28], radius=16, fill=CARD)
+    im.paste(logo, (lx + 20, 54), logo)
+    d.rectangle([0, ph, W, ph + 8], fill=ACCENT)
+    d.text((X0, ph + 26), s["credit"], font=m.serif(24, 400), fill=(190, 184, 180), anchor="la")
+    tf, tl = fit(s["title"].replace("*", ""), 100, 60, X1 - X0, 2)
+    marked, on = [], False
+    for w in s["title"].split():
+        on = on or w.startswith("*")
+        marked.append(on)
+        on = on and not w.endswith("*")
+    y, k, lh = ph + 74, 0, round(tf.size * 1.14)
+    for line in tl:
+        x = X0
+        ws = line.split()
+        for j, w in enumerate(ws):
+            ww, sp = tf.getlength(w), tf.getlength(" ")
+            if marked[k]:
+                more = j + 1 < len(ws) and marked[k + 1]
+                d.rectangle([x - 8, y + 2, x + ww + (sp if more else 8), y + lh - 6], fill=ACCENT)
+            d.text((x, y + lh / 2 - 2), w, font=tf, fill=(255, 255, 255), anchor="lm")
+            x, k = x + ww + sp, k + 1
+        y += lh
+    bf, bl = fit_lines(s["body"], 46, 32, X1 - X0, 4, lambda z: m.serif(z, 500))
+    for j, line in enumerate(bl):
+        d.text((X0, y + 18 + j * round(bf.size * 1.32)), line, font=bf, fill=(226, 220, 216), anchor="la")
+    for k in range(n):
+        x, r = W / 2 - 17 * (n - 1) + k * 34, 9 if k == i else 6
+        d.ellipse([x - r, H - 96 - r, x + r, H - 96 + r], fill=ACCENT if k == i else (150, 144, 140))
+    d.text((W / 2, H - 50), spec.get("footer") or m.HANDLE[paper], font=m.barlow(30, "Bold"), fill=(214, 208, 204), anchor="mm")
+    return im
+
+
 def slide(spec, i):
+    if spec["slides"][i].get("photo"):
+        return photo_slide(spec, i)
     paper = spec.get("paper", "sports")
     ACCENT, INK, CARD, META = (m.hex_rgb(m.PAPERS[paper][k]) for k in ("accent", "ink", "card", "meta"))
     s = spec["slides"][i]
